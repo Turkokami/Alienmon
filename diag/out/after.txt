@@ -1,0 +1,57 @@
+MEM after {"js":542,"geos":511,"texs":219,"tris":704089,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2191,"tag":"after load"}
+HEAVY after 25 Cogglet,Gleamgrub,Coilet,Magnub,Gearhound,Coilossus,Gongorr,Anvilox,Dynamotor,Scraptitan,Railbeast,Corrovore,Screwmantis,Magnaxis,Cyclopper,Rustadillo,Tinwing,Boltling,Rivetoad,Gongit,Nutbug,Goozilla,Bubblorca,Clawfort,Smeltpup
+MEM after {"js":525,"geos":512,"texs":221,"tris":716071,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":1,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2164,"tag":"Cogglet"}
+STEP after Cogglet {"ms":17,"frameMs":4878}
+MEM after {"js":525,"geos":513,"texs":223,"tris":737174,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":2,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2161,"tag":"Gleamgrub"}
+STEP after Gleamgrub {"ms":32,"frameMs":1084}
+MEM after {"js":529,"geos":514,"texs":225,"tris":755972,"cached":12,"heavyCached":0,"cacheGeoMB":36,"heavyInScene":3,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2175,"tag":"Coilet"}
+STEP after Coilet {"ms":141,"frameMs":843}
+MEM after {"js":531,"geos":515,"texs":227,"tris":772958,"cached":13,"heavyCached":0,"cacheGeoMB":38,"heavyInScene":4,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2187,"tag":"Magnub"}
+STEP after Magnub {"ms":68,"frameMs":368}
+MEM after {"js":529,"geos":516,"texs":228,"tris":776798,"cached":14,"heavyCached":0,"cacheGeoMB":39,"heavyInScene":4,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2191,"tag":"Gearhound"}
+STEP after Gearhound {"ms":2104,"frameMs":6057}
+MEM after {"js":530,"geos":517,"texs":229,"tris":777816,"cached":15,"heavyCached":0,"cacheGeoMB":39,"heavyInScene":4,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2200,"tag":"Coilossus"}
+STEP after Coilossus {"ms":53,"frameMs":1106}
+MEM after {"js":531,"geos":518,"texs":230,"tris":777580,"cached":16,"heavyCached":0,"cacheGeoMB":40,"heavyInScene":4,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2203,"tag":"Gongorr"}
+STEP after Gongorr {"ms":40,"frameMs":888}
+MEM after {"js":531,"geos":519,"texs":231,"tris":772610,"cached":17,"heavyCached":0,"cacheGeoMB":41,"heavyInScene":4,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2209,"tag":"Anvilox"}
+STEP after Anvilox {"ms":65,"frameMs":4090}
+MEM after {"js":662,"geos":519,"texs":231,"tris":756788,"cached":18,"heavyCached":1,"cacheGeoMB":43,"heavyInScene":4,"hv":{"cached":1,"released":0,"lowpoly":[[1426655,99109]]},"rss":2295,"tag":"Dynamotor"}
+STEP after Dynamotor {"ms":2145,"frameMs":672}
+MEM after {"js":620,"geos":519,"texs":231,"tris":734667,"cached":19,"heavyCached":2,"cacheGeoMB":46,"heavyInScene":4,"hv":{"cached":2,"released":0,"lowpoly":[[1426655,99109],[1453958,110883]]},"rss":2307,"tag":"Scraptitan"}
+STEP after Scraptitan {"ms":1660,"frameMs":286}
+MEM after {"js":623,"geos":519,"texs":231,"tris":716105,"cached":20,"heavyCached":3,"cacheGeoMB":48,"heavyInScene":4,"hv":{"cached":3,"released":0,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955]]},"rss":2314,"tag":"Railbeast"}
+STEP after Railbeast {"ms":14867,"frameMs":6338}
+MEM after {"js":667,"geos":519,"texs":231,"tris":704109,"cached":21,"heavyCached":4,"cacheGeoMB":50,"heavyInScene":4,"hv":{"cached":4,"released":0,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251]]},"rss":2315,"tag":"Corrovore"}
+STEP after Corrovore {"ms":1786,"frameMs":510}
+MEM after {"js":586,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":52,"heavyInScene":4,"hv":{"cached":5,"released":0,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173]]},"rss":2263,"tag":"Screwmantis"}
+STEP after Screwmantis {"ms":3414,"frameMs":548}
+MEM after {"js":575,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":1,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448]]},"rss":2278,"tag":"Magnaxis"}
+STEP after Magnaxis {"ms":890,"frameMs":421}
+MEM after {"js":684,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":2,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701]]},"rss":2355,"tag":"Cyclopper"}
+STEP after Cyclopper {"ms":20766,"frameMs":979}
+MEM after {"js":665,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":3,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746]]},"rss":2323,"tag":"Rustadillo"}
+STEP after Rustadillo {"ms":24468,"frameMs":296}
+MEM after {"js":662,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":50,"heavyInScene":4,"hv":{"cached":5,"released":4,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852]]},"rss":2323,"tag":"Tinwing"}
+STEP after Tinwing {"ms":1500,"frameMs":359}
+MEM after {"js":663,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":50,"heavyInScene":4,"hv":{"cached":5,"released":5,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310]]},"rss":2319,"tag":"Boltling"}
+STEP after Boltling {"ms":1762,"frameMs":491}
+MEM after {"js":664,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":50,"heavyInScene":4,"hv":{"cached":5,"released":6,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416]]},"rss":2321,"tag":"Rivetoad"}
+STEP after Rivetoad {"ms":12178,"frameMs":867}
+MEM after {"js":577,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":50,"heavyInScene":4,"hv":{"cached":5,"released":7,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416],[501170,71759]]},"rss":2274,"tag":"Gongit"}
+STEP after Gongit {"ms":3159,"frameMs":611}
+MEM after {"js":585,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":50,"heavyInScene":4,"hv":{"cached":5,"released":8,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416],[501170,71759],[489712,67616]]},"rss":2258,"tag":"Nutbug"}
+STEP after Nutbug {"ms":15035,"frameMs":360}
+MEM after {"js":659,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":9,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416],[501170,71759],[489712,67616],[1417374,101615]]},"rss":2310,"tag":"Goozilla"}
+STEP after Goozilla {"ms":1847,"frameMs":377}
+MEM after {"js":657,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":10,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416],[501170,71759],[489712,67616],[1417374,101615],[1398878,78008]]},"rss":2316,"tag":"Bubblorca"}
+STEP after Bubblorca {"ms":1904,"frameMs":556}
+MEM after {"js":669,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":11,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416],[501170,71759],[489712,67616],[1417374,101615],[1398878,78008],[1481544,108398]]},"rss":2328,"tag":"Clawfort"}
+STEP after Clawfort {"ms":11924,"frameMs":704}
+MEM after {"js":664,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":12,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416],[501170,71759],[489712,67616],[1417374,101615],[1398878,78008],[1481544,108398],[1479798,90635]]},"rss":2317,"tag":"Smeltpup"}
+STEP after Smeltpup {"ms":9650,"frameMs":492}
+SHOT after Rustadillo true
+SHOT after Corrovore true
+SHOT after Scraptitan true
+SHOT after Clawfort true
+RESULT after {"loadS":21,"first":{"js":542,"geos":511,"texs":219,"tris":704089,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2191,"tag":"after load"},"last":{"js":664,"geos":519,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":51,"heavyInScene":4,"hv":{"cached":5,"released":12,"lowpoly":[[1426655,99109],[1453958,110883],[1457330,83955],[1496602,109251],[497546,68173],[501510,86448],[1491162,79701],[1425166,96746],[1424498,55852],[1455215,73310],[1449216,118416],[501170,71759],[489712,67616],[1417374,101615],[1398878,78008],[1481544,108398],[1479798,90635]]},"rss":2317,"tag":"Smeltpup","ms":9650,"frameMs":492},"peakRss":2355,"errors":[]}

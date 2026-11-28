@@ -1,0 +1,1 @@
+GLBSUM {"n":0,"avgMB":null,"avgTris":null,"avgVerts":null,"avgGeoMB":null,"maxTris":null,"minTris":null}
