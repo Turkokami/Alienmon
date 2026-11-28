@@ -11,14 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 75
     env:
-      SPECIES: Cogglet,Gleamgrub,Coilet,Magnub,Gearhound,Coilossus,Gongorr,Anvilox,Dynamotor,Scraptitan,Railbeast,Corrovore,Screwmantis,Magnaxis,Cyclopper,Rustadillo,Tinwing,Boltling,Rivetoad,Gongit,Nutbug,Goozilla,Bubblorca,Clawfort,Smeltpup
+      SPECIES: Rustadillo,Corrovore,Scraptitan,Clawfort
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Model sizes (Ferrox Alienmon)
-        run: node diag/glbstats.js sporeholm3d/newmons.js "$SPECIES" | tee glb.txt
       - name: Install Chromium
         run: |
           npm i --no-save --no-fund --no-audit playwright@1.49.1

@@ -44,6 +44,8 @@ const rssMB = () => { const o = execSync("ps -eo rss,args | grep -E 'chrom|headl
   }
   // pictures of a few models up close, to compare the phone copy with the full one
   require("fs").mkdirSync("diag/out", { recursive: true });
+  // hide the story box, comic pictures and menus so only the 3D view shows
+  await page.evaluate(() => { const c = document.querySelector("canvas"); const keep = new Set(); for (let e = c; e; e = e.parentElement) keep.add(e); for (const e of document.querySelectorAll("body *")) if (!keep.has(e) && !e.contains(c) && getComputedStyle(e).position !== "static") e.style.setProperty("display", "none", "important"); document.body.style.filter = "none"; c.style.filter = "none" });
   for (const n of ["Rustadillo", "Corrovore", "Scraptitan", "Clawfort"]) {
     if (!list.includes(n)) continue;
     const ok = await page.evaluate(async n => {
@@ -54,6 +56,7 @@ const rssMB = () => { const o = execSync("ps -eo rss,args | grep -E 'chrom|headl
       const h = S.h || 1, dist = h * 1.6 + 1.2, x = G.cam.position.x + d.x * dist, z = G.cam.position.z + d.z * dist;
       const o = window.__shot = await G.__put(S.m, h, x, z, Math.atan2(-d.x, -d.z));
       for (let i = 0; i < 6; i++) { G.render(); await new Promise(r => requestAnimationFrame(r)) }
+      document.querySelectorAll("canvas").forEach(c => c.style.filter = "none");
       return !!o;
     }, n).catch(e => String(e).slice(0, 120));
     await page.screenshot({ path: "diag/out/" + label + "_" + n + ".png" });
