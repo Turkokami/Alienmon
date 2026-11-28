@@ -447,3 +447,11 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Checked from the built code: caves now 3.6 m/s jog and 5.2 m/s run, the same as outdoors (6.9 m and 9.7 m in the first 2 seconds from standing, was 2.7 m and 4.9 m).
 - index.html: game.js?v=bt25cv1.
 - PC source: make the same two changes in the walk step and in travel.
+
+## 97. God mode button for phones (Nov 28, live on maps-v2)
+- New file `sporeholm3d/godbtn.js`, loaded in index.html right after sidequests.js (`godbtn.js?v=1`). It does nothing unless the address has `?god`.
+- With `?god`, a small gold "God" button opens a God mode menu with what the tester keys do on a computer: Battle any Alienmon (the F10 list from newmons.js), Travel (the F9 tester panel, `window.TESTER`) and Day / night (F7, `window.SETNIGHT`). The F keys still work as before.
+- Phones: the button sits in the right-hand column of touch buttons, above full screen (portrait, 328px up), or above B on short landscape screens (150px up). Like Bag and Map it shows only while walking around (`html.tc-free`), not in battles, menus or talk boxes. Computer: bottom-right corner, hidden while loading, in battles and in menus.
+- On phones the two lists (`#nmPanel`, `#testerPanel`) get bigger rows, finger scrolling inside the list, and the "F10 closes" / "(F9 to close)" notes are hidden. Both lists (phone and computer) get a round ✕ close button.
+- newmons.js, touch.js and game.js are untouched.
+- PC source: add godbtn.js and its script tag. It only shows with `?god`, so a PC build without that never sees it.
