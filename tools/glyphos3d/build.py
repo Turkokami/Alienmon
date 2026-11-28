@@ -47,6 +47,9 @@ rep("SHACK.n_arcade.wide = true; SHACK.n_court.wide = true; SHACK.n_lounge.wide 
     "SHACK.n_arcade.wide = true; SHACK.n_court.wide = true; SHACK.n_lounge.wide = true; SHACK.n_helix.wide = true;\n" + piece("gy_mats.js"))
 # (d) accent colours: gold, turquoise, pale gold, jade
 rep('const NC = ["#ff3ad0", "#2af0ff", "#ffe23a", "#9a5aff"];', 'const NC = ["#ffcf4a", "#3fe0d0", "#ffe9a0", "#7af0b0"];')
+# (d2) night glow (Nov 28): gold halos on the stone lanterns and braziers, turquoise glyph motes rising, paper sky lanterns over the lagoon
+rep('halo: "#ffe2b0", pool: "#ffd090", haloS: 3.2, poolS: 6, haloI: 0.9, poolI: 0.42, mote: "#ff4ad8", mote2: "#3af0ff", motes: 220, rise: true, moteS: 0.16, sky: null, fill: null }',
+    'halo: "#ffd27a", pool: "#ffb84a", haloS: 3.4, poolS: 6.2, haloI: 1.0, poolI: 0.5, mote: "#5ff0d8", mote2: "#ffe08a", motes: 240, rise: true, moteS: 0.2, sky: { n: 60, paper: "#fff0c8", glow: "#ffc050", h: 32 }, fill: null }')
 # (e) ground pass: winding links, no city sidewalks
 rep("tLinks(o.id); if (o.after) o.after(X, Y); nnWalks(X, Y);", "gyLinks(o.id); if (o.after) o.after(X, Y); if (o.walks) nnWalks(X, Y);")
 # (f) build pass: Glyphos door signs and the jungle / ruin dressing instead of city blocks

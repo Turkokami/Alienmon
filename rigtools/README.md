@@ -563,3 +563,12 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - New townsperson field `pin`: the game moves a townsperson whose spot touches a decoration to the nearest free spot within 7 m without checking walls (the fountain plaza is covered in decorations, so plaza townsfolk landed on the rim). `pin:1` keeps a hand-checked spot. Used for the Botanist, the Traveler and Wyn.
 - index.html: assets.js?v=wd6fp, game.js?v=bt28st.
 - PC source: run positions_patch.py on the folder with the PC game.js and assets.js (after battle_stage_patch.py; the order doesn't matter).
+
+## 104. Night glow for Thalassa, Neonis and Glyphos (Nov 28, lantern pass from the visual inspiration pictures)
+- A `LANTERNS` block runs once per world chunk just before `SEATED` (Thalassa in `tmap`, Neonis at the end of `nmap`; Glyphos gets it through `tools/glyphos3d/build.py`, rule (d2) swaps in its colours). All of it is instanced, `nocol`, `noSeat`, `noLift`, and shows only at night (`window.ISNIGHT`); `H.lanterns === false` turns it off.
+- The lamps each world already has get a camera-facing halo and a soft pool of light on the ground. Thalassa finds them by the PointLight in `thLamp` (`userData.lamp = 1`); Neonis and Glyphos find them in the `NND.glow` batch (lamp-sized glass 1.2 to 5 m up, not signs or windows).
+- Thalassa: bamboo poles with round paper lanterns on trails more than 7 m from any lamp, green fireflies, and paper sky lanterns rising off the shallows near shore.
+- Neonis: warm halos on the street lamps, magenta and cyan sparks drifting up. Glyphos: gold halos on the stone lanterns and braziers, turquoise and gold glyph motes, sky lanterns over the lagoon.
+- Rebuilding `glyphos.js` also carried over item 91's leaf fix from Neonis, so Glyphos trees lose the grey squares too.
+- index.html: world.js?v=wd41, glyphos.js?v=gy2.
+- In your PC source: copy `world.js`, `glyphos.js`, `index.html` and `tools/glyphos3d/build.py`.

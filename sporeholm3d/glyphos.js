@@ -2999,7 +2999,7 @@ const nnXLeafM = () => thM("nnDF", () => { const W = 512, Hh = 256, c = nnXCv(W,
     C.strokeStyle = `rgb(${sh},${sh},${sh})`; C.lineWidth = 2 + rnd() * 1.5; C.beginPath(); C.moveTo(x, 128 + s * rnd() * 6); C.lineTo(x + 10 + rnd() * 24, 128 + s * w * (0.4 + rnd() * 0.6)); C.stroke(); }
   for (let k = 0; k < 9; k++) { const x = 290 + k * 24; C.lineWidth = 2.5; C.strokeStyle = "rgb(80,64,72)"; C.beginPath(); C.moveTo(x, 128); C.lineTo(x + 30, 128 + (k % 2 ? 1 : -1) * (60 - k * 5)); C.stroke(); }
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
-  return std({ map: t, vertexColors: true, alphaTest: 0.45, roughness: 0.78, metalness: 0 }); });
+  return std({ map: t, vertexColors: true, alphaTest: 0.45, roughness: 0.78, metalness: 0, side: THREE.DoubleSide /* the game draws a solid inked outline behind every one-sided opaque mesh; on cut-out leaf cards that outline showed as grey squares, and two-sided materials get no outline */ }); });
 // a leaf card in the shared batch: cen is the crown centre (local), crad its radius, used to shade the card as part of one soft volume
 const nnXL = (O, gk, lx, ly, lz, sx, sz, col, rx, ry, rz, cen, crad) => { nnXP("leaf", O, gk, lx, ly, lz, sx, gk === "card" ? sx : 1, sz, col, rx, ry, rz); const it = NND.leaf[NND.leaf.length - 1], yaw = (O && O.ry) || 0;
   let cx = cen[0], cz = cen[2]; if (yaw) { const c = Math.cos(yaw), sn = Math.sin(yaw); cx = cen[0] * c + cen[2] * sn; cz = -cen[0] * sn + cen[2] * c; } it.push([cx, cen[1], cz], crad); };
@@ -5193,6 +5193,66 @@ buildAll(); if (H && H.all && H.flora !== false) buildFlora();
 if (WALKINS.length) { // last net: no instanced blade, crop or plant may stand in a room or on a doorstep
   const m4 = new THREE.Matrix4(), v = new THREE.Vector3(), z0 = new THREE.Matrix4().makeScale(0, 0, 0), hit = (x, z) => WALKINS.some((w) => { const px = w.G.position.x + w.ox, pz = w.G.position.z + w.oz; return ((x - px) / (w.rx + 0.75)) ** 2 + ((z - pz) / (w.rz + 0.75)) ** 2 < 1 || (Math.abs(x - px) < w.dw / 2 + 0.6 && Math.abs(z - pz) < w.r + 2.4 && ((z - pz) * w.d > 0 || w.back)); });
   root.updateMatrixWorld(true); root.traverse((o) => { if (!o.isInstancedMesh || o.userData.int) return; let n = 0; for (let i = 0; i < o.count; i++) { o.getMatrixAt(i, m4); v.setFromMatrixPosition(m4).applyMatrix4(o.matrixWorld); if (hit(v.x, v.z)) { o.setMatrixAt(i, z0); n++; } } if (n) o.instanceMatrix.needsUpdate = true; }); }
+const LANTERNS = (() => { if (!(H && H.all) || (H && H.lanterns === false) || (H && H.bakeOnly)) return null; const CFG = { lamps: () => { const L = []; for (const it of NND.glow) { const [, O, wx, ly, wz, , , , sx, sy, sz] = it; if (!O || ly < 1.2 || ly > 5 || Math.min(sx, sy, sz) < 0.12 || Math.max(sx, sy, sz) > 0.7) continue; /* the glass of a lamp, lantern or brazier, not a sign or a window */
+      let bx, by, bz; if (O.abs) { bx = O.x; by = O.y; bz = O.z; } else { const [ux, uz] = unwarp(O.x, O.z); bx = ux; by = Math.max(GHT(ux, uz), O.floor === undefined ? -9 : O.floor); bz = uz; }
+      const x = bx + wx, z = bz + wz; if (!near(L, x, z, 1.2, 2)) L.push([x, by + ly, z, by]); } return L; },
+    halo: "#ffd27a", pool: "#ffb84a", haloS: 3.4, poolS: 6.2, haloI: 1.0, poolI: 0.5, mote: "#5ff0d8", mote2: "#ffe08a", motes: 240, rise: true, moteS: 0.2, sky: { n: 60, paper: "#fff0c8", glow: "#ffc050", h: 32 }, fill: null }; const out = { lamps: 0, path: 0, motes: 0, sky: 0 };
+  /* Nov 28: night glow in this world's own colours (from Kristofer's lantern and glow pictures). The lamps this world already has get a soft halo and a pool of light on the ground at night;
+     trails with no lamps get lanterns in the world's own style; drifting motes, and paper sky lanterns over the water where the world has them. Instanced, nocol/noSeat/noLift, camera-facing glows so phones without bloom still glow. */
+  const isN = () => typeof window !== "undefined" && window.ISNIGHT && window.ISNIGHT(), M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), V = new THREE.Vector3(), S3 = new THREE.Vector3(), UP = new THREE.Vector3(0, 1, 0);
+  const glowMat = (col, flat) => new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uC: { value: new THREE.Color(col) }, uI: { value: 1 } },
+    vertexShader: "varying vec2 vUv; varying float vD; void main(){ vUv = uv; " + (flat ? "vec4 w = modelMatrix * instanceMatrix * vec4(position.x, 0.0, -position.y, 1.0); vec4 c = viewMatrix * w;" : "vec4 c = modelViewMatrix * instanceMatrix * vec4(0.0, 0.0, 0.0, 1.0); float s = length(instanceMatrix[0].xyz); c.xy += position.xy * s;") + " vD = -c.z; gl_Position = projectionMatrix * c; }",
+    fragmentShader: "uniform vec3 uC; uniform float uI; varying vec2 vUv; varying float vD; void main(){ float d = length(vUv - 0.5) * 2.0; float a = pow(max(0.0, 1.0 - d), " + (flat ? "2.2" : "2.6") + ") * uI * clamp(1.0 - (vD - 60.0) / 90.0, 0.0, 1.0); gl_FragColor = vec4(uC * a, a); }" });
+  const inst = (geo, mat, n, name) => { const m = new THREE.InstancedMesh(geo, mat, Math.max(1, n)); m.name = "nocol"; m.userData.noSeat = m.userData.noLift = m.userData.lantern = true; m.castShadow = false; m.receiveShadow = false; m.frustumCulled = false; m.count = n; if (name) m.userData.what = name; root.add(m); return m; };
+  const near = (arr, x, z, d, zi = 1) => arr.some((p) => (p[0] - x) ** 2 + (p[zi] - z) ** 2 < d * d);
+  const skin = []; root.traverse((o) => { if (o.isMesh && !o.isInstancedMesh && o.userData.skin) skin.push(o); }); const ray = new THREE.Raycaster(); root.updateMatrixWorld(true);
+  const ground = (x, z) => { let y = GHT(x, z); if (skin.length) { ray.set(new THREE.Vector3(x, y + 40, z), new THREE.Vector3(0, -1, 0)); const h = ray.intersectObjects(skin, false)[0]; if (h && h.point.y > y && h.point.y < y + 6) y = h.point.y; } return y; };
+  // ---- 1. the lamps this world already has: [x, lampY, z, groundY] ----
+  const LAMPS = (CFG.lamps() || []).filter((p) => p && isFinite(p[0]) && isFinite(p[1]) && isFinite(p[2])).slice(0, 900);
+  // ---- 2. trail lanterns where there are none: on the soft edge of path tiles, away from doors, tall grass and the lamps above ----
+  const P = []; if (CFG.fill) { const F = CFG.fill, pts = [], doors = (typeof WALKINS !== "undefined" ? WALKINS : []).map((w) => [w.G.position.x + w.ox, w.G.position.z + w.oz]);
+    const tall = (x, z) => (typeof TGP !== "undefined" ? TGP : []).some((q) => ((x - q.x) / (q.rx + 1)) ** 2 + ((z - q.z) / (q.rz + 1)) ** 2 < 1);
+    const soft = new Set([".", ",", "g"]), bNear = (x, y) => { for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) { const c = at(x + i, y + j); if (c === "b" || c === "c" || c === "x") return true; } return false; };
+    for (const id of ids) { const sc = SCN[id]; if (!sc || !sc.rect) continue; const [x0, y0] = sc.rect;
+      for (let y = y0; y < y0 + 30; y++) for (let x = x0; x < x0 + 30; x++) { const c = at(x, y); if (!F.on.includes(c)) continue;
+        for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const nx = x + dx, ny = y + dy, nc = at(nx, ny); if (!soft.has(nc) || nc === c || bNear(nx, ny)) continue;
+          const gx = nx + 0.5 - dx * 0.2, gz = ny + 0.5 - dy * 0.2; if (near(pts, gx, gz, F.gap) || tall(gx, gz)) continue; pts.push([gx, gz, Math.atan2(-dx, -dy)]); } } }
+    for (const [gx, gz, a] of pts) { const [wx, wz] = unwarp(gx, gz), c = atW(wx, wz); if (!soft.has(c)) continue; if (near(doors, wx, wz, 3.2) || near(LAMPS, wx, wz, F.avoid, 2)) continue; P.push([wx, ground(wx, wz), wz, a]); if (P.length >= 360) break; }
+    const n = P.length; out.path = n;
+    if (n) { const postM = std({ color: F.post, roughness: 0.75, metalness: F.metal || 0 }), trimM = std({ color: F.trim, roughness: 0.6, metalness: F.metal || 0 });
+      const lampM = std({ color: F.glassDay, emissive: F.glow, emissiveIntensity: 0.5, roughness: 0.8, side: THREE.DoubleSide });
+      const parts = [inst(F.postGeo(), postM, n, "lantern posts"), inst(F.armGeo(), trimM, n), inst(F.capGeo(), trimM, n)], lamp = inst(F.lampGeo(), lampM, n, "lantern glass");
+      P.forEach(([x, y, z, a], i) => { Q.setFromAxisAngle(UP, a); M4.compose(V.set(x, y, z), Q, S3.set(1, 1, 1)); for (const m of parts) m.setMatrixAt(i, M4); lamp.setMatrixAt(i, M4); });
+      lamp.onBeforeRender = function () { lampM.emissiveIntensity = isN() ? 2.6 : 0.5; }; } }
+  // every light gets the same halo and pool: the old lamps at their own height, the new lanterns at theirs
+  const G = LAMPS.map((p) => [p[0], p[1], p[2], p[3]]); if (CFG.fill) for (const [x, y, z, a] of P) G.push([x + Math.sin(a) * CFG.fill.reach, y + CFG.fill.lampY, z + Math.cos(a) * CFG.fill.reach, y]);
+  const n = G.length; out.lamps = LAMPS.length;
+  if (n) { const halo = inst(new THREE.PlaneGeometry(1, 1), glowMat(CFG.halo), n, "lantern halos"), pool = inst(new THREE.PlaneGeometry(1, 1), glowMat(CFG.pool, true), n, "lantern light pools");
+    G.forEach(([x, y, z, gy], i) => { M4.compose(V.set(x, y, z), Q.identity(), S3.setScalar(CFG.haloS)); halo.setMatrixAt(i, M4); M4.compose(V.set(x, gy + 0.06, z), Q, S3.setScalar(CFG.poolS)); pool.setMatrixAt(i, M4); });
+    halo.onBeforeRender = function () { this.material.uniforms.uI.value = isN() ? CFG.haloI : 0.0; }; pool.onBeforeRender = function () { this.material.uniforms.uI.value = isN() ? CFG.poolI : 0.0; };
+    // ---- 3. night motes (fireflies, sparks or glyph motes) drifting around the lights; two colours when the world has two ----
+    const N = Math.min(CFG.motes, n * 5); if (N) { out.motes = N; let sd = 9133; const q = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; };
+      for (const [col, cnt, seedOff] of [[CFG.mote, CFG.mote2 ? Math.ceil(N / 2) : N, 0], [CFG.mote2, CFG.mote2 ? Math.floor(N / 2) : 0, 1]]) { if (!cnt) continue; sd = 9133 + seedOff * 977;
+        const L = []; for (let k = 0; k < cnt; k++) { const [x, , z, gy] = G[Math.floor(q() * n)]; L.push({ x: x + (q() - 0.5) * 9, y: gy + 0.4 + q() * 2.4, z: z + (q() - 0.5) * 9, ph: q() * 6.28, sp: 0.3 + q() * 0.6, r: 0.5 + q() * 1.2 }); }
+        const mote = inst(new THREE.PlaneGeometry(1, 1), glowMat(col), cnt, "night motes");
+        mote.onBeforeRender = function () { const nn = isN(); this.count = nn ? cnt : 0; if (!nn) return; const t = performance.now() / 1000;
+          L.forEach((l, i) => { let yy, s; if (CFG.rise) { const f = (t * l.sp * 0.12 + l.ph / 6.28) % 1; yy = l.y - 0.4 + f * 7; s = CFG.moteS * Math.min(1, f * 6) * Math.min(1, (1 - f) * 3); } else { yy = l.y + Math.sin(t * l.sp + l.ph) * 0.5; s = CFG.moteS * (0.55 + 0.45 * Math.sin(t * (1.3 + l.sp) + l.ph * 3)); }
+            M4.compose(V.set(l.x + Math.sin(t * l.sp * 0.7 + l.ph) * l.r, yy, l.z + Math.cos(t * l.sp * 0.6 + l.ph) * l.r), Q.identity(), S3.setScalar(Math.max(0.001, s))); mote.setMatrixAt(i, M4); });
+          mote.instanceMatrix.needsUpdate = true; this.material.uniforms.uI.value = 1.0; }; } } }
+  // ---- 4. paper sky lanterns rising slowly off the water near the shore (night only) ----
+  if (CFG.sky) { const W = []; for (const id of ids) { const sc = SCN[id]; if (!sc || !sc.rect) continue; const [x0, y0] = sc.rect;
+      for (let y = y0; y < y0 + 30; y++) for (let x = x0; x < x0 + 30; x++) { if (at(x, y) !== "w") continue; let shore = false; for (let j = -4; j <= 4 && !shore; j += 2) for (let i = -4; i <= 4; i += 2) if (at(x + i, y + j) !== "w") { shore = true; break; } if (shore) W.push([x + 0.5, y + 0.5]); } }
+    if (W.length >= 30) { const N = Math.min(CFG.sky.n, Math.round(W.length / 3)); out.sky = N; let sd = 7741; const q = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; }; const WY = typeof WATER_Y !== "undefined" ? WATER_Y : 0;
+      const L = []; for (let k = 0; k < N; k++) { const [gx, gz] = W[Math.floor(q() * W.length)], [wx, wz] = unwarp(gx + (q() - 0.5), gz + (q() - 0.5)); L.push({ x: wx, z: wz, ph: q(), sp: 1 / (80 + q() * 70), dr: 0.6 + q() * 1.6, w: q() * 6.28, s: 0.8 + q() * 0.5 }); }
+      const paper = std({ color: CFG.sky.paper, emissive: CFG.sky.glow, emissiveIntensity: 2.4, roughness: 0.9, side: THREE.DoubleSide });
+      const body = inst(new THREE.CylinderGeometry(0.2, 0.15, 0.42, 8, 1, true), paper, N, "sky lanterns"), sh = inst(new THREE.PlaneGeometry(1, 1), glowMat(CFG.sky.glow), N, "sky lantern halos");
+      const tick = function () { const nn = isN(); body.count = nn ? N : 0; sh.count = nn ? N : 0; if (!nn) return; const t = performance.now() / 1000;
+        L.forEach((l, i) => { const f = (t * l.sp + l.ph) % 1, y = WY + 0.3 + f * CFG.sky.h, fade = Math.min(1, f * 8) * Math.min(1, (1 - f) * 5), sx = l.x + Math.sin(t * 0.13 + l.w) * l.dr + f * 3.5, sz = l.z + Math.cos(t * 0.11 + l.w) * l.dr;
+          Q.setFromAxisAngle(UP, t * 0.2 + l.w); M4.compose(V.set(sx, y, sz), Q, S3.setScalar(l.s * fade)); body.setMatrixAt(i, M4); M4.compose(V, Q.identity(), S3.setScalar(1.6 * l.s * fade)); sh.setMatrixAt(i, M4); });
+        body.instanceMatrix.needsUpdate = true; sh.instanceMatrix.needsUpdate = true; };
+      body.onBeforeRender = tick; sh.onBeforeRender = function () { this.material.uniforms.uI.value = 0.9; }; tick(); } }
+  return out; })();
+if (LANTERNS) window.__LANTERNS = LANTERNS;
 nnDetailFlush(); const SEATED = window.SEAT && !(H && H.bakeOnly) ? window.SEAT.run(root, GHT, THREE) : null; /* Nov 26: plants, pebbles and small props sit on the ground */ return { seated: SEATED, quests: NNQ, storySpots: NNSTORY, pathguard: PATHGUARD, patches: TGP, places: placeMeta(), outPortals: OUTPORTALS, walkins: WALKINS.map((w) => ({ name: w.name, key: w.key, x: (w.G.position.x + w.ox), y: w.G.position.y, z: (w.G.position.z + w.oz), rx: w.rx, rz: w.rz, dw: w.dw, fh: w.fh, d: w.d, back: !!w.back })), atW, warpXY, unwarp, ght: GHT, flora: FLC.n, object: root, rect: SCN[ids[0] || want].rect, grid: GRID.map((r) => r.join("")), oy: GOY, bounds: [BX0, BZ0, BX1, BZ1], rects: Object.fromEntries(Object.keys(SCN).map((k) => [k, SCN[k].rect])) };
 
 };
