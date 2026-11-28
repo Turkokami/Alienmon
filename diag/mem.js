@@ -55,12 +55,11 @@ const rssMB = () => { const o = execSync("ps -eo rss,args | grep -E 'chrom|headl
       const d = new G.V3(); G.cam.getWorldDirection(d); d.y = 0; d.normalize();
       const h = S.h || 1, dist = h * 1.6 + 1.2, x = G.cam.position.x + d.x * dist, z = G.cam.position.z + d.z * dist;
       const o = window.__shot = await G.__put(S.m, h, x, z, Math.atan2(-d.x, -d.z));
-      for (let i = 0; i < 6; i++) { G.render(); await new Promise(r => requestAnimationFrame(r)) }
-      document.querySelectorAll("canvas").forEach(c => c.style.filter = "none");
-      return !!o;
+      G.render(); await new Promise(r => setTimeout(r, 500)); G.render();
+      return o ? G.r.domElement.toDataURL("image/jpeg", 0.9) : "";
     }, n).catch(e => String(e).slice(0, 120));
-    await page.screenshot({ path: "diag/out/" + label + "_" + n + ".png" });
-    console.log("SHOT " + label + " " + n + " " + ok);
+    if (typeof ok === "string" && ok.startsWith("data:image")) require("fs").writeFileSync("diag/out/" + label + "_" + n + ".jpg", Buffer.from(ok.split(",")[1], "base64"));
+    console.log("SHOT " + label + " " + n + " " + (typeof ok === "string" ? ok.slice(0, 40) : ok));
   }
   const peak = rows.reduce((a, r) => Math.max(a, r.rss || 0), 0);
   console.log("RESULT " + label + " " + JSON.stringify({ loadS, first: rows[0], last: rows[rows.length - 1], peakRss: peak, errors: errs.slice(0, 8) }));
