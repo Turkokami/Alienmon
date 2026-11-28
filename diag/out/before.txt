@@ -1,57 +1,16 @@
-MEM before {"js":525,"geos":513,"texs":219,"tris":704089,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":null,"rss":2188,"tag":"after load"}
-HEAVY before 25 Cogglet,Gleamgrub,Coilet,Magnub,Gearhound,Coilossus,Gongorr,Anvilox,Dynamotor,Scraptitan,Railbeast,Corrovore,Screwmantis,Magnaxis,Cyclopper,Rustadillo,Tinwing,Boltling,Rivetoad,Gongit,Nutbug,Goozilla,Bubblorca,Clawfort,Smeltpup
-MEM before {"js":525,"geos":514,"texs":221,"tris":716071,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":1,"hv":null,"rss":2165,"tag":"Cogglet"}
-STEP before Cogglet {"ms":19,"frameMs":5046}
-MEM before {"js":525,"geos":515,"texs":223,"tris":737174,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":2,"hv":null,"rss":2157,"tag":"Gleamgrub"}
-STEP before Gleamgrub {"ms":23,"frameMs":1148}
-MEM before {"js":532,"geos":516,"texs":225,"tris":755972,"cached":12,"heavyCached":0,"cacheGeoMB":36,"heavyInScene":3,"hv":null,"rss":2172,"tag":"Coilet"}
-STEP before Coilet {"ms":134,"frameMs":876}
-MEM before {"js":529,"geos":517,"texs":227,"tris":772958,"cached":13,"heavyCached":0,"cacheGeoMB":38,"heavyInScene":4,"hv":null,"rss":2184,"tag":"Magnub"}
-STEP before Magnub {"ms":3851,"frameMs":5734}
-MEM before {"js":529,"geos":518,"texs":228,"tris":776798,"cached":14,"heavyCached":0,"cacheGeoMB":39,"heavyInScene":4,"hv":null,"rss":2193,"tag":"Gearhound"}
-STEP before Gearhound {"ms":52,"frameMs":2122}
-MEM before {"js":530,"geos":519,"texs":229,"tris":777816,"cached":15,"heavyCached":0,"cacheGeoMB":39,"heavyInScene":4,"hv":null,"rss":2201,"tag":"Coilossus"}
-STEP before Coilossus {"ms":53,"frameMs":1116}
-MEM before {"js":530,"geos":520,"texs":230,"tris":777600,"cached":16,"heavyCached":0,"cacheGeoMB":40,"heavyInScene":4,"hv":null,"rss":2203,"tag":"Gongorr"}
-STEP before Gongorr {"ms":58,"frameMs":1130}
-MEM before {"js":531,"geos":521,"texs":231,"tris":772610,"cached":17,"heavyCached":0,"cacheGeoMB":41,"heavyInScene":4,"hv":null,"rss":2209,"tag":"Anvilox"}
-STEP before Anvilox {"ms":53,"frameMs":4772}
-MEM before {"js":617,"geos":521,"texs":231,"tris":756788,"cached":18,"heavyCached":1,"cacheGeoMB":80,"heavyInScene":4,"hv":null,"rss":2253,"tag":"Dynamotor"}
-STEP before Dynamotor {"ms":1797,"frameMs":503}
-MEM before {"js":657,"geos":521,"texs":231,"tris":734667,"cached":19,"heavyCached":2,"cacheGeoMB":120,"heavyInScene":4,"hv":null,"rss":2298,"tag":"Scraptitan"}
-STEP before Scraptitan {"ms":1486,"frameMs":579}
-MEM before {"js":699,"geos":521,"texs":231,"tris":716105,"cached":20,"heavyCached":3,"cacheGeoMB":160,"heavyInScene":4,"hv":null,"rss":2334,"tag":"Railbeast"}
-STEP before Railbeast {"ms":28006,"frameMs":325}
-MEM before {"js":740,"geos":521,"texs":231,"tris":704109,"cached":21,"heavyCached":4,"cacheGeoMB":201,"heavyInScene":4,"hv":null,"rss":2380,"tag":"Corrovore"}
-STEP before Corrovore {"ms":1557,"frameMs":317}
-MEM before {"js":724,"geos":521,"texs":231,"tris":704109,"cached":22,"heavyCached":5,"cacheGeoMB":215,"heavyInScene":4,"hv":null,"rss":2397,"tag":"Screwmantis"}
-STEP before Screwmantis {"ms":1035,"frameMs":665}
-MEM before {"js":738,"geos":521,"texs":231,"tris":704109,"cached":23,"heavyCached":6,"cacheGeoMB":228,"heavyInScene":4,"hv":null,"rss":2419,"tag":"Magnaxis"}
-STEP before Magnaxis {"ms":3644,"frameMs":1302}
-MEM before {"js":758,"geos":521,"texs":229,"tris":704109,"cached":24,"heavyCached":7,"cacheGeoMB":269,"heavyInScene":4,"hv":null,"rss":2460,"tag":"Cyclopper"}
-STEP before Cyclopper {"ms":23837,"frameMs":1119}
-MEM before {"js":848,"geos":521,"texs":231,"tris":704109,"cached":25,"heavyCached":8,"cacheGeoMB":308,"heavyInScene":4,"hv":null,"rss":2497,"tag":"Rustadillo"}
-STEP before Rustadillo {"ms":1542,"frameMs":245}
-MEM before {"js":836,"geos":521,"texs":231,"tris":704109,"cached":26,"heavyCached":9,"cacheGeoMB":347,"heavyInScene":4,"hv":null,"rss":2531,"tag":"Tinwing"}
-STEP before Tinwing {"ms":1451,"frameMs":338}
-MEM before {"js":924,"geos":521,"texs":231,"tris":704109,"cached":27,"heavyCached":10,"cacheGeoMB":386,"heavyInScene":4,"hv":null,"rss":2576,"tag":"Boltling"}
-STEP before Boltling {"ms":1397,"frameMs":393}
-MEM before {"js":915,"geos":521,"texs":231,"tris":704109,"cached":28,"heavyCached":11,"cacheGeoMB":426,"heavyInScene":4,"hv":null,"rss":2624,"tag":"Rivetoad"}
-STEP before Rivetoad {"ms":12917,"frameMs":856}
-MEM before {"js":949,"geos":521,"texs":231,"tris":704109,"cached":29,"heavyCached":12,"cacheGeoMB":440,"heavyInScene":4,"hv":null,"rss":2625,"tag":"Gongit"}
-STEP before Gongit {"ms":19579,"frameMs":144}
-MEM before {"js":962,"geos":521,"texs":231,"tris":704109,"cached":30,"heavyCached":13,"cacheGeoMB":453,"heavyInScene":4,"hv":null,"rss":2644,"tag":"Nutbug"}
-STEP before Nutbug {"ms":937,"frameMs":289}
-MEM before {"js":1026,"geos":521,"texs":231,"tris":704109,"cached":31,"heavyCached":14,"cacheGeoMB":492,"heavyInScene":4,"hv":null,"rss":2679,"tag":"Goozilla"}
-STEP before Goozilla {"ms":1417,"frameMs":186}
-MEM before {"js":1020,"geos":521,"texs":231,"tris":704109,"cached":32,"heavyCached":15,"cacheGeoMB":530,"heavyInScene":4,"hv":null,"rss":2730,"tag":"Bubblorca"}
-STEP before Bubblorca {"ms":7313,"frameMs":706}
-MEM before {"js":1060,"geos":521,"texs":231,"tris":704109,"cached":33,"heavyCached":16,"cacheGeoMB":570,"heavyInScene":4,"hv":null,"rss":2761,"tag":"Clawfort"}
-STEP before Clawfort {"ms":10591,"frameMs":706}
-MEM before {"js":1147,"geos":521,"texs":231,"tris":704109,"cached":34,"heavyCached":17,"cacheGeoMB":611,"heavyInScene":4,"hv":null,"rss":2806,"tag":"Smeltpup"}
-STEP before Smeltpup {"ms":7182,"frameMs":814}
-SHOT before Rustadillo true
-SHOT before Corrovore true
-SHOT before Scraptitan true
-SHOT before Clawfort true
-RESULT before {"loadS":22,"first":{"js":525,"geos":513,"texs":219,"tris":704089,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":null,"rss":2188,"tag":"after load"},"last":{"js":1147,"geos":521,"texs":231,"tris":704109,"cached":34,"heavyCached":17,"cacheGeoMB":611,"heavyInScene":4,"hv":null,"rss":2806,"tag":"Smeltpup","ms":7182,"frameMs":814},"peakRss":2806,"errors":[]}
+MEM before {"js":525,"geos":472,"texs":219,"tris":700749,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":null,"rss":2193,"tag":"after load"}
+HEAVY before 4 Rustadillo,Corrovore,Scraptitan,Clawfort
+MEM before {"js":614,"geos":492,"texs":220,"tris":2121961,"cached":12,"heavyCached":1,"cacheGeoMB":72,"heavyInScene":1,"hv":null,"rss":2302,"tag":"Rustadillo"}
+STEP before Rustadillo {"ms":1793,"frameMs":1094}
+MEM before {"js":656,"geos":513,"texs":221,"tris":3614425,"cached":13,"heavyCached":2,"cacheGeoMB":114,"heavyInScene":2,"hv":null,"rss":2383,"tag":"Corrovore"}
+STEP before Corrovore {"ms":1630,"frameMs":2858}
+MEM before {"js":692,"geos":515,"texs":222,"tris":5069867,"cached":14,"heavyCached":3,"cacheGeoMB":153,"heavyInScene":3,"hv":null,"rss":2467,"tag":"Scraptitan"}
+STEP before Scraptitan {"ms":1681,"frameMs":3845}
+MEM before {"js":735,"geos":515,"texs":222,"tris":5079655,"cached":15,"heavyCached":4,"cacheGeoMB":194,"heavyInScene":4,"hv":null,"rss":2510,"tag":"Clawfort"}
+STEP before Clawfort {"ms":1758,"frameMs":1780}
+RESULT before FAILED page.screenshot: Timeout 30000ms exceeded.
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+
