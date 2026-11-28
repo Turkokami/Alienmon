@@ -515,3 +515,25 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Not fixed: the Cactling cutscene still has the line "When the dust cleared, Rumbler was sitting down hard on its bottom."
 - PC source: copy the FG module and its two wrappers, the `FX.outer` hook, the `FG.tiles()` call, the xClear/XLITE wrapper, the dxPass DFB3-DFB6 block and the stand-block backdrop. Then apply the four game.js changes and add the Rumbler files.
 - index.html: assets.js?v=wd6fg, world.js?v=wd40fg, comic-data.js?v=gn4c2, game.js?v=bt26fg, linker-data.js?v=cl2fg.
+
+## 99. Xenodex filled for every Alienmon (Nov 28, from Kristofer: "No info?" on Rustadillo)
+- Why: the Xenodex reads `window.LINKER_DATA.species` in linker-data.js, and the 124 new Alienmon (plus 11 older species) were never added to it, so their page showed "No. ???" with no picture or lore. 17 of the 25 Ferrox Alienmon were missing.
+- New tool `rigtools/dex_fill.js` adds every missing species from the game's own data, never invented: number, types and lore from data/batches/batch01_kessler/alienmon.json (types from newmons.js where they differ), picture from art/sprites; the Holopup line from data/holopup_line.json with pictures from art/holo, numbered the way tools/build.js numbers it (Dunehound 337 to Worldwarden 364). Existing entries and their voice lines are untouched.
+- Result: 135 added, 195 species in the Xenodex, no number used twice, none without a source. The new entries have no voice line yet.
+- sporeholm3d/linker-data.js rewritten (sorted by name); 135 new pictures in sporeholm3d/art/dex/ (4.3 MB).
+- index.html: linker-data.js?v=dex135.
+- PC source: copy linker-data.js and the art/dex folder.
+
+## 100. Ferrox no longer crashes phones: big new models kept light (Nov 28, from Kristofer: Chrome "Aw, Snap!" on Ferrox)
+- Why: the new Tripo Alienmon (f4w_ models, about 45 MB each, 0.5 to 1.5 million triangles) were loaded once and kept for the whole session, each with three 2048 px pictures decoded although the game only keeps a 512 px copy of one. Ferrox has 17 of them among its wild Alienmon, so walking around loaded one after another until the phone tab ran out of memory.
+- New file `sporeholm3d/lowpoly.js` (`window.LOWPOLY`), loaded in index.html just before game.js (`lowpoly.js?v=1`): makes a lighter copy of a model's shape by merging points that fall in the same small cube and share a spot on the picture. `?fullmodels` turns it off.
+- game.js, applied with `rigtools/phone_mem_patch.py` (each hook must match once), f4w_ models only:
+  1. `Qf` passes the file through `__glbLite`, which drops the normal, shine and shadow pictures from the file before it is read, so they are never decoded.
+  2. `ki` frees each full-size decoded picture right after the 512 px copy is made.
+  3. On Low (phones), `__hvLoad` loads one f4w_ model at a time and runs LOWPOLY on it (grid 90) before it is kept.
+  4. `__hvEvict` lets go of f4w_ models nothing on screen uses once more are kept than the tier allows (Low 3, Medium 6, High 12). A model let go of is simply loaded again when needed.
+  5. `GAME.hvStats()` shows how many are kept, let go of, and the triangle counts before and after.
+- Measured in Chrome at phone size on Low, Ferrox, all 25 Ferrox Alienmon shown four at a time (GitHub Actions, software graphics): model memory grew by about 620 MB before (17 big models kept, 611 MB of shapes, JS heap 525 to 1,147 MB) and by about 130 MB after (5 kept, 51 MB of shapes, JS heap 542 to 664 MB, 12 let go of). Triangles per big model went from 0.5 to 1.5 million to 56k to 118k. No page errors.
+- Medium and High keep the full shapes; only the picture savings and the keep limit apply there.
+- index.html: lowpoly.js?v=1 added before game.js, and game.js?v=bt27mem.
+- PC source: copy lowpoly.js and its script tag, and run phone_mem_patch.py on the PC game.js (or make the same five changes by hand).
