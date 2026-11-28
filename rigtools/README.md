@@ -537,3 +537,29 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Medium and High keep the full shapes; only the picture savings and the keep limit apply there.
 - index.html: lowpoly.js?v=1 added before game.js, and game.js?v=bt27mem.
 - PC source: copy lowpoly.js and its script tag, and run phone_mem_patch.py on the PC game.js (or make the same five changes by hand).
+
+## 101. Battling Alienmon face each other (Nov 28, from Kristofer: "make sure people's alienmon in battle are facing each other alot are turned away from us")
+- Why: many Alienmon models were built with their nose along +X or -X instead of +Z, the way the game turns every creature, so in battle they looked sideways, toward the camera or away from their opponent, and out in the world they walked sideways.
+- New file `sporeholm3d/facing.js`, loaded in index.html right after rigged.js (`facing.js?v=f1`). It fills `window.YAWFIX`, which game.js already reads when a model loads (`Di=window.YAWFIX||{}`) and uses as that model's turn: 75 models get a quarter turn (-PI/2), 5 models that were already right get 0 so no other fix turns them. Every one was checked from four sides on a contact sheet and in battle.
+- No game.js change.
+- PC source: copy facing.js and add its script tag after rigged.js.
+
+## 102. Every battle in an open view with a world backdrop (Nov 28, from Kristofer: "battles should only happen in a open view to see the battle with a generic world background applied so it doesnt feel obstructed")
+- Why: battles played out wherever the fight started, so houses, walls, trees and townsfolk often stood between the camera and the two Alienmon.
+- New file `sporeholm3d/battlestage.js` (`window.BSTAGE`), loaded just before game.js (`battlestage.js?v=bs1`). While a battle runs it hides the town around it and stands the two Alienmon, Rook and the trainer on a floor (radius 24 m, tilted to match the ground under them) inside a painted backdrop of that world (the original game's battle paintings, mirrored four times round). Everything comes back when the battle ends. Townsfolk that wander in during the battle are hidden too. It also makes battles lighter to draw on phones. `?stage=0` turns it off.
+- New pictures `sporeholm3d/art/battle/<world>_sky.jpg` and `<world>_floor.jpg` for all six worlds (844 KB in all, served from Vercel, not R2). Each world's backdrop loads about six seconds after the game starts, so the first battle doesn't wait.
+- game.js, applied with `rigtools/battle_stage_patch.py` (11 hooks, each must match once): BSTAGE.on/off/tick in the battle view, the battle camera's three ground checks use the stage floor, its "what is in the way" checks only look at things shown, and the ambient shadow pass leaves the hidden town hidden.
+- Checked in battle on Ferrox (Kilnback), Sporeholm (Sporix) and Thalassa (Krillo), with before and after pictures in `/mnt/project-files/alienmon-reference/battle-view-2026-11-28/`.
+- PC source: copy battlestage.js, art/battle/ and the script tag, and run battle_stage_patch.py on the PC game.js.
+
+## 103. Characters moved out of walls on every world (Nov 28, from Kristofer: "Check all character positions in maps i had a few on coglett mission hidden in walls")
+- Why: some story characters, trainers, townsfolk and mission targets stood inside walls, scrap piles, bushes or fountain rims, or in spots the player couldn't reach.
+- How it was checked: every character's spot was tested in the game (can it be stood on, wall rays in 8 directions at two heights, what is overhead, and a walk test from the spot), then every flagged one was looked at in a picture, because far, half-loaded chunks give false wall hits.
+- Moved (all with `rigtools/positions_patch.py`, which lists each change):
+  - Ferrox: the two Cogglet kids and their two Cogglets at the schoolhouse (inside a scrap pile), three Cogglet hiding spots (on a pipe, in scrap heaps), trainers Rail Hand Brura, Scrapper Brais, Scrapper Chiol, Miner Cedo and Rail Hand Don, and the Pump Keeper (behind the pump).
+  - Dustara: trainer Canyon Scout (inside a shrub patch). 207 characters checked.
+  - Sporeholm: Fenna and the Botanist (in the fountain rim), the Traveler (in a house wall), Caproof Thatcher Wyn (behind the market stall fence). 129 checked.
+  - Thalassa, Neonis and Glyphos have no townsfolk or story characters out in the world yet; their wild Alienmon (7, 48 and 64) were checked. Wild Alienmon wander inside their tall-grass patches, and a patch is only checked for standing room and decorations, not walls, so a few on Glyphos were caught brushing a wall at the moment of the check (not changed). The people listed for the Glyphos temple and tower rooms in glyphos.js (`npcs:`) are not placed by the game at the moment.
+- New townsperson field `pin`: the game moves a townsperson whose spot touches a decoration to the nearest free spot within 7 m without checking walls (the fountain plaza is covered in decorations, so plaza townsfolk landed on the rim). `pin:1` keeps a hand-checked spot. Used for the Botanist, the Traveler and Wyn.
+- index.html: assets.js?v=wd6fp, game.js?v=bt28st.
+- PC source: run positions_patch.py on the folder with the PC game.js and assets.js (after battle_stage_patch.py; the order doesn't matter).
