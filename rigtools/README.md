@@ -455,3 +455,63 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - On phones the two lists (`#nmPanel`, `#testerPanel`) get bigger rows, finger scrolling inside the list, and the "F10 closes" / "(F9 to close)" notes are hidden. Both lists (phone and computer) get a round ✕ close button.
 - newmons.js, touch.js and game.js are untouched.
 - PC source: add godbtn.js and its script tag. It only shows with `?god`, so a PC build without that never sees it.
+
+## 98. Forge Gate ridge, mining camp and Dax's Rumbler (Nov 28, from Kristofer: "I didn't get to fight the forge gate guards actual alienmon ig was a pebblet and there was no forge gate to match the book and I didn't climb anything to get there")
+- Why: Ridge Path Lower, Ridge Path Upper and the Forge Gate shelf (DFB6, DFB5, DFB4) were flat at height 0 with a straight path, so there was nothing to climb. The ring stood in a pen of basalt columns with no cliff or sky behind it, and the console box and Dax's overturned cart were missing. Dax's team was `[["Pebblet",10],["Dunetrot",12]]`, so he sent out a Pebblet first, and his cutscene line called Rumbler "my Dunetrot". The 3D game had no Rumbler species.
+- Book 1 ch. 7 (lines 2672-3200) drove every choice: "The path up the ridge was steep and black and hot, with little rivers of lava trickling down on either side" (the climb), the three signs at 2711-2716, the shelf and camp at 2718-2732, the ring "on the edge of the cliff" at 2734-2747, Dax, the overturned cart and Rumbler at 2751-2761, and the console at 2799.
+- world.js, dmap closure only. A new `FG` module, placed before "FB2 LAVA BRIDGES WEST", adds heights through the `D.elev` chain in tile coordinates. Nothing in `ground()` changed and no `R()` call was added, removed or reordered.
+  - DFB6 is a three-lane switchback that climbs 5.4 m from the DFC6 crossing, 1.8 m per lane. Lane 1 is cols 168-174 going north, lane 2 is cols 164-166 going south, and lane 3 is cols 160-162 going north onto the top.
+  - DFB5 runs up the black spine to 7 m, and its sides fall away 1.3 m.
+  - DFB4 is a flat shelf at 7 m. Behind the ring (b < 294.6) there is a sheer drop to a gorge floor at -9 m (`D.lowWalk` is chained so the gorge cells count as low).
+  - A steep miners' road drops 7 m from the west end of the shelf to the Fortress road in DFB3.
+  - `FX.outer` now calls `FG.outer`, so the hills just outside the rooms follow the ridge up and fall into the gorge behind the ring.
+  - `FG.tiles()` runs after `dxTiles`. It turns the lane walls solid ('x'), opens the landing at lane 1's foot ('p'), and closes the plaza's back row at the drop.
+  - `D.xClear` is wrapped so the frontier detail pass puts no scree on the lane walls, and `D.XLITE` covers DFB4 and DFB6.
+- world.js dxPass block for DFB3-DFB6. This replaces the old Forge Gate block.
+  - Ridge (DFB6/DFB5):
+    - basalt retaining walls in coursed masonry along every lane
+    - gravel treads on the lanes and the top path
+    - lava rivulets down both sides, and lava falls on the wall faces
+    - hook lamps
+  - The three book signs:
+    - "FORGE MINING CAMP. / AUTHORIZED MINERS ONLY." at the top
+    - "NO BATTLING NEAR THE LAVA. / YES, THIS MEANS YOU." on the lane 2/3 hairpin
+    - "IF YOU CAN READ THIS SIGN, / YOU ARE TOO CLOSE TO / THE EDGE." on lane 3 above the drop
+  - Forge Gate (DFB4):
+    - The old ring is rebuilt in place at tile (104.5, 296.2) as pale carved stone: 48 voussoirs, a keystone, plinths and swirl runes. It stands on the cliff edge with sky and the volcano through it.
+    - The runes light up (cyan, emissive 0 to about 2) while the game's "portal" object within 25 m is visible, so the gate-wake moment in game.js now lights the carvings too.
+    - Scaffolding with ladders, planks, ropes, lanterns, tools and a hanging iron beam.
+    - The stone console box with a lit doorway and a control slab.
+    - Dax's overturned ore cart with spilled ore.
+    - A lava river and two falls in the gorge, and basalt cliff columns along the drop.
+  - Forge Mining Camp (DFB4):
+    - three black-stone huts with tin roofs and lanterns
+    - rails and ore carts, a mine mouth, ore heaps, crates and lantern posts
+    - no new named characters
+  - DFB3 miners' road: timber step edges, rope rails and edge stones. The fortress wall panels are stretched so they still stand 7.5 m over the road.
+  - Backdrop (stand block): three lava falls on the volcano's SW face, plus two dark peaks, the larger with two falls.
+  - Real-time lights in DFB4: 3 (two on the scaffold, one in the console), down from 4.
+- Vertex counts (probe, without grass or flora), before → after:
+  - DFB3: 113,827 → 119,175
+  - DFB4: 212,072 → 231,929
+  - DFB5: 274,545 → 279,267
+  - DFB6: 283,074 → 316,315
+- Reachability (grid BFS): every NPC, trainer, stash, grass patch, the west exit and the fortress gate can still be reached. The only way up from the south is the switchback, so the ridge is the story route.
+- game.js (exact string replacements):
+  - Species table, after Pebblet: `,Rumbler:{t:["Magma","Gravity"],s:[85,115,110,40,60,70],m:"lo_rumbler",h:1.6,r:"normal",st:1}`
+  - Dax: `team:[["Pebblet",10],["Dunetrot",12]]` → `team:[["Rumbler",15]]`
+  - Dax's line: `This is Rumbler, my Dunetrot. And` → `This is Rumbler. And`
+  - New props after Kit's DFB4 prop:
+    - `rumbler` (Rumbler beside Dax, tile 102.7, 300.7)
+    - `pebA` and `pebB` (two Pebblets in the camp, tiles 113, 300.4 and 110.6, 309.2; the book says "Most of them looked like rocks")
+- Rumbler is level 15 because Dustara's toughest trainers top out at Girderon 13 and Anvilox 14, and the next area opens at Oozel 16 and Gloomtoad 18. He uses Rumbler alone because the book has only "This is Rumbler". Stats, types, `st` and lore come from data/batches/batch01_kessler/alienmon.json.
+- The Dax battle cannot be skipped. The gate wakes from Dax's or Kit's story trigger, and the end card appears only after a win.
+- Other files:
+  - comic-data.js: panel E07_P08 now reads "This is Rumbler. And nobody gets near the Forge Gate without beating me first."
+  - assets.js: added `lo_rumbler` → `m/lo_rumbler.704113db.glb`. This is a new procedural rock-golem model (8,628 vertices) with red eyes and lava cracks.
+  - linker-data.js: added a Rumbler Xenodex entry (#322).
+  - art/dex/Rumbler.png: new picture.
+- index.html: untouched. No `?v=` bump; it is needed when this ships.
+- Not fixed: the Cactling cutscene still has the line "When the dust cleared, Rumbler was sitting down hard on its bottom."
+- PC source: copy the FG module and its two wrappers, the `FX.outer` hook, the `FG.tiles()` call, the xClear/XLITE wrapper, the dxPass DFB3-DFB6 block and the stand-block backdrop. Then apply the four game.js changes and add the Rumbler files.
+- index.html: assets.js?v=wd6fg, world.js?v=wd40fg, comic-data.js?v=gn4c2, game.js?v=bt26fg, linker-data.js?v=cl2fg.
