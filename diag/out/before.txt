@@ -1,16 +1,15 @@
-MEM before {"js":525,"geos":472,"texs":219,"tris":700749,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":null,"rss":2193,"tag":"after load"}
+MEM before {"js":524,"geos":500,"texs":219,"tris":694493,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":null,"rss":2181,"tag":"after load"}
 HEAVY before 4 Rustadillo,Corrovore,Scraptitan,Clawfort
-MEM before {"js":614,"geos":492,"texs":220,"tris":2121961,"cached":12,"heavyCached":1,"cacheGeoMB":72,"heavyInScene":1,"hv":null,"rss":2302,"tag":"Rustadillo"}
-STEP before Rustadillo {"ms":1793,"frameMs":1094}
-MEM before {"js":656,"geos":513,"texs":221,"tris":3614425,"cached":13,"heavyCached":2,"cacheGeoMB":114,"heavyInScene":2,"hv":null,"rss":2383,"tag":"Corrovore"}
-STEP before Corrovore {"ms":1630,"frameMs":2858}
-MEM before {"js":692,"geos":515,"texs":222,"tris":5069867,"cached":14,"heavyCached":3,"cacheGeoMB":153,"heavyInScene":3,"hv":null,"rss":2467,"tag":"Scraptitan"}
-STEP before Scraptitan {"ms":1681,"frameMs":3845}
-MEM before {"js":735,"geos":515,"texs":222,"tris":5079655,"cached":15,"heavyCached":4,"cacheGeoMB":194,"heavyInScene":4,"hv":null,"rss":2510,"tag":"Clawfort"}
-STEP before Clawfort {"ms":1758,"frameMs":1780}
-RESULT before FAILED page.screenshot: Timeout 30000ms exceeded.
-Call log:
-  - taking page screenshot
-  - waiting for fonts to load...
-  - fonts loaded
-
+MEM before {"js":614,"geos":513,"texs":220,"tris":2117823,"cached":12,"heavyCached":1,"cacheGeoMB":72,"heavyInScene":1,"hv":null,"rss":2296,"tag":"Rustadillo"}
+STEP before Rustadillo {"ms":1890,"frameMs":1332}
+MEM before {"js":655,"geos":515,"texs":221,"tris":3624857,"cached":13,"heavyCached":2,"cacheGeoMB":114,"heavyInScene":2,"hv":null,"rss":2374,"tag":"Corrovore"}
+STEP before Corrovore {"ms":1629,"frameMs":4226}
+MEM before {"js":692,"geos":516,"texs":222,"tris":5079655,"cached":14,"heavyCached":3,"cacheGeoMB":153,"heavyInScene":3,"hv":null,"rss":2457,"tag":"Scraptitan"}
+STEP before Scraptitan {"ms":1548,"frameMs":4633}
+MEM before {"js":735,"geos":516,"texs":222,"tris":5079815,"cached":15,"heavyCached":4,"cacheGeoMB":194,"heavyInScene":4,"hv":null,"rss":2500,"tag":"Clawfort"}
+STEP before Clawfort {"ms":1669,"frameMs":1783}
+SHOT before Rustadillo data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+SHOT before Corrovore data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+SHOT before Scraptitan data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+SHOT before Clawfort data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+RESULT before {"loadS":39,"first":{"js":524,"geos":500,"texs":219,"tris":694493,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":null,"rss":2181,"tag":"after load"},"last":{"js":735,"geos":516,"texs":222,"tris":5079815,"cached":15,"heavyCached":4,"cacheGeoMB":194,"heavyInScene":4,"hv":null,"rss":2500,"tag":"Clawfort","ms":1669,"frameMs":1783},"peakRss":2500,"errors":[]}

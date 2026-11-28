@@ -1,16 +1,15 @@
-MEM after {"js":525,"geos":483,"texs":219,"tris":696123,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2161,"tag":"after load"}
+MEM after {"js":525,"geos":485,"texs":219,"tris":696195,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2160,"tag":"after load"}
 HEAVY after 4 Rustadillo,Corrovore,Scraptitan,Clawfort
-MEM after {"js":658,"geos":513,"texs":220,"tris":789403,"cached":12,"heavyCached":1,"cacheGeoMB":35,"heavyInScene":1,"hv":{"cached":1,"released":0,"lowpoly":[[1425166,96746]]},"rss":2268,"tag":"Rustadillo"}
-STEP after Rustadillo {"ms":2321,"frameMs":1182}
-MEM after {"js":656,"geos":515,"texs":221,"tris":900298,"cached":13,"heavyCached":2,"cacheGeoMB":38,"heavyInScene":2,"hv":{"cached":2,"released":0,"lowpoly":[[1425166,96746],[1496602,109251]]},"rss":2277,"tag":"Corrovore"}
-STEP after Corrovore {"ms":2132,"frameMs":1425}
-MEM after {"js":619,"geos":516,"texs":222,"tris":1020969,"cached":14,"heavyCached":3,"cacheGeoMB":40,"heavyInScene":3,"hv":{"cached":3,"released":0,"lowpoly":[[1425166,96746],[1496602,109251],[1453958,110883]]},"rss":2275,"tag":"Scraptitan"}
-STEP after Scraptitan {"ms":2003,"frameMs":880}
-MEM after {"js":661,"geos":516,"texs":222,"tris":1020969,"cached":15,"heavyCached":4,"cacheGeoMB":43,"heavyInScene":4,"hv":{"cached":4,"released":0,"lowpoly":[[1425166,96746],[1496602,109251],[1453958,110883],[1481544,108398]]},"rss":2295,"tag":"Clawfort"}
-STEP after Clawfort {"ms":8076,"frameMs":10607}
-RESULT after FAILED page.screenshot: Timeout 30000ms exceeded.
-Call log:
-  - taking page screenshot
-  - waiting for fonts to load...
-  - fonts loaded
-
+MEM after {"js":658,"geos":512,"texs":220,"tris":793197,"cached":12,"heavyCached":1,"cacheGeoMB":35,"heavyInScene":1,"hv":{"cached":1,"released":0,"lowpoly":[[1425166,96746]]},"rss":2259,"tag":"Rustadillo"}
+STEP after Rustadillo {"ms":2058,"frameMs":1209}
+MEM after {"js":617,"geos":515,"texs":221,"tris":899306,"cached":13,"heavyCached":2,"cacheGeoMB":38,"heavyInScene":2,"hv":{"cached":2,"released":0,"lowpoly":[[1425166,96746],[1496602,109251]]},"rss":2271,"tag":"Corrovore"}
+STEP after Corrovore {"ms":2122,"frameMs":1452}
+MEM after {"js":657,"geos":516,"texs":222,"tris":1020969,"cached":14,"heavyCached":3,"cacheGeoMB":40,"heavyInScene":3,"hv":{"cached":3,"released":0,"lowpoly":[[1425166,96746],[1496602,109251],[1453958,110883]]},"rss":2273,"tag":"Scraptitan"}
+STEP after Scraptitan {"ms":1893,"frameMs":466}
+MEM after {"js":622,"geos":516,"texs":222,"tris":1020969,"cached":15,"heavyCached":4,"cacheGeoMB":43,"heavyInScene":4,"hv":{"cached":4,"released":0,"lowpoly":[[1425166,96746],[1496602,109251],[1453958,110883],[1481544,108398]]},"rss":2294,"tag":"Clawfort"}
+STEP after Clawfort {"ms":1907,"frameMs":1429}
+SHOT after Rustadillo data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+SHOT after Corrovore data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+SHOT after Scraptitan data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+SHOT after Clawfort data:image/jpeg;base64,/9j/4AAQSkZJRgABA
+RESULT after {"loadS":39,"first":{"js":525,"geos":485,"texs":219,"tris":696195,"cached":11,"heavyCached":0,"cacheGeoMB":33,"heavyInScene":0,"hv":{"cached":0,"released":0,"lowpoly":[]},"rss":2160,"tag":"after load"},"last":{"js":622,"geos":516,"texs":222,"tris":1020969,"cached":15,"heavyCached":4,"cacheGeoMB":43,"heavyInScene":4,"hv":{"cached":4,"released":0,"lowpoly":[[1425166,96746],[1496602,109251],[1453958,110883],[1481544,108398]]},"rss":2294,"tag":"Clawfort","ms":1907,"frameMs":1429},"peakRss":2294,"errors":[]}
