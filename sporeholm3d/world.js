@@ -7304,6 +7304,7 @@ OBS2.town = () => { const I = OBS2.IMPD; if (!I || !I.d) return; const raw = ato
 FLORAK.DA5 = 0.12; FLORAK.DA6 = 0.25;
 // the mesa's slopes get far fewer rock stacks and boulders than the town's edge bands, and none west of the balcony, so the view over the town stays open
 D.XLITE = { DA5: 0.3, DA6: 0.2 }; D.xClear = (x, z) => x >= 145 && x <= 159 && z >= -1 && z <= 15.5;
+{ const xc0 = D.xClear; D.xClear = (x, z) => xc0(x, z) || FG.WALL.some(([x0, y0, x1, y1]) => x >= x0 && x < x1 + 1 && z >= y0 && z < y1 + 1); D.XLITE.DFB4 = D.XLITE.DFB6 = 1; } // forge: no scree or basalt stubs on the new retaining walls (they would poke out of the wall faces)
 // ---- the far view of the mesa (stand pass): rock faces in plain banded colours, and the observatory as a plain landmark ----
 OBS2.stand = () => { const n0 = root.children.length, V = std({ vertexColors: true, roughness: 0.95 }); V.userData.surfKey = "d_far"; // surfaces.js: rock bedding and relief on the far mesa faces
   const s5 = o2.skin(120, -4.5, 150, 30, V, true), s6 = o2.skin(150, -4.5, 184.5, 30, V, true); if (s5) s5.userData.rect = [120, 0]; if (s6) s6.userData.rect = [150, 0];
@@ -7436,21 +7437,22 @@ const dxPass = (ids) => {
       ribbon(LV, pts, ws, cs); ribbon(CR, cp, cw, [0.13, 0.1, 0.1]); const e = W3(a1, b1, 0.08); for (let k = 0; k < 7; k++) { const a = (k / 7) * Math.PI * 2, a2 = ((k + 1) / 7) * Math.PI * 2, r = w * 1.6; LV.P.push(e[0], e[1], e[2], e[0] + Math.cos(a2) * r, e[1], e[2] + Math.sin(a2) * r, e[0] + Math.cos(a) * r, e[1], e[2] + Math.sin(a) * r); for (let j = 0; j < 3; j++) LV.C.push(...(j ? WARM : HOT)); } };
     const fall = (x, z, y0, y1, w, sx, sz, nx = 0, nz = 0) => { const n = Math.max(2, Math.round((y0 - y1) / 0.6)), pts = [], ws = [], cs = []; for (let i = 0; i <= n; i++) { const t = i / n, wg = Math.sin(t * 11 + x) * 0.12; pts.push([x + sx * wg + nx * t * 0.25, y0 + (y1 - y0) * t, z + sz * wg + nz * t * 0.25]); ws.push(w * (0.75 + 0.25 * Math.sin(t * 7 + z))); cs.push(i % 2 ? WARM : HOT); } ribbon(LV, pts, ws, cs, [sx, sz]); };
     // a retaining wall of dark basalt blocks along a wall cell's centre line; (ha, hb) points to the high side, the top is a parapet
+    const NOB = [[170.4, 308.5], [159.5, 315.75], [163.5, 311.3]]; // no loose boulders in front of the three signs
     const wall = (q, a0, b0, a1, b1, ha, hb, o = {}) => { const L = Math.hypot(a1 - a0, b1 - b0), n = Math.max(1, Math.round(L / 0.62)), [wx0, wz0] = unwarp(a0, b0), [wx1, wz1] = unwarp(a1, b1), ry = Math.atan2(-(wz1 - wz0), wx1 - wx0), th = o.th || 0.92;
       for (let i = 0; i < n; i++) { const t = (i + 0.5) / n, a = a0 + (a1 - a0) * t, b = b0 + (b1 - b0) * t, [xh, zh] = unwarp(a + ha * 0.55, b + hb * 0.55), [xl, zl] = unwarp(a - ha * 0.62, b - hb * 0.62), yH = GHT(xh, zh), yL = GHT(xl, zl), y0 = Math.min(yH, yL) - 0.6, top = yH + (o.par ?? 0.5) + (q() - 0.5) * 0.14;
         // laid in courses of rough basalt blocks with dark mortar lines, a few blocks proud of the face
         const nc = Math.max(1, Math.round((top - y0) / 0.52)), ch = (top - y0) / nc; for (let c = 0; c < nc; c++) { const wd = L / n + 0.04;
           B("lit", OA(a, y0 + c * ch, b), 0, 0, 0, wd, ch - 0.035, th + (q() - 0.5) * 0.08 + (q() < 0.12 ? 0.12 : 0), kHex(BAS[Math.floor(q() * 5)], (q() - 0.5) * 0.08), 0, ry + (q() - 0.5) * 0.03, 0); B("deco", OA(a, y0 + (c + 1) * ch - 0.04, b), 0, 0, 0, wd + 0.01, 0.045, th - 0.06, "#171314", 0, ry, 0); }
         if (o.cap !== false) B("lit", OA(a, top, b), 0, 0, 0, L / n - 0.03, 0.12, th + 0.1, kHex("#4a4144", (q() - 0.5) * 0.08), 0, ry, 0);
-        if (yH - yL > 1.2 && q() < 0.3) P("lit", OA(a - ha * 0.5, yL + (yH - yL) * (0.3 + q() * 0.5), b - hb * 0.5), "ico", 0, 0, 0, 0.5, 0.35, 0.4, BAS[Math.floor(q() * 5)], q(), q() * 6, 0); } };
+        if (yH - yL > 1.2 && q() < 0.3 && !NOB.some(([x, z]) => Math.hypot(a - x, b - z) < 1.5)) P("lit", OA(a - ha * 0.5, yL + (yH - yL) * (0.3 + q() * 0.5), b - hb * 0.5), "ico", 0, 0, 0, 0.5, 0.35, 0.4, BAS[Math.floor(q() * 5)], q(), q() * 6, 0); } };
     // a painted board spiked into the rock: weathered planks, cream letters (each line fitted to the board)
     const boardMat = {}; const board = (a, b, y, ry, lines, o = {}) => { const [x, z] = unwarp(a, b), G = grp(x, y, z, ry); G.userData.noLift = G.userData.noSeat = G.userData.detail = true; const key = lines.join("|");
       const t = boardMat[key] || (boardMat[key] = tex(512, 224, (g, W, Hh) => { const pq = kR(key.length * 131 + 7); for (let i = 0; i < 4; i++) { g.fillStyle = ["#8a6a48", "#7a5c3e", "#94724e", "#83633f"][i]; g.fillRect(0, i * 56, W, 56); g.fillStyle = "rgba(40,24,12,0.45)"; g.fillRect(0, i * 56 + 53, W, 3);
           for (let k = 0; k < 16; k++) { g.fillStyle = `rgba(50,30,16,${0.08 + pq() * 0.14})`; g.fillRect(pq() * W, i * 56 + 4 + pq() * 46, 30 + pq() * 140, 1.5); } }
         g.fillStyle = "rgba(255,240,210,0.12)"; g.fillRect(10, 10, W - 20, Hh - 20); const n = lines.length, fs0 = n > 2 ? 44 : 52; g.textAlign = "center"; g.textBaseline = "middle";
-        lines.forEach((l, i) => { let fs = fs0; g.font = `bold ${fs}px sans-serif`; while (g.measureText(l).width > W - 36 && fs > 18) { fs -= 2; g.font = `bold ${fs}px sans-serif`; } const yy = Hh / 2 + (i - (n - 1) / 2) * (fs0 + 8); g.fillStyle = "rgba(30,16,8,0.55)"; g.fillText(l, W / 2 + 2, yy + 2); g.fillStyle = i === 0 ? "#fff3d6" : "#f6e6c4"; g.fillText(l, W / 2, yy); }); }));
+        lines.forEach((l, i) => { let fs = fs0; g.font = `bold ${fs}px sans-serif`; while (g.measureText(l).width > W - 96 && fs > 18) { fs -= 2; g.font = `bold ${fs}px sans-serif`; } const yy = Hh / 2 + (i - (n - 1) / 2) * (fs0 + 8); g.fillStyle = "rgba(30,16,8,0.55)"; g.fillText(l, W / 2 + 2, yy + 2); g.fillStyle = i === 0 ? "#fff3d6" : "#f6e6c4"; g.fillText(l, W / 2, yy); }); }));
       const wd = std({ color: "#6e5236", roughness: 0.9 }), m = new THREE.Mesh(new THREE.BoxGeometry(1.76, 0.76, 0.06), [wd, wd, wd, wd, std({ map: t, roughness: 0.85 }), wd]); m.rotation.z = (o.tilt ?? 0.03); m.castShadow = true; G.add(m);
-      const iron = std({ color: "#2a2628", roughness: 0.5, metalness: 0.6 }); for (const sx of [-0.7, 0.7]) { const sp = new THREE.Mesh(new THREE.ConeGeometry(0.035, 0.5, 5), iron); sp.rotation.x = -Math.PI / 2; sp.position.set(sx, 0.18 * (sx > 0 ? -1 : 1) * 0.3, -0.12); G.add(sp); const hd = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.03, 6), iron); hd.rotation.x = Math.PI / 2; hd.position.set(sx, 0.18 * (sx > 0 ? -1 : 1) * 0.3, 0.045); G.add(hd); }
+      const iron = std({ color: "#2a2628", roughness: 0.5, metalness: 0.6 }); for (const sx of [-0.81, 0.81]) { const sp = new THREE.Mesh(new THREE.ConeGeometry(0.035, 0.5, 5), iron); sp.rotation.x = -Math.PI / 2; sp.position.set(sx, 0.18 * (sx > 0 ? -1 : 1) * 0.3, -0.12); G.add(sp); const hd = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.03, 6), iron); hd.rotation.x = Math.PI / 2; hd.position.set(sx, 0.18 * (sx > 0 ? -1 : 1) * 0.3, 0.045); G.add(hd); }
       if (o.stakes) for (const sx of [-0.55, 0.55]) { const st2 = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, o.stakes, 5), iron); st2.position.set(sx, -0.38 - o.stakes / 2 + 0.05, -0.06); G.add(st2); }
       return G; };
     // an amber lantern on an iron hook out of a wall face (glow only, no light)
@@ -7477,9 +7479,9 @@ const dxPass = (ids) => {
       face(174.7, 308.5, 0, 1); face(159.5, 312.4, 1, 0); face(159.5, 316.6, 1, 0); face(161.0, 317.5, 0, 1); face(163.5, 313.6, 1, 0);
       rivulet(176.6, 308.8, 176.1, 319.7, 0.3, 1.3); rivulet(178.2, 309.5, 177.6, 318.4, 0.22, 4.1); rivulet(151.4, 316.4, 151.8, 319.8, 0.26, 2.2); rivulet(156.9, 317.0, 157.3, 319.8, 0.2, 5.5);
       // "Halfway up, they started passing signs ... painted on old wooden boards and stuck into the rock with iron spikes."
-      { const g1 = W3(170.4, 309.6)[1]; board(170.4, 309.06, g1 + 1.55, 0, ["FORGE MINING CAMP.", "AUTHORIZED MINERS ONLY."]); }
-      { const g2 = W3(160.6, 315.8)[1]; board(160.05, 315.75, g2 + 1.45, Math.PI / 2, ["NO BATTLING NEAR THE LAVA.", "YES, THIS MEANS YOU."]); }
-      { const [xh, zh] = unwarp(162.6, 311.3), g3 = GHT(xh, zh); board(162.9, 311.3, g3 + 1.25, -Math.PI / 2, ["IF YOU CAN READ THIS SIGN,", "YOU ARE TOO CLOSE TO", "THE EDGE."], { stakes: 0.7 }); }
+      { const g1 = W3(170.4, 309.6)[1]; board(170.4, 309.3, g1 + 1.55, 0, ["FORGE MINING CAMP.", "AUTHORIZED MINERS ONLY."]); }
+      { const g2 = W3(160.6, 315.8)[1]; board(160.22, 315.75, g2 + 1.45, Math.PI / 2, ["NO BATTLING NEAR THE LAVA.", "YES, THIS MEANS YOU."]); }
+      { const [xh, zh] = unwarp(162.6, 311.3), g3 = GHT(xh, zh); board(162.8, 311.3, g3 + 1.25, -Math.PI / 2, ["IF YOU CAN READ THIS SIGN,", "YOU ARE TOO CLOSE TO", "THE EDGE."], { stakes: 0.7 }); }
       for (const [a, b, fa, fb] of [[166.2, 308.5, 0, 1], [165.2, 317.5, 0, 1], [159.5, 310.4, 1, 0], [167.5, 314.4, 1, 0], [163.5, 309.9, 1, 0]]) { const [x, z] = unwarp(a + fa * 0.5, b + fb * 0.5), [xl, zl] = unwarp(a + fa * 1.1, b + fb * 1.1); hookLamp(a + fa * 0.47, b + fb * 0.47, GHT(xl, zl) + 2.05, fa, fb); } }
 
     // ---- 2b. Ridge Path Upper (DFB5): the black spine; its sides fall away, lava trickles down from the rock on either side ----
