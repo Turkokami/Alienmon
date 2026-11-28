@@ -4890,7 +4890,8 @@ FX.stash = (x, z, ry = 0) => dSlab(x, z, ry);
 // ---- the Frontier's surroundings: the volcano to the north, black ridges, the open sea to the south ----
 FX.outer = (rects) => { let x0 = 1e9, x1 = -1e9, z0 = 1e9, z1 = -1e9; for (const [x, z] of rects) { x0 = Math.min(x0, x); x1 = Math.max(x1, x + 30); z0 = Math.min(z0, z); z1 = Math.max(z1, z + 30); }
   const dist = (x, z) => { let d = 1e9; for (const [rx, rz] of rects) d = Math.min(d, Math.hypot(Math.max(0, rx - x, x - rx - 30), Math.max(0, rz - z, z - rz - 30))); return d; }, SEA = FY0 + 85;
-  const hy = (x, z, d = dist(x, z)) => { if (z > SEA) return -2.5 - Math.min(3, (z - SEA) * 0.1); const t = Math.min(1, Math.max(0, (d - 1.5) / 24)); return 1.0 + t * t * (3 - 2 * t) * (6 + 12 * (fbm(x * 0.04, z * 0.04, 5) * 0.5 + 0.5)); };
+  const hy = (x, z, d = dist(x, z)) => FG.outer(x, z, hyB(x, z, d)); // forge: the hills beside the ridge climb with it; behind the Forge Gate they fall into the gorge
+  const hyB = (x, z, d = dist(x, z)) => { if (z > SEA) return -2.5 - Math.min(3, (z - SEA) * 0.1); const t = Math.min(1, Math.max(0, (d - 1.5) / 24)); return 1.0 + t * t * (3 - 2 * t) * (6 + 12 * (fbm(x * 0.04, z * 0.04, 5) * 0.5 + 0.5)); };
   const HW = x1 - x0 + 120, HD = z1 - z0 + 120, hcx = (x0 + x1) / 2, hcz = (z0 + z1) / 2, hg = new THREE.PlaneGeometry(HW, HD, Math.round(HW / 2), Math.round(HD / 2)); hg.rotateX(-Math.PI / 2); const P = hg.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i) + hcx, z = P.getZ(i) + hcz, d = dist(x, z); P.setY(i, d < 0.3 ? -8 : hy(x, z, d)); }
   hg.computeVertexNormals(); { const U = hg.attributes.uv; for (let i = 0; i < U.count; i++) U.setXY(i, U.getX(i) * HW / 7, U.getY(i) * HD / 7); } const hm = add(hg, std({ color: "#3a3640", roughness: 1, flatShading: true }), [hcx, 0, hcz]); hm.name = "ground"; hm.userData.noLift = true;
   { const s = add(new THREE.PlaneGeometry(HW + 200, 160), std({ color: "#2fc3d0", roughness: 0.1, metalness: 0.25, emissive: "#0e6a78", emissiveIntensity: 0.5 }), [hcx, WATER_Y - 0.02, SEA + 80], [-Math.PI / 2, 0, 0]); s.name = "water"; s.userData.noLift = true; }
@@ -6996,6 +6997,47 @@ fScene("DFB3", 60, 30, (X, Y, F) => { F(0, 0, 29, 29, "x"); F(0, 10, 29, 19, "P"
     { for (const [x, z] of [[17.6, 15.4], [18.6, 15.6], [18, 16.4]]) helixCrate(X + x, Y + z, R()); const T = add(new THREE.PlaneGeometry(2.2, 1.6), fxm("tarp", () => std({ color: "#4a5a3a", side: THREE.DoubleSide })), [X + 18.2, 1.3, Y + 15.4], [-0.9, 0.2, 0]); } // Grub's crate corner (Grub stands at 16.5, 17)
     FX.stash(X + 27.4, Y + 18.4, 0.3); });
 
+// ======== FORGE RIDGE (job "forge", Nov 28 2026): the ridge path really climbs to the Forge Gate ========
+// Book 1 ch.7: "The path up the ridge was steep and black and hot, with little rivers of lava trickling down on either side",
+// "At the top, the ridge flattened out into a wide, rocky shelf", and the ring stands "on the edge of the cliff".
+// Heights go through D.elev in tile coords (a, b). Ridge Path Lower (DFB6) climbs 5.4 m from the DFC6 crossing on a
+// three-lane switchback (1.8 m a lane), Ridge Path Upper (DFB5) runs up the black spine to 7 m with its sides falling away,
+// the Forge Gate shelf (DFB4) sits at 7 m with a sheer drop into a gorge right behind the ring, and a steep miners' road
+// climbs 7 m up the east end of the Fortress road (DFB3) beside the fortress wall, so the walk-in bunkhouse keeps level ground. No ground() changes: the new walls and the landing
+// turn walkable/solid only after every build (FG.tiles, like dxTiles), so no build sees another grid or another R() order.
+const FG = (() => { const s = sstep, TOP = 5.4, SH = 7.0, GF = -9;
+  // DFB6: lane 1 (east, cols 168-174) climbs north 0 -> 1.8, hairpin 1 (rows 309-310), lane 2 (cols 164-166) climbs south
+  // 1.8 -> 3.6, hairpin 2 (rows 315-316), lane 3 (cols 160-162) climbs north 3.6 -> 5.4 onto the top. Walls: col 159, col 163,
+  // col 167, row 308 (cols 163-175) and row 317 (cols 159-167); every drop sits on the low side of its wall cell.
+  const h1 = (b) => 1.8 * s(318, 311, b), h2 = (b) => 1.8 + 1.8 * s(311, 315, b), h3 = (b) => 3.6 + 1.8 * s(315, 308, b);
+  const b6 = (a, b) => { const tW = s(159.7, 160.0, a), t32 = s(163.75, 164.0, a), t21 = s(167.75, 168.0, a);
+    let h = h3(b); h += (h2(b) - h) * t32; h += (h1(b) - h) * t21; h = TOP + (h - TOP) * tW; // terrace | lane 3 | lane 2 | lane 1
+    h = TOP + (h - TOP) * s(308.75, 309.0, b); // the top: everything north of the row-308 wall
+    return h * (1 - s(317.75, 318.0, b) * s(152, 156, a)); }; // the row-317 wall, then the landing at the DFC6 crossing
+  const spine = (a) => TOP + (SH - TOP) * s(150, 121, a);
+  const b5 = (a, b) => { const d = Math.max(0, 302 - b, b - 308), f = s(150, 146.5, a) * s(120.5, 124, a); return spine(a) - 1.3 * s(0.4, 3.2, d) * f; };
+  // DFB3 (the Fortress road): the miners' road climbs east along the fortress wall, a 77.6 -> 89.6, rows 300-310; the lava field stays below
+  const ramp = (a, b) => { const t = Math.min(1, Math.max(0, (a - 77.6) / 12)), m = s(299.0, 300.2, b) * s(311.6, 310.2, b); return SH * Math.max(t * m, s(87.4, 89.6, a)); };
+  // the whole surface (no gorge): 0 west of DFB4 and south of the DFB rows, faded inside the boundary rock
+  const T = (a, b) => { if (a < 77.6 || a > 186 || b > 320.2 || b < 262) return 0; const h = a >= 150 ? b6(a, b) : a >= 120 ? b5(a, b) : a >= 89.6 ? SH : ramp(a, b);
+    return h * s(320.0, 318.6, b); };
+  // the gorge behind the ring: sheer from the plaza's back edge (b 294.6) to the floor at GF by b 292.6
+  const gorge = (a, b) => s(294.6, 292.6, b) * s(91.5, 95, a) * s(119.8, 116, a);
+  const floorN = (a, b) => (fbm(a * 0.21, b * 0.21, 7.7, 2) * 0.9);
+  // the lanes and the landing were boundary rock when the terrain was made, so there the old ground is levelled out (target height exactly)
+  const flat = (a, b) => s(158.6, 159.4, a) * s(176.4, 175.6, a) * s(307.2, 308.0, b) * s(320.5, 319.7, b);
+  const elev = (x, z, a, b) => { const g = gorge(a, b), fl = flat(a, b); let t = T(a, b); if (fl > 0) t += (0.18 - dxHb(x, z)) * fl; if (g <= 0) return t; return t * (1 - g) + (GF + floorN(a, b) - dxHb(x, z)) * g; };
+  // FX.outer: the hills just outside the DFB rects follow the ridge up; north of the shelf they drop into the gorge
+  const outer = (x, z, hy) => { const [a, b] = warpXY(x, z), ca = Math.min(179.5, Math.max(90.5, a)), cb = Math.min(319.5, Math.max(290.5, b)), d = Math.hypot(a - ca, b - cb);
+    const lift = a > 88 && b < 320 ? T(ca, cb) * s(14, 0, d) : 0, g = gorge(a, b) * (1 - s(214, 206, b));
+    return (hy + lift) * (1 - g) + (GF - 0.3 + floorN(a, b)) * g; };
+  // tiles: the lane walls turn solid rock, the landing and lane 1's foot turn walkable, the plaza's back row (behind the ring, at the drop) closes
+  const WALL = [[159, 308, 159, 316], [163, 308, 163, 314], [167, 311, 167, 317], [163, 308, 175, 308], [159, 317, 167, 317], [100, 294, 109, 294]], OPEN = [[168, 317, 172, 319]];
+  const tiles = () => { for (const [x0, y0, x1, y1] of WALL) for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if (inG(x, y)) GRID[y + GOY][x] = "x";
+    for (const [x0, y0, x1, y1] of OPEN) for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if (inG(x, y)) GRID[y + GOY][x] = "p"; };
+  return { TOP, SH, GF, h1, h2, h3, T, gorge, flat, floorN, elev, outer, tiles, spine, ramp, WALL }; })();
+{ const e0 = D.elev; D.elev = (x, z) => { const base = e0 ? e0(x, z) : 0; if (!TER.ready) return base; const [a, b] = warpXY(x, z); if (a < 76 || a > 187 || b < 260 || b > 321) return base; return base + FG.elev(x, z, a, b); }; }
+{ const l0 = D.lowWalk; D.lowWalk = (ci, cj) => (l0 ? l0(ci, cj) : false) || FG.gorge(ci + 0.5, cj + 0.5) > 0.02; }
 // ---- FB2 LAVA BRIDGES WEST: riveted iron bridges over rivers of lava, kept cool by pumps ----
 const fBridge = (X, Y, x0, x1) => { const G = grp(X + (x0 + x1 + 1) / 2, 0, Y + 15); const L = x1 - x0 + 1; add(new THREE.BoxGeometry(L, 0.32, 6.2), FX.steel(), [0, 0.3, 0], [0, 0, 0], null, G); for (const s of [-1, 1]) { add(new THREE.BoxGeometry(L, 0.14, 0.14), FX.steel(), [0, 1.2, s * 3.05], [0, 0, 0], null, G); for (let t = -L / 2 + 0.3; t <= L / 2; t += 0.9) { add(new THREE.BoxGeometry(0.1, 0.9, 0.1), FX.steel(), [t, 0.75, s * 3.05], [0, 0, 0], null, G); add(new THREE.SphereGeometry(0.06, 6, 4), D.brass(), [t, 1.27, s * 3.05], [0, 0, 0], null, G); } add(new THREE.BoxGeometry(L, 0.5, 0.2), FX.steel(), [0, -0.1, s * 3.1], [0, 0, 0], null, G); } G.userData.noLift = true; if (TER.low) { const [ax, az] = unwarp(X + x0, Y + 15), [bx, bz] = unwarp(X + x1 + 1, Y + 15); G.position.x = (ax + bx) / 2; G.position.z = (az + bz) / 2; G.scale.x = Math.hypot(bx - ax, bz - az) / L; G.rotation.y = -Math.atan2(bz - az, bx - ax); } };
 const fPump = (x, z) => { const G = grp(x, 0, z); add(warp(new THREE.BoxGeometry(2.4, 2.4, 2, 2, 2, 2), 0.01, 2), FX.steel(), [0, 1.2, 0], [0, 0, 0], null, G); const fan = add(new THREE.CylinderGeometry(0.75, 0.75, 0.12, 6), D.brass(), [0, 1.4, 1.06], [Math.PI / 2, 0, 0], null, G); add(new THREE.CylinderGeometry(0.12, 0.12, 2.6, 8), FX.steel(), [0.9, 2.6, 0], [0, 0, 0], null, G); FX.steam(x, z + 1.4, 3, 0.7); return G; };
@@ -7375,42 +7417,206 @@ const dxPass = (ids) => {
       if (!lane && (pz < 59.2 || pz > 66.6) && r < 0.4) { const O = OT(px, pz), n = 2 + Math.floor(q() * 3); let yy = 0, w = 1.5 + q() * 0.8; for (let k = 0; k < n; k++) { const t = 0.45 + q() * 0.45; P("lit", O, "ico", (q() - 0.5) * 0.3, yy + t * 0.5, (q() - 0.5) * 0.3, w * 1.25, t, w, ROCK[Math.floor(q() * 4)], (q() - 0.5) * 0.15, q() * 6, 0); yy += t * 0.85; w *= 0.72 + q() * 0.15; } }
       else if (r < 0.7) { const O = OT(px, pz); for (let k = 0; k < 7; k++) { const a = q() * 6.3, d = q() * 0.35; P("deco", O, "blade", Math.cos(a) * d, 0, Math.sin(a) * d, 0.12, 0.35 + q() * 0.4, 0.12, SC[Math.floor(q() * 4)], (q() - 0.5) * 0.6, q() * 6, (q() - 0.5) * 0.6); } }
       else P("deco", OT(px, pz), "disc", 0, 0.02, 0, 0.9 + q() * 0.8, 1, 0.6 + q() * 0.5, "#b88660"); } }
-  // ---- 2. the Forge Gate: the great pale stone ring on the cliff edge, wrapped in scaffolding; the Forge Mining Camp round it ----
-  if (has("DFB4")) { const X = 90, Y = 290, q = kRat(104, 296, 41), PALE = ["#ddd4c2", "#d2c8b4", "#e6ddcb", "#c8bea8"], pale = () => PALE[Math.floor(q() * 4)];
-    clearBox(X + 10.6, Y + 3.75, X + 18.4, Y + 5.6, { big: 12 }); // the old small arch, its rune strips, carvings and lamps
-    const cx = X + 14.5, cz = Y + 6.2, O = OT(cx, cz), CY = 3.3, R0 = 3.35, R1 = 4.6, NS = 44; // centred on the game's gate-wake rings (r 3.1 at 3.3 m)
-    for (let k = 0; k < NS; k++) { const a = (k / NS) * Math.PI * 2, rm = (R0 + R1) / 2, x = Math.cos(a) * rm, y = CY + Math.sin(a) * rm, top = CY + Math.sin(a) * R1; if (top < -0.2 && Math.sin(a) < -0.9) continue;
-      P(top < 0.6 ? "deco" : "lit", O, "box", x, y, 0, (Math.PI * 2 * rm / NS) * 1.06, R1 - R0, 1.15, pale(), 0, 0, a + Math.PI / 2);
-      if (k % 2 === 0) for (const sd of [-1, 1]) P("deco", O, "box", Math.cos(a) * (R0 + 0.12), CY + Math.sin(a) * (R0 + 0.12), sd * 0.59, 0.42, 0.05, 0.03, "#8a8272", 0, 0, a + Math.PI / 2); }
-    for (let k = 0; k < 9; k++) { const a = Math.PI * (0.1 + k * 0.1); for (const sd of [-1, 1]) swirl(O, Math.cos(a) * 3.98, CY + Math.sin(a) * 3.98, sd * 0.6, 0.28, sd > 0 ? 0 : Math.PI, "#55708c", 1.8); }
-    for (const sx of [-1, 1]) { B("lit", O, sx * 3.7, -0.3, 0, 2.2, 1.3, 2.0, pale()); B("lit", O, sx * 3.9, 0.95, 0, 1.6, 0.35, 1.7, pale()); swirl(O, sx * 3.7, 0.4, 1.01, 0.3, 0, "#55708c", 2); }
-    // scaffolding: poles, plank decks and ladders lashed with rope, halfway up both faces on both flanks; lanterns hang from the poles
-    for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const px0 = sx * 2.9, px1 = sx * 5.1, pz0 = sz * 0.85, pz1 = sz * 1.75;
-      for (const px of [px0, px1]) for (const pz of [pz0, pz1]) { C("wood", O, px, -0.2, pz, 0.075, 5.9, "#8a6440", "cyl6"); for (const y of [1.9, 3.7, 5.4]) C("deco", O, px, y - 0.08, pz, 0.1, 0.16, "#c8a070", "cyl6"); }
-      for (const y of [1.9, 3.7]) { if (y > 3 && Math.abs(px0) < 3.2 && false) continue; for (let t = 0; t < 4; t++) B("wood", O, px0 + (px1 - px0) * ((t + 0.5) / 4), y, (pz0 + pz1) / 2, Math.abs(px1 - px0) / 4 - 0.03, 0.07, 0.95, kHex("#9a7450", (q() - 0.5) * 0.12)); }
-      for (const y of [1.0, 2.8, 4.6]) Beam("wood", O, [px0, y, pz1], [px1, y + 0.9, pz1], 0.04, "#7a5434", "box");
-      Beam("wood", O, [px0, 5.4, pz0], [px0, 5.4, pz1], 0.05, "#7a5434", "box"); Beam("wood", O, [px1, 5.4, pz0], [px1, 5.4, pz1], 0.05, "#7a5434", "box");
-      if (sz > 0) K.Ladder(O, (px0 + px1) / 2, pz1 + 0.25, 3.8, 0, "#7a5a3a");
-      const lx = px1 + sx * 0.18, lz = pz1; Beam("metal", O, [lx - sx * 0.18, 4.9, lz], [lx, 4.9, lz], 0.02, "#3a3238", "box"); C("metal", O, lx, 4.25, lz, 0.1, 0.05, "#4a3a30", "cyl6"); C("glow", O, lx, 4.3, lz, 0.07, 0.22, "#ffc070", "cyl6"); P("metal", O, "pyr", lx, 4.62, lz, 0.22, 0.12, 0.22, "#4a3a30");
-      light(cx + lx, 4.4 + 0.2, cz + lz, "#ffb860", 1.2, 6); }
-    // rope coils, a pulley and planks stacked on the plaza edge
-    for (const [x, z] of [[X + 10.4, Y + 8.6], [X + 18.8, Y + 8.4]]) { const O2 = OT(x, z); for (let k = 0; k < 6; k++) B("wood", O2, 0, 0.08 * k, 0, 2.2, 0.07, 0.3, kHex("#a07a52", (q() - 0.5) * 0.1), 0, 0.08 * (q() - 0.5), 0); P("deco", O2, "ring", 0.4, 0.55, 0.7, 0.5, 2.2, 0.5, "#c8a070"); }
-    // the camp: black stone huts with tin roofs and smoking chimneys, rail tracks with ore carts of glittering rock
-    const hut = (x, z, w, d, ry) => { if (!own(x, z)) return; const O2 = { x, z, ry, floor: -99 }, ST = ["#2e2a2e", "#3a3436", "#26232a"];
-      for (let i = 0; i < Math.ceil(w / 0.5); i++) for (let j = 0; j < 4; j++) { const lx = -w / 2 + 0.25 + i * 0.5; for (const sd of [-1, 1]) B("lit", O2, Math.min(lx, w / 2 - 0.25), j * 0.45, sd * (d / 2 - 0.14), 0.5, 0.46, 0.3, ST[(i + j) % 3]); }
-      for (let i = 0; i < Math.ceil(d / 0.5); i++) for (let j = 0; j < 4; j++) { const lz = -d / 2 + 0.25 + i * 0.5; for (const sd of [-1, 1]) B("lit", O2, sd * (w / 2 - 0.14), j * 0.45, Math.min(lz, d / 2 - 0.25), 0.3, 0.46, 0.5, ST[(i + j + 1) % 3]); }
-      B("deco", O2, 0, 0, d / 2 - 0.02, 0.8, 1.4, 0.05, "#5a3a26"); B("glow", O2, w / 4, 1.0, d / 2 - 0.02, 0.5, 0.35, 0.04, "#ffb860");
-      for (const sd of [-1, 1]) for (let i = 0; i < 5; i++) P("metal", O2, "box", 0, 2.05 + 0.32 - i * 0.003, sd * (d / 4 + 0.1), w + 0.5, 0.05, d / 2 + 0.45, kHex("#9a9ea4", (q() - 0.5) * 0.12 - i * 0.01), sd * 0.38, 0, 0);
-      B("lit", O2, 0, 1.85, 0, w, 0.25, 0.3, "#2e2a2e"); C("metal", O2, w / 2 - 0.5, 1.6, -d / 4, 0.14, 1.6, "#4a4a50", "cyl6"); for (let k = 0; k < 4; k++) S("deco", O2, w / 2 - 0.5 + k * 0.12, 3.4 + k * 0.42, -d / 4 - k * 0.1, 0.18 + k * 0.08, "#d8d0cc"); };
-    hut(X + 3.6, Y + 9.6, 3.6, 2.8, 0); hut(X + 26.2, Y + 9.4, 3.4, 2.8, 0); hut(X + 16.2, Y + 21.6, 3.4, 2.8, Math.PI);
-    const rails = (pts) => { for (let i = 0; i + 1 < pts.length; i++) { const [a, b] = [pts[i], pts[i + 1]], L = Math.hypot(b[0] - a[0], b[1] - a[1]), nx = -(b[1] - a[1]) / L, nz = (b[0] - a[0]) / L;
-        for (let t = 0.2; t < L; t += 0.62) { const x = a[0] + (b[0] - a[0]) * t / L, z = a[1] + (b[1] - a[1]) * t / L; if (!own(x, z)) continue; B("deco", OT(x, z), 0, 0, 0, 1.15, 0.07, 0.22, "#6a4a32", 0, Math.atan2(b[0] - a[0], b[1] - a[1]) + Math.PI / 2, 0); }
-        for (const sd of [-0.32, 0.32]) for (let t = 0; t < L; t += 1.0) { const t1 = Math.min(L, t + 1.0), x0 = a[0] + (b[0] - a[0]) * t / L + nx * sd, z0 = a[1] + (b[1] - a[1]) * t / L + nz * sd, x1 = a[0] + (b[0] - a[0]) * t1 / L + nx * sd, z1 = a[1] + (b[1] - a[1]) * t1 / L + nz * sd; if (!own(x0, z0)) continue; const A0 = OT(x0, z0); const [ux0, uz0] = unwarp(x0, z0), [ux1, uz1] = unwarp(x1, z1); Beam("deco", A0, [0, 0.1, 0], [ux1 - ux0, 0.1 + GHT(ux1, uz1) - GHT(ux0, uz0), uz1 - uz0], 0.035, "#5a5a62", "box"); } } };
-    const cart = (x, z, ry) => { if (!own(x, z)) return; const O2 = { x, z, ry, floor: -99 }; B("metal", O2, 0, 0.3, 0, 1.0, 0.55, 0.7, "#5a4a3e"); for (const a of [-0.36, 0.36]) for (const b of [-0.28, 0.28]) P("metal", O2, "cyl6", a, 0.2, b + Math.sign(b) * 0.1, 0.3, 0.06, 0.3, "#2a2a2e", Math.PI / 2, 0, 0);
-      for (let k = 0; k < 7; k++) P(k % 3 ? "lit" : "glow", O2, "oct", (q() - 0.5) * 0.7, 0.88 + q() * 0.15, (q() - 0.5) * 0.45, 0.22, 0.26, 0.22, k % 3 ? "#5a5058" : ["#ffd27a", "#7ff0e6", "#ff9a5a"][k % 3 === 0 ? Math.floor(q() * 3) : 0]); };
-    rails([[X + 0.6, Y + 6.8], [X + 9.4, Y + 6.8]]); rails([[X + 20.6, Y + 6.8], [X + 29.4, Y + 6.8]]); rails([[X + 13.2, Y + 24.2], [X + 19, Y + 23]]); cart(X + 6.8, Y + 6.8, Math.PI / 2); cart(X + 24.4, Y + 6.8, Math.PI / 2); cart(X + 14.6, Y + 23.9, 1.4);
-    // the signs on the way in: plank boards on posts with iron spikes along the top
-    sign(X + 2.6, Y + 11.4, 0, "FORGE MINING CAMP", "AUTHORIZED MINERS ONLY"); for (let k = 0; k < 7; k++) if (own(X + 2.6, Y + 11.4)) P("metal", OT(X + 2.1 + k * 0.16, Y + 11.48), "pyr", 0, 1.48, 0, 0.05, 0.16, 0.05, "#3a3a3e"); }
+  // ---- 2. FORGE RIDGE (job "forge", Nov 28 2026): the switchback climb, the black spine, and on the shelf the Forge Gate ----
+  // Book 1 ch.7. Heights come from FG (D.elev); everything here is seated on them. Shared helpers for the three ridge scenes.
+  if (has("DFB3") || has("DFB4") || has("DFB5") || has("DFB6")) {
+    const BAS = ["#3a3335", "#433b3d", "#352f31", "#4b4144", "#3e3739"];
+    const clearT = (a0, b0, a1, b1, o = {}) => { let x0 = 1e9, x1 = -1e9, z0 = 1e9, z1 = -1e9; for (const [a, b] of [[a0, b0], [a1, b0], [a0, b1], [a1, b1]]) { const [x, z] = unwarp(a, b); x0 = Math.min(x0, x); x1 = Math.max(x1, x); z0 = Math.min(z0, z); z1 = Math.max(z1, z); } clearBox(x0, z0, x1, z1, Object.assign({ ytop: 40 }, o)); };
+    const W3 = (a, b, dy = 0) => { const [x, z] = unwarp(a, b); return [x, GHT(x, z) + dy, z]; }; // world point on the ground at a tile spot
+    const fin = []; // meshes made here (lava, treads, runes) are added at the end, kept out of collision, lifting and seating
+    const own3 = (m) => { m.name = "nocol"; m.userData.noLift = m.userData.noSeat = m.userData.detail = true; m.castShadow = false; m.receiveShadow = true; root.add(m); fin.push(m); return m; };
+    // lava: flat glowing ribbons (rivulets on the ground, falls down faces) with a dark crust under the ground ones
+    const LV = { P: [], C: [] }, CR = { P: [], C: [] };
+    const ribbon = (S, pts, w, col, side) => { for (let i = 0; i + 1 < pts.length; i++) { const p = pts[i], r = pts[i + 1]; let sx, sz; if (side) { sx = side[0]; sz = side[1]; } else { const dx = r[0] - p[0], dz = r[2] - p[2], L = Math.hypot(dx, dz) || 1; sx = -dz / L; sz = dx / L; }
+        const w0 = (Array.isArray(w) ? w[i] : w) / 2, w1 = (Array.isArray(w) ? w[i + 1] : w) / 2, A = [p[0] + sx * w0, p[1], p[2] + sz * w0], B2 = [p[0] - sx * w0, p[1], p[2] - sz * w0], C2 = [r[0] + sx * w1, r[1], r[2] + sz * w1], D2 = [r[0] - sx * w1, r[1], r[2] - sz * w1];
+        const c0 = Array.isArray(col[0]) ? col[i] : col, c1 = Array.isArray(col[0]) ? col[i + 1] : col; for (const [v, c] of [[A, c0], [B2, c0], [C2, c1], [B2, c0], [D2, c1], [C2, c1]]) { S.P.push(v[0], v[1], v[2]); S.C.push(c[0], c[1], c[2]); } } };
+    const HOT = [1.0, 0.55, 0.14], WARM = [0.95, 0.32, 0.06], DIM = [0.6, 0.16, 0.04];
+    const rivulet = (a0, b0, a1, b1, w = 0.3, seed = 1) => { const n = Math.max(3, Math.round(Math.hypot(a1 - a0, b1 - b0) / 0.35)), L = Math.hypot(a1 - a0, b1 - b0), pa = -(b1 - b0) / L, pb = (a1 - a0) / L, pts = [], ws = [], cs = [], cp = [], cw = [];
+      for (let i = 0; i <= n; i++) { const t = i / n, wig = Math.sin(t * 9.0 + seed) * 0.28 + Math.sin(t * 23.0 + seed * 2) * 0.09, a = a0 + (a1 - a0) * t + pa * wig, b = b0 + (b1 - b0) * t + pb * wig; pts.push(W3(a, b, 0.07)); cp.push(W3(a, b, 0.045)); const ww = w * (0.65 + 0.35 * Math.sin(t * 13 + seed)) * (t > 0.85 ? 1 + (t - 0.85) * 5 : 1); ws.push(ww); cw.push(ww + 0.32); cs.push(i % 3 ? WARM : HOT); }
+      ribbon(LV, pts, ws, cs); ribbon(CR, cp, cw, [0.13, 0.1, 0.1]); const e = W3(a1, b1, 0.08); for (let k = 0; k < 7; k++) { const a = (k / 7) * Math.PI * 2, a2 = ((k + 1) / 7) * Math.PI * 2, r = w * 1.6; LV.P.push(e[0], e[1], e[2], e[0] + Math.cos(a2) * r, e[1], e[2] + Math.sin(a2) * r, e[0] + Math.cos(a) * r, e[1], e[2] + Math.sin(a) * r); for (let j = 0; j < 3; j++) LV.C.push(...(j ? WARM : HOT)); } };
+    const fall = (x, z, y0, y1, w, sx, sz, nx = 0, nz = 0) => { const n = Math.max(2, Math.round((y0 - y1) / 0.6)), pts = [], ws = [], cs = []; for (let i = 0; i <= n; i++) { const t = i / n, wg = Math.sin(t * 11 + x) * 0.12; pts.push([x + sx * wg + nx * t * 0.25, y0 + (y1 - y0) * t, z + sz * wg + nz * t * 0.25]); ws.push(w * (0.75 + 0.25 * Math.sin(t * 7 + z))); cs.push(i % 2 ? WARM : HOT); } ribbon(LV, pts, ws, cs, [sx, sz]); };
+    // a retaining wall of dark basalt blocks along a wall cell's centre line; (ha, hb) points to the high side, the top is a parapet
+    const wall = (q, a0, b0, a1, b1, ha, hb, o = {}) => { const L = Math.hypot(a1 - a0, b1 - b0), n = Math.max(1, Math.round(L / 0.62)), [wx0, wz0] = unwarp(a0, b0), [wx1, wz1] = unwarp(a1, b1), ry = Math.atan2(-(wz1 - wz0), wx1 - wx0), th = o.th || 0.92;
+      for (let i = 0; i < n; i++) { const t = (i + 0.5) / n, a = a0 + (a1 - a0) * t, b = b0 + (b1 - b0) * t, [xh, zh] = unwarp(a + ha * 0.55, b + hb * 0.55), [xl, zl] = unwarp(a - ha * 0.62, b - hb * 0.62), yH = GHT(xh, zh), yL = GHT(xl, zl), y0 = Math.min(yH, yL) - 0.6, top = yH + (o.par ?? 0.5) + (q() - 0.5) * 0.14;
+        // laid in courses of rough basalt blocks with dark mortar lines, a few blocks proud of the face
+        const nc = Math.max(1, Math.round((top - y0) / 0.52)), ch = (top - y0) / nc; for (let c = 0; c < nc; c++) { const wd = L / n + 0.04;
+          B("lit", OA(a, y0 + c * ch, b), 0, 0, 0, wd, ch - 0.035, th + (q() - 0.5) * 0.08 + (q() < 0.12 ? 0.12 : 0), kHex(BAS[Math.floor(q() * 5)], (q() - 0.5) * 0.08), 0, ry + (q() - 0.5) * 0.03, 0); B("deco", OA(a, y0 + (c + 1) * ch - 0.04, b), 0, 0, 0, wd + 0.01, 0.045, th - 0.06, "#171314", 0, ry, 0); }
+        if (o.cap !== false) B("lit", OA(a, top, b), 0, 0, 0, L / n - 0.03, 0.12, th + 0.1, kHex("#4a4144", (q() - 0.5) * 0.08), 0, ry, 0);
+        if (yH - yL > 1.2 && q() < 0.3) P("lit", OA(a - ha * 0.5, yL + (yH - yL) * (0.3 + q() * 0.5), b - hb * 0.5), "ico", 0, 0, 0, 0.5, 0.35, 0.4, BAS[Math.floor(q() * 5)], q(), q() * 6, 0); } };
+    // a painted board spiked into the rock: weathered planks, cream letters (each line fitted to the board)
+    const boardMat = {}; const board = (a, b, y, ry, lines, o = {}) => { const [x, z] = unwarp(a, b), G = grp(x, y, z, ry); G.userData.noLift = G.userData.noSeat = G.userData.detail = true; const key = lines.join("|");
+      const t = boardMat[key] || (boardMat[key] = tex(512, 224, (g, W, Hh) => { const pq = kR(key.length * 131 + 7); for (let i = 0; i < 4; i++) { g.fillStyle = ["#8a6a48", "#7a5c3e", "#94724e", "#83633f"][i]; g.fillRect(0, i * 56, W, 56); g.fillStyle = "rgba(40,24,12,0.45)"; g.fillRect(0, i * 56 + 53, W, 3);
+          for (let k = 0; k < 16; k++) { g.fillStyle = `rgba(50,30,16,${0.08 + pq() * 0.14})`; g.fillRect(pq() * W, i * 56 + 4 + pq() * 46, 30 + pq() * 140, 1.5); } }
+        g.fillStyle = "rgba(255,240,210,0.12)"; g.fillRect(10, 10, W - 20, Hh - 20); const n = lines.length, fs0 = n > 2 ? 44 : 52; g.textAlign = "center"; g.textBaseline = "middle";
+        lines.forEach((l, i) => { let fs = fs0; g.font = `bold ${fs}px sans-serif`; while (g.measureText(l).width > W - 36 && fs > 18) { fs -= 2; g.font = `bold ${fs}px sans-serif`; } const yy = Hh / 2 + (i - (n - 1) / 2) * (fs0 + 8); g.fillStyle = "rgba(30,16,8,0.55)"; g.fillText(l, W / 2 + 2, yy + 2); g.fillStyle = i === 0 ? "#fff3d6" : "#f6e6c4"; g.fillText(l, W / 2, yy); }); }));
+      const wd = std({ color: "#6e5236", roughness: 0.9 }), m = new THREE.Mesh(new THREE.BoxGeometry(1.76, 0.76, 0.06), [wd, wd, wd, wd, std({ map: t, roughness: 0.85 }), wd]); m.rotation.z = (o.tilt ?? 0.03); m.castShadow = true; G.add(m);
+      const iron = std({ color: "#2a2628", roughness: 0.5, metalness: 0.6 }); for (const sx of [-0.7, 0.7]) { const sp = new THREE.Mesh(new THREE.ConeGeometry(0.035, 0.5, 5), iron); sp.rotation.x = -Math.PI / 2; sp.position.set(sx, 0.18 * (sx > 0 ? -1 : 1) * 0.3, -0.12); G.add(sp); const hd = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.03, 6), iron); hd.rotation.x = Math.PI / 2; hd.position.set(sx, 0.18 * (sx > 0 ? -1 : 1) * 0.3, 0.045); G.add(hd); }
+      if (o.stakes) for (const sx of [-0.55, 0.55]) { const st2 = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, o.stakes, 5), iron); st2.position.set(sx, -0.38 - o.stakes / 2 + 0.05, -0.06); G.add(st2); }
+      return G; };
+    // an amber lantern on an iron hook out of a wall face (glow only, no light)
+    const hookLamp = (a, b, y, fx, fz) => { const [x, z] = unwarp(a, b), O = OW(x, y, z); Beam("metal", O, [0, 0, 0], [fx * 0.42, 0.06, fz * 0.42], 0.018, "#2a2628", "box"); Beam("metal", O, [fx * 0.42, 0.06, fz * 0.42], [fx * 0.42, -0.14, fz * 0.42], 0.01, "#2a2628", "box");
+      C("metal", O, fx * 0.42, -0.36, fz * 0.42, 0.085, 0.04, "#3a3034", "cyl6"); C("glow", O, fx * 0.42, -0.33, fz * 0.42, 0.06, 0.17, "#ffb050", "cyl6"); P("metal", O, "pyr", fx * 0.42, -0.1, fz * 0.42, 0.19, 0.1, 0.19, "#3a3034"); };
+    const OW = (x, y, z) => ({ abs: true, x, y, z });
+    // the path surface on the new lanes: black basalt gravel, as the book has it (the shipped ground picture still shows the old straight path)
+    const TR = { P: [], U: [], I: [] }; const tread = (a0, b0, a1, b1, st = 0.5) => { const nx = Math.max(1, Math.round((a1 - a0) / st)), nz = Math.max(1, Math.round((b1 - b0) / st)), base = TR.P.length / 3;
+      for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { const a = a0 + (a1 - a0) * i / nx, b = b0 + (b1 - b0) * j / nz, p = W3(a, b, 0.05); TR.P.push(p[0], p[1], p[2]); TR.U.push(a / 2.4, b / 2.4); }
+      for (let j = 0; j < nz; j++) for (let i = 0; i < nx; i++) { const k = base + j * (nx + 1) + i; TR.I.push(k, k + nx + 1, k + 1, k + 1, k + nx + 1, k + nx + 2); } };
+
+    // ---- 2a. Ridge Path Lower (DFB6): three lanes climb the ridge between basalt retaining walls; lava trickles down the faces ----
+    if (has("DFB6")) { const q = kRat(160, 312, 83);
+      clearT(159.6, 308.6, 175.6, 320.0, { big: 9 }); clearT(159.6, 307.3, 163.3, 308.8); // old props on the lanes and the landing; the old ledge stops short of lane 3's top
+      stripFlora((a, b) => a >= 159 && a < 176 && b >= 308 && b < 320);
+      wall(q, 159.5, 308.0, 159.5, 317.0, -1, 0); wall(q, 163.5, 309.0, 163.5, 315.0, -1, 0); wall(q, 167.5, 311.0, 167.5, 317.0, -1, 0); // terrace|3, 3|2, 2|1
+      wall(q, 163.0, 308.5, 176.0, 308.5, 0, -1); wall(q, 159.0, 317.5, 168.0, 317.5, 0, -1); // the top|hairpin 1, hairpin 2|landing
+      wall(q, 150.3, 318.35, 159.0, 318.35, 0, -1, { par: 0.15, th: 1.3 }); // the terrace's south cliff over the DFC6 crossing
+      tread(150.0, 302.0, 168.0, 308.0, 0.6);
+      for (const [a0, b0, a1, b1] of [[160, 308, 163, 315], [160, 315, 167, 317], [164, 311, 167, 315], [164, 309, 175, 311], [168, 311, 175, 318], [162, 318, 173, 320]]) tread(a0, b0, a1, b1);
+      // lava trickling down the wall faces into little pools, and down the rock either side of the climb
+      const face = (a, b, fa, fb, hiA, hiB) => { const [x, z] = unwarp(a + fa * 0.48, b + fb * 0.48), [xh, zh] = unwarp(a - fa * 0.6, b - fb * 0.6), y0 = GHT(xh, zh) + 0.35, y1 = GHT(x + fa * 0.3, z + fb * 0.3) + 0.04, [wx0, wz0] = unwarp(a - fb, b + fa), [wx1, wz1] = unwarp(a + fb, b - fa), Ls = Math.hypot(wx1 - wx0, wz1 - wz0) || 1;
+        fall(x, z, y0, y1, 0.22, (wx1 - wx0) / Ls, (wz1 - wz0) / Ls, fa * 0.2, fb * 0.2); const e = [x + fa * 0.35, y1 + 0.02, z + fb * 0.35]; for (let k = 0; k < 7; k++) { const t0 = (k / 7) * 6.283, t1 = ((k + 1) / 7) * 6.283; LV.P.push(e[0], e[1], e[2], e[0] + Math.cos(t1) * 0.38, e[1], e[2] + Math.sin(t1) * 0.38, e[0] + Math.cos(t0) * 0.38, e[1], e[2] + Math.sin(t0) * 0.38); for (let j = 0; j < 3; j++) LV.C.push(...(j ? WARM : HOT)); } };
+      face(174.7, 308.5, 0, 1); face(159.5, 312.4, 1, 0); face(159.5, 316.6, 1, 0); face(161.0, 317.5, 0, 1); face(163.5, 313.6, 1, 0);
+      rivulet(176.6, 308.8, 176.1, 319.7, 0.3, 1.3); rivulet(178.2, 309.5, 177.6, 318.4, 0.22, 4.1); rivulet(151.4, 316.4, 151.8, 319.8, 0.26, 2.2); rivulet(156.9, 317.0, 157.3, 319.8, 0.2, 5.5);
+      // "Halfway up, they started passing signs ... painted on old wooden boards and stuck into the rock with iron spikes."
+      { const g1 = W3(170.4, 309.6)[1]; board(170.4, 309.06, g1 + 1.55, 0, ["FORGE MINING CAMP.", "AUTHORIZED MINERS ONLY."]); }
+      { const g2 = W3(160.6, 315.8)[1]; board(160.05, 315.75, g2 + 1.45, Math.PI / 2, ["NO BATTLING NEAR THE LAVA.", "YES, THIS MEANS YOU."]); }
+      { const [xh, zh] = unwarp(162.6, 311.3), g3 = GHT(xh, zh); board(162.9, 311.3, g3 + 1.25, -Math.PI / 2, ["IF YOU CAN READ THIS SIGN,", "YOU ARE TOO CLOSE TO", "THE EDGE."], { stakes: 0.7 }); }
+      for (const [a, b, fa, fb] of [[166.2, 308.5, 0, 1], [165.2, 317.5, 0, 1], [159.5, 310.4, 1, 0], [167.5, 314.4, 1, 0], [163.5, 309.9, 1, 0]]) { const [x, z] = unwarp(a + fa * 0.5, b + fb * 0.5), [xl, zl] = unwarp(a + fa * 1.1, b + fb * 1.1); hookLamp(a + fa * 0.47, b + fb * 0.47, GHT(xl, zl) + 2.05, fa, fb); } }
+
+    // ---- 2b. Ridge Path Upper (DFB5): the black spine; its sides fall away, lava trickles down from the rock on either side ----
+    if (has("DFB5")) { const q = kRat(135, 304, 91);
+      tread(120.0, 302.0, 150.0, 308.0, 0.6); // "The path up the ridge was steep and black and hot"
+      rivulet(127.6, 290.4, 127.2, 298.9, 0.3, 0.7); rivulet(143.2, 290.4, 143.6, 298.6, 0.32, 2.9); rivulet(139.0, 319.6, 138.6, 311.3, 0.3, 1.9); rivulet(122.6, 319.6, 122.9, 314.8, 0.26, 3.7); rivulet(148.6, 319.6, 148.2, 315.2, 0.22, 6.1);
+      for (let a = 121; a < 149.5; a += 1.7) for (const b of [301.55, 308.45]) { if (q() < 0.45) continue; const aa = a + q() * 0.8; if ([[125.5, 301.5], [140.5, 301.5], [133.5, 308.5], [135, 300.6], [147, 300], [122.4, 308.6]].some(([x, z]) => Math.hypot(aa - x, b - z) < 1.6)) continue;
+        P("lit", OT(aa, b + (b < 305 ? -0.25 : 0.25)), "ico", 0, 0.12, 0, 0.5 + q() * 0.4, 0.3 + q() * 0.25, 0.45 + q() * 0.3, BAS[Math.floor(q() * 5)], q() * 0.3, q() * 6, 0); } } // black edge stones along the spine
+
+    // ---- 2c. The Forge Gate (DFB4): "at the very far end of the shelf, on the edge of the cliff, stood the stone ring" ----
+    if (has("DFB4")) { const q = kRat(104, 296, 47), TAU = Math.PI * 2, PALE = ["#ddd4c2", "#d2c8b4", "#e6ddcb", "#c8bea8", "#d8cfbb"], pale = () => PALE[Math.floor(q() * 5)];
+      const cx = 104.5, cz = 296.2, O = OT(cx, cz), CY = 3.3, R0 = 3.35, R1 = 4.7, DP = 1.3, NS = 48, rm = (R0 + R1) / 2; // centred on the game's gate-wake rings (r 3.1 at 3.3 m)
+      clearT(99.2, 291.6, 110.0, 296.6, { big: 14 }); stripFlora((a, b) => b < 295.2 && a > 90.5 && a < 120.5); // the old small arch; flora that would hang in the new gorge
+      // the ring: 48 pale voussoirs with a raised lip at both edges, a keystone, two plinths; the low stones stay walk-through (deco)
+      for (let k = 0; k < NS; k++) { const a = (k / NS) * TAU, x = Math.cos(a) * rm, y = CY + Math.sin(a) * rm, ch = (TAU * rm / NS) * 1.05; if (y < -0.6) continue; const bin = y < 0.9 ? "deco" : "lit";
+        P(bin, O, "box", x, y, 0, ch, R1 - R0 - 0.02, DP, pale(), 0, 0, a + Math.PI / 2);
+        for (const [r, c] of [[R0 + 0.09, "#c2b7a1"], [R1 - 0.09, "#c9bfaa"]]) P(bin, O, "box", Math.cos(a) * r, CY + Math.sin(a) * r, 0, (TAU * r / NS) * 1.06, 0.18, DP + 0.16, c, 0, 0, a + Math.PI / 2);
+        const a0 = a - Math.PI / NS; for (const sd of [-1, 1]) P("deco", O, "box", Math.cos(a0) * rm, CY + Math.sin(a0) * rm, sd * (DP / 2 + 0.004), R1 - R0 - 0.4, 0.035, 0.01, "#9a907e", 0, 0, a0); }
+      B("lit", O, 0, CY + R1 - 0.72, 0, 1.25, 1.15, DP + 0.34, "#e9e1cf"); B("lit", O, 0, CY + R1 + 0.36, 0, 1.45, 0.16, DP + 0.44, "#d6ccb8");
+      for (const sx of [-1, 1]) { B("lit", O, sx * 4.0, -0.6, 0, 2.3, 1.55, 1.6, pale()); B("lit", O, sx * 4.0, 0.92, 0, 2.5, 0.26, 1.8, "#cbc1ac"); B("lit", O, sx * 4.0, -0.6, 0, 2.6, 0.5, 1.9, "#b7ad98"); }
+      // the carvings: "Every inch of it was carved with those same swirling marks". One merged mesh on both faces; dark grooves that light up
+      // blue when the game shows its gate-wake rings (the object named "portal" in that group turns visible), so no game.js change is needed
+      { const [ux, uz] = unwarp(cx, cz), gy = GHT(ux, uz), RP = []; const seg = (x0, y0, x1, y1, f, w = 0.05) => { const dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy) || 1, nx = -dy / L * w / 2, ny = dx / L * w / 2, z = uz + f * (DP / 2 + 0.012);
+          const A = [ux + x0 + nx, gy + CY + y0 + ny, z], B2 = [ux + x0 - nx, gy + CY + y0 - ny, z], C2 = [ux + x1 + nx, gy + CY + y1 + ny, z], D2 = [ux + x1 - nx, gy + CY + y1 - ny, z]; const tri = f > 0 ? [A, B2, C2, B2, D2, C2] : [A, C2, B2, B2, C2, D2]; for (const v of tri) RP.push(...v); };
+        for (const f of [-1, 1]) { for (const r of [R0 + 0.27, R1 - 0.27]) { const n = 96; for (let i = 0; i < n; i++) { const a0 = (i / n) * TAU, a1 = ((i + 1) / n) * TAU; if (CY + Math.sin(a0) * r < -0.1) continue; seg(Math.cos(a0) * r, Math.sin(a0) * r, Math.cos(a1) * r, Math.sin(a1) * r, f, 0.045); } }
+          for (let g = 0; g < 26; g++) { const ag = (g / 26) * TAU + 0.06, gx = Math.cos(ag) * rm, gyy = Math.sin(ag) * rm; if (CY + gyy < 0.1) continue; const turn = (g % 2 ? 1 : -1), base = ag + Math.PI; let p = null;
+            for (let k = 0; k <= 14; k++) { const t = k / 14, a = base + turn * t * 1.75 * TAU, rr = 0.33 * (0.12 + 0.88 * t), pt = [gx + Math.cos(a) * rr, gyy + Math.sin(a) * rr]; if (p) seg(p[0], p[1], pt[0], pt[1], f, 0.042); p = pt; }
+            const am = ag + Math.PI / 26; for (let k = 0; k < 3; k++) { const r = rm - 0.22 + k * 0.22, a0 = am - 0.035, a1 = am + 0.035; seg(Math.cos(a0) * r, Math.sin(a0) * r, Math.cos(a1) * r, Math.sin(a1) * r, f, 0.04); } }
+          for (const sx of [-1, 1]) { const px = sx * 4.0, py = -CY + 0.45; let p = null; for (let k = 0; k <= 16; k++) { const t = k / 16, a = t * 2 * TAU * sx, rr = 0.42 * (0.1 + 0.9 * t), pt = [px + Math.cos(a) * rr, py + Math.sin(a) * rr]; if (p) { const zf = f * ((0.8 + 0.012) / (DP / 2 + 0.012)); seg(p[0], p[1], pt[0], pt[1], zf, 0.05); } p = pt; } } }
+        const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(RP, 3)); g.computeVertexNormals();
+        const runeM = new THREE.MeshStandardMaterial({ color: "#6a6c70", emissive: new THREE.Color("#5ad8ff"), emissiveIntensity: 0, roughness: 0.8, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
+        const rme = own3(new THREE.Mesh(g, runeM)); rme.receiveShadow = false; const c3 = new THREE.Vector3(ux, gy + CY, uz), v3 = new THREE.Vector3(); let portal = null, look = 0;
+        rme.onBeforeRender = (r, scene) => { if (portal) { let top = portal; while (top.parent) top = top.parent; if (top !== scene) portal = null; }
+          if (!portal && look-- <= 0) { look = 90; scene.traverse((o) => { if (!portal && o.name === "portal" && o.getWorldPosition(v3).distanceTo(c3) < 25) portal = o; }); }
+          let lit = !!portal; for (let o = portal; lit && o; o = o.parent) if (!o.visible) lit = false; const tgt = lit ? 2.0 + 0.4 * Math.sin(performance.now() * 0.0021) : 0; runeM.emissiveIntensity += (tgt - runeM.emissiveIntensity) * 0.06; if (runeM.emissiveIntensity < 0.01) runeM.emissiveIntensity = 0; }; }
+      // the scaffolding: "Wooden poles and planks and ladders, all tied together with rope, climbing halfway up the ring. Lanterns hung from the poles. Tools were scattered everywhere."
+      for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const px0 = sx * 3.05, px1 = sx * 5.45, pz0 = sz * 0.95, pz1 = sz * 1.85, yb = sz < 0 ? -2.6 : -0.15; // the back poles stand on the cliff lip, so they go down into the rock
+        for (const px of [px0, px1]) for (const pz of [pz0, pz1]) { C("wood", O, px, yb, pz, 0.075, 6.05 - yb, kHex("#8a6440", (q() - 0.5) * 0.1), "cyl6"); for (const y of [1.9, 3.7, 5.4]) C("deco", O, px, y - 0.1, pz, 0.1, 0.2, "#b8925e", "cyl6"); }
+        for (const y of [1.9, 3.7]) { for (let t = 0; t < 5; t++) B("wood", O, px0 + (px1 - px0) * ((t + 0.5) / 5), y, (pz0 + pz1) / 2, Math.abs(px1 - px0) / 5 - 0.03, 0.07, 1.05, kHex("#9a7450", (q() - 0.5) * 0.14)); B("deco", O, (px0 + px1) / 2, y + 0.07, pz1, Math.abs(px1 - px0), 0.05, 0.05, "#6e4c30"); }
+        for (const y of [0.9, 2.7, 4.5]) Beam("wood", O, [px0, y, pz1], [px1, y + 0.9, pz1], 0.04, "#7a5434", "box");
+        Beam("wood", O, [px0, 5.4, pz0], [px0, 5.4, pz1], 0.05, "#7a5434", "box"); Beam("wood", O, [px1, 5.4, pz0], [px1, 5.4, pz1], 0.05, "#7a5434", "box"); Beam("wood", O, [px0, 5.5, pz1], [px1, 5.5, pz1], 0.05, "#7a5434", "box");
+        if (sz > 0) { K.Ladder(O, (px0 + px1) / 2 + sx * 0.3, pz1 + 0.28, 3.85, 0, "#7a5a3a"); K.Ladder(O, px0 + sx * 0.55, pz0 + 0.1, 1.95, 0, "#6e5034"); }
+        const lx = px1 + sx * 0.2, lz = pz1; Beam("metal", O, [px1, 4.95, lz], [lx, 4.95, lz], 0.02, "#3a3238", "box"); Beam("metal", O, [lx, 4.95, lz], [lx, 4.72, lz], 0.008, "#2a2428", "box");
+        C("metal", O, lx, 4.2, lz, 0.1, 0.05, "#4a3a30", "cyl6"); C("glow", O, lx, 4.25, lz, 0.07, 0.24, "#ffc070", "cyl6"); P("metal", O, "pyr", lx, 4.6, lz, 0.22, 0.12, 0.22, "#4a3a30");
+        if (sz > 0) light(cx + lx, GHT(...unwarp(cx, cz)) + 4.5, cz + lz, "#ffb860", 1.3, 7);
+        // tools on the decks: a pick, a sledge, a bucket, a coil of rope
+        const dy = sz > 0 ? 1.97 : 3.77, tx = (px0 + px1) / 2; Beam("wood", O, [tx - 0.5, dy + 0.03, (pz0 + pz1) / 2], [tx + 0.2, dy + 0.03, (pz0 + pz1) / 2 + 0.15], 0.025, "#6e4a2e", "cyl6"); P("metal", O, "box", tx + 0.2, dy + 0.05, (pz0 + pz1) / 2 + 0.15, 0.08, 0.06, 0.5, "#4a4a50", 0, 0.2, 0);
+        C("metal", O, tx + sx * 0.7, dy, (pz0 + pz1) / 2 - 0.1, 0.13, 0.24, "#6a6a72", "cyl6"); P("deco", O, "ring", tx - sx * 0.8, dy + 0.06, (pz0 + pz1) / 2, 0.42, 1.5, 0.42, "#c8a070"); }
+      // an iron beam hung on ropes from the west scaffold's top bar, and ropes trailing off the decks
+      Beam("deco", O, [-4.0, 5.5, 1.85], [-4.0, 4.55, 1.85], 0.012, "#c8a070", "box"); Beam("deco", O, [-4.9, 5.5, 1.85], [-4.9, 4.55, 1.85], 0.012, "#c8a070", "box"); P("metal", O, "box", -4.45, 4.5, 1.85, 1.6, 0.16, 0.14, "#3e3a3c", 0, 0, 0.04);
+      Sag("deco", O, [5.45, 3.7, 1.85], [6.2, 0.05, 2.6], 0.3, 0.014, "#c8a070", 5); Sag("deco", O, [-3.05, 5.4, 1.85], [-2.0, 0.05, 2.9], 0.5, 0.014, "#c8a070", 6);
+      // planks, a pulley and rope coils at the scaffold feet
+      for (const [x, z, ry] of [[cx - 6.4, cz + 2.4, 0.3], [cx + 6.6, cz + 2.0, -0.2]]) { if (!own(x, z)) continue; const O2 = { x, z, ry, floor: -99 }; for (let k = 0; k < 5; k++) B("wood", O2, 0, 0.075 * k, 0, 2.2, 0.07, 0.28, kHex("#a07a52", (q() - 0.5) * 0.1), 0, 0.08 * (q() - 0.5), 0); P("deco", O2, "ring", 0.4, 0.45, 0.7, 0.55, 2.2, 0.55, "#c8a070"); }
+      // the stone box (the console Kit has been under for three weeks): pale carved stone, a lit doorway, a dead control slab on top, a cable to the ring
+      { const bx = 100.25, bz = 297.95, O2 = OT(bx, bz), [ux, uz] = unwarp(bx, bz), gy = GHT(ux, uz);
+        B("lit", O2, 0, -0.3, 0, 2.0, 2.15, 1.6, "#c4baa6"); B("lit", O2, 0, 1.85, 0, 2.25, 0.2, 1.85, "#d4cab6"); B("lit", O2, 0, -0.3, 0, 2.25, 0.45, 1.85, "#b2a894");
+        B("deco", O2, 0, 0.12, 0.805, 0.86, 1.42, 0.02, "#4a3a2c"); B("glow", O2, 0, 0.17, 0.815, 0.66, 1.28, 0.02, "#ffb45a"); B("deco", O2, 0, 1.5, 0.81, 1.0, 0.1, 0.03, "#a89e8a");
+        P("metal", O2, "box", 0, 2.17, 0.1, 1.5, 0.14, 0.9, "#3a3a42", -0.35, 0, 0); for (let k = 0; k < 5; k++) P("lit", O2, "box", -0.5 + k * 0.25, 2.27, 0.08, 0.12, 0.05, 0.12, ["#5a7a8a", "#6a6070", "#4a6a5a"][k % 3], -0.35, 0, 0);
+        for (const sx of [-1, 1]) swirl(O2, sx * 1.006, 0.9, 0, 0.32, sx * Math.PI / 2, "#55708c", 2); swirl(O2, 0.0, 0.75, -0.806, 0.3, Math.PI, "#55708c", 2);
+        light(bx, gy + 1.0, bz + 1.4, "#ffb060", 1.5, 5.5);
+        const [rx, rz] = unwarp(cx - 4.0, cz + 0.4); Sag("metal", O2, [0.8, 1.6, -0.6], [rx - ux, 1.0, rz - uz], 0.35, 0.03, "#1e1c20", 6);
+        const O3 = OT(102.25, 298.45); B("metal", O3, 0, 0, 0, 0.55, 0.28, 0.28, "#a8402c", 0, 0.4, 0); B("metal", O3, 0, 0.28, 0, 0.3, 0.06, 0.05, "#2a2a2e", 0, 0.4, 0); }
+      // Dax's overturned mine cart, right in front of the ring, with its spilled load
+      { const O3 = { x: 104.5, z: 298.75, ry: 0.12, floor: -99 }; B("metal", O3, 0, 0, 0, 1.2, 0.62, 0.82, "#5a4a3e"); B("metal", O3, 0, 0, 0, 1.3, 0.08, 0.92, "#3a302a"); B("metal", O3, 0, 0.62, 0, 0.92, 0.07, 0.52, "#2a2a2e");
+        for (const a of [-0.36, 0.36]) { Beam("metal", O3, [a, 0.72, -0.5], [a, 0.72, 0.5], 0.025, "#2a2a2e", "cyl6"); for (const b of [-0.48, 0.48]) P("metal", O3, "cyl6", a, 0.78, b, 0.34, 0.06, 0.34, "#2e2c30", Math.PI / 2, 0, 0); }
+        for (let k = 0; k < 9; k++) { const a = -1.2 + q() * 2.4, r = 0.75 + q() * 0.5; P(k % 4 ? "deco" : "glow", O3, "oct", Math.sin(a) * r, 0.08, Math.cos(a) * r * 0.8 - 0.1, 0.2 + q() * 0.12, 0.18, 0.2 + q() * 0.1, k % 4 ? "#5a5058" : "#ffd27a", q(), q(), 0); } }
+      // the cliff behind the ring: black basalt columns from the gorge floor to the lip; at the plaza their tops make a low kerb
+      for (let a = 91.9; a < 119.6; a += 0.82) { const aa = a + (q() - 0.5) * 0.25, [lx, lz] = unwarp(aa, 295.1), lip = GHT(lx, lz), kerb = aa > 99.8 && aa < 109.4;
+        C("lit", OA(aa, -10.5, 294.05 + (q() - 0.5) * 0.18), 0, 0, 0, 0.42 + q() * 0.12, lip + 10.5 + (kerb ? 0.22 + q() * 0.3 : -0.25 + q() * 0.3), BAS[Math.floor(q() * 5)], "cyl6");
+        C("lit", OA(aa + 0.4, -10.5, 293.35 + (q() - 0.5) * 0.2), 0, 0, 0, 0.45 + q() * 0.1, lip + 10.5 - 0.9 - q() * 3.2, BAS[Math.floor(q() * 5)], "cyl6"); }
+      // the gorge: a lava river along its floor, fed by two falls down the cliff; dark mountains beyond (FX.outer)
+      { const gp = (a, b, dy) => { const [x, z] = unwarp(a, b); return [x, FG.GF - 0.3 + FG.floorN(a, b) + dy, z]; }; const pts = [], ws = [], cs = [], cp = [], cw = [];
+        for (let a = 89.0; a <= 122.0; a += 0.6) { const b = 286.4 + Math.sin(a * 0.31) * 1.3 + Math.sin(a * 0.83) * 0.4, w = 1.9 + Math.sin(a * 0.57) * 0.6; pts.push(gp(a, b, 0.42)); cp.push(gp(a, b, 0.36)); ws.push(w); cw.push(w + 1.0); cs.push(Math.round(a / 0.6) % 3 ? WARM : HOT); }
+        ribbon(LV, pts, ws, cs); ribbon(CR, cp, cw, [0.12, 0.09, 0.09]);
+        for (const [fa, fb2] of [[95.6, 287.0], [115.3, 286.2]]) { const [x, z] = unwarp(fa, 293.15), [lx, lz] = unwarp(fa, 295.0); fall(x, z, GHT(lx, lz) - 0.05, FG.GF + 0.2, 0.55, 1, 0, 0, -1);
+          const sp = [], sw = []; for (let i = 0; i <= 8; i++) { const t = i / 8, b = 292.6 + (fb2 - 292.6) * t; sp.push(gp(fa + Math.sin(t * 5) * 0.4, b, 0.45)); sw.push(0.5 + t * 0.5); } ribbon(LV, sp, sw, HOT); } }
+      // the Forge Mining Camp: "a cluster of sturdy little huts made from black stone, with tin roofs and smoking chimneys. Rail tracks ran everywhere, carrying little carts full of glittering rock."
+      const ST = ["#2e2a2e", "#3a3436", "#26232a", "#332e31"];
+      const hut = (x, z, w, d, ry) => { if (!own(x, z)) return; const O2 = { x, z, ry, floor: -99 }, nW = Math.ceil(w / 0.5), nD = Math.ceil(d / 0.5);
+        for (let i = 0; i < nW; i++) for (let j = 0; j < 4; j++) { const lx = -w / 2 + 0.25 + i * 0.5 + (j % 2 ? 0.12 : 0); if (lx > w / 2 - 0.2) continue; for (const sd of [-1, 1]) { if (sd > 0 && j < 3 && Math.abs(lx) < 0.5) continue; B("lit", O2, lx, j * 0.46, sd * (d / 2 - 0.15), 0.5, 0.46, 0.3, kHex(ST[(i + j) % 4], (q() - 0.5) * 0.06)); } }
+        for (let i = 0; i < nD; i++) for (let j = 0; j < 4; j++) { const lz = -d / 2 + 0.25 + i * 0.5; for (const sd of [-1, 1]) B("lit", O2, sd * (w / 2 - 0.15), j * 0.46, Math.min(lz, d / 2 - 0.25), 0.3, 0.46, 0.5, kHex(ST[(i + j + 1) % 4], (q() - 0.5) * 0.06)); }
+        B("deco", O2, 0, 0, d / 2 - 0.12, 0.92, 1.4, 0.06, "#5a3a26"); B("lit", O2, 0, 1.38, d / 2 - 0.15, 1.1, 0.2, 0.34, "#3e383a"); for (const sx of [-1, 1]) B("glow", O2, sx * w * 0.3, 0.86, d / 2 - 0.13, 0.42, 0.34, 0.04, "#ffb860");
+        B("lit", O2, 0, 1.84, 0, w, 0.24, d, "#2a2628"); // the roof beam course; tin roof: corrugated sheets on two pitches, with a rust patch or two
+        const nS = Math.ceil((w + 0.5) / 0.17); for (const sd of [-1, 1]) for (let i = 0; i < nS; i++) { const lx = -w / 2 - 0.25 + (i + 0.5) * ((w + 0.5) / nS), rust = q() < 0.12; P("metal", O2, "box", lx, 2.36 + (i % 2) * 0.025, sd * (d / 4 + 0.08), (w + 0.5) / nS + 0.005, 0.03, d / 2 + 0.42, rust ? "#8a5a3e" : (i % 2 ? "#a4a9b0" : "#8d939b"), sd * 0.4, 0, 0); }
+        P("metal", O2, "box", 0, 2.62, 0, w + 0.55, 0.06, 0.16, "#7a8088");
+        C("lit", O2, w / 2 - 0.55, 1.6, -d / 4, 0.17, 1.55, "#2a2628", "cyl6"); C("metal", O2, w / 2 - 0.55, 3.12, -d / 4, 0.2, 0.1, "#3a3a40", "cyl6"); C("glow", O2, w / 2 - 0.55, 3.14, -d / 4, 0.12, 0.05, "#ff8a3a", "cyl6");
+        for (let k = 0; k < 3; k++) P("deco", O2, "ico", w / 2 - 0.55 + 0.12 + k * 0.2, 3.45 + k * 0.38, -d / 4 - k * 0.08, 0.3 + k * 0.14, 0.24 + k * 0.1, 0.28 + k * 0.12, ["#9a9294", "#aaa3a4", "#b8b2b2"][k], q(), q() * 6, 0);
+        hookLamp(x + Math.sin(ry) * (d / 2 + 0.02) + Math.cos(ry) * 0.8, z + Math.cos(ry) * (d / 2 + 0.02) - Math.sin(ry) * 0.8, GHT(...unwarp(x, z)) + 2.0, Math.sin(ry), Math.cos(ry));
+        for (let k = 0; k < 2; k++) { const lx = -w / 2 + 0.3 + q() * (w - 0.6), O4 = O2; Beam("wood", O4, [lx, 0.02, d / 2 + 0.32], [lx + 0.1, 1.15, d / 2 + 0.02], 0.025, "#6e4a2e", "cyl6"); P("metal", O4, "box", lx + 0.1, 1.15, d / 2 + 0.05, 0.6, 0.07, 0.07, "#4a4a50", 0.25, 0, 0); } };
+      hut(113.0, 298.5, 3.6, 2.8, 0); hut(117.35, 297.75, 3.1, 2.5, 0); hut(106.8, 311.8, 3.4, 2.8, Math.PI);
+      const rails = (pts) => { for (let i = 0; i + 1 < pts.length; i++) { const [a, b] = [pts[i], pts[i + 1]], L = Math.hypot(b[0] - a[0], b[1] - a[1]), nx = -(b[1] - a[1]) / L, nz = (b[0] - a[0]) / L, ang = Math.atan2(b[0] - a[0], b[1] - a[1]) + Math.PI / 2;
+          for (let t = 0.2; t < L; t += 0.6) { const x = a[0] + (b[0] - a[0]) * t / L, z = a[1] + (b[1] - a[1]) * t / L; if (own(x, z)) B("deco", OT(x, z), 0, 0, 0, 1.15, 0.07, 0.22, kHex("#6a4a32", (q() - 0.5) * 0.12), 0, ang, 0); }
+          for (const sd of [-0.32, 0.32]) for (let t = 0; t < L - 0.01; t += 1.0) { const t1 = Math.min(L, t + 1.0), x0 = a[0] + (b[0] - a[0]) * t / L + nx * sd, z0 = a[1] + (b[1] - a[1]) * t / L + nz * sd, x1 = a[0] + (b[0] - a[0]) * t1 / L + nx * sd, z1 = a[1] + (b[1] - a[1]) * t1 / L + nz * sd; if (!own(x0, z0)) continue;
+            const [ux0, uz0] = unwarp(x0, z0), [ux1, uz1] = unwarp(x1, z1); Beam("deco", OT(x0, z0), [0, 0.1, 0], [ux1 - ux0, 0.1 + GHT(ux1, uz1) - GHT(ux0, uz0), uz1 - uz0], 0.035, "#5a5a62", "box"); } } };
+      const cart = (x, z, ry) => { if (!own(x, z)) return; const O2 = { x, z, ry, floor: -99 }; B("metal", O2, 0, 0.3, 0, 1.0, 0.55, 0.7, "#5a4a3e"); B("metal", O2, 0, 0.82, 0, 1.06, 0.06, 0.76, "#3a302a"); for (const a of [-0.36, 0.36]) for (const b of [-0.28, 0.28]) P("metal", O2, "cyl6", a, 0.2, b + Math.sign(b) * 0.1, 0.3, 0.06, 0.3, "#2a2a2e", Math.PI / 2, 0, 0);
+        for (let k = 0; k < 8; k++) P(k % 3 ? "lit" : "glow", O2, "oct", (q() - 0.5) * 0.7, 0.9 + q() * 0.15, (q() - 0.5) * 0.45, 0.22, 0.26, 0.22, k % 3 ? kHex("#5a5058", (q() - 0.5) * 0.1) : ["#ffd27a", "#7ff0e6", "#ff9a5a"][Math.floor(q() * 3)]); };
+      rails([[119.6, 300.9], [111.9, 300.9]]); rails([[103.6, 309.2], [109.4, 309.2]]); cart(116.4, 300.9, Math.PI / 2); cart(105.2, 309.2, Math.PI / 2);
+      // the mine mouth at the end of the old track, into the rock at the shelf's east end
+      { const O2 = { x: 115.25, z: 309.6, ry: -Math.PI / 2, floor: -99 }; P("lit", OT(116.9, 309.7), "ico", 0, 0.5, 0, 3.4, 3.0, 4.2, BAS[1], 0, 0.3, 0); P("lit", OT(116.4, 311.6), "ico", 0, 0.3, 0, 2.2, 2.0, 2.4, BAS[3], 0, 1.1, 0); P("lit", OT(116.6, 307.7), "ico", 0, 0.3, 0, 2.0, 1.8, 2.0, BAS[0], 0, 2.1, 0);
+        B("deco", O2, 0, 0, -0.25, 1.4, 1.9, 0.12, "#0a0808"); for (const sx of [-0.78, 0.78]) B("wood", O2, sx, 0, 0, 0.2, 2.05, 0.2, "#6e4c30"); B("wood", O2, 0, 2.0, 0, 2.0, 0.22, 0.26, "#5e4028"); hookLamp(115.1, 308.6, GHT(...unwarp(115.1, 308.6)) + 1.85, -1, 0); }
+      // lantern posts along the shelf path, ore heaps, picks and crates round the huts
+      for (const [x, z, fz] of [[102.6, 301.6, 1], [108.9, 301.55, 1], [114.6, 301.6, 1], [119.0, 301.6, 1], [106.0, 308.45, -1], [113.7, 308.45, -1]]) { if (!own(x, z)) continue; const O2 = OT(x, z); C("wood", O2, 0, 0, 0, 0.07, 2.25, "#6e4c30", "cyl6"); Beam("wood", O2, [0, 2.15, 0], [0, 2.15, fz * 0.42], 0.035, "#6e4c30", "box");
+        Beam("metal", O2, [0, 2.12, fz * 0.38], [0, 1.95, fz * 0.38], 0.008, "#2a2428", "box"); C("metal", O2, 0, 1.6, fz * 0.38, 0.09, 0.04, "#3a3034", "cyl6"); C("glow", O2, 0, 1.63, fz * 0.38, 0.065, 0.2, "#ffb050", "cyl6"); P("metal", O2, "pyr", 0, 1.9, fz * 0.38, 0.2, 0.1, 0.2, "#3a3034"); }
+      for (const [x, z, n] of [[110.9, 297.9, 9], [119.1, 302.0, 7], [109.6, 310.6, 8], [103.2, 312.0, 6]]) { if (!own(x, z)) continue; const O2 = OT(x, z); for (let k = 0; k < n; k++) { const a = q() * TAU, r = q() * 0.55, s2 = 0.22 + q() * 0.25; P(k % 4 ? "lit" : "glow", O2, "oct", Math.cos(a) * r, s2 * 0.4 + (r < 0.25 ? 0.18 : 0), Math.sin(a) * r, s2, s2 * 0.9, s2, k % 4 ? kHex("#4a4448", (q() - 0.5) * 0.12) : ["#ffd27a", "#7ff0e6", "#ff9a5a"][k % 3], q(), q() * 6, 0); } }
+      for (const [x, z, ry] of [[111.0, 299.5, 0.2], [108.6, 312.6, -0.3], [119.2, 298.0, 1.0]]) { if (!own(x, z)) continue; const O2 = { x, z, ry, floor: -99 }; B("wood", O2, 0, 0, 0, 0.6, 0.55, 0.6, "#7a5838"); B("wood", O2, 0.1, 0.55, 0.05, 0.5, 0.45, 0.5, "#86623e", 0, 0.3, 0); }
+      tread(89.6, 301.9, 120.0, 308.1, 0.6); } // the shelf path: black gravel
+    // ---- 2e. the miners' road (DFB3): up the east end of the Fortress road beside the fortress wall; black gravel, timber step edges, a rope rail on posts ----
+    if (has("DFB3")) { const q = kRat(84, 305, 53);
+      tread(77.0, 302.0, 90.0, 308.0, 0.45); for (let a = 78.2; a < 89.4; a += 0.9) B("deco", OT(a, 305.0), 0, 0, 0, 0.14, 0.1, 6.0, kHex("#5a4030", (q() - 0.5) * 0.1));
+      for (const b of [301.6, 308.4]) { let prev = null; for (let a = 78.0; a < 90.0; a += 2.0) { const O2 = OT(a, b), [ux, uz] = unwarp(a, b), top = [ux, GHT(ux, uz) + 0.95, uz]; C("wood", O2, 0, 0, 0, 0.06, 1.0, "#6e4c30", "cyl6"); if (prev) Sag("deco", O2, [prev[0] - ux, prev[1] - top[1] + 0.95, prev[2] - uz], [0, 0.95, 0], 0.12, 0.016, "#b8925e", 4); prev = top; } }
+      for (let a = 89.2; a > 78; a -= 1.6) { const [ux, uz] = unwarp(a, 309.9), [lx, lz] = unwarp(a, 309.4); if (q() < 0.4) continue; const y0 = GHT(lx, lz); P("lit", OA(a, y0 - 0.3, 310.0), "ico", 0, 0, 0, 0.8 + q() * 0.5, 0.6 + q() * 0.4, 0.7, BAS[Math.floor(q() * 5)], q(), q() * 6, 0); } // edge stones over the lava field
+      for (const o of root.children.slice()) { if (!o.isMesh || o.userData.detail || o.geometry.attributes.position.count !== 4) continue; const [ta, tb] = warpXY(o.position.x, o.position.z); if (ta > 77 && ta < 90 && tb > 300 && tb < 310) root.remove(o); } // flat ground decals would tilt into the new slope
+      // the fortress wall stands on the old ground; where the road climbs beside it, its panels reach down so they still stand 7.5 m over the road
+      for (const o of root.children) { const pg = o.geometry && o.geometry.parameters; if (!o.isMesh || o.userData.detail) continue; const [ta, tb] = warpXY(o.position.x, o.position.z); if (ta < 77 || ta > 90.5 || tb < 296.5 || tb > 299.8) continue;
+        const [fx, fz] = unwarp(ta, 300.6), hR = GHT(fx, fz); if (hR < 0.4) continue;
+        if (pg && Math.abs(pg.width - 2.02) < 0.01 && Math.abs(pg.height - 7.5) < 0.01) { const y0 = o.position.y - 3.75 * o.scale.y, H2 = hR + 7.5 - y0; o.scale.y = H2 / 7.5; o.position.y = y0 + H2 / 2; }
+        else if (pg && Math.abs(pg.width - 1.6) < 0.01 && Math.abs(pg.height - 0.1) < 0.01) o.position.y += hR; } }
+    // flush the ridge's own meshes
+    if (LV.P.length) { const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(LV.P, 3)); g.setAttribute("color", new THREE.Float32BufferAttribute(LV.C, 3)); own3(new THREE.Mesh(g, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 }))).receiveShadow = false; }
+    if (CR.P.length) { const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(CR.P, 3)); g.setAttribute("color", new THREE.Float32BufferAttribute(CR.C, 3)); g.computeVertexNormals(); own3(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }))); }
+    if (TR.P.length) { const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(TR.P, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(TR.U, 2)); g.setIndex(TR.I); g.computeVertexNormals();
+      const t = tex(256, 256, (g2, W, Hh) => { const pq = kR(9311); g2.fillStyle = "#3e3638"; g2.fillRect(0, 0, W, Hh); for (let k = 0; k < 6000; k++) { const r = 0.6 + pq() * pq() * 2.4; g2.fillStyle = ["#4d4447", "#574c4e", "#262122", "#3a3133", "#635449", "#6a3426"][Math.floor(pq() * (pq() < 0.04 ? 6 : 5))]; g2.beginPath(); g2.arc(pq() * W, pq() * Hh, r, 0, 6.283); g2.fill(); } }, [1, 1]);
+      own3(new THREE.Mesh(g, std({ map: t, roughness: 0.95, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 }))); } }
+  // ---- 2d. behind the Forge Gate (built once, by the stand pass): lava falls down the volcano's south-west face and a dark peak west of the gorge, so
+  // the panel's "lava falls on dark mountains" sit beside the ring while the sky stays clear through it ----
+  if (H.stand) { const fz = new THREE.Group(); fz.userData.noLift = fz.userData.noSeat = true; fz.name = "nocol"; root.add(fz); const LP = [], LC = [], HOT = [1.0, 0.55, 0.14], WARM = [0.95, 0.32, 0.06];
+    const strip = (pts, w, nrm) => { for (let i = 0; i + 1 < pts.length; i++) { const p = pts[i], r = pts[i + 1], dx = r[0] - p[0], dy = r[1] - p[1], dz = r[2] - p[2], sx = dy * nrm[2] - dz * nrm[1], sy = dz * nrm[0] - dx * nrm[2], sz = dx * nrm[1] - dy * nrm[0], L = Math.hypot(sx, sy, sz) || 1, w0 = w[i] / 2 / L, w1 = w[i + 1] / 2 / L;
+        const A = [p[0] + sx * w0, p[1] + sy * w0, p[2] + sz * w0], B2 = [p[0] - sx * w0, p[1] - sy * w0, p[2] - sz * w0], C2 = [r[0] + sx * w1, r[1] + sy * w1, r[2] + sz * w1], D2 = [r[0] - sx * w1, r[1] - sy * w1, r[2] - sz * w1];
+        for (const [v, c] of [[A, HOT], [B2, HOT], [C2, WARM], [B2, HOT], [D2, WARM], [C2, WARM]]) { LP.push(...v); LC.push(...c); } } };
+    // the volcano (FX.outer: an open cone, r 9 at y 32 down to r 46 at y -2, centred x 135, z 258): three falls from its rim facing the shelf
+    for (const [ang, len] of [[2.12, 0.62], [2.3, 0.85], [2.5, 0.5]]) { const pts = [], w = []; for (let k = 0; k <= 22; k++) { const t = k / 22 * len, y = 31.6 - t * 34, r = 9 + (32 - y) / 34 * 37 + 0.45, a = ang + Math.sin(t * 9 + ang) * 0.025; pts.push([135 + Math.cos(a) * r, y, 258 + Math.sin(a) * r]); w.push(0.9 + t * 1.4); }
+      strip(pts, w, [Math.cos(ang), 0.3, Math.sin(ang)]); }
+    // a dark jagged peak west of the gorge with its own lava falls
+    { const g = warp(new THREE.CylinderGeometry(2.5, 30, 46, 11, 7, false), 3.2, 0.09, 17.3); const m = new THREE.Mesh(g, std({ color: "#241e20", roughness: 1, flatShading: true })); m.position.set(64, 18, 232); m.name = "nocol"; m.castShadow = false; fz.add(m);
+      const m2 = new THREE.Mesh(warp(new THREE.CylinderGeometry(1.5, 18, 30, 9, 5, false), 2.4, 0.11, 41.9), std({ color: "#2c2426", roughness: 1, flatShading: true })); m2.position.set(84, 10, 222); m2.name = "nocol"; fz.add(m2);
+      for (const [ang, len] of [[0.75, 0.7], [1.05, 0.5]]) { const pts = [], w = []; for (let k = 0; k <= 18; k++) { const t = k / 18 * len, y = 38 - t * 46, r = 2.5 + (41 - y) / 46 * 27.5 + 1.6, a = ang + Math.sin(t * 7) * 0.03; pts.push([64 + Math.cos(a) * r, y, 232 + Math.sin(a) * r]); w.push(0.8 + t * 1.6); } strip(pts, w, [Math.cos(ang), 0.4, Math.sin(ang)]); } }
+    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(LP, 3)); g.setAttribute("color", new THREE.Float32BufferAttribute(LC, 3)); const lm = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide })); lm.name = "nocol"; fz.add(lm); }
   // ---- 3/8. the horizon (built once, by the stand pass): the purple glow of Starfall Crater to the north-east, the jagged purple Sunset Range beyond the tunnel ----
   if (H.stand) { const hz = new THREE.Group(); hz.userData.noLift = true; hz.name = "nocol"; root.add(hz);
     { const cx = 178, cz = -96, prof = []; for (let k = 0; k <= 24; k++) { const t = k / 24, r = 30 + t * 78, y = t < 0.32 ? -6 + Math.pow(t / 0.32, 2) * 26 : 20 * Math.pow(1 - (t - 0.32) / 0.68, 1.6) - 3; prof.push(new THREE.Vector2(r, y)); }
@@ -7861,6 +8067,7 @@ if (WALKINS.length) { // flatten the ground under and in front of every walk-in 
 const ORD_ = ORECT.filter((id) => SCN[id].rect[1] < FY0), OFR = ORECT.filter((id) => SCN[id].rect[1] >= FY0); let BX0 = 1e9, BX1 = -1e9, BZ0 = 1e9, BZ1 = -1e9; for (const id of ORD_) { const [x, z] = SCN[id].rect; BX0 = Math.min(BX0, x); BX1 = Math.max(BX1, x + 30); BZ0 = Math.min(BZ0, z); BZ1 = Math.max(BZ1, z + 30); }
 // Dustara has no swamp: water only where a scene lays its own pools (oasis, cistern); the canyon floor is lit from below instead
 if (H && H.all) dxTiles(); // the canyon path and the canyon floor turn walkable only now, after every build
+if (H && H.all) FG.tiles(); // forge: the switchback walls, the landing and the drop behind the Forge Gate (after every build, like dxTiles)
 if (H && H.all && ids.includes("DC3")) for (const [x, z, rx, rz, nm] of DXPARK) tallGrass(x, z, rx, rz, "oasis", { name: "Canyon Garden grass (" + nm + ")", h: 1.15 });
 if (H && H.all && H.water !== false && ORD_.length) D.canyonFloor(BX0, BZ0, BX1, BZ1);
 if (H && H.all && H.outer !== false && OFR.length) FX.outer(OFR.map((id) => SCN[id].rect)); // the Frontier's own surroundings: sea to the south, the volcano to the north
