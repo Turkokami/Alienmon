@@ -23,7 +23,7 @@ const rssMB = () => { const o = execSync("ps -eo rss,args | grep -E 'chrom|headl
       const G = window.GAME, R = G.r, seen = new Set(); let cacheMB = 0, heavy = 0;
       const bi = G.__bi || new Map();
       for (const [k, o] of bi) { if (/^f4w_/.test(k)) heavy++; o.traverse(x => { const g = x.geometry; if (!g || seen.has(g)) return; seen.add(g); for (const a of Object.values(g.attributes)) cacheMB += a.array ? a.array.byteLength : 0; if (g.index && g.index.array) cacheMB += g.index.array.byteLength }) }
-      return { js: Math.round(performance.memory.usedJSHeapSize / 1048576), geos: R.info.memory.geometries, texs: R.info.memory.textures, tris: R.info.render.triangles, cached: bi.size, heavyCached: heavy, cacheGeoMB: Math.round(cacheMB / 1048576), heavyInScene: (window.__diagOn || []).length };
+      return { js: Math.round(performance.memory.usedJSHeapSize / 1048576), geos: R.info.memory.geometries, texs: R.info.memory.textures, tris: R.info.render.triangles, cached: bi.size, heavyCached: heavy, cacheGeoMB: Math.round(cacheMB / 1048576), heavyInScene: (window.__diagOn || []).length, hv: G.hvStats ? G.hvStats() : null };
     });
     m.rss = rssMB(); m.tag = tag; console.log("MEM " + label + " " + JSON.stringify(m)); return m;
   };
@@ -41,6 +41,23 @@ const rssMB = () => { const o = execSync("ps -eo rss,args | grep -E 'chrom|headl
     }, n).catch(e => ({ err: String(e).slice(0, 160) }));
     const m = await measure(n); rows.push({ ...m, ...r });
     console.log("STEP " + label + " " + n + " " + JSON.stringify(r));
+  }
+  // pictures of a few models up close, to compare the phone copy with the full one
+  require("fs").mkdirSync("diag/out", { recursive: true });
+  for (const n of ["Rustadillo", "Corrovore", "Scraptitan", "Clawfort"]) {
+    if (!list.includes(n)) continue;
+    const ok = await page.evaluate(async n => {
+      const G = window.GAME, S = window.RPG.SP[n], on = window.__diagOn || [];
+      for (const o of on.splice(0)) G.sc.remove(o);
+      if (window.__shot) G.sc.remove(window.__shot);
+      const d = new G.V3(); G.cam.getWorldDirection(d); d.y = 0; d.normalize();
+      const h = S.h || 1, dist = h * 1.6 + 1.2, x = G.cam.position.x + d.x * dist, z = G.cam.position.z + d.z * dist;
+      const o = window.__shot = await G.__put(S.m, h, x, z, Math.atan2(-d.x, -d.z));
+      for (let i = 0; i < 6; i++) { G.render(); await new Promise(r => requestAnimationFrame(r)) }
+      return !!o;
+    }, n).catch(e => String(e).slice(0, 120));
+    await page.screenshot({ path: "diag/out/" + label + "_" + n + ".png" });
+    console.log("SHOT " + label + " " + n + " " + ok);
   }
   const peak = rows.reduce((a, r) => Math.max(a, r.rss || 0), 0);
   console.log("RESULT " + label + " " + JSON.stringify({ loadS, first: rows[0], last: rows[rows.length - 1], peakRss: peak, errors: errs.slice(0, 8) }));

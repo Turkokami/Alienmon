@@ -5,7 +5,7 @@ on:
   push:
     branches: [diag-ferrox-mem]
 permissions:
-  contents: read
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -17,8 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Model sizes (all new Alienmon)
-        run: node diag/glbstats.js sporeholm3d/newmons.js all | tee glb.txt
+      - name: Model sizes (Ferrox Alienmon)
+        run: node diag/glbstats.js sporeholm3d/newmons.js "$SPECIES" | tee glb.txt
       - name: Install Chromium
         run: |
           npm i --no-save --no-fund --no-audit playwright@1.49.1
@@ -37,6 +37,12 @@ jobs:
       - name: Memory, this branch
         run: |
           if cmp -s before/sporeholm3d/game.js after/game.js && cmp -s before/sporeholm3d/newmons.js after/newmons.js; then echo "same code as live, skipped"; else node diag/mem.js after http://localhost:8102 | tee after.txt; fi
+      - name: Keep the results on this branch
+        if: always()
+        run: |
+          mkdir -p diag/out && cp glb.txt before.txt after.txt diag/out/ 2>/dev/null || true
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f diag/out && git commit -q -m "probe results $GITHUB_RUN_ID" && for i in 1 2 3; do git pull -q --rebase origin diag-ferrox-mem && git push -q origin HEAD:diag-ferrox-mem && break; sleep 5; done || true
       - name: Summary
         if: always()
         run: |
