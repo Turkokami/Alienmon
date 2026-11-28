@@ -438,3 +438,12 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Tests: `?noglow`, `?nograde`, `?nodof`, `?nofxaa`, `?oldbloom` turn each part off; `PP` in the console holds the live settings.
 - PC source: copy the `__PP` block, the grade pass change and the `U()` line into the same places.
 - index.html: game.js?v=bt24pp1.
+
+## 96. Caves run at outdoor speed (Nov 28, from Kristofer: "why do I run slower in the cave")
+- Why: every place marked `indoor: true` used the slow room walk in the walk step: 1.35 m/s with the stick part way (3.6 outdoors) and 2.52 m/s running (5.2 outdoors). The caves are indoor places, so they got the room walk too, and after the Sunset Tunnel grew to 156 × 112 m (item 70) it took minutes to cross.
+- game.js walk step (`sp`): the speed line is now `Ke=Ue?lc&&!window.__CAVE?H?en*.7:xi:H?un:en:0`, so the room walk applies only when indoors and not in a cave.
+- game.js `Y()` (travel): before `U(!!Ce[D].indoor)` it sets `window.__CAVE` when the place is indoor and its style is one of cave, crystal-cave, deep, mine, basalt, redcave, crimson, geode, xmine, xhot, xdepths, seacave (Maze Cave, Sunset Tunnel, Red Rock Caves, Deepcut Mine, Sea Cave). Going back outside sets it to false.
+- Houses, shops, labs, towers, arenas, temples and halls keep the room walk.
+- Checked from the built code: caves now 3.6 m/s jog and 5.2 m/s run, the same as outdoors (6.9 m and 9.7 m in the first 2 seconds from standing, was 2.7 m and 4.9 m).
+- index.html: game.js?v=bt25cv1.
+- PC source: make the same two changes in the walk step and in travel.
