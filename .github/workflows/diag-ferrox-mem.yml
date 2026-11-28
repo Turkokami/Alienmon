@@ -1,0 +1,43 @@
+# Measurement only, not part of the game: model sizes and Ferrox memory on the phone setting,
+# for the live code (maps-v2) and for this branch's copy of the game. Vercel does not deploy this branch.
+name: Ferrox memory probe
+on:
+  push:
+    branches: [diag-ferrox-mem]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      SPECIES: Cogglet,Gleamgrub,Coilet,Magnub,Gearhound,Coilossus,Gongorr,Anvilox,Dynamotor,Scraptitan,Railbeast,Corrovore,Screwmantis,Magnaxis,Cyclopper,Rustadillo,Tinwing,Boltling,Rivetoad,Gongit,Nutbug,Goozilla,Bubblorca,Clawfort,Smeltpup
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Model sizes (all new Alienmon)
+        run: node diag/glbstats.js sporeholm3d/newmons.js all | tee glb.txt
+      - name: Install Chromium
+        run: |
+          npm i --no-save --no-fund --no-audit playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Live code and this branch, side by side
+        run: |
+          git fetch --depth=1 origin maps-v2
+          mkdir -p before && git archive FETCH_HEAD sporeholm3d | tar -x -C before
+          cp -r sporeholm3d after
+          for d in before/sporeholm3d after; do sed -i 's/window.GAME={/window.GAME={__put:ns,__bi:bi,/' $d/game.js; grep -c "__put:ns" $d/game.js; done
+          (cd before/sporeholm3d && python3 -m http.server 8101 >/dev/null 2>&1 &)
+          (cd after && python3 -m http.server 8102 >/dev/null 2>&1 &)
+          sleep 2
+      - name: Memory, live code
+        run: node diag/mem.js before http://localhost:8101 | tee before.txt
+      - name: Memory, this branch
+        run: |
+          if cmp -s before/sporeholm3d/game.js after/game.js && cmp -s before/sporeholm3d/newmons.js after/newmons.js; then echo "same code as live, skipped"; else node diag/mem.js after http://localhost:8102 | tee after.txt; fi
+      - name: Summary
+        if: always()
+        run: |
+          { echo '```'; grep -h -E "GLBSUM|RESULT|HEAVY" glb.txt before.txt after.txt 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
