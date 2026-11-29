@@ -597,3 +597,11 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - `?nolod` turns it off. Console: `GLOD.list`, `GLOD.radius`, `GLOD.on=false`, `GLOD.flush()` (re-sort all now).
 - PC source: copy the `__GLOD` block and add `__GLOD=null` to the `let __PP...` line. No new files or assets.
 
+## 108. Texture size limit for phones and Low (Nov 28, graphics plan step 5)
+- `__TC` (new, right after `Wi=Ki?2:tp?1:0,`): sets the renderer's largest texture size, so three.js shrinks any bigger picture when it first sends it to the graphics card (the art files on R2 are not changed). Phones and Low: 1024. Medium: 2048. High: no limit. The limit is set once at start and stays for the session (changing it later would break textures that are updated after upload).
+- A few textures are sent before that line runs (in Thalassa two 4096 x 2048 painted sky canvases); `__TC` frees those once so they are sent again at the new size.
+- three.js's "Texture has been resized" console warning is hidden.
+- Graphics memory for textures: Sporeholm 694 MB on High, 626 MB on Medium (the HD Tripo character's 4096 colour map drops to 2048), 482 MB on phones and Low (about 30% less); Thalassa on Low about 30% less. No visible change at normal play distance.
+- `?texcap=N` forces a limit (256 or more); `?notexcap` turns it off. Console: `TEXCAP` ({cap, max, before, redo}).
+- PC source: copy the `__TC=(()=>{...})(),` part after `Wi=Ki?2:tp?1:0,`. No new files or assets.
+
