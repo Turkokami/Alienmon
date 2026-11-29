@@ -658,3 +658,13 @@ Lines from Book 1 chapter 11 (The Spore Choir) added to the Sporeholm turtle sce
 - world.js only: `boardwalk()` in all five closures (new `bwWet`/`bwRun` helpers; a post that is left out still draws its one R(), so the random layout of everything after it is unchanged); DFB3 rail loop; the bakery canyon block. No game.js change.
 - PC source: copy world.js.
 - index.html: `world.js?v=wd42`.
+
+## 115. Alienmon evolve by levelling up during play, with Plazmo held to his story point (Nov 29)
+- What: the owner asked for Alienmon to evolve from normal levelling, not only in story scenes, with Plazmo kept from evolving until his story point. After every won battle (wild or trainer), once the win lines finish, each party Alienmon that has not fainted and is at or above its evolution level gets the 2D game's prompt (`src/progression.js` evoSteps): "X's signal is surging... it's changing!", then Evolve or Stop. Benched partners count, since EXP Link (86) levels them up.
+- Evolve reuses evolveMon `ji` and the orange "EVOLVED" banner the story uses; the model swaps in place when it is the Alienmon out in battle (`N.mG` updated so the battle end removes the right model). HP keeps its percentage, moves are learned as in ji (new ones listed as "learned"), the new form gets `r.seen` and a Field log entry (`s.LOG[to] ||= 1`) so the Xenodex shows it caught. Stop sets `mon.evoNo = mon.lv`, and it asks again after the next level-up.
+- Rules: new `sporeholm3d/evolve.js` (`EVOLVE`, `EVOLVE_NEED`, `EVOLVE_INTO`), built by `rigtools/build_evolve.py` from `data/progression.json` (146 evolutions) and `data/holopup_line.json` (14 hounds to final form at Lv 45). 160 in all; 74 evolve now, 31 are held by a need, the rest skip until their 3D model exists (checked against `Mn` at run time, so a new model switches its evolution on with no code change).
+- Held: Plazmo to Plazmet until the Sporeholm keeper sets `story.flags.shard` (Book 1, Ch 14; that scene still evolves Rook's Plazmo itself); Plazmet to Solarach (Book 3); the 29 Resonance evolutions (Shard 4, all 8 Shards, Halo tower roof, Rift Expanse), because the 3D game has no Shard count or those places.
+- game.js: one inline hook in the enemy-fainted function `An`, final-win branch: `it(U,()=>Ms("win"))` becomes a queue that asks each ready partner, then calls `Ms("win")`. Added by `rigtools/patch_evolve.py` (safe to run twice).
+- Guide with every evolution, story locks and gaps: /mnt/project-files/alienmon/alienmon-3d-evolutions.md.
+- PC source: copy evolve.js, add it before game.js in index.html, and port the `An` hook from patch_evolve.py.
+- index.html: `evolve.js?v=ev1` before game.js, `game.js?v=bt31ev`.
