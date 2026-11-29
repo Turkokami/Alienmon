@@ -641,3 +641,12 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - comic.js: the game's cutscene stills (#csStill) and chapter title cards (#csTitle) used "cover", which cut most of a wide picture off on an upright phone. They now show whole ("contain") over a blurred copy, like the book panels. Test page: `still-preview.html?img=cs_landing`.
 - index.html: comic.js?v=gn3, game.js?v=bt30li, leadin.js?v=li2.
 - PC build: copy leadin.js, comic.js, game.js and index.html into the PC source with the other README changes.
+
+## 113. More book story around Mother Willow and her missing baby (Nov 29)
+Lines from Book 1 chapter 11 (The Spore Choir) added to the Sporeholm turtle scenes in game.js. Existing voiced lines are unchanged; the new lines have no recording yet and show as text (add them to the next voice pack).
+- Fenna's scene (step willow starts): after "Mother Willow's only baby", Fenna: "She had a baby this spring. Just one. She's only ever had one. It didn't come home."; narrator: the swamp-boats come back empty; narrator: Rook thinks of the glowing seeds with nobody singing to bring them home. The first two show the Mother Willow still (cs_willow).
+- Mother Willow scene: "She is even bigger than a house. She swings her great head from side to side, calling into the dark water for her baby." (cs_willow now holds for 4 lines).
+- Baby scene: three narrator lines first (the thick mist, "This is what it's like for the sporelings", Sporix stopping at the fern); Rook: "We're here to take you home. Your mom's looking for you."; Sporix puffing spores before "Not for Kit. Not even for Sporix."
+- Return scene: Zib leading the baby back humming, and Mother Willow lowering her head to the mud (cs_willow for 2 lines), before "HOOOOOM!".
+- index.html: game.js?v=bt30wl.
+- PC build: copy game.js and index.html with the other README changes.
