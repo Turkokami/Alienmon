@@ -1,0 +1,2 @@
+phone first visit: started 41.836s, wire before start 70.8 MB, after 0.0 MB, requests 294, errors 0, {"heap":785212368,"world":"sporeholm","phone":true,"touch":true,"kx":{"used":34,"bad":0},"q":null}
+phone second visit: started 40.45s, wire before start 72.1 MB, after 0.0 MB, requests 295, errors 0, {"heap":765513514,"world":"sporeholm","phone":true,"touch":true,"kx":{"used":35,"bad":0},"q":null}
