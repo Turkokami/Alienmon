@@ -625,3 +625,12 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Tests: `?noktx2` turns it off, `?ktx2` turns it on for High too, `?ktx2base=<folder>/` reads the copies and list from another folder. Console: `__KX`.
 - PC source: copy `ktx2.js` and the `basis` folder next to game.js and add `<script src="ktx2.js"></script>` before game.js; copy the four game.js changes above. Without ktx2.js the game just loads the originals. The PC build can keep loading the originals (it runs on High).
 - index.html (105 to 110 went live together on Nov 29): `ktx2.js?v=kx1` added just before game.js, `game.js?v=bt29gx`.
+
+## 111. Hank Briggs fights in the Ferrox Relay Tower arena, with a level 19 and 20 team (Nov 29)
+- What: Hank Briggs's Keeper battle no longer uses the painted Ferrox backdrop. It builds the arena from Book 1's Hank Briggs chapter and the game's Keeper Room: a round riveted plate floor with hazard stripes, the glowing battle ring and the tower's swirl in the middle, a dented arena wall with a cyan relay line whose pulses run round the room, a railing with cage lamps, nine tiers of metal stands with a stamping crowd (miners in hard hats with headlamps, train drivers, kids, old folks), the junk market kids' GO ROOK! (AND KIT!!!) sign in the front rows on both sides (one is always behind the battle in the camera's view), the pearly star-seed shell plates, copper pipes, cyan relay conduits, rafters with hanging lamps, dust, and the blue crystal's light from the top of the tower. Warm and blue lights and the room's own fog and dark background replace the world's while the battle runs; everything goes back when it ends.
+- Hank's team: Girderon level 19 and Anvilox level 20 (was 13 and 14); the stand-in Dunetrot is level 20.
+- battlestage.js: new `relayArena(T)` and an `ARENAS` list (`match(N)` on the trainer's name, `build(T)`); `BSTAGE.on` uses an arena when one matches and the generic painted backdrop otherwise. The arena is built once and cached. Low and phones get a thinner crowd (42% of seats) and no dust. Glow and light meshes are skipped by the battle camera's wall check.
+- game.js: Hank's `team:` list in the Ferrox Keeper battle (`[["Girderon",19],["Anvilox",20]]`, Dunetrot 20).
+- Tests: `?stage=0` turns the battle stage off, as before.
+- PC source: copy battlestage.js (it needs no other change) and the one game.js team change.
+- index.html: `battlestage.js?v=bs2`, `game.js?v=bt29gy`.
