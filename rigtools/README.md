@@ -650,3 +650,11 @@ Lines from Book 1 chapter 11 (The Spore Choir) added to the Sporeholm turtle sce
 - Return scene: Zib leading the baby back humming, and Mother Willow lowering her head to the mud (cs_willow for 2 lines), before "HOOOOOM!".
 - index.html: game.js?v=bt30wl.
 - PC build: copy game.js and index.html with the other README changes.
+
+## 114. Rope rails only where they guard a drop or open water (Nov 29)
+- What: the owner found rope barriers running across walkways and boardwalk junctions. Boardwalk rails used to go on both long sides of every boardwalk piece, so where two pieces met, or a boardwalk touched a path, shore or grass, a rope ran straight across the way. Each rail span now stays only when the ground just outside it is open water ("w" tiles, checked at three points along the span); spans over land, paths, shores and other boardwalk are gone, with their posts. In Sporeholm 138 of 308 boardwalk rail spans stay (all over water). Thalassa's deck ropes already faced only water.
+- Dustara: the miners' road (DFB3) loses its north rope, which stood between the road and the Fortress road's paved edge; the south rope along the lava field stays. The canyon path behind the bakery loses the rope that ran along the rock cut face; the plank lips stay.
+- Kept on purpose: the Overlook Deck rail over the drop (A4), the cliff rope along A6's south ridge, the roped-off broken boardwalk, the round lookout and Well-Root crown rails (drops all round, gap at the way in), the Observatory switchback ropes on the downhill side, the stair rails, Port Ember's walks over the water, and the Dustmere Bridge rails.
+- world.js only: `boardwalk()` in all five closures (new `bwWet`/`bwRun` helpers; a post that is left out still draws its one R(), so the random layout of everything after it is unchanged); DFB3 rail loop; the bakery canyon block. No game.js change.
+- PC source: copy world.js.
+- index.html: `world.js?v=wd42`.
