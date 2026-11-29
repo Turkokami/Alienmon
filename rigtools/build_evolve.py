@@ -17,9 +17,13 @@ hounds = json.load(open(os.path.join(ROOT, 'data/holopup_line.json')))
 # Story locks: held until the save says the story moment has happened.
 # Plazmo -> Plazmet is Book 1 Ch 14 (the Sporeholm keeper, Dr. Lysa Moor gives the Green Signal Shard).
 # Plazmet -> Solarach is Book 3 Ch 24; no 3D world reaches it yet, so it stays held.
+# README 116: Rook's own Cactling waits for Book 2 Ch 7 (Spinelord) and Rook's own Ashpup for Book 3 Ch 14
+# (Cinderhound), the owner's call ("follow story line"). Other Cactlings and Ashpups evolve by level.
 STORY = {
-    'Plazmo':  ('sporeholmShard', 'waits for the Sporeholm keeper (Book 1, Ch 14)'),
-    'Plazmet': ('book3', 'waits for Book 3, Ch 24 (not in the 3D game yet)'),
+    'Plazmo':   ('sporeholmShard', 'waits for the Sporeholm keeper (Book 1, Ch 14)'),
+    'Plazmet':  ('book3', 'waits for Book 3, Ch 24 (not in the 3D game yet)'),
+    'Cactling': ('rookBook2', "Rook's own Cactling waits for Book 2, Ch 7"),
+    'Ashpup':   ('rookBook3', "Rook's own Ashpup waits for Book 3, Ch 14"),
 }
 
 def need_for(method):
@@ -52,12 +56,21 @@ for line in hounds['line']:
     table[line['stage2']] = {'to': line['stage3'], 'lv': int(hounds['evolveLevel'])}
 
 body = json.dumps(table, indent=0, sort_keys=True).replace('\n', '')
-js = """/* README 115: Alienmon evolve by levelling up during play, as in the 2D game (src/progression.js evoReady).
+js = """/* README 115/116: Alienmon evolve by levelling up during play, as in the 2D game (src/progression.js evoReady).
    Built by rigtools/build_evolve.py from data/progression.json and data/holopup_line.json. Do not edit by hand.
    game.js calls EVOLVE_INTO after every won battle; a "need" holds the evolution until that condition is met. */
 window.EVOLVE = %s;
-window.EVOLVE_NEED = function (need, save) {
+window.EVOLVE_NEED = function (need, save, mon) {
   if (!need) return true;
+  /* README 116: Rook's own Cactling (Book 2, Ch 7) and Ashpup (Book 3, Ch 14) wait for their book moment; no 3D world
+     reaches Book 2 or 3 yet. Rook's is the one tagged rookOwn, else the first of that species in the party then the box
+     (the Dustara story gives Rook a Cactling only if there isn't one already), which gets tagged so it stays the same one. */
+  if (need === "rookBook2" || need === "rookBook3") {
+    var all = ((save && save.party) || []).concat((save && save.box) || []), mine = null, i;
+    for (i = 0; i < all.length; i++) if (all[i] && all[i].rookOwn === mon.sp) { mine = all[i]; break; }
+    if (!mine) for (i = 0; i < all.length; i++) if (all[i] && all[i].sp === mon.sp && !all[i].rookOwn) { mine = all[i]; mine.rookOwn = mon.sp; break; }
+    return mon !== mine;
+  }
   /* Plazmo: the Sporeholm keeper battle (Book 1, Ch 14) sets story.flags.shard when Dr. Lysa Moor hands over the Green Signal Shard */
   if (need === "sporeholmShard") return !!(save && save.story && save.story.flags && save.story.flags.shard);
   /* shards4, shards8, haloRoof, riftExpanse, book3: the 3D game has no way to meet these yet, so they stay held */
@@ -68,7 +81,7 @@ window.EVOLVE_INTO = function (mon, save, species) {
   var e = window.EVOLVE[mon.sp];
   if (!e || !species || !species[e.to] || mon.lv < e.lv) return null;
   if (mon.evoNo != null && mon.evoNo >= mon.lv) return null; /* said Stop at this level: ask again after the next level-up */
-  return window.EVOLVE_NEED(e.need, save) ? e.to : null;
+  return window.EVOLVE_NEED(e.need, save, mon) ? e.to : null;
 };
 """ % body
 open(os.path.join(ROOT, 'sporeholm3d/evolve.js'), 'w').write(js)

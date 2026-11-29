@@ -668,3 +668,10 @@ Lines from Book 1 chapter 11 (The Spore Choir) added to the Sporeholm turtle sce
 - Guide with every evolution, story locks and gaps: /mnt/project-files/alienmon/alienmon-3d-evolutions.md.
 - PC source: copy evolve.js, add it before game.js in index.html, and port the `An` hook from patch_evolve.py.
 - index.html: `evolve.js?v=ev1` before game.js, `game.js?v=bt31ev`.
+
+## 116. Rook's own Cactling and Ashpup wait for their book moments (Nov 29)
+- What: the owner said to follow the story line for Rook's Cactling. Rook's own Cactling now waits for Book 2, Ch 7 (Spinelord on the Aurora Route) and Rook's own Ashpup for Book 3, Ch 14 (Cinderhound). No 3D world reaches Book 2 or 3 yet, so both stay as they are for now. Any other Cactling or Ashpup the player links still evolves by level (22 and 24).
+- Which one is Rook's: the Alienmon tagged `rookOwn`, else the first of that species in the party, then the box, which gets the tag so it stays the same one after team swaps. This matches the Dustara story, which gives Rook a Cactling only if there isn't one already. An old save whose story Cactling sits in the box while a linked one is in the party will pick the party one; rare, and fixable by hand in the save.
+- evolve.js only (`EVOLVE_NEED` now gets the Alienmon; new needs `rookBook2`, `rookBook3`), rebuilt by `rigtools/build_evolve.py`. No game.js change.
+- PC source: copy evolve.js.
+- index.html: `evolve.js?v=ev2`.
