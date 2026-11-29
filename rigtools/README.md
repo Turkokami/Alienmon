@@ -692,3 +692,15 @@ Lines from Book 1 chapter 11 (The Spore Choir) added to the Sporeholm turtle sce
 - Checked on a test copy, same frame with old and new: Dustara on High at desktop size and on Medium at phone landscape size; gray slabs gone, scene unchanged otherwise. Phone default (Low) unchanged.
 - PC source: in the merge function, parent the outline mesh to the merged mesh it was made from.
 - index.html: `game.js?v=bt31ol`.
+## 119. Lighter copies of the heaviest models when they are far away (model levels of detail) (Nov 29, graphics plan step 5)
+- New file `sporeholm3d/lod.js`, loaded right after `lowpoly.js`. It uses no outside code. For every model over 8,000 triangles (Tripo houses are 30,000 to 80,000, characters about 30,000) a background worker builds up to four lighter copies: the points inside one small cube become one point, placed where it keeps the model's shape best; pictures, colours, outlines and rigs stay, and separate pieces never merge. Each frame, just before the world is drawn, each model shows the lightest copy whose missing detail stays under 2 screen pixels on High, 3 on Medium and 4 on Low and phones, so anything near the camera stays full and a camera cut (talk shots, doors) switches back at once.
+- Never touched: ground, water, floor and grass tiles, see-through and cut-out materials, models with morph shapes or several materials, and anything marked `userData.nolod`.
+- Walls, floors and every ray test still use the full model (each copied model's ray test is pointed back at it).
+- game.js (two hooks, `python3 rigtools/lod_hook.py` adds them and is safe to run twice):
+  - the quarter-second distance check `if(jn-=v,jn<=0){jn=.25;` now also calls `window.LODTICK&&LODTICK(e,ee,Wi);` (finds new models, starts the next build, notices changed models).
+  - `__hvEvict` (Ferrox model cache on phones): a full model whose lighter copy is on screen counts as in use, so it is never freed under it.
+- Freeing works both ways: when the game frees a copy (chunk unloading), the full model is freed too, and the other way round.
+- Measured in the test browser at the start spots, same pictures side by side: Sporeholm Medium 25% fewer triangles drawn and 33% fewer in the shadow pass; Sporeholm Low about half of the heavy models' triangles; Ferrox Low 17% fewer; Neonis Medium 10% fewer (16% with shadows). Building all copies takes about 10 seconds of background work per world. Gains are largest on phones and Low, smallest on a big High screen.
+- Tests: `?nolod` turns it off. Console: `LODSTATS()` (models, copies, triangles now vs full), `LODDBG(n)` (first n models with their switch distances; negative n lists characters).
+- PC source: copy `lod.js` next to game.js, add `<script src="lod.js"></script>` after lowpoly.js, and run `rigtools/lod_hook.py` on the PC game.js (or copy the two hooks). Without lod.js the game just shows the full models.
+- index.html: `lod.js?v=1` after `lowpoly.js`, `game.js?v=bt32gl` (from bt31ol).
