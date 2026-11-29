@@ -612,3 +612,16 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Tests: `?nodofz` goes back to the old edge-only blur; `?nodof` turns the blur off. Console: `PP.DZ` ({Z0, ZT, zP}), `PP.dof.uniforms.fz` (focus distance).
 - PC source: copy the new `__PP` block over the old one (the `dof` shader, `mkZ`, the `DZ` line after `He.insertPass(dof,...)`, and the focus lines in the `fr` loop). No new files or assets.
 
+## 110. Compressed game art (KTX2) on Cloudflare R2 for Medium, Low and phones (Nov 28, graphics plan step 5)
+- New files: `sporeholm3d/ktx2.js` (three.js r170's KTX2Loader, built to use the game's own three.js, loaded before game.js) and `sporeholm3d/basis/basis_transcoder.js` + `.wasm` (three.js r170's Basis transcoder, unchanged).
+- New job `.github/workflows/r2-ktx2.yml` with `tools/r2/ktx2.mjs`: for every model listed in assets.js, newmons.js and rigged.js it makes a copy whose pictures are KTX2 / Basis (ETC1S colour and roughness, UASTC normal maps, mipmaps, at most 2048 px), uploads it to R2 under `ktx2/`, checks it, and writes the list `ktx2/index.json`. Only new or changed models are converted on later runs. The originals in the repo, on Vercel and on R2 are not touched.
+- game.js:
+  - after three.js is set up: `window.__T3=ls;` (ktx2.js needs the game's three.js classes).
+  - `window.startGame`, right after the renderer is made: on Medium, Low and phones (not High), make the KTX2 loader (`window.__KX`: `L` loader, `B` folder, `man` list, counts `used`, `tex`, `drop`, `bad`) and fetch `ktx2/index.json` (4 s limit; no list means no change).
+  - `$3` (model download): if the list has a copy of that model, download the copy; if that fails, download the original.
+  - `Qf` (model parse): parse with the KTX2 loader; if a copy fails to parse, download and parse the original instead.
+  - Low and phones: compressed pictures wider than 1024 px drop their top mip level (same limit as 108).
+- Why: compressed pictures stay compressed on the graphics card, about a sixth to an eighth of the memory of a normal picture, and skip the picture decoding that stalls phones. High keeps the original pictures.
+- Tests: `?noktx2` turns it off, `?ktx2` turns it on for High too, `?ktx2base=<folder>/` reads the copies and list from another folder. Console: `__KX`.
+- PC source: copy `ktx2.js` and the `basis` folder next to game.js and add `<script src="ktx2.js"></script>` before game.js; copy the four game.js changes above. Without ktx2.js the game just loads the originals. The PC build can keep loading the originals (it runs on High).
+- index.html (105 to 110 went live together on Nov 29): `ktx2.js?v=kx1` added just before game.js, `game.js?v=bt29gx`.
