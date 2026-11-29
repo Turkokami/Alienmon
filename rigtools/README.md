@@ -605,3 +605,10 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - `?texcap=N` forces a limit (256 or more); `?notexcap` turns it off. Console: `TEXCAP` ({cap, max, before, redo}).
 - PC source: copy the `__TC=(()=>{...})(),` part after `Wi=Ki?2:tp?1:0,`. No new files or assets.
 
+## 109. Talk shots: the speaker stays sharp and what is behind them blurs (Nov 28, graphics plan, post-processing)
+- game.js, inside the `__PP` block: the cutscene focus from 95 now reads the depth of the picture instead of only blurring the edges. Whatever is near the camera (the player, the person talking, the nearby rails and lamps) stays sharp; things farther away blur more the farther they are, fully blurred at a bit over twice the focus distance. The edges still get a lighter version of the old blur.
+- How: a small pass right after the scene is drawn (`Z0`, it draws nothing on screen) copies the distance of every pixel into a half-size picture; the blur pass reads it. Each blur sample is weighted by its own blur amount, so a sharp face next to a blurred wall does not get a soft halo. The focus point is the player's distance from the camera plus 6 m (3 to 60 m). `Z0` only runs while a dialog or cutscene box is up, the same as the blur.
+- Phones keep the old edge-only blur (no extra pass). Low still has no blur.
+- Tests: `?nodofz` goes back to the old edge-only blur; `?nodof` turns the blur off. Console: `PP.DZ` ({Z0, ZT, zP}), `PP.dof.uniforms.fz` (focus distance).
+- PC source: copy the new `__PP` block over the old one (the `dof` shader, `mkZ`, the `DZ` line after `He.insertPass(dof,...)`, and the focus lines in the `fr` loop). No new files or assets.
+
