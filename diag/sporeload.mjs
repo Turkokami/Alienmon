@@ -2,16 +2,16 @@
 // until the loading screen goes and for a while after, then a second visit to see what the browser cache keeps.
 // usage: node sporeload.mjs <pageUrl> <outJson> <phone|desk> [afterSeconds] [blockOutside=0|1]
 import puppeteer from 'puppeteer-core';
-import chromium from '@sparticuz/chromium';
 import fs from 'fs';
 
 const [pageUrl, out, mode = 'phone', afterS = '60', blockOutside = '0'] = process.argv.slice(2);
 const origin = new URL(pageUrl).origin;
-const browser = await puppeteer.launch({
-  executablePath: await chromium.executablePath(),
-  args: [...chromium.args, '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
-  headless: true, protocolTimeout: 900000,
-});
+// On GitHub's runners use their own Chrome (CHROME=/usr/bin/google-chrome); elsewhere the small Lambda build.
+const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
+let launch;
+if (process.env.CHROME) launch = { executablePath: process.env.CHROME, args: ['--no-sandbox', '--disable-dev-shm-usage', ...GL] };
+else { const chromium = (await import('@sparticuz/chromium')).default; launch = { executablePath: await chromium.executablePath(), args: [...chromium.args, ...GL] }; }
+const browser = await puppeteer.launch({ ...launch, headless: true, protocolTimeout: 900000 });
 
 async function visit(page, label) {
   const cdp = await page.createCDPSession();

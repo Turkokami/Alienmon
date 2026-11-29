@@ -25,16 +25,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Install headless Chromium
-        run: cd diag && npm init -y >/dev/null && npm i --no-fund --no-audit puppeteer-core@23.10.4 @sparticuz/chromium@131.0.1
+      - name: Install the browser driver (uses the runner's own Chrome)
+        run: cd diag && npm init -y >/dev/null && npm i --no-fund --no-audit puppeteer-core@23.10.4 && which google-chrome && google-chrome --version
       - name: Phone size, live game
         run: cd diag && node sporeload.mjs "${PROBE_URL:-https://3d.alienmon.com/?world=sporeholm}" phone.json phone 60 | tee phone.txt
         env:
           PROBE_URL: ${{ vars.PROBE_URL }}
+          CHROME: /usr/bin/google-chrome
       - name: Desktop size, live game
         run: cd diag && node sporeload.mjs "${PROBE_URL:-https://3d.alienmon.com/?world=sporeholm}" desk.json desk 60 | tee desk.txt
         env:
           PROBE_URL: ${{ vars.PROBE_URL }}
+          CHROME: /usr/bin/google-chrome
       - name: Keep the results on this branch
         if: always()
         run: |
