@@ -1,0 +1,48 @@
+# Measurement only: loads the live 3D game (3d.alienmon.com) in Sporeholm in a headless browser, at phone size and
+# desktop size, and logs every download (bytes over the wire, cache headers, timing) until the loading screen goes
+# and for a minute after, then a second visit to see what the browser cache keeps. Results go to diag/out on this branch.
+# Runs only on pushes to the branch diag-sporeholm-load. Vercel builds are off for this branch (sporeholm3d/vercel.json).
+name: Sporeholm load probe
+on:
+  push:
+    branches: [diag-sporeholm-load]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: diag-sporeholm-load
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            diag
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install headless Chromium
+        run: cd diag && npm init -y >/dev/null && npm i --no-fund --no-audit puppeteer-core@23.10.4 @sparticuz/chromium@131.0.1
+      - name: Phone size, live game
+        run: cd diag && node sporeload.mjs "${PROBE_URL:-https://3d.alienmon.com/?world=sporeholm}" phone.json phone 60 | tee phone.txt
+        env:
+          PROBE_URL: ${{ vars.PROBE_URL }}
+      - name: Desktop size, live game
+        run: cd diag && node sporeload.mjs "${PROBE_URL:-https://3d.alienmon.com/?world=sporeholm}" desk.json desk 60 | tee desk.txt
+        env:
+          PROBE_URL: ${{ vars.PROBE_URL }}
+      - name: Keep the results on this branch
+        if: always()
+        run: |
+          mkdir -p diag/out && cp diag/*.json diag/*.txt diag/out/ 2>/dev/null || true
+          rm -f diag/out/package*.json
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f diag/out && git commit -q -m "probe results $GITHUB_RUN_ID" && for i in 1 2 3; do git pull -q --rebase origin diag-sporeholm-load && git push -q origin HEAD:diag-sporeholm-load && break; sleep 5; done || true
+      - name: Summary
+        if: always()
+        run: |
+          { echo '```'; cat diag/phone.txt diag/desk.txt 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
