@@ -684,3 +684,11 @@ Lines from Book 1 chapter 11 (The Spore Choir) added to the Sporeholm turtle sce
 - Not changed: game.js, world.js, ground tiles. The KTX2 job makes compressed copies of the new files after this push, as for any new model.
 - PC source: copy the new m/ files (names in assets.js and rigged.js), assets.js and rigged.js.
 - index.html: `assets.js?v=wd6sl`, `rigged.js?v=rg8`.
+
+## 118. No more gray slabs on desktop: outlines hide with their shape (Nov 29)
+- What: the owner saw big flat gray bars and gray halos all over Dustara on desktop (behind the domes, around cacti and door arches). They were the cartoon outline shells of the far-town stand-in (`townimp`, world.js `OBS2.town`, plus the 2 `obsrock` grounds). When a scene loads, game.js hides that scene's stand-in (`K.grounds` with the same rect) but its outline shell stayed on, so its back faces drew as one flat gray silhouette over the real scene.
+- Why desktop: outline shells exist only on High and Medium (`outl:!Ki`, and none are built when `Ki`); most phones run Low. iPhones that pick Medium could see it too. Only Dustara has outlined stand-ins; the other five worlds had none (checked on a test copy).
+- Fix, game.js static-mesh merge `P`: each outline is added as a child of its own merged mesh instead of the group (`D.group.add(ni)` becomes `In.add(ni)`). Same geometry and transform, so it draws the same, but it now hides whenever its mesh hides, for any reason (scene stand-ins, cutaway walls). The O key and the quality presets still switch outlines as before. All raycasts use `intersectObjects(list,false)`, so nothing new is hit.
+- Checked on a test copy, same frame with old and new: Dustara on High at desktop size and on Medium at phone landscape size; gray slabs gone, scene unchanged otherwise. Phone default (Low) unchanged.
+- PC source: in the merge function, parent the outline mesh to the merged mesh it was made from.
+- index.html: `game.js?v=bt31ol`.
