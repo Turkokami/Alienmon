@@ -572,3 +572,13 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Rebuilding `glyphos.js` also carried over item 91's leaf fix from Neonis, so Glyphos trees lose the grey squares too.
 - index.html: world.js?v=wd41, glyphos.js?v=gy2.
 - In your PC source: copy `world.js`, `glyphos.js`, `index.html` and `tools/glyphos3d/build.py`.
+
+## 105. Phone setting: lighter Medium on phones, soft blob shadows when sun shadows are off (Nov 28, graphics plan step 3)
+- game.js, tier picker (`Sv`): `window.__PHONE` is true on touch devices (`window.__TOUCH` from touch.js). On a phone with no `?low`/`?med`/`?high` in the address, a recent GPU (Apple A14+/M-series, Adreno 640+/7xx/8xx, Mali-G77/78/G610-G920, Immortalis, Xclipse) with 4+ cores starts on Medium, everything else on Low. Desktops keep the old pick.
+- Medium on a phone: pixel ratio 1 (was 1.25), and no sun shadow map (`s.shadowMap.enabled`, `le.castShadow` and the shadow updater `ue.on` are all off for Medium + phone). Glow bloom, colour grade, FXAA and the sky lighting stay on. Desktop Medium is unchanged.
+- Blob shadows (`__BLOB`, a new block just before `__PP`): whenever the sun casts no shadow (Low anywhere, Medium on phones) every rigged character (the player, NPCs and any rigged Alienmon) gets a soft dark disc on the ground under it, from one instanced mesh (48 at most, within 40 m of the camera, rescanned every 2 s). The disc sits on `GAME.groundY` (or the lowest bone when the character is up on a step), shrinks a little when they jump, and is a bit lighter at night and indoors. It is hidden automatically when sun shadows are on (High, desktop Medium).
+- The disc texture is a small generated alpha map (no canvas), drawn with depth test so feet and walls cover it, and is quite dark in the middle: with ACES tone mapping a 50% shadow on bright sand barely shows, so the centre is 95%.
+- Tests: `?noblob` turns the discs off; `BLOB` in the console holds the mesh and the character list; `?touch=1&med` on a computer acts like a phone on Medium.
+- Phones on Medium keep the Ferrox phone fix (100): `__hvLoad` makes the lighter LOWPOLY copies one at a time when `Ki||window.__PHONE` (was Low only), and `__hvEvict` keeps at most 3 big f4w_ models on phones (`cap=Ki||window.__PHONE?3:tp?6:12`). Applied with `rigtools/phonemem_tier.py` after `phone_mem_patch.py`.
+- PC source: copy the `Sv` phone lines, the Medium preset `pr`/`sh` change, the three shadow lines and the `__BLOB` block (and `__BLOB=null` in the `let __PP...` line). The PC build never sets `__TOUCH`, so nothing changes there unless it is copied.
+
