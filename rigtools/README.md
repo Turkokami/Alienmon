@@ -590,3 +590,10 @@ index.html loads world.js?v=wd14ob, game.js?v=bt8ob, linker-data.js?v=cl1ob. The
 - Resolution-drop flash: the frame-rate governor (`cp`) resized the canvas just after drawing, so the next frame shown was blank (a one-frame black flash whenever the game lowered or raised its resolution, also in the live build). `cp` now draws once more straight after resizing.
 - PC source: copy the mist block at scene creation (the `e.userData.mist=` line), the `__MOTE=` capture where the floating motes are added (`e.add(__MOTE=new ...)`), the `__ATM`, `__SHAFT` and `__WATER` blocks with `__MOTE=null,__ATM=null,__SHAFT=null,__WATER=null` added to the `let __PP...` line, and the one-line `cp` change. No new files or assets.
 
+## 107. Grass draw distance per quality level (Nov 28, graphics plan step 5)
+- `__GLOD` (new block, before `__PP`): grass and mushroom-cluster instances (instanced meshes named `grass`) beyond a set distance from the camera are no longer drawn. High 90 m, Medium 65 m (48 m on phones), Low 42 m; bigger pieces (100 or more triangles each) get 1.6 times that. Every frame it checks up to 8 grass meshes in turn and re-sorts one only when the camera has moved 4 m or the quality changed: near instances go first and `count` is set to the near ones, so far grass costs nothing. It waits until a chunk has been seated on the ground (or 15 s) before touching it.
+- Density by quality (`hy`) still works: GLOD does the random shuffle itself and sets `n0` to the full count when `hy` has not run yet (High), and when the quality lowers the density it reshuffles first, so lower settings thin the grass evenly instead of keeping only the grass near the player.
+- Sporeholm at the start: Low 2.83M to 2.39M triangles drawn, Medium 4.57M to 4.22M; draw calls unchanged; no visible change at the start view.
+- `?nolod` turns it off. Console: `GLOD.list`, `GLOD.radius`, `GLOD.on=false`, `GLOD.flush()` (re-sort all now).
+- PC source: copy the `__GLOD` block and add `__GLOD=null` to the `let __PP...` line. No new files or assets.
+
