@@ -1,2 +1,2 @@
-desk first visit: started 51.048s, wire before start 70.8 MB, after 0.0 MB, requests 292, errors 0, {"heap":814696230,"world":"sporeholm","phone":false,"touch":false,"kx":{"used":33,"bad":0},"q":null}
-desk second visit: started 47.214s, wire before start 72.1 MB, after 0.0 MB, requests 295, errors 0, {"heap":767178800,"world":"sporeholm","phone":false,"touch":false,"kx":{"used":35,"bad":0},"q":null}
+desk first visit: started 52.209s, wire before start 50.2 MB, after 0.0 MB, requests 296, errors 0, {"heap":780072632,"world":"sporeholm","phone":false,"touch":false,"kx":{"used":34,"bad":0},"q":null}
+desk second visit: started 42.982s, wire before start 25.5 MB, after 0.0 MB, requests 289, errors 0, {"heap":762640997,"world":"sporeholm","phone":false,"touch":false,"kx":{"used":0,"bad":0},"q":null}
