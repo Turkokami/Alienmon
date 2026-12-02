@@ -89,8 +89,10 @@ rep("nnOuter(ORECT.map((id) => SCN[id].rect));", "pyOuter(ORECT.map((id) => SCN[
 # (k2) small glow beads use the light ico shape
 rep('const nnSp = (bin, O, x, y, z, r, col, gk = "sph") =>', 'const nnSp = (bin, O, x, y, z, r, col, gk = bin === "glow" ? "ico0" : "sph") =>')
 # (l) one merged mesh per detail bin with its own Pyros material; basalt, carving, bark, glass, ash, rock and lit are solid
-rep('for (const bin of ["lit", "deco", "glow", "leaf", "wood", "metal", "chrome", "fabric"]) { const isL = bin === "leaf",', "for (const bin of Object.keys(NND)) { const isL = bin === \"leaf\",")
-rep('const mat = isL ? nnXLeafM() : bin === "glow" ?', "const mat = isL ? nnXLeafM() : PYBIN[bin] ? PYBIN[bin]() : bin === \"glow\" ?")
+rep('for (const bin of ["lit", "deco", "glow", "leaf", "wood", "metal", "chrome", "fabric"]) { const isL = bin === "leaf",', "for (const bin of Object.keys(NND)) { const isL = bin === \"leaf\" || bin === \"needle\",")
+rep('const mat = isL ? nnXLeafM() : bin === "glow" ?', "const mat = bin === \"needle\" ? pyNeedleM() : isL ? nnXLeafM() : PYBIN[bin] ? PYBIN[bin]() : bin === \"glow\" ?")
+# (l2) the ash pines' needle batch casts shadows through its own cut-out atlas
+rep('if (isL) m.customDepthMaterial = thM("nnDFd"', 'if (bin === "needle") m.customDepthMaterial = thM("pyNeedleD", () => new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: pyNeedleM().map, alphaTest: 0.42 })); else if (isL) m.customDepthMaterial = thM("nnDFd"')
 rep('const m = add(g, mat, [0, 0, 0], [0, 0, 0], bin === "lit" || bin === "wood" || bin === "metal" ? null : "nocol"); m.userData.noLift = true; m.castShadow = bin !== "glow" && bin !== "deco" && bin !== "chrome";',
     'const m = add(g, mat, [0, 0, 0], [0, 0, 0], PYSOLID[bin] || bin === "wood" || bin === "metal" ? null : "nocol"); m.userData.noLift = true; m.castShadow = bin !== "glow" && bin !== "deco" && bin !== "chrome" && bin !== "floor";')
 

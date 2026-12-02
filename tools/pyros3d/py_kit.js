@@ -2,12 +2,12 @@
 // extra batch bins: basalt blocks and carved basalt (solid), ember fronds (no collision), charred bark (solid), lava rock (solid), obsidian glass (solid), steam (no collision)
 // the Bit by Bit add-on (sporeholm3d/pydrill.js) builds its drill bits with the same three.js the map uses
 if (typeof window !== "undefined") window.PYTHREE = THREE;
-NND.basalt = []; NND.carve = []; NND.fern = []; NND.bark = []; NND.rocky = []; NND.glass = []; NND.steam = []; NND.ash = [];
+NND.basalt = []; NND.carve = []; NND.fern = []; NND.bark = []; NND.pbark = []; NND.pbarkL = []; NND.needle = []; NND.rocky = []; NND.glass = []; NND.steam = []; NND.ash = [];
 const PYBIN = { basalt: () => pyTri("pyBBasalt", "basalt", 0.25, { vc: true, r: 0.9 }), carve: () => pyTri("pyBCarve", "carve", 0.25, { vc: true, r: 0.85, m: 0.08 }), fern: () => pyTri("pyBLeaf", "fern", 0.85, { vc: true, r: 0.78, side: THREE.DoubleSide }),
-  bark: () => pyTri("pyBBark", "bark", 0.7, { vc: true, r: 0.95 }), rocky: () => pyTri("pyBRock", "basalt", 0.4, { vc: true, r: 0.95 }), ash: () => pyTri("pyBAsh", "plaster", 0.35, { vc: true, r: 0.97 }),
+  bark: () => pyTri("pyBBark", "bark", 0.7, { vc: true, r: 0.95 }), pbark: () => pyTri("pyBPBark", "pbark", 0.55, { vc: true, r: 0.92 }), pbarkL: () => pyTri("pyBPBark", "pbark", 0.55, { vc: true, r: 0.92 }), // pbarkL: the pines' limbs and stubs, same bark but walk-through rocky: () => pyTri("pyBRock", "basalt", 0.4, { vc: true, r: 0.95 }), ash: () => pyTri("pyBAsh", "plaster", 0.35, { vc: true, r: 0.97 }),
   glass: () => thM("pyBGlass", () => std({ color: "#ffffff", vertexColors: true, roughness: 0.08, metalness: 0.55 })),
   steam: () => thM("pyBSteam", () => std({ color: "#ffffff", vertexColors: true, roughness: 1, transparent: true, opacity: 0.32, depthWrite: false })) };
-const PYSOLID = { lit: 1, basalt: 1, carve: 1, bark: 1, rocky: 1, glass: 1, ash: 1 };
+const PYSOLID = { lit: 1, basalt: 1, carve: 1, bark: 1, pbark: 1, rocky: 1, glass: 1, ash: 1 };
 // smooth shading for a non-indexed mesh: average the face normals of every corner that shares a position
 const pySmoothN = (g) => { g.computeVertexNormals(); const P = g.attributes.position, N = g.attributes.normal, acc = new Map(), key = (i) => Math.round(P.getX(i) * 1e4) + "," + Math.round(P.getY(i) * 1e4) + "," + Math.round(P.getZ(i) * 1e4);
   for (let i = 0; i < P.count; i++) { const k = key(i); const a = acc.get(k) || [0, 0, 0]; a[0] += N.getX(i); a[1] += N.getY(i); a[2] += N.getZ(i); acc.set(k, a); }
@@ -46,10 +46,63 @@ const pyFireOak = (O, s = 1) => { const q = pyQ(O, 1), cols = pyLeafC(q), S = 2.
     nnXBeam("bark", O, fork, mid, 0.09 * S, bark2, "limbL"); nnXBeam("bark", O, mid, end, 0.06 * S, bark2, "limbL"); nnXClump(O, q, end[0], end[1] + 0.15 * S, end[2], 0.62 * S, cols, cen, crad, 9);
     nnXClump(O, q, mid[0], mid[1] + 0.25 * S, mid[2], 0.45 * S, cols, cen, crad, 4); if (q() < 0.5) nnSp("glow", O, end[0], end[1] + 0.5 * S, end[2], 0.07, q() < 0.5 ? PYC.ember : PYC.hot, "ico0"); }
   nnXClump(O, q, cen[0], cen[1], cen[2], 0.75 * S, cols, cen, crad, 10); };
-// the ash pine: a tall thin conifer of drooping tiers in dark olive and rust
-const pyAshPine = (O, s = 1) => { const q = pyQ(O, 2), H = (5 + q() * 2.5) * s, c0 = ["#5a5a34", "#6a5a30", "#4e4a2e", "#7a5a2e"][Math.floor(q() * 4)]; nnXBeam("bark", O, [0, -0.05, 0], [0, H, 0], 0.16 * s, "#3a302a", "limb");
-  const n = 6; for (let i = 0; i < n; i++) { const t = i / n, y = 1.0 * s + t * (H - 1.4 * s), r = (1.5 - t * 1.1) * s; nnP("fern", O, "cone", 0, y + 0.55 * s, 0, r * 2, 1.3 * s, r * 2, nnXHex(c0, (q() - 0.5) * 0.06 + t * 0.04), 0, q() * 3, 0); }
-  nnP("fern", O, "cone", 0, H + 0.2 * s, 0, 0.5 * s, 1.0 * s, 0.5 * s, c0); if (q() < 0.4) for (let k = 0; k < 3; k++) nnSp("glow", O, Math.cos(k * 2.1) * 0.6 * s, 2 * s + k * s, Math.sin(k * 2.1) * 0.6 * s, 0.05, PYC.ember, "ico0"); };
+// the ash pines' needle atlas, painted once: left half a round tuft of needles seen end on, right half a bough (stem along the middle, base at the left edge, tip at the right)
+// for the "cardn" cards. A solid needled mass sits under the strokes so a bough reads as one soft pad from a distance; the strokes stay close in tone
+// (a real bough is mostly mid green with only a few lit tips), which also keeps them from shimmering when the card is small on screen
+const pyNeedleM = () => thM("pyNeedle", () => { const W = 512, Hh = 256, c = nnXCv(W, Hh), C = c.getContext("2d"), r = nnXR(7717); C.clearRect(0, 0, W, Hh); C.lineCap = "round";
+  const needle = (x, y, a, L, sh, w) => { const ex = x + Math.cos(a) * L, ey = y + Math.sin(a) * L, g = C.createLinearGradient(x, y, ex, ey); g.addColorStop(0, `rgb(${sh * 0.76 | 0},${sh * 0.78 | 0},${sh * 0.72 | 0})`); g.addColorStop(0.65, `rgb(${sh | 0},${sh | 0},${sh * 0.95 | 0})`); g.addColorStop(1, `rgb(${Math.min(255, sh * 1.07) | 0},${Math.min(255, sh * 1.05) | 0},${sh * 0.9 | 0})`);
+    C.strokeStyle = g; C.lineWidth = w; C.beginPath(); C.moveTo(x, y); C.quadraticCurveTo((x + ex) / 2 + Math.cos(a + 1.57) * L * 0.06, (y + ey) / 2 + Math.sin(a + 1.57) * L * 0.06, ex, ey); C.stroke(); };
+  // the bough: a needled mass, a curving stem, side twigs angled forward, and fans of needles along every twig, back layer darker and front layer lighter
+  C.save(); C.beginPath(); C.rect(259, 2, 251, 252); C.clip();
+  const env = (t) => 92 * Math.pow(Math.sin(Math.PI * (0.12 + t * 0.8)), 0.75), sy = (t) => 128 + Math.sin(t * Math.PI) * 5;
+  C.fillStyle = "rgb(86,92,74)"; C.beginPath(); for (let t = 0; t <= 1.0001; t += 0.02) C.lineTo(262 + t * 236, sy(t) - env(t) * (0.6 + (r() - 0.5) * 0.16)); for (let t = 1; t >= -0.0001; t -= 0.02) C.lineTo(262 + t * 236, sy(t) + env(t) * (0.6 + (r() - 0.5) * 0.16)); C.closePath(); C.fill();
+  const twigs = [[0, 0, 1, 0]]; for (let k = 0; k < 8; k++) { const t = 0.1 + k * 0.1 + r() * 0.04, sd = k % 2 ? 1 : -1, a = sd * (0.5 + r() * 0.3), L = env(t) * (0.85 + r() * 0.2) / Math.sin(Math.abs(a) + 0.35); twigs.push([t, a, L, sd]); }
+  const pass = (lo, hi, wd, n) => { for (const [t, a, L] of twigs) { const x0 = 262 + t * 236, y0 = sy(t), len = t === 0 && a === 0 ? 236 : L, dir = a;
+      for (let k = 0; k < n; k++) { const f = r(), px = x0 + Math.cos(dir) * len * f, py = y0 + Math.sin(dir) * len * f, side = r() < 0.5 ? 1 : -1, na = dir + side * (0.35 + r() * 0.55), nl = 14 + r() * 18 * (t === 0 ? 1.4 : 1); needle(px, py, na, nl, lo + r() * (hi - lo), wd + r() * 0.8); } } };
+  pass(84, 118, 3.0, 70); C.strokeStyle = "rgb(70,54,44)"; C.lineWidth = 4.5; C.beginPath(); for (let t = 0; t <= 1.0001; t += 0.05) C.lineTo(262 + t * 236, sy(t)); C.stroke();
+  for (const [t, a, L] of twigs.slice(1)) { C.lineWidth = 2.2; C.beginPath(); C.moveTo(262 + t * 236, sy(t)); C.lineTo(262 + t * 236 + Math.cos(a) * L, sy(t) + Math.sin(a) * L); C.stroke(); }
+  pass(112, 160, 2.5, 80); pass(150, 196, 2.0, 40);
+  for (let k = 0; k < 40; k++) { const a = (r() - 0.5) * 2.4, L = 16 + r() * 18; needle(486 + (r() - 0.5) * 10, sy(1) + (r() - 0.5) * 10, a, L, 125 + r() * 70, 2.0); } // the soft tuft at the tip
+  C.restore();
+  // the tuft: a needled heart, then needles bursting out in three layers
+  C.save(); C.beginPath(); C.rect(2, 2, 252, 252); C.clip(); const g0 = C.createRadialGradient(128, 128, 0, 128, 128, 74); g0.addColorStop(0, "rgb(78,84,68)"); g0.addColorStop(0.82, "rgb(90,96,78)"); g0.addColorStop(1, "rgba(90,96,78,0)"); C.fillStyle = g0; C.beginPath(); C.arc(128, 128, 74, 0, TAU); C.fill();
+  for (const [lo, hi, wd, n, l0, l1] of [[84, 118, 3.0, 160, 40, 108], [112, 160, 2.5, 170, 30, 96], [150, 196, 2.0, 80, 20, 74]]) for (let k = 0; k < n; k++) { const a = r() * TAU, d = r() * 22, L = l0 + r() * (l1 - l0); needle(128 + Math.cos(a) * d, 128 + Math.sin(a) * d, a + (r() - 0.5) * 0.5, L, lo + r() * (hi - lo), wd); }
+  C.restore();
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  // one-sided: every card already carries its own back face, so each face is drawn only from its own side and keeps the crown's soft normal (two-sided,
+  // the front and back faces sat in the same place and fought, one lit and one dark, as a flickering grid). The game inks an outline behind one-sided
+  // solid meshes but skips lit ones, so a near-black glow too faint to see keeps the cut-out cards free of outline squares
+  return std({ map: t, vertexColors: true, alphaTest: 0.42, roughness: 0.84, metalness: 0, side: THREE.FrontSide, emissive: "#010101", emissiveIntensity: 0.9 }); });
+// a needle card in the pines' own batch; cen and crad (the crown's middle and radius) shade the cards as one soft volume, as the shared leaf batch does.
+// roll turns a bough card about its own stem (after its pitch and yaw), so a bough can stand on edge and show its needles from the side
+let PYRQ = null;
+const pyNL = (O, gk, lx, ly, lz, sx, sz, col, rx, ry, rz, cen, crad, roll = 0) => { if (roll) { PYRQ = PYRQ || [new THREE.Quaternion(), new THREE.Euler()]; PYRQ[0].setFromEuler(PYRQ[1].set(roll, ry, rz, "YZX")); PYRQ[1].setFromQuaternion(PYRQ[0], "XYZ"); rx = PYRQ[1].x; ry = PYRQ[1].y; rz = PYRQ[1].z; }
+  nnXP("needle", O, gk, lx, ly, lz, sx, gk === "card" ? sx : 1, sz, col, rx, ry, rz); const it = NND.needle[NND.needle.length - 1], yaw = (O && O.ry) || 0;
+  let cx = cen[0], cz = cen[2]; if (yaw) { const c = Math.cos(yaw), sn = Math.sin(yaw); cx = cen[0] * c + cen[2] * sn; cz = -cen[0] * sn + cen[2] * c; } it.push([cx, cen[1], cz], crad); };
+// the ash pine: a tall conifer on a root flare and plated rust-grey bark, its crown starting low. Whorls of limbs droop and sweep out low down and lift near the top;
+// every limb carries a flat needle bough plus a second bough stood on edge across it, so the crown has body from eye height as well as from above,
+// with side boughs, hanging under-boughs, a soft tuft at the tip and a dark fill at the trunk so it never looks hollow. Most are smoky olive, some ash-dusted, a few scorched rust
+const PYPINE = [["#38502f", "#425e37", "#4c6a40", "#3a5433"], ["#40503e", "#4a5c46", "#52644c", "#3c4a3a"], ["#58482e", "#665234", "#4c442e", "#705a38"]]; // greens lean blue so they stay green, not tan, under the orange sun
+const pyAshPine = (O, s = 1) => { const q = pyQ(O, 2), H = (5.6 + q() * 2.6) * s, pk = q(), pal = PYPINE[pk < 0.62 ? 0 : pk < 0.86 ? 1 : 2], bark = ["#7a5a48", "#6e5244", "#806050"][Math.floor(q() * 3)], bark2 = nnXHex(bark, -0.06);
+  const la = q() * TAU, lk = (0.04 + q() * 0.07) * s, ax = (y) => { const f = Math.min(1, Math.max(0, y / H)); return [Math.cos(la) * lk * f * f * 3, Math.sin(la) * lk * f * f * 3]; };
+  for (let k = 0; k < 4; k++) { const a = (k / 4) * TAU + q() * 0.7, L = (0.38 + q() * 0.2) * s; nnXBeam("pbark", O, [0, 0.42 * s, 0], [Math.cos(a) * L, -0.04, Math.sin(a) * L], 0.1 * s, bark2, "limbL"); }
+  const ys = [-0.05, H * 0.34, H * 0.68, H], rr = [0.2, 0.15, 0.1, 0.045]; for (let k = 0; k < 3; k++) { const [x0, z0] = ax(ys[k]), [x1, z1] = ax(ys[k + 1]); nnXBeam("pbark", O, [x0, ys[k], z0], [x1, ys[k + 1] + 0.03, z1], rr[k] * s * 1.25, k ? bark : bark2, "limb"); }
+  const c0 = H * (0.17 + q() * 0.07), top = H - 0.35 * s, cy = c0 + (top - c0) * 0.38, [ccx, ccz] = ax(cy), cen = [ccx, cy, ccz], crad = 2.2 * s;
+  for (let k = 0; k < 2; k++) { const y = (0.7 + q() * Math.max(0.1, c0 / s - 0.9)) * s, a = q() * TAU, [x0, z0] = ax(y), L = (0.22 + q() * 0.25) * s; nnXBeam("pbarkL", O, [x0, y, z0], [x0 + Math.cos(a) * L, y - 0.08 * s, z0 - Math.sin(a) * L], 0.035 * s, bark2, "limbL"); } // dead stubs
+  const nw = 10 + Math.floor(q() * 2); for (let w = 0; w < nw; w++) { const t = w / (nw - 1), y = c0 + t * (top - c0) + (q() - 0.5) * 0.1 * s, [tx, tz] = ax(y), n = 5 - Math.round(t * 1.4), a0 = q() * TAU, Lw = (0.3 + Math.pow(1 - t, 0.9) * 1.75) * s;
+    for (let k = 0; k < n; k++) { const a = a0 + (k / n) * TAU + (q() - 0.5) * 0.6, L = Lw * (0.82 + q() * 0.3), dx = Math.cos(a), dz = -Math.sin(a), drop = (0.1 - (1 - t) * 0.5 + (q() - 0.5) * 0.1) * L, ex = tx + dx * L, ey = y + drop, ez = tz + dz * L, pitch = Math.atan2(drop, L);
+      const col = (d) => nnXHex(pal[Math.floor(q() * pal.length)], d + t * 0.06 + (q() - 0.5) * 0.05);
+      if (t < 0.5 && k % 2 === 0) nnXBeam("pbarkL", O, [tx, y, tz], [tx + dx * L * 0.7, y + drop * 0.7, tz + dz * L * 0.7], (0.03 + 0.03 * (1 - t)) * s, bark2, "limbL");
+      const b0 = 0.1 + q() * 0.1, bl = L * (1 - b0) + 0.35 * s, bp = pitch - 0.06 - q() * 0.12, bx = tx + dx * L * b0, by = y + drop * b0 + 0.02, bz = tz + dz * L * b0;
+      pyNL(O, "cardn", bx, by, bz, bl, bl * (0.64 + q() * 0.14), col(0), 0, a, bp, cen, crad, (q() - 0.5) * 0.5); // the bough, near flat
+      pyNL(O, "cardn", bx, by - 0.04 * s, bz, bl * 0.92, bl * (0.5 + q() * 0.12), col(-0.03), 0, a + (q() - 0.5) * 0.15, bp - 0.08, cen, crad, (q() < 0.5 ? 1 : -1) * (1.25 + q() * 0.3)); // the same bough on edge
+      if (t < 0.45 && k % 2 === 0) { const b1 = 0.38 + q() * 0.15, s2 = L * 0.55 + 0.18 * s, sd = (q() < 0.5 ? 1 : -1) * (0.4 + q() * 0.25); pyNL(O, "cardn", tx + dx * L * b1, y + drop * b1 + 0.05, tz + dz * L * b1, s2, s2 * 0.62, col(0.03), 0, a + sd, pitch - 0.05, cen, crad, (q() - 0.5) * 0.8); }
+      if (t < 0.55) pyNL(O, "cardn", tx + dx * L * 0.1, y - 0.1 * s, tz + dz * L * 0.1, L * 0.86, L * 0.52, col(-0.08), 0, a + (q() - 0.5) * 0.5, pitch - 0.38 - q() * 0.2, cen, crad, (q() - 0.5) * 1.2);
+      if (t < 0.85 && q() < 0.7) { const ts = (0.4 + q() * 0.18) * s * (0.7 + (1 - t) * 0.45); pyNL(O, "card", ex, ey + 0.04 * s, ez, ts, ts, col(0.05), q() * TAU, q() * TAU, q() * TAU, cen, crad); } }
+    if (t < 0.9) { const ts = (0.55 + (1 - t) * 0.75) * s; for (let k = 0; k < 2; k++) pyNL(O, "card", tx, y + 0.05 * s, tz, ts, ts, nnXHex(pal[3], -0.1 - k * 0.04), q() * TAU, (k * 1.57) + q() * 0.6, q() * TAU, cen, crad); } } // a dark fill next to the trunk so the crown never looks hollow
+  const [hx, hz] = ax(H); for (let k = 0; k < 4; k++) pyNL(O, "cardn", hx, H - 0.5 * s, hz, (0.55 + q() * 0.2) * s, 0.35 * s, nnXHex(pal[0], 0.08), 0, (k / 4) * TAU + q(), 1.05 + q() * 0.25, cen, crad); // the leader, needles turned up
+  pyNL(O, "card", hx, H - 0.15 * s, hz, 0.42 * s, 0.42 * s, nnXHex(pal[0], 0.06), q() * 3, q() * 3, q() * 3, cen, crad);
+  if (q() < 0.3) for (let k = 0; k < 3; k++) { const [x, z] = ax(2 * s + k * s); nnSp("glow", O, x + Math.cos(k * 2.1) * 0.7 * s, 2 * s + k * s, z + Math.sin(k * 2.1) * 0.7 * s, 0.05, PYC.ember, "ico0"); } };
 // the cinder shrub: a low round bush of ember leaves, a few glowing berries
 const pyEmberBush = (O, s = 1) => { const q = pyQ(O, 3), cols = pyLeafC(q), r = 0.85 * s, cen = [0, r * 0.35, 0];
   for (let k = 0; k < 4; k++) { const a = (k / 4) * TAU + q() * 0.6, rr = r * (0.3 + q() * 0.4); nnXClump(O, q, Math.cos(a) * rr, r * (0.2 + q() * 0.4), Math.sin(a) * rr, r * 0.6, cols, cen, r * 1.1, 3); }

@@ -40,6 +40,21 @@ const pyXSwatch = (key) => PYXSW[key] || (PYXSW[key] = (() => { const W = 512, r
   else if (key === "bark") { noiseInto([40, 32, 28], 30, 10); for (let k = 0; k < 280; k++) { const x = r() * W, w = 2 + r() * 6; C.strokeStyle = `rgba(6,4,4,${0.4 + r() * 0.4})`; C.lineWidth = w; C.beginPath(); C.moveTo(x, 0); let xx = x; for (let y = 0; y <= W; y += 32) { xx += (r() - 0.5) * 8; C.lineTo(xx, y); } C.stroke(); Hh.strokeStyle = nnXGrey(0.15); Hh.lineWidth = w; Hh.beginPath(); Hh.moveTo(x, 0); Hh.lineTo(xx, W); Hh.stroke();
       if (r() < 0.12) { C.strokeStyle = "rgba(255,110,30,0.55)"; C.lineWidth = 1.2; C.beginPath(); C.moveTo(x, r() * W); C.lineTo(xx, r() * W); C.stroke(); } } // charred, split, a few cracks still glowing
     for (let k = 0; k < 300; k++) { C.fillStyle = `rgba(${r() < 0.5 ? "10,8,8" : "60,52,48"},0.5)`; C.fillRect(r() * W, r() * W, 6 + r() * 10, 4 + r() * 6); } str = 5; }
+  else if (key === "pbark") { // pine bark: long rust-brown plates split by deep dark furrows, each plate flaking in layers, ash dust caught in the cracks; columns and rows both wrap so it tiles
+    noiseInto([30, 22, 19], 18, 14); Hh.fillStyle = nnXGrey(0.06); Hh.fillRect(0, 0, W, W);
+    const parts = (n, lo, hi) => { const a = []; let t = 0; for (let i = 0; i < n; i++) { const v = lo + r() * (hi - lo); a.push(v); t += v; } return a.map((v) => (v / t) * W); };
+    let cx = r() * W; for (const cw of parts(9, 0.7, 1.4)) { let cy = r() * W; for (const ph of parts(5 + Math.floor(r() * 3), 0.6, 1.6)) { const tone = r(), warm = r(), R0 = 112 + tone * 46 + warm * 16, G0 = 72 + tone * 30, B0 = 56 + tone * 20 - warm * 8, j = (k) => (r() - 0.5) * k;
+        const pts = [[3 + j(8), 3 + j(6)], [cw * 0.5 + j(10), j(5)], [cw - 3 + j(8), 4 + j(6)], [cw - 2 + j(6), ph * 0.5 + j(10)], [cw - 4 + j(8), ph - 3 + j(6)], [cw * 0.5 + j(10), ph - 1 + j(5)], [4 + j(8), ph - 4 + j(6)], [2 + j(6), ph * 0.5 + j(10)]];
+        const shs = [[j(cw * 0.12), j(ph * 0.1)], [j(cw * 0.12), j(ph * 0.1)]], cr = [0, 1, 2].map(() => [cw * (0.2 + r() * 0.6), ph * (0.1 + r() * 0.3), j(6), ph * (0.3 + r() * 0.4)]);
+        for (const dx of [0, -W, W]) for (const dy of [0, -W, W]) { const ox = cx + dx, oy = cy + dy; if (ox > W + 4 || ox + cw < -4 || oy > W + 4 || oy + ph < -4) continue;
+          const path = (ctx, sc, ins) => { ctx.beginPath(); pts.forEach(([px, py], i) => { const qx = ox + cw / 2 + (px - cw / 2) * sc + ins[0], qy = oy + ph / 2 + (py - ph / 2) * sc + ins[1]; i ? ctx.lineTo(qx, qy) : ctx.moveTo(qx, qy); }); ctx.closePath(); };
+          const g = C.createLinearGradient(ox, oy, ox + cw, oy + ph); g.addColorStop(0, `rgb(${R0 + 18 | 0},${G0 + 12 | 0},${B0 + 8 | 0})`); g.addColorStop(1, `rgb(${R0 * 0.72 | 0},${G0 * 0.7 | 0},${B0 * 0.7 | 0})`);
+          C.fillStyle = g; path(C, 1, [0, 0]); C.fill(); C.strokeStyle = "rgba(14,9,8,0.85)"; C.lineWidth = 2.5; C.stroke();
+          const hg = Hh.createLinearGradient(ox, oy, ox, oy + ph); hg.addColorStop(0, nnXGrey(0.62)); hg.addColorStop(0.5, nnXGrey(0.78)); hg.addColorStop(1, nnXGrey(0.55)); Hh.fillStyle = hg; path(Hh, 1, [0, 0]); Hh.fill();
+          for (let L = 0; L < 2; L++) { const sc = 0.72 - L * 0.22, sh = shs[L]; C.fillStyle = `rgba(${R0 + 30 | 0},${G0 + 20 | 0},${B0 + 14 | 0},${0.35 - L * 0.08})`; path(C, sc, sh); C.fill(); C.strokeStyle = "rgba(30,18,14,0.45)"; C.lineWidth = 1.2; C.stroke(); Hh.fillStyle = nnXGrey(0.82 + L * 0.08); path(Hh, sc, sh); Hh.fill(); }
+          for (const [fx, fy, ddx, ddy] of cr) { C.strokeStyle = "rgba(20,12,10,0.5)"; C.lineWidth = 1; C.beginPath(); C.moveTo(ox + fx, oy + fy); C.lineTo(ox + fx + ddx, oy + fy + ddy); C.stroke(); } }
+        cy += ph; } cx += cw; }
+    for (let k = 0; k < 900; k++) { C.fillStyle = r() < 0.6 ? `rgba(170,160,150,${0.12 + r() * 0.18})` : `rgba(12,8,8,${0.2 + r() * 0.3})`; C.fillRect(r() * W, r() * W, 1 + r() * 3, 1 + r() * 4); } str = 6; }
   else { // "leaf" and "fern": the ember-leaf of the fire-hardy shrubs, dusky red, rust and olive, with bright tips
     C.fillStyle = "#2a1410"; C.fillRect(0, 0, W, W); Hh.fillStyle = nnXGrey(0.1); Hh.fillRect(0, 0, W, W);
     for (let k = 0; k < 1500; k++) { const x = r() * W, y = r() * W, L = 12 + r() * 22, a = r() * TAU, l = 20 + r() * 26, hue = r() < 0.7 ? 6 + r() * 26 : 50 + r() * 20;

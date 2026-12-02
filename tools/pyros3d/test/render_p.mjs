@@ -41,7 +41,7 @@ const scene = new THREE.Scene();
 const PLACES = JOBS.some((j) => j.place);
 let full = PLACES ? null : ASSETS.fn.pmap(THREE, { all: true, gres: 24, grassK: 1, grass: true, windify: (m) => m, walk: true, cache: {} });
 if (full) scene.add(full.object);
-console.timeEnd('build');
+console.timeEnd('build'); if (process.env.STATS) console.log('pines', globalThis.__pn, 'oaks', globalThis.__po);
 const G2W = (gx, gz) => full && full.unwarp ? full.unwarp(gx, gz) : [gx, gz];
 const ray = new THREE.Raycaster();
 const groundY0 = (x, z) => { ray.set(new THREE.Vector3(x, 200, z), new THREE.Vector3(0, -1, 0)); const h = ray.intersectObject(full.object, true).find((i) => i.object.isMesh); return h ? h.point.y : 0; };
@@ -65,6 +65,8 @@ const groundY = (x, z) => { const g = full && full.ght ? full.ght(x, z) : 0; ret
 const RZ = gl.getExtension('STACKGL_resize_drawingbuffer');
 const box = full ? new THREE.Box3().setFromObject(full.object) : null;
 if (box) console.log('bbox', box.min.toArray().map(Math.round), box.max.toArray().map(Math.round));
+if (full && process.env.STATS) { const st = {}; full.object.traverse((o) => { if (!o.isMesh || !o.geometry) return; const m = Array.isArray(o.material) ? o.material[0] : o.material, k = ((m && m.name) || '') + '|' + (o.name || '') + '|' + (m ? m.type + (m.alphaTest ? 'A' : '') + (m.map ? 'T' + m.map.image?.width : '') : ''), n = o.geometry.attributes.position.count * (o.isInstancedMesh ? o.count : 1); st[k] = (st[k] || [0, 0]); st[k][0] += n; st[k][1]++; });
+  const tot = Object.values(st).reduce((a, b) => a + b[0], 0); console.log('verts total', tot); for (const [k, v] of Object.entries(st).sort((a, b) => b[1][0] - a[1][0]).slice(0, 25)) console.log('verts', k, v[0], 'meshes', v[1]); }
 
 for (const j of JOBS) {
   const w = j.w || W0, h = j.h || H0;
