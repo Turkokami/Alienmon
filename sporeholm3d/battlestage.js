@@ -11,8 +11,7 @@
   var cache={}, st=null;
   function worldKey(){
     var w=(window.WORLD||'sporeholm')+'';
-    if(w==='pyros')return 'ferrox';
-    return /^(sporeholm|dustara|ferrox|thalassa|neonis|glyphos)$/.test(w)?w:'sporeholm';
+    return /^(sporeholm|dustara|ferrox|thalassa|neonis|glyphos|pyros)$/.test(w)?w:'sporeholm';
   }
   function tex(T,url,fn){
     var t=new T.TextureLoader().load(url,function(){fn&&fn();});

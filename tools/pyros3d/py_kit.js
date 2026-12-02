@@ -1,5 +1,7 @@
 // ================= PYROS KIT: basalt crags, ash and cinder, fire-hardy plants, the mining town's iron and brass; nearly everything goes into a handful of merged batches =================
 // extra batch bins: basalt blocks and carved basalt (solid), ember fronds (no collision), charred bark (solid), lava rock (solid), obsidian glass (solid), steam (no collision)
+// the Bit by Bit add-on (sporeholm3d/pydrill.js) builds its drill bits with the same three.js the map uses
+if (typeof window !== "undefined") window.PYTHREE = THREE;
 NND.basalt = []; NND.carve = []; NND.fern = []; NND.bark = []; NND.rocky = []; NND.glass = []; NND.steam = []; NND.ash = [];
 const PYBIN = { basalt: () => pyTri("pyBBasalt", "basalt", 0.25, { vc: true, r: 0.9 }), carve: () => pyTri("pyBCarve", "carve", 0.25, { vc: true, r: 0.85, m: 0.08 }), fern: () => pyTri("pyBLeaf", "fern", 0.85, { vc: true, r: 0.78, side: THREE.DoubleSide }),
   bark: () => pyTri("pyBBark", "bark", 0.7, { vc: true, r: 0.95 }), rocky: () => pyTri("pyBRock", "basalt", 0.4, { vc: true, r: 0.95 }), ash: () => pyTri("pyBAsh", "plaster", 0.35, { vc: true, r: 0.97 }),

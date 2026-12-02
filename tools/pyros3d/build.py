@@ -74,6 +74,10 @@ rep('cc.setHSL(sp < 0.06 ? 0.85 + R() * 0.1 : sp < 0.1 ? 0.12 : 0.27 + hv * 0.2 
 rep('cc.set(["#ff6ab0", "#ffb84a", "#f4f0ff", "#c86aff", "#ff8a4a"][Math.floor(R() * 5)]); F.setColorAt(i, cc);', 'cc.set(["#ff5a1e", "#ffb84a", "#ffd870", "#e8402a", "#ff8a4a"][Math.floor(R() * 5)]); F.setColorAt(i, cc);')
 rep('std({ color: "#6a8a4a" }), FLW.length)', 'std({ color: "#4a3a2c" }), FLW.length)')
 rep('cc.setHSL(0.66 + R() * 0.12, 0.08 + R() * 0.12, 0.2 + R() * 0.16); IM.setColorAt(i, cc); }); IM.name = "grass";', 'cc.setHSL(0.03 + R() * 0.05, 0.08 + R() * 0.12, 0.12 + R() * 0.12); IM.setColorAt(i, cc); }); IM.name = "grass";')
+# (j3) mine rooms (rockWall): finer wall blocks noted in PYRW, then roughened by ppRough once the room is dressed (py_places.js)
+rep('if (room) { const b = add(soft(new THREE.BoxGeometry(1.04, h, 1.04, 2, 4, 2), { warp: P.style === "bunker" ? 0.005 : 0.03 }), wallM, [cx, h / 2, cz]);',
+    'if (room) { const b = add(S.rockWall ? new THREE.BoxGeometry(1.04, h, 1.04, 5, Math.ceil(h * 3), 5) : soft(new THREE.BoxGeometry(1.04, h, 1.04, 2, 4, 2), { warp: P.style === "bunker" ? 0.005 : 0.03 }), wallM, [cx, h / 2, cz]); if (S.rockWall) PYRW.push(b);')
+rep("PLACEDRESS[id] && PLACEDRESS[id]({ P, X, Z, S, g, lite, at });", "PLACEDRESS[id] && PLACEDRESS[id]({ P, X, Z, S, g, lite, at }); if (S.room && S.rockWall) ppRough(P, X, Z, g); else { PYRW.length = 0; PPWI.length = 0; }")
 # (j2) interiors: a room may set its own wall height; mine rooms get timber ribs or none; a place flushes its merged furniture batches
 rep("h = S.flat ? S.wallH : S.wallH * (0.85 + R() * 0.3);", "h = P.wallH || (S.flat ? S.wallH : S.wallH * (0.85 + R() * 0.3));")
 rep("const ribM = S.fxWall ? FXA.frame() :", "const ribM = S.ribM ? FXA[S.ribM]() : S.fxWall ? FXA.frame() :")

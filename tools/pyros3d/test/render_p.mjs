@@ -45,6 +45,7 @@ console.timeEnd('build');
 const G2W = (gx, gz) => full && full.unwarp ? full.unwarp(gx, gz) : [gx, gz];
 const ray = new THREE.Raycaster();
 const groundY0 = (x, z) => { ray.set(new THREE.Vector3(x, 200, z), new THREE.Vector3(0, -1, 0)); const h = ray.intersectObject(full.object, true).find((i) => i.object.isMesh); return h ? h.point.y : 0; };
+if (full && globalThis.PYDRILL) for (const b of PYDRILL.BITS) PYDRILL.place(THREE, scene, full.unwarp, groundY0, b); // the Bit by Bit drill bits, when pydrill.js is in the script list
 
 function lights(night) {
   const g = new THREE.Group();

@@ -17,7 +17,9 @@ Object.assign(PSTY, {
 const ppRoom = (w, d) => { const g = PLW(w, d); pRect(g, 1, 1, w - 2, d - 2, "."); return g; };
 const ppA = (X, Z) => (x, z, ry = 0, y = 0) => ({ abs: true, x: X(x), y, z: Z(z), ry });
 // a spot on an inside wall face, facing into the room (local +z points into the room)
-const ppWallAt = (A, W, D, side, u, y = 0) => side === "n" ? A(u, 1.02, 0, y) : side === "s" ? A(u, D - 1.02, Math.PI, y) : side === "w" ? A(1.02, u, Math.PI / 2, y) : A(W - 1.02, u, -Math.PI / 2, y);
+// (every spot is noted in PPWI, so the rough-wall pass below keeps the rock flat behind lamps, boards and veins)
+const PYRW = [], PPWI = [];
+const ppWallAt = (A, W, D, side, u, y = 0) => { const O = side === "n" ? A(u, 1.02, 0, y) : side === "s" ? A(u, D - 1.02, Math.PI, y) : side === "w" ? A(1.02, u, Math.PI / 2, y) : A(W - 1.02, u, -Math.PI / 2, y); PPWI.push(O); return O; };
 const ppHash = (x, z, k) => nh(x * 1.7 + k, z * 2.3 - k, k);
 const ppSides = (W, D, f) => { for (const side of ["n", "s", "w", "e"]) f(side, side === "n" || side === "s" ? W : D); };
 // floor tiles over every floor tile (heat-proof ceramic or riveted plate); runner(x, y) marks a darker strip
@@ -29,7 +31,7 @@ const ppGravel = (A, g, cols = ["#5a4a42", "#4a3c36", "#6a5850", "#3a302c"]) => 
     const n = 2 + Math.floor(ppHash(x, y, 9) * 4); for (let k = 0; k < n; k++) { const px = nW ? 0.15 + ppHash(x, y, 10 + k) * 0.35 : nE ? 0.5 + ppHash(x, y, 10 + k) * 0.35 : ppHash(x, y, 10 + k), pz = nN ? 0.15 + ppHash(x, y, 20 + k) * 0.35 : nS ? 0.5 + ppHash(x, y, 20 + k) * 0.35 : ppHash(x, y, 20 + k), s = 0.16 + ppHash(x, y, 30 + k) * 0.34;
       nnP("deco", A(x + px, y + pz), "lrock", 0, s * 0.18, 0, s, s * 0.55, s * 0.85, cols[(x + y + k) % 4], 0, ppHash(x, y, 40 + k) * 6, 0); if (ppHash(x, y, 50 + k) < 0.12) nnP("glow", A(x + px, y + pz), "ico0", 0.05, s * 0.3, 0, 0.09, 0.08, 0.09, PYC.ember); } } };
 // a mine timber set against a wall: post, cap, brace and lagging boards either side
-const ppSet = (O, h) => { nnBx("wood", O, 0, 0, 0.2, 0.32, h - 0.35, 0.32, "#5a3e2a"); nnBx("wood", O, 0, h - 0.45, 0.45, 0.42, 0.36, 1.05, "#4e3624"); nnP("wood", O, "box", 0, h - 1.05, 0.5, 0.16, 1.15, 0.16, "#5a3e2a", 0.75, 0, 0);
+const ppSet = (O, h) => { O.post = true; nnBx("wood", O, 0, 0, 0.2, 0.32, h - 0.35, 0.32, "#5a3e2a"); nnBx("wood", O, 0, h - 0.45, 0.45, 0.42, 0.36, 1.05, "#4e3624"); nnP("wood", O, "box", 0, h - 1.05, 0.5, 0.16, 1.15, 0.16, "#5a3e2a", 0.75, 0, 0);
   for (const s of [-1, 1]) for (let k = 0; k < 3; k++) nnBx("wood", O, s * 0.82, 0.45 + k * 1.15, 0.07, 1.3, 0.22, 0.06, ["#6a4a32", "#5e4230", "#72503a"][(k + (s > 0 ? 1 : 0)) % 3]);
   for (const y of [0.9, h - 0.8]) nnSp("metal", O, 0, y, 0.37, 0.04, "#2a2422"); };
 // a caged lamp: on a wall bracket, or hung from a cable
@@ -37,6 +39,43 @@ const ppWallLamp = (O, y = 2.7, z = 0.45, col = PYC.hot) => { nnBx("metal", O, 0
   for (let k = 0; k < 4; k++) { const a = (k / 4) * TAU + 0.4; nnBx("metal", O, Math.cos(a) * 0.12, y - 0.2, z + Math.sin(a) * 0.12, 0.02, 0.42, 0.02, "#3a3432"); } nnP("glow", O, "sph", 0, y, z, 0.17, 0.24, 0.17, col); };
 const ppHang = (O, y, top, col = PYC.hot) => { nnBx("deco", O, 0, y + 0.3, 0, 0.025, top - y - 0.3, 0.025, "#2a2422"); nnP("metal", O, "cone", 0, y + 0.3, 0, 0.5, 0.16, 0.5, "#3a3432"); nnP("metal", O, "cyl6", 0, y - 0.18, 0, 0.3, 0.05, 0.3, "#3a3432");
   for (let k = 0; k < 4; k++) { const a = (k / 4) * TAU; nnBx("metal", O, Math.cos(a) * 0.14, y - 0.18, Math.sin(a) * 0.14, 0.02, 0.42, 0.02, "#3a3432"); } nnP("glow", O, "sph", 0, y + 0.02, 0, 0.2, 0.28, 0.2, col); };
+// rough rock walls for the mine levels (rooms with rockWall): the wall blocks are cut finer, then pushed back into the rock, and a
+// little out, along one smooth noise field in world space, so neighbouring blocks stay joined with no cracks; the top edge goes ragged.
+// Doorways stay flat, and so does the rock behind anything fixed to the wall (lamps, boards, veins), so nothing hangs off a hollow;
+// a timber post only gets a shallow hollow. Outward bumps stay under 0.12 m, well inside the player's 0.36 m reach from the wall.
+// fractured mine rock, painted once: jittered cells (a 6 x 6 grid that wraps, so the picture tiles), each a flat face of its own tone that
+// is lit along its top and shaded at its foot, dark cracks between faces, grit and the odd ember-orange fleck (own random, so the map's R() is untouched)
+const ppRockT = () => PPROCK.t || (PPROCK.t = tex(256, 256, (g, w, h) => { let sd = 913; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647, n = 6, cs = w / n, pts = [];
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) pts.push([(i + 0.18 + r() * 0.64) * cs, (j + 0.18 + r() * 0.64) * cs, ["#6a5a50", "#5e4e46", "#76645a", "#64544a", "#7e6c60", "#584a42"][Math.floor(r() * 6)], 0.85 + r() * 0.3]);
+  const im = g.createImageData(w, h), D = im.data, c = new THREE.Color();
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const gi = Math.floor(x / cs), gj = Math.floor(y / cs); let d1 = 1e9, d2 = 1e9, b = null, by = 0;
+    for (let dj = -1; dj <= 1; dj++) for (let di = -1; di <= 1; di++) { const ii = (gi + di + n) % n, jj = (gj + dj + n) % n, p = pts[jj * n + ii], px = p[0] + (gi + di - ii) * cs, py = p[1] + (gj + dj - jj) * cs, d = Math.hypot(x - px, y - py);
+      if (d < d1) { d2 = d1; d1 = d; b = p; by = y - py; } else if (d < d2) d2 = d; }
+    const edge = d2 - d1, k = b[3] * (1 + 0.32 * Math.max(-1, Math.min(1, -by / (cs * 0.55)))) * (0.9 + 0.2 * r()) * (edge < 2.2 ? 0.28 : edge < 5 ? 0.65 + 0.07 * edge : 1);
+    c.set(b[2]); const o = (y * w + x) * 4, fl = r() < 0.0015; D[o] = Math.min(255, (fl ? 0.95 : c.r * k) * 255); D[o + 1] = Math.min(255, (fl ? 0.5 : c.g * k) * 255); D[o + 2] = Math.min(255, (fl ? 0.18 : c.b * k) * 255); D[o + 3] = 255; }
+  g.putImageData(im, 0, 0); }, [1, 1]));
+const PPROCK = {};
+const ppRough = (P, X, Z, g) => { const walls = PYRW.splice(0), fix = PPWI.splice(0); if (!walls.length) return;
+  const W = g[0].length, D = g.length, isW = (x, y) => x < 0 || y < 0 || x >= W || y >= D || g[y][x] === "#" || g[y][x] === " ";
+  const ss = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
+  // a smooth "into the rock" direction: the pull of the wall tiles round a point, weighted by distance
+  const inward = (wx, wz) => { const lx = wx - X(0), lz = wz - Z(0), ix = Math.floor(lx), iz = Math.floor(lz); let nx = 0, nz = 0;
+    for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) { const tx = ix + dx, tz = iz + dy; if (!isW(tx, tz)) continue; const ox = tx + 0.5 - lx, oz = tz + 0.5 - lz, w = Math.exp(-(ox * ox + oz * oz) / 1.2); nx += ox * w; nz += oz * w; }
+    const l = Math.hypot(nx, nz); return l > 1e-4 ? [nx / l, nz / l] : [0, 0]; };
+  const doors = (P.portals || []).map((q) => [X(q.t[0]), Z(q.t[1])]), cc = new THREE.Color();
+  // each face is mapped by its own box side (x faces run along z, z faces along x, tops flat), so the rock picture never smears into streaks
+  // one copy of the wall material that takes vertex colours: hollows go darker and bulges catch a little more light, and the map doubles as a bump map
+  const mat = walls[0].material.clone(), rt = ppRockT(); mat.vertexColors = true; mat.map = rt; mat.bumpMap = rt; mat.bumpScale = 3; mat.color.set(P.style === "pydeep" ? "#c4b2aa" : "#e0d4cc");
+  for (const m of walls) { const geo = m.geometry, Pp = geo.attributes.position, mx = m.position.x, my = m.position.y, mz = m.position.z, C = new Float32Array(Pp.count * 3), UV = new Float32Array(Pp.count * 2); geo.computeBoundingBox(); const top = geo.boundingBox.max.y - 0.05;
+    const N0 = geo.attributes.normal;
+    for (let i = 0; i < Pp.count; i++) { const ly = Pp.getY(i), wx = Pp.getX(i) + mx, wy = ly + my, wz = Pp.getZ(i) + mz; let k = 1;
+      for (const [dx, dz] of doors) k = Math.min(k, ss(1.8, 3.2, Math.hypot(wx - dx, wz - dz)));
+      for (const f of fix) { const d = Math.hypot(wx - f.x, wz - f.z); k = Math.min(k, f.post ? 0.45 + 0.55 * ss(0.25, 0.75, d) : ss(0.75, 1.5, d)); }
+      const t = 0.7 * fbm(wx * 0.75 + 13.1, wy * 0.6, wz * 0.75 - 7.3) + 0.6 * fbm(wx * 0.32 - 4.4, wy * 0.3 + 2.2, wz * 0.32 + 9.9), into = Math.max(-0.1, t > 0 ? t * 0.62 : t * 0.16) * k, [nx, nz] = inward(wx, wz);
+      Pp.setXYZ(i, Pp.getX(i) + nx * into, ly + (ly > top ? k * (0.12 + fbm(wx * 1.3, 4.2, wz * 1.3) * 0.5) : 0), Pp.getZ(i) + nz * into);
+      const sh = (into > 0 ? 1 - 0.55 * Math.min(1, into / 0.45) : 1 + 0.3 * Math.min(1, -into / 0.1)) * (0.88 + 0.24 * fbm(wx * 2.1, wy * 2.1, wz * 2.1)) * (0.7 + 0.3 * ss(0, 1.1, wy));
+      C[i * 3] = C[i * 3 + 1] = C[i * 3 + 2] = sh; const fx = Math.abs(N0.getX(i)), fy = Math.abs(N0.getY(i)); UV[i * 2] = (fy > 0.5 ? wx : fx > 0.5 ? wz : wx) / 3.2; UV[i * 2 + 1] = (fy > 0.5 ? wz : wy) / 3.2; }
+    Pp.needsUpdate = true; geo.setAttribute("color", new THREE.BufferAttribute(C, 3)); geo.setAttribute("uv", new THREE.BufferAttribute(UV, 2)); geo.computeVertexNormals(); geo.computeBoundingBox(); geo.computeBoundingSphere(); m.material = mat; } };
 // rails and sleepers along a polyline of floor points
 const ppRails = (A, pts, col = "#6a625e") => { for (let i = 0; i + 1 < pts.length; i++) { const [x0, z0] = pts[i], [x1, z1] = pts[i + 1], L = Math.hypot(x1 - x0, z1 - z0), O = A((x0 + x1) / 2, (z0 + z1) / 2, Math.atan2(x1 - x0, z1 - z0));
     for (const s of [-0.38, 0.38]) nnBx("metal", O, s, 0, 0, 0.07, 0.09, L + 0.08, col); for (let t = -L / 2 + 0.25; t < L / 2; t += 0.7) nnBx("wood", O, 0, 0, t, 1.15, 0.05, 0.22, ["#4a3424", "#3e2c1e", "#54402e"][Math.floor(ppHash(O.x + t, O.z, 3) * 3)]); } };

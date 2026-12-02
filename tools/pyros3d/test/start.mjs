@@ -42,10 +42,11 @@ win.window = win; win.self = win; win.globalThis = win; win.top = win;
 const ctx = vm.createContext(win);
 process.on('uncaughtException', (e) => errs.push('uncaught: ' + (e.stack || e).toString().split('\n').slice(0, 3).join(' | ')));
 process.on('unhandledRejection', (e) => errs.push('rejection: ' + ((e && e.stack) || e).toString().split('\n').slice(0, 3).join(' | ')));
-const scripts = [...fs.readFileSync(DIR + '/index.html', 'utf8').matchAll(/<script src="([^"?]+)/g)].map((m) => m[1]).filter((f) => !((f === 'glyphos.js' && WORLD !== 'glyphos') || (f === 'pyros.js' && WORLD !== 'pyros'))); // the live index.html order, with the world's own map file
+const scripts = [...fs.readFileSync(DIR + '/index.html', 'utf8').matchAll(/<script src="([^"?]+)/g)].map((m) => m[1]).filter((f) => !((f === 'glyphos.js' && WORLD !== 'glyphos') || ((f === 'pyros.js' || f === 'pydrill.js') && WORLD !== 'pyros'))); // the live index.html order, with the world's own map files
 for (const s of scripts) { if (process.env.TRACE) console.log('load', s, ((Date.now() - t0) / 1000).toFixed(1)); try { vm.runInContext(fs.readFileSync(DIR + '/' + s, 'utf8'), ctx, { filename: s }); } catch (e) { errs.push(s + ': ' + e.stack.split('\n').slice(0, 3).join(' | ')); } }
 log('WORLD', win.WORLD, 'GLY', win.GLY, 'PYR', win.PYR, 'NEO', win.NEO);
 const LIMIT = +(process.env.START_LIMIT || 90) * 1000; try { await Promise.race([win.startGame().then(() => log('startGame resolved after', ((Date.now() - t0) / 1000).toFixed(1), 's')), new Promise((r) => setTimeout(() => { log('startGame still pending after', LIMIT / 1000, 's (scene ' + (win.GAME && win.GAME.scene) + ')'); r(); }, LIMIT))]); } catch (e) { errs.push('startGame: ' + e.stack.split('\n').slice(0, 4).join(' | ')); }
 await new Promise((r) => setTimeout(r, 4000));
+if (process.env.AFTER) { try { const res = await vm.runInContext(fs.readFileSync(process.env.AFTER, 'utf8'), ctx, { filename: 'after' }); for (const l of [].concat(res || [])) log('after:', l); } catch (e) { errs.push('after: ' + e.stack.split('\n').slice(0, 3).join(' | ')); } } // optional extra checks run inside the game (AFTER=<script>)
 log('frames', frames, 'errors', errs.length, 'model stubs', modelStubs); for (const e of [...new Set(errs)].slice(0, 12)) log('  ', e);
 process.exit(0);

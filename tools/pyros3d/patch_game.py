@@ -46,17 +46,23 @@ rep('P={gly:[[1.03,1,.95],[.014,.008,0]],', 'P={pyr:[[1.04,.99,.94],[.016,.006,0
 # help title and the F9 tester-travel world list
 rep('v.textContent=GY1?"Glyphos', 'v.textContent=PY1?"Pyros \\u2014 Gate Mouth Ledge":GY1?"Glyphos')
 rep('["glyphos","Glyphos (preview)"]]', '["glyphos","Glyphos (preview)"],["pyros","Pyros (preview)"]]')
+# the stub story (Neonis, Glyphos, Pyros) gets three optional hooks and hands its game and RPG objects to an add-on:
+# pydrill.js uses them for the Bit by Bit quest and the Drill Key (E to pick up or read, the hint line, a per-frame tick)
+rep('function _v(s,e){let t=', 'function _v(s,e){window.STORYAPI={s,e};let t=')
+rep('{ST:t,update:n=>{},blocked:(n,i)=>!1,talk:()=>!1,hint:()=>null,key:n=>!1,busy:()=>!1}',
+    '{ST:t,update:n=>{window.STORYTICK&&window.STORYTICK(n)},blocked:(n,i)=>!1,talk:()=>!!(window.STORYTALK&&window.STORYTALK()),hint:()=>window.STORYHINT?window.STORYHINT():null,key:n=>!1,busy:()=>!1}')
 open(p, 'w', encoding="utf8").write(s)
 # index.html: load pyros.js (1.5 MB) only when the game is going to Pyros, beside the Glyphos loader
 p = root + '/sporeholm3d/index.html'; s = open(p, encoding="utf8").read()
 if 'pyros.js' not in s:
     rep('var W=["sporeholm","dustara","ferrox","thalassa","neonis","glyphos"]', 'var W=["sporeholm","dustara","ferrox","thalassa","neonis","glyphos","pyros"]')
     m = re.search(r"if\(w===\"glyphos\"\)document\.write\('<script src=\"glyphos\.js\?v=[A-Za-z0-9]+\"><\\/script>'\)", s); a = m.group(0)
-    rep(a, a + ";if(w===\"pyros\")document.write('<script src=\"pyros.js?v=py1\"><\\/script>')")
+    rep(a, a + ";if(w===\"pyros\")document.write('<script src=\"pyros.js?v=py2\"><\\/script><script src=\"pydrill.js?v=pd1\"><\\/script>')")
+    rep('battlestage.js?v=bs2', 'battlestage.js?v=bs3')
     open(p, 'w', encoding="utf8").write(s)
-# battle stage: Pyros battles use the Ferrox volcanic painting until Pyros has its own
+# battle stage: Pyros battles use their own band and floor cut from art/scenes/pyros_battle.jpg
 p = root + '/sporeholm3d/battlestage.js'; s = open(p, encoding="utf8").read()
 if 'pyros' not in s:
-    rep("var w=(window.WORLD||'sporeholm')+'';\n    return /^(", "var w=(window.WORLD||'sporeholm')+'';\n    if(w==='pyros')return 'ferrox';\n    return /^(")
+    rep("|thalassa|neonis|glyphos)$/", "|thalassa|neonis|glyphos|pyros)$/")
     open(p, 'w', encoding="utf8").write(s)
 print('patched')
