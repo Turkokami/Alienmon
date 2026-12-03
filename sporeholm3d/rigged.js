@@ -1,10 +1,10 @@
 /* Rigged-model test (preview only). Loads the new rigged copies of the first-5-level Alienmon for battles, and the new rigged
    characters' own idle/walk/run. Add ?rig=0 to the address to play with the old models for comparison. */
 (function(){if(/[?&]rig=0/.test(location.search))return;var A={
-"br_rig_blinkit": "url:m/rig/br_rig_blinkit.f7784026.glb",
+"br_rig_blinkit": "url:m/rig/br_rig_blinkit.a2608991.glb",
 "br_rig_bogeel": "url:m/rig/br_rig_bogeel.ee4a21c3.glb",
 "br_rig_cactling": "url:m/rig/br_rig_cactling.e6ceb972.glb",
-"br_rig_chirpod": "url:m/rig/br_rig_chirpod.67e7c189.glb",
+"br_rig_chirpod": "url:m/rig/br_rig_chirpod.0f5ad0fa.glb",
 "br_rig_cogglet": "url:m/rig/br_rig_cogglet.26edf012.glb",
 "br_rig_coilet": "url:m/rig/br_rig_coilet.9888d44c.glb",
 "br_rig_drippit": "url:m/rig/br_rig_drippit.37034cf5.glb",
@@ -12,15 +12,15 @@
 "br_rig_fizzle": "url:m/rig/br_rig_fizzle.fffc8c68.glb",
 "br_rig_fizzlord": "url:m/rig/br_rig_fizzlord.e8858be7.glb",
 "br_rig_gleamgrub": "url:m/rig/br_rig_gleamgrub.db297197.glb",
-"br_rig_gloopa": "url:m/rig/br_rig_gloopa.e65affb8.glb",
+"br_rig_gloopa": "url:m/rig/br_rig_gloopa.0a7f315e.glb",
 "br_rig_hivemaw": "url:m/rig/br_rig_hivemaw.3a0f5417.glb",
 "br_rig_liftant": "url:m/rig/br_rig_liftant.79be387e.glb",
 "br_rig_magnub": "url:m/rig/br_rig_magnub.cd59bef9.glb",
-"br_rig_pebblet": "url:m/rig/br_rig_pebblet.b60e2a1a.glb",
+"br_rig_pebblet": "url:m/rig/br_rig_pebblet.ddd79d83.glb",
 "br_rig_skitterbit": "url:m/rig/br_rig_skitterbit.ef603577.glb",
 "br_rig_skitterdrone": "url:m/rig/br_rig_skitterdrone.77e4ae7d.glb",
 "br_rig_spindyn": "url:m/rig/br_rig_spindyn.c6d89863.glb",
-"br_rig_sporix": "url:m/rig/br_rig_sporix.f57c8e94.glb",
+"br_rig_sporix": "url:m/rig/br_rig_sporix.2cd47490.glb",
 "br_rig_tiktrill": "url:m/rig/br_rig_tiktrill.d64a0d7e.glb",
 "tr_d002_sola_reyes": "url:m/rig/tr_d002_sola_reyes.86b34eff.glb",
 "tr_d003_mom": "url:m/rig/tr_d003_mom.f88bdd25.glb",
@@ -74,11 +74,11 @@
 "tr_d052_heat_shield_caravan_escort": "url:m/rig/tr_d052_heat_shield_caravan_escort.10968c17.glb",
 "tr_d053_dune_seed_custodian": "url:m/rig/tr_d053_dune_seed_custodian.51bd70aa.glb",
 "tr_d054_saltstorm_shelter_builder": "url:m/rig/tr_d054_saltstorm_shelter_builder.289e7b67.glb",
-"tr_n2_story_fenna": "url:m/rig/tr_n2_story_fenna.0e0b7a36.glb",
-"tr_n2_story_kit": "url:m/rig/tr_n2_story_kit.27a21a65.glb",
+"tr_n2_story_fenna": "url:m/rig/tr_n2_story_fenna.448b0c7a.glb",
+"tr_n2_story_kit": "url:m/rig/tr_n2_story_kit.370cdba0.glb",
 "tr_n2_story_pell": "url:m/rig/tr_n2_story_pell.5797e39a.glb",
 "tr_n2_story_sola": "url:m/rig/tr_n2_story_sola.7ceb0ec9.glb",
 "tr_n2_story_strand": "url:m/rig/tr_n2_story_strand.59ffb0c9.glb",
-"tr_r2_kid": "url:m/rig/tr_r2_kid.5ca64939.glb"
+"tr_r2_kid": "url:m/rig/tr_r2_kid.cf3ea058.glb"
 };for(var k in A)window.ASSETS.glb[k]=A[k];
 window.RIGGED={"Blinkit": "br_rig_blinkit", "Bogeel": "br_rig_bogeel", "Cactling": "br_rig_cactling", "Chirpod": "br_rig_chirpod", "Cogglet": "br_rig_cogglet", "Coilet": "br_rig_coilet", "Drippit": "br_rig_drippit", "Dunetrot": "br_rig_dunetrot", "Fizzle": "br_rig_fizzle", "Fizzlord": "br_rig_fizzlord", "Gleamgrub": "br_rig_gleamgrub", "Gloopa": "br_rig_gloopa", "Hivemaw": "br_rig_hivemaw", "Liftant": "br_rig_liftant", "Magnub": "br_rig_magnub", "Pebblet": "br_rig_pebblet", "Skitterbit": "br_rig_skitterbit", "Skitterdrone": "br_rig_skitterdrone", "Spindyn": "br_rig_spindyn", "Sporix": "br_rig_sporix", "Tiktrill": "br_rig_tiktrill"};window.RIGMAP={"lo_blinkit": "br_rig_blinkit", "n4_bogeel": "br_rig_bogeel", "n3_cactling": "br_rig_cactling", "lo_chirpod": "br_rig_chirpod", "lo_cogglet": "br_rig_cogglet", "lo_coilet": "br_rig_coilet", "n4_drippit": "br_rig_drippit", "lo_dunetrot": "br_rig_dunetrot", "lo_fizzle": "br_rig_fizzle", "lo_fizzlord": "br_rig_fizzlord", "lo_gleamgrub": "br_rig_gleamgrub", "lo_gloopa": "br_rig_gloopa", "lo_hivemaw": "br_rig_hivemaw", "lo_liftant": "br_rig_liftant", "lo_magnub": "br_rig_magnub", "lo_pebblet": "br_rig_pebblet", "lo_skitterbit": "br_rig_skitterbit", "n5_skitterdrone": "br_rig_skitterdrone", "lo_spindyn": "br_rig_spindyn", "lo_sporix": "br_rig_sporix", "lo_tiktrill": "br_rig_tiktrill"};window.YAWFIX=Object.assign(window.YAWFIX||{},{"br_rig_chirpod": -1.5708, "br_rig_gloopa": -1.5708});})();

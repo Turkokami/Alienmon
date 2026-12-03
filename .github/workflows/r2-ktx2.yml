@@ -1,0 +1,61 @@
+# Makes compressed-texture (KTX2) copies of the 3D game's models on Cloudflare R2, in the folder ktx2/ of the bucket
+# alienmon-assets, and the list ktx2/index.json the game reads. The game loads these copies on Medium, Low and phones,
+# and the originals on High or whenever a copy is missing. Originals are never changed or deleted.
+# Only models that changed or are new get converted, so later runs are short.
+# Needs the repo secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID; until they exist it does nothing.
+name: Compressed game art on Cloudflare R2
+on:
+  push:
+    branches: [maps-v2]
+    paths:
+      - '.github/workflows/r2-ktx2.yml'
+      - 'tools/r2/ktx2.mjs'
+      - 'sporeholm3d/assets.js'
+      - 'sporeholm3d/newmons.js'
+      - 'sporeholm3d/rigged.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: r2-ktx2
+  cancel-in-progress: false
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      R2_BUCKET: alienmon-assets
+    steps:
+      - name: Check the Cloudflare secrets are set
+        id: keys
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "The Cloudflare secrets are not set yet, so there is nothing to convert." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "ready=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.keys.outputs.ready == 'yes'
+        with:
+          sparse-checkout: |
+            sporeholm3d/assets.js
+            sporeholm3d/newmons.js
+            sporeholm3d/rigged.js
+            sporeholm3d/m
+            tools/r2
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        if: steps.keys.outputs.ready == 'yes'
+        with:
+          node-version: '22'
+      - name: Install the converter and wrangler
+        if: steps.keys.outputs.ready == 'yes'
+        run: |
+          npm install -g --no-fund --no-audit wrangler@4.169.0
+          npm install --prefix tools/r2 --no-save --no-fund --no-audit @gltf-transform/core@4.5.1 @gltf-transform/extensions@4.5.1 ktx2-encoder@0.6.0 sharp@0.35.5
+      - name: Convert, upload and check every model
+        if: steps.keys.outputs.ready == 'yes'
+        run: node tools/r2/ktx2.mjs

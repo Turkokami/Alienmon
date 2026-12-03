@@ -1,0 +1,669 @@
+{
+ "about": "Pyros townsfolk: the 35 people from the Pyros T-pose model sheets (Tripo, then game-ready, UniRig and transfer_rig onto Rook's skeleton with idle_v2/walk_v2/run_v2). npcs.mjs snaps each 'at' (scene-local tiles; story places use the room's own tiles) to standable ground and writes sporeholm3d/pynpc.js. 'studio' is the Squatch Studio model id of the source render. Story actors carry sid (pystory.js drives them by it), pin (stand exactly on 'at'), stay (no wandering), model (a fixed model key already in the game, no studio model needed) or modelOf (reuse another entry's model).",
+ "npcs": [
+  {
+   "n": 1,
+   "key": "py01_valve_keeper",
+   "studio": "rnd_b5c5aed69a714e22",
+   "name": "Valve Keeper Orrin",
+   "scene": "SVF",
+   "at": [
+    14.5,
+    13.5
+   ],
+   "h": 1.7,
+   "lines": [
+    "Every vent in this field has a valve, and every valve has a mood. I keep them all happy.",
+    "If a gauge needle climbs past the red line, don't stand there reading it. Walk away. Quickly."
+   ]
+  },
+  {
+   "n": 2,
+   "key": "py02_glassblower",
+   "studio": "rnd_7035c1016e324cc8",
+   "name": "Old Basalt",
+   "scene": "AR",
+   "at": [
+    20.5,
+    17.0
+   ],
+   "h": 1.72,
+   "lines": [
+    "The Great Lift's older than I am, and I'm older than dirt.",
+    "Mind the cage door. It bites."
+   ],
+   "sid": "basalt",
+   "stay": true
+  },
+  {
+   "n": 3,
+   "key": "py03_cook",
+   "studio": "rnd_14793e5e38b144ce",
+   "name": "Cook Marla",
+   "scene": "MR",
+   "at": [
+    12.5,
+    23
+   ],
+   "h": 1.68,
+   "lines": [
+    "Lava-baked rockroot! Crunchy outside, molten inside. Let it cool before you bite.",
+    "The heat-glazed bowls keep it hot all the way down the Great Lift."
+   ]
+  },
+  {
+   "n": 4,
+   "key": "py04_obsidian_carver",
+   "studio": "rnd_46df08f124bd48e2",
+   "name": "Carver Sol",
+   "scene": "pyB2",
+   "at": [
+    22.5,
+    6.0
+   ],
+   "h": 1.7,
+   "lines": [
+    "Brick and Ona were warm-ups. I'm the real deal.",
+    "Obsidian keeps an edge forever. So do I."
+   ],
+   "sid": "sol",
+   "place": true,
+   "pin": true,
+   "stay": true
+  },
+  {
+   "n": 5,
+   "key": "py05_vent_listener",
+   "studio": "rnd_65aaec58190b4975",
+   "name": "Vent Listener Juno",
+   "scene": "CRP",
+   "at": [
+    13,
+    17.5
+   ],
+   "h": 1.7,
+   "lines": [
+    "Shh. Hear that low hum under the hiss? The crater breathes in a rhythm.",
+    "I've recorded every vent on this rim. The big one past the warning posts sings off-key lately."
+   ]
+  },
+  {
+   "n": 6,
+   "key": "py06_ashbrick_layer",
+   "studio": "rnd_cbd1924a5ec84987",
+   "name": "Bricklayer Tamm",
+   "scene": "LH",
+   "at": [
+    10.5,
+    15.5
+   ],
+   "h": 1.68,
+   "lines": [
+    "Ashbrick is volcano dust, clay and a long bake. Stacks up stronger than basalt.",
+    "Half the homes on this lane are my bricks. The other half wish they were."
+   ]
+  },
+  {
+   "n": 7,
+   "key": "py07_radiator_fixer",
+   "studio": "rnd_903b76fd71164142",
+   "name": "Radiator Fixer Coll",
+   "scene": "LS",
+   "at": [
+    26,
+    15.5
+   ],
+   "h": 1.7,
+   "lines": [
+    "Copper fins, steam lines, a bucket of coolant. Every house in Cinder Hollow needs cooling more than heating.",
+    "Hear a pipe knocking at night? That's not a ghost. That's a loose bracket. Call me."
+   ]
+  },
+  {
+   "n": 8,
+   "key": "py08_chili_grower",
+   "studio": "rnd_9c9b28c4d5144f3d",
+   "name": "Chili Grower Saffi",
+   "scene": "RF",
+   "at": [
+    16.5,
+    13.5
+   ],
+   "h": 1.68,
+   "lines": [
+    "Ember chilis love the ash. The hotter the soil, the hotter the pepper.",
+    "Rockroot keeps the farm fed. The chilis keep it awake."
+   ]
+  },
+  {
+   "n": 9,
+   "key": "py09_museum_pupil",
+   "studio": "rnd_6d9e916efc374d03",
+   "name": "Pupil Pip",
+   "scene": "pyT1",
+   "at": [
+    4.6,
+    12.6
+   ],
+   "h": 1.3,
+   "place": true,
+   "lines": [
+    "Our class came up to see the Relay Tower! Teacher says the Keeper's rocks are older than the town.",
+    "I touched a cooled lava bomb in the lobby. It was still warm!"
+   ]
+  },
+  {
+   "n": 10,
+   "key": "py10_tile_merchant",
+   "studio": "rnd_d2727a8d0d224166",
+   "name": "Tile Merchant Bettan",
+   "scene": "MR",
+   "at": [
+    23,
+    16.5
+   ],
+   "h": 1.66,
+   "lines": [
+    "Hex tiles cut straight from the basalt columns. Every one a perfect six sides.",
+    "Nature does the cutting. I just do the selling."
+   ]
+  },
+  {
+   "n": 11,
+   "key": "py11_kiln_stoker",
+   "studio": "rnd_e64df2177c6b40ff",
+   "name": "Kiln Stoker Tobin",
+   "scene": "FY",
+   "at": [
+    15,
+    22.5
+   ],
+   "h": 1.7,
+   "lines": [
+    "Coal in, ash out, all day long. A forge fire is a hungry Alienmon that never evolves.",
+    "Stand back a step. Your eyebrows will thank me."
+   ]
+  },
+  {
+   "n": 12,
+   "key": "py12_lift_operator",
+   "studio": "rnd_7688def45dc94117",
+   "name": "Lift Operator Garro",
+   "scene": "pyLift",
+   "at": [
+    10.6,
+    5.2
+   ],
+   "h": 1.74,
+   "place": true,
+   "lines": [
+    "Hold the rail and keep your hands inside the cage. The Great Lift has never dropped anyone. Yet.",
+    "B1 is the first stop. The deeper you ride, the warmer it gets."
+   ]
+  },
+  {
+   "n": 13,
+   "key": "py13_blanket_stitcher",
+   "studio": "rnd_501f2820d4c845b4",
+   "name": "Blanket Stitcher Rosa",
+   "scene": "LS",
+   "at": [
+    20.5,
+    11
+   ],
+   "h": 1.68,
+   "lines": [
+    "Cooling blankets for the Ember Clinic. Soaked in spring water, stitched with heat-thread.",
+    "Wrap a tired partner in one and they'll be snoring in a minute."
+   ]
+  },
+  {
+   "n": 14,
+   "key": "py14_weather_reader",
+   "studio": "rnd_9a7dfee408104d0a",
+   "name": "Apprentice Rara",
+   "scene": "pyTrial",
+   "at": [
+    12.4,
+    5.5
+   ],
+   "h": 1.7,
+   "place": true,
+   "lines": [
+    "Basalt's apprentices hold this floor.",
+    "Read the heat before you read your opponent."
+   ],
+   "sid": "rara",
+   "pin": true,
+   "stay": true
+  },
+  {
+   "n": 15,
+   "key": "py15_pond_tender",
+   "studio": "rnd_355cb7efb22b4791",
+   "name": "Pond Tender Ludo",
+   "scene": "HST",
+   "at": [
+    20.5,
+    21
+   ],
+   "h": 1.7,
+   "lines": [
+    "The cooling ponds take spring water from scalding to just right. Mostly.",
+    "Dip a toe first. Always a toe first."
+   ]
+  },
+  {
+   "n": 16,
+   "key": "py16_bootmaker",
+   "studio": "rnd_35f8c66642844235",
+   "name": "Bootmaker Haldor",
+   "scene": "FY",
+   "at": [
+    9,
+    15
+   ],
+   "h": 1.8,
+   "lines": [
+    "Fireproof soles: three layers of cured hide and a ceramic plate. Walk on cinders all day.",
+    "Your shoes? Hm. Come back before they melt."
+   ]
+  },
+  {
+   "n": 17,
+   "key": "py17_pigment_grinder",
+   "studio": "rnd_ce84813689e34967",
+   "name": "Pigment Grinder Ocha",
+   "scene": "MR",
+   "at": [
+    6.5,
+    16.5
+   ],
+   "h": 1.66,
+   "lines": [
+    "Red ochre from the Sulfur Pits, ground fine. Every painted door in town started in my mortar.",
+    "Careful, it stains. Ask anyone in Cinder Hollow with pink hands."
+   ]
+  },
+  {
+   "n": 18,
+   "key": "py18_cinder_kid",
+   "studio": "rnd_4457b03382f84752",
+   "name": "Cinder Kid Tibo",
+   "scene": "QC",
+   "at": [
+    12.5,
+    18.5
+   ],
+   "h": 1.25,
+   "lines": [
+    "When I grow up I'm catching a Cinderhound and riding it down the rail line!",
+    "...Mom says no."
+   ]
+  },
+  {
+   "n": 19,
+   "key": "py19_spring_keeper",
+   "studio": "rnd_81e1c26b1fce4be1",
+   "name": "Spring Keeper Mira",
+   "scene": "HST",
+   "at": [
+    18.5,
+    13.5
+   ],
+   "h": 1.7,
+   "lines": [
+    "Welcome to the Hot Spring Terraces. Towels are free, steam is free, and the view is the best on Pyros.",
+    "Soak for ten minutes and you'll forget every battle you ever lost."
+   ]
+  },
+  {
+   "n": 20,
+   "key": "py20_pipe_musician",
+   "studio": "rnd_d381ea5727c445f8",
+   "name": "Pipe Musician Lark",
+   "scene": "QC",
+   "at": [
+    17.5,
+    9
+   ],
+   "h": 1.7,
+   "lines": [
+    "Heatpipes sing when the steam runs through them. I just tell the steam where to go.",
+    "Stay a while. The next song is about the day the Great Lift got stuck."
+   ]
+  },
+  {
+   "n": 21,
+   "key": "py21_lamplighter",
+   "studio": "rnd_db2c6099d0574132",
+   "name": "Lamplighter Cass",
+   "scene": "LS",
+   "at": [
+    9.5,
+    11
+   ],
+   "h": 1.7,
+   "lines": [
+    "Every lamp in Lift Square burns a cinder from the volcano. I light them one by one.",
+    "When the ash rolls in, the lamps are how you find your way home."
+   ]
+  },
+  {
+   "n": 22,
+   "key": "py22_sketch_student",
+   "studio": "rnd_c0ddb6e8418a4584",
+   "name": "Apprentice Trolo",
+   "scene": "pyTrial",
+   "at": [
+    4.6,
+    5.5
+   ],
+   "h": 1.62,
+   "lines": [
+    "Beat us both and the Keeper Room is yours.",
+    "I sketch every battle. Yours is next."
+   ],
+   "sid": "trolo",
+   "place": true,
+   "pin": true,
+   "stay": true
+  },
+  {
+   "n": 23,
+   "key": "py23_battery_tester",
+   "studio": "rnd_ae0843595ed944b2",
+   "name": "Battery Tester Ondo",
+   "scene": "ILP",
+   "at": [
+    21.5,
+    12.5
+   ],
+   "h": 1.66,
+   "lines": [
+    "Thermal cells charge right off the ground here. Ships land at the pad just to fill up.",
+    "This one reads full. This one reads... warm. That's a word for it."
+   ]
+  },
+  {
+   "n": 24,
+   "key": "py24_wool_weaver",
+   "studio": "rnd_b626d1b61aa74919",
+   "name": "Wool Weaver Hessa",
+   "scene": "LH",
+   "at": [
+    19.5,
+    16
+   ],
+   "h": 1.66,
+   "lines": [
+    "Spin hot rock into thread and you get rock wool. Fireproof, itchy and very warm.",
+    "Every miner's scarf in town came off my wheel."
+   ]
+  },
+  {
+   "n": 25,
+   "key": "py25_vent_sweep",
+   "studio": "rnd_c328b5679b7d41bb",
+   "name": "Vent Sweep Dob",
+   "scene": "pyB2",
+   "at": [
+    4.5,
+    14.5
+   ],
+   "h": 1.66,
+   "place": true,
+   "lines": [
+    "Mine vents clog with soot faster than any chimney in town. Somebody has to crawl up them.",
+    "If you see a cloud of black dust with legs, that's just me."
+   ]
+  },
+  {
+   "n": 26,
+   "key": "py26_eruption_scout",
+   "studio": "rnd_4d5874f490de4be6",
+   "name": "Eruption Scout Varra",
+   "scene": "pyB3",
+   "at": [
+    21.0,
+    3.4
+   ],
+   "h": 1.74,
+   "place": true,
+   "lines": [
+    "I map where the magma moves under the mines. It's moving more than it should.",
+    "The vent shaft comes out on the ledge below the crater. Mind the steam."
+   ]
+  },
+  {
+   "n": 27,
+   "key": "py27_rescue_captain",
+   "studio": "rnd_e0e07259e3534eed",
+   "name": "Rescue Captain Hale",
+   "scene": "AR",
+   "at": [
+    15.5,
+    15.5
+   ],
+   "h": 1.74,
+   "lines": [
+    "Ash Run Rescue. If anyone gets stuck below, my crew goes down after them.",
+    "Riding the Great Lift? Tell someone first. We're the ones who come looking."
+   ]
+  },
+  {
+   "n": 28,
+   "key": "py28_tunnel_guide",
+   "studio": "rnd_125b41f2c6b04a6e",
+   "name": "Tunnel Guide Ketter",
+   "scene": "pyB1",
+   "at": [
+    10.4,
+    4.3
+   ],
+   "h": 1.72,
+   "place": true,
+   "lines": [
+    "Welcome to B1. Cooling packs on, lamps lit, and follow the chalk arrows.",
+    "Mosaik nest in the walls down here. They're shy, until they aren't."
+   ]
+  },
+  {
+   "n": 29,
+   "key": "py29_channel_engineer",
+   "studio": "rnd_d41d46b5320e444a",
+   "name": "Miner Brick",
+   "scene": "pyB1",
+   "at": [
+    7.5,
+    11.5
+   ],
+   "h": 1.7,
+   "lines": [
+    "Down here, only the tough survive.",
+    "Lava miners don't take breaks. We take naps between eruptions."
+   ],
+   "sid": "brick",
+   "place": true,
+   "pin": true,
+   "stay": true
+  },
+  {
+   "n": 30,
+   "key": "py30_fire_warden",
+   "studio": "rnd_7be8f2948195405c",
+   "name": "Crew Chief Tova",
+   "scene": "pyB3",
+   "at": [
+    18.5,
+    8.0
+   ],
+   "h": 1.64,
+   "lines": [
+    "I run the deep crew. Nobody runs me.",
+    "Heat's up today. Keep your team watered."
+   ],
+   "sid": "tova",
+   "place": true,
+   "pin": true,
+   "stay": true
+  },
+  {
+   "n": 31,
+   "key": "py31_ash_elder",
+   "studio": "rnd_b42a32ec384d48e3",
+   "name": "Ash Elder Maura",
+   "scene": "QC",
+   "at": [
+    12,
+    10.5
+   ],
+   "h": 1.6,
+   "lines": [
+    "I crossed the Glass Fields when the Relay Tower was still scaffolding. Old Basalt was a young man then.",
+    "The mountain gives and the mountain takes. Respect the heat and it will keep you warm."
+   ]
+  },
+  {
+   "n": 32,
+   "key": "py32_drill_operator",
+   "studio": "rnd_a156c9c045064169",
+   "name": "Driller Ona",
+   "scene": "pyB2",
+   "at": [
+    7.0,
+    5.5
+   ],
+   "h": 1.72,
+   "lines": [
+    "My drill's never lost a fight!",
+    "Hear that whine? That's a happy drill."
+   ],
+   "sid": "ona",
+   "place": true,
+   "pin": true,
+   "stay": true
+  },
+  {
+   "n": 33,
+   "key": "py33_forge_chief",
+   "studio": "rnd_a045a0a636d24241",
+   "name": "Forge Chief Hadra",
+   "scene": "FY",
+   "at": [
+    9.5,
+    11
+   ],
+   "h": 1.72,
+   "lines": [
+    "Forge Hall has been lit for two hundred years. Not one day cold.",
+    "Bring me ore from the Deep Mines and I'll show you what real heat can do."
+   ]
+  },
+  {
+   "n": 34,
+   "key": "py34_seed_keeper",
+   "studio": "rnd_1faeb0bbdf51465c",
+   "name": "Seed Keeper Liss",
+   "scene": "EHG",
+   "at": [
+    11,
+    15.5
+   ],
+   "h": 1.68,
+   "lines": [
+    "Fire oaks only drop their seeds after a burn. I keep a few safe in case the grove ever needs them.",
+    "Something small and fluffy keeps stealing acorns. An Ashpup, I'd bet."
+   ]
+  },
+  {
+   "n": 35,
+   "key": "py35_beacon_tender",
+   "studio": "rnd_27ead7d3b7f345ac",
+   "name": "Beacon Tender Kip",
+   "scene": "RY",
+   "at": [
+    16,
+    16.5
+   ],
+   "h": 1.68,
+   "lines": [
+    "When the steam lies thick on the tracks, my beacons tell the carts where to stop.",
+    "Green means go, red means stop, and orange means run."
+   ]
+  },
+  {
+   "n": 36,
+   "key": "story_basalt_keeper",
+   "modelOf": "py02_glassblower",
+   "sid": "basalt_keeper",
+   "name": "Old Basalt",
+   "scene": "pyKeeper",
+   "place": true,
+   "at": [
+    7.5,
+    5.0
+   ],
+   "h": 1.72,
+   "pin": true,
+   "stay": true,
+   "lines": [
+    "The Keeper Room's warm. Sit a spell."
+   ]
+  },
+  {
+   "n": 37,
+   "key": "story_dax",
+   "model": "d054_saltstorm_shelter_builder",
+   "sid": "dax",
+   "name": "Dax",
+   "scene": "pyB1",
+   "place": true,
+   "at": [
+    17.5,
+    6.0
+   ],
+   "h": 2.0,
+   "stay": true,
+   "lines": [
+    "Dax: Hard hat, cool head. That's the rule down here."
+   ]
+  },
+  {
+   "n": 38,
+   "key": "story_s71_miner",
+   "model": "d052_heat_shield_caravan_escort",
+   "sid": "rusk",
+   "name": "Miner Rusk",
+   "scene": "LRB",
+   "at": [
+    15.0,
+    15.0
+   ],
+   "h": 1.72,
+   "stay": true,
+   "lines": [
+    "The night shift starts when the river glows brightest."
+   ]
+  },
+  {
+   "n": 39,
+   "key": "story_grunt",
+   "model": "n2_story_grunt",
+   "sid": "grunt",
+   "name": "Helix Grunt",
+   "scene": "pyHelix",
+   "place": true,
+   "at": [
+    6.0,
+    8.6
+   ],
+   "h": 1.8,
+   "pin": true,
+   "stay": true,
+   "lines": [
+    "Move along. Nothing to see in here."
+   ]
+  }
+ ]
+}

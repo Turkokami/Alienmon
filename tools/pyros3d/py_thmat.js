@@ -1,0 +1,25 @@
+const thTex = {
+  plaster: () => thM("plasterT", () => tex(256, 256, (g, W) => { g.fillStyle = "#8c8480"; g.fillRect(0, 0, W, W); for (let k = 0; k < 900; k++) { g.fillStyle = `rgba(${R() < 0.5 ? "230,220,210" : "40,30,26"},${0.05 + R() * 0.1})`; g.fillRect(R() * W, R() * W, 2 + R() * 6, 1 + R() * 3); } for (let y = 0; y < W; y += 64) { g.fillStyle = "rgba(30,20,16,0.22)"; g.fillRect(0, y, W, 2); } }, [1, 1])),
+  tile: () => thM("tileT", () => tex(256, 256, (g, W) => { g.fillStyle = "#3a2420"; g.fillRect(0, 0, W, W); for (let y = 0; y < W; y += 32) for (let x = (y / 32) % 2 * 16; x < W; x += 32) { g.fillStyle = `hsl(${10 + R() * 14},${46 + R() * 14}%,${36 + R() * 10}%)`; g.fillRect(x + 2, y + 2, 28, 28); } }, [1, 1])),
+  wood: () => thM("woodT", () => tex(256, 256, (g, W) => { g.fillStyle = "#3a2a20"; g.fillRect(0, 0, W, W); for (let x = 0; x < W; x += 32) { g.fillStyle = `hsl(${20 + R() * 10},${24 + R() * 12}%,${22 + R() * 10}%)`; g.fillRect(x + 1, 0, 30, W); for (let k = 0; k < 14; k++) { g.strokeStyle = "rgba(10,6,4,0.35)"; g.lineWidth = 1; const y = R() * W; g.beginPath(); g.moveTo(x + 2, y); g.bezierCurveTo(x + 10, y + 6, x + 20, y - 6, x + 30, y + 2); g.stroke(); } } }, [1, 1])),
+  stone: () => thM("stoneT", () => tex(256, 256, (g, W) => { g.fillStyle = "#1c1818"; g.fillRect(0, 0, W, W); for (let y = 0, r = 0; y < W; y += 36, r++) for (let x = -(r % 2) * 32; x < W; x += 64) { g.fillStyle = `hsl(${14 + R() * 10},${6 + R() * 6}%,${24 + R() * 10}%)`; g.fillRect(x + 2, y + 2, 60, 32); if (R() < 0.15) { g.fillStyle = "rgba(255,110,30,0.3)"; g.fillRect(x + 2, y + 32, 60, 2); } } }, [1, 1])),
+  sail: () => thM("sailT", () => tex(128, 128, (g, W) => { g.fillStyle = "#c89a5a"; g.fillRect(0, 0, W, W); for (let k = 0; k < W; k += 4) { g.fillStyle = "rgba(60,30,10,0.08)"; g.fillRect(0, k, W, 1); g.fillRect(k, 0, 1, W); } }, [1, 1])),
+};
+const thMat = {
+  plaster: () => thM("plaster", () => std({ map: thTex.plaster(), color: "#ffffff", roughness: 0.92, metalness: 0 })),
+  plasterB: () => thM("plasterB", () => std({ map: thTex.plaster(), color: "#d08a6a", roughness: 0.9, metalness: 0 })),
+  tile: () => thM("tile", () => std({ map: thTex.tile(), color: "#ffffff", roughness: 0.5 })),
+  wood: () => thM("wood", () => std({ map: thTex.wood(), color: "#ffffff", roughness: 0.85, metalness: 0 })),
+  woodD: () => thM("woodD", () => std({ map: thTex.wood(), color: "#7a6a5e", roughness: 0.9, metalness: 0 })),
+  blue: () => thM("blue", () => std({ color: "#c86a2a", roughness: 0.6 })),
+  teal: () => thM("teal", () => std({ color: "#8a3a24", roughness: 0.7 })),
+  stone: () => thM("stone", () => std({ map: thTex.stone(), color: "#ffffff", roughness: 0.92 })),
+  brass: () => thM("brass", () => std({ color: "#c8963e", metalness: 0.85, roughness: 0.32 })),
+  sail: () => thM("sail", () => std({ map: thTex.sail(), color: "#ffffff", roughness: 0.95, side: THREE.DoubleSide })),
+  rope: () => thM("rope", () => std({ color: "#8a6a48", roughness: 0.95 })),
+  white: () => thM("white", () => std({ color: "#b8aca2", roughness: 0.85 })),
+  red: () => thM("red", () => std({ color: "#b8402a", roughness: 0.7 })),
+  leaf: () => thM("leaf", () => std({ color: "#7a3a22", roughness: 0.8, side: THREE.DoubleSide })),
+  palm: () => thM("palm", () => std({ map: thTex.wood(), color: "#6a5a4e", roughness: 0.9 })),
+  glow: (c, i = 1.4) => thM("glow" + c + i, () => std({ color: c, emissive: c, emissiveIntensity: i, roughness: 0.4 })),
+};

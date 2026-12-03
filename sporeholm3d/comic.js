@@ -18,7 +18,10 @@
      the rest of the screen, so a wide or tall window shows no empty bands. The slow pan or zoom moves
      the whole framed picture by at most 4%, and the frame keeps a margin wide enough for that, so the
      edges of the art always stay on screen. While a panel shows, the dialog box drops down onto the
-     bottom bar like a subtitle so it covers as little of the picture as possible. */
+     bottom bar like a subtitle so it covers as little of the picture as possible.
+     The game's own cutscene stills (#csStill) and chapter title cards (#csTitle) used to fill the screen
+     ("cover"), which cut most of a wide picture off on a phone held upright. They now show whole
+     ("contain") over the same blurred copy. */
   const css = document.createElement("style");
   css.textContent = `
 #gnLayer{position:fixed;inset:0;z-index:16;background:#05070b;opacity:0;transition:opacity .45s;pointer-events:none;overflow:hidden}
@@ -43,6 +46,9 @@ body.gn-on #csPt{bottom:calc(max(8px,1.4vh) + 2px)!important}
 @keyframes gn_panr{from{transform:scale(1.03) translateX(-1%)}to{transform:scale(1.03) translateX(1%)}}
 @keyframes gn_up{from{transform:scale(1.03) translateY(1%)}to{transform:scale(1.03) translateY(-1%)}}
 @keyframes gn_down{from{transform:scale(1.03) translateY(-1%)}to{transform:scale(1.03) translateY(1%)}}
+#csStill,#csTitle{background-size:0 0!important;overflow:hidden}
+#csStill::before,#csTitle::before{content:"";position:absolute;inset:-6%;background-image:inherit;background-position:center;background-repeat:no-repeat;background-size:cover;filter:blur(26px) brightness(.42) saturate(1.15)}
+#csStill::after,#csTitle::after{content:"";position:absolute;inset:0;background-image:inherit;background-position:center;background-repeat:no-repeat;background-size:contain}
 @media (prefers-reduced-motion:reduce){#gnLayer .gnk{animation:none!important}#gnLayer .gnc.in{animation-duration:.01s}}`;
   document.head.appendChild(css);
 
