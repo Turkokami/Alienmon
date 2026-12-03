@@ -23,5 +23,95 @@
   "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sh0s1-battle-rig-rnd_062098f8f87044d4-mx6sgykh-HIwrUgkySpG8R0r5lSzQliRXIbjBnj.glb",
   "yaw": -1.5708,
   "id": "rnd_062098f8f87044d4"
+ },
+ "lavorb": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6siako-battle-rig-rnd_d46dd8315c6145d5-mx6si8i0-iV6BEzWi8N158KMwEI8Sn7wmJcPVKE.glb",
+  "yaw": -1.5708,
+  "id": "rnd_d46dd8315c6145d5"
+ },
+ "rumblet": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sk1lt-battle-rig-rnd_e2d3122ed1784782-mx6sjzh3-VQNhBcexhdd0nJHn1aehrS8e2mjRRm.glb",
+  "yaw": -1.5708,
+  "id": "rnd_e2d3122ed1784782"
+ },
+ "scorchscale": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sm1s3-battle-rig-rnd_fea756f4ff59433e-mx6slzvo-N9Nv31DZNg0lxCA7BxzEvTZSQmxCtC.glb",
+  "yaw": -1.5708,
+  "id": "rnd_fea756f4ff59433e"
+ },
+ "charsprout": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6smo0u-battle-rig-rnd_2b47d490098448db-mx6smlzd-biFEZrhGuNEviteN4EseksihwU3QqE.glb",
+  "yaw": -1.5708,
+  "id": "rnd_2b47d490098448db"
+ },
+ "pyroclast": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6snfei-battle-rig-rnd_a10f342a59914a54-mx6sndf9-ViAGa8zqL8MKoPEqN40jQjEmhmu4l1.glb",
+  "yaw": -1.5708,
+  "id": "rnd_a10f342a59914a54"
+ },
+ "basaltor": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sny5v-battle-rig-rnd_671254feb7b8435c-mx6snw9p-Xi9ebuzETSmIQF3NV4fCyTU2Qe2z6v.glb",
+  "yaw": -1.5708,
+  "id": "rnd_671254feb7b8435c"
+ },
+ "cinderhound": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6spl4f-battle-rig-rnd_734215b20ed24c56-mx6spi5r-OyLrQKN5GiTV59lNZGLXizHGVIMWO6.glb",
+  "yaw": -1.5708,
+  "id": "rnd_734215b20ed24c56"
+ },
+ "coremantle": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sq26q-battle-rig-rnd_cac3a41c1cf14de6-mx6spze6-Y0Tdwk3qRW83EvOSKBbZF72fyDICvR.glb",
+  "yaw": -1.5708,
+  "id": "rnd_cac3a41c1cf14de6"
+ },
+ "blazewing": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sqpew-battle-rig-rnd_7755083cfcd2425c-mx6sqmpf-fHBqlNQkRRBdowMOyDihy7cmKUUHgy.glb",
+  "yaw": -1.5708,
+  "id": "rnd_7755083cfcd2425c"
+ },
+ "mosaik": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6srpt7-battle-rig-rnd_fe0f7e5650394925-mx6srmyi-ZVf1WisKVZzXztcrkW6wUuqjmNNG16.glb",
+  "yaw": -1.5708,
+  "id": "rnd_fe0f7e5650394925"
+ },
+ "drillcrag": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sswss-battle-rig-rnd_707efe659c714a4e-mx6ssuc5-6AQSsjPiBh4Py2vO46BXa1JwFohZ26.glb",
+  "yaw": -1.5708,
+  "id": "rnd_707efe659c714a4e"
+ },
+ "smogshade": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6ss89b-battle-rig-rnd_9a23146b43504c70-mx6ss570-fCD3GmRbfxduPioQ0eXEwVY8Navwbw.glb",
+  "yaw": 3.1416,
+  "id": "rnd_9a23146b43504c70"
+ },
+ "scorchwyrm": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6ssh56-battle-rig-rnd_5a324a80d30d46c6-mx6ssefl-zXVzdw8V8IDURsz8TVxzKEtCn6Ed3A.glb",
+  "yaw": 3.1416,
+  "id": "rnd_5a324a80d30d46c6"
+ },
+ "tremoroar": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6su9wj-battle-rig-rnd_30bcbcab4cbb4bb7-mx6su72e-cLyjAcpAjpvl2InIF0xsTcQhRojIKG.glb",
+  "yaw": -1.5708,
+  "id": "rnd_30bcbcab4cbb4bb7"
+ },
+ "venomite": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6svexz-battle-rig-rnd_e774c25374544499-mx6svc5g-ccufwmSzF1cgxGQH7keuU6qGS9inEi.glb",
+  "yaw": -1.5708,
+  "id": "rnd_e774c25374544499"
+ },
+ "venomineral": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6svvjg-battle-rig-rnd_33ce753cde8f4ab1-mx6svssv-ZbgrPJgvPQvugiPuRSBZFgSlejiqzz.glb",
+  "yaw": -1.5708,
+  "id": "rnd_33ce753cde8f4ab1"
+ },
+ "emberhound": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sw7qf-battle-rig-rnd_54ae14f11952413a-mx6sw532-Vtv1VD3IcrRlJ4qNCGbDdPvQkN9M9j.glb",
+  "yaw": -1.5708,
+  "id": "rnd_54ae14f11952413a"
+ },
+ "riftling": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6swldg-battle-rig-rnd_7e727bfcb4e74530-mx6swic0-xFn6TxFOGJoiwH8BKAmwbmzdVC6Wlq.glb",
+  "yaw": -1.5708,
+  "id": "rnd_7e727bfcb4e74530"
  }
 }
