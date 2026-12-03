@@ -129,7 +129,11 @@
     if (!g || !g.res || !g.res.unwarp || !A() || !window.PYTHREE) return;
     clearInterval(wait);
     if (!window.PYR) return;
-    window.STORYTICK = tick; window.STORYTALK = talk; window.STORYHINT = hint;
+    // chain onto whatever is already hooked (pystory.js may have got here first)
+    const pT = window.STORYTICK, pK = window.STORYTALK, pH = window.STORYHINT;
+    window.STORYTICK = (dt) => { if (pT) pT(dt); tick(dt); };
+    window.STORYTALK = () => talk() || !!(pK && pK());
+    window.STORYHINT = () => hint() || (pH ? pH() : null);
     on = true; keyItems();
   }, 250);
 })();

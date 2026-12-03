@@ -198,7 +198,9 @@ defPlace("pyB1", { name: "Mine Level B1", w: 28, d: 22, style: "pymine", indoor:
     for (let x = 2; x < 26; x += 2) if (x < 11 || x > 17) { nnP("fabric", A(x + 1, 1.45), "cyl", 0, 3.75, 0, 0.6, 2.05, 0.6, x % 4 ? "#a8845a" : "#98744e", 0, 0, Math.PI / 2); nnP("metal", A(x, 1.45), "torus", 0, 3.75, 0, 0.75, 0.75, 1.2, "#3a3432", 0, Math.PI / 2, 0); }
     pyWarnPost(A(25.8, 14.0)); pyNotice(A(26.0, 19.6, -Math.PI / 2));
     for (const [x, y] of [[7.5, 8.5], [13.5, 11], [20, 8.5], [8, 18], [22, 14]]) ppHang(A(x, y), 2.6, H + 0.2);
-    lite(13.5, 6, "#ffd8a8", 2.6, 12, 3.4); lite(7, 11, "#ffc890", 2.2, 11, 3.0); lite(21, 11, "#ffc890", 2.2, 11, 3.0); lite(25, 3, "#ff8a3a", 2.0, 8, 1.8); lite(15, 18, "#ffc890", 1.8, 10, 3.0); } });
+    lite(13.5, 6, "#ffd8a8", 2.6, 12, 3.4); lite(7, 11, "#ffc890", 2.2, 11, 3.0); lite(21, 11, "#ffc890", 2.2, 11, 3.0); lite(25, 3, "#ff8a3a", 2.0, 8, 1.8); lite(15, 18, "#ffc890", 1.8, 10, 3.0);
+    // Dec 2: rubble tufts where wild Alienmon live on B1 (encounters 087)
+    tallGrass(X(6.5), Z(15.5), 2.2, 1.6, "minegrass", { name: "B1 west rubble", any: true, dens: 40 }); tallGrass(X(16), Z(13.5), 2.4, 1.5, "minegrass", { name: "B1 gallery rubble", any: true, dens: 40 }); tallGrass(X(23.5), Z(19.5), 2.0, 1.3, "minegrass", { name: "B1 incline rubble", any: true, dens: 40 }); } });
 
 // ================= MINE LEVEL B2 (pack 114 to 116): the runaway track, the collapse, the crawl to Teo's Ledge =================
 defPlace("pyB2", { name: "Mine Level B2", w: 30, d: 24, style: "pymine", indoor: true, wallH: 4.4,
@@ -229,7 +231,9 @@ defPlace("pyB2", { name: "Mine Level B2", w: 30, d: 24, style: "pymine", indoor:
     { const O = ppWallAt(A, W, D, "e", 19.5); nnBx("wood", O, 0, 2.5, 0.2, 3.6, 0.3, 0.4, "#4e3624"); nnBx("deco", O, 1.6, 1.0, 0.25, 0.03, 1.8, 0.03, "#a8845a"); }
     nnBx("glow", A(14.5, 22.9), 0, 0, 0.0, 2.8, 0.06, 0.6, "#ff9a4a");
     for (const [x, y] of [[6, 9.5], [14, 9.5], [21, 9.5], [10, 18.5], [24, 18], [3.5, 4.5]]) ppHang(A(x, y), 2.6, H + 0.2);
-    lite(6, 7, "#ffc890", 2.2, 11, 3.0); lite(21, 7, "#ffc890", 2.2, 11, 3.0); lite(25, 12, "#ff8a3a", 1.6, 7, 1.4); lite(14.5, 19, "#ffc890", 2.0, 10, 3.0); lite(14.5, 22.6, "#ff8a3a", 1.4, 5, 0.4); } });
+    lite(6, 7, "#ffc890", 2.2, 11, 3.0); lite(21, 7, "#ffc890", 2.2, 11, 3.0); lite(25, 12, "#ff8a3a", 1.6, 7, 1.4); lite(14.5, 19, "#ffc890", 2.0, 10, 3.0); lite(14.5, 22.6, "#ff8a3a", 1.4, 5, 0.4);
+    // Dec 2: rubble tufts where wild Alienmon live on B2 (encounters 088)
+    tallGrass(X(11), Z(13), 2.2, 1.5, "minegrass", { name: "B2 loop rubble", any: true, dens: 40 }); tallGrass(X(25.5), Z(15.5), 2.0, 1.4, "minegrass", { name: "B2 east rubble", any: true, dens: 40 }); tallGrass(X(6), Z(18.5), 2.0, 1.3, "minegrass", { name: "B2 bin rubble", any: true, dens: 40 }); } });
 
 // ================= TEO'S LEDGE (pack 117): a hidden cache on a shelf over a chasm, lava far below =================
 defPlace("pyTeo", { name: "Teo's Ledge", w: 14, d: 12, style: "pymine", indoor: true, wallH: 4.4,
@@ -276,7 +280,9 @@ defPlace("pyB3", { name: "Mine Level B3", w: 26, d: 22, style: "pydeep", indoor:
     { const O = ppWallAt(A, W, D, "e", 17.5); nnBx("wood", O, 0, 3.0, 0.15, 4.0, 0.4, 0.4, "#4e3624"); for (let k = 0; k < 3; k++) nnBx("glow", O, -1.6 + k * 1.6, 3.5, 0.05, 0.6, 0.05, 0.03, PYC.ember); }
     ppRails(A, [[13.5, 1.4], [13.5, 6.0], [16.5, 9.5], [22.5, 15.0], [24.6, 17.5]]);
     for (const [x, y] of [[13.5, 5], [6, 13], [17, 10], [21, 16], [12, 18]]) ppHang(A(x, y), 2.7, H + 0.2, "#ffb060");
-    lite(13.5, 4, "#ffc890", 2.0, 10, 3.0); lite(10, 11, "#ff5a1a", 3.0, 13, 0.4); lite(4, 4, "#ff8a3a", 1.8, 8, 1.4); lite(21, 5, "#ff8a3a", 1.8, 8, 1.4); lite(5, 19, "#ff8a3a", 1.6, 8, 1.4); lite(18, 13, "#ff8a3a", 1.6, 8, 1.4); lite(21, 16.5, "#ffc890", 1.8, 9, 3.0); } });
+    lite(13.5, 4, "#ffc890", 2.0, 10, 3.0); lite(10, 11, "#ff5a1a", 3.0, 13, 0.4); lite(4, 4, "#ff8a3a", 1.8, 8, 1.4); lite(21, 5, "#ff8a3a", 1.8, 8, 1.4); lite(5, 19, "#ff8a3a", 1.6, 8, 1.4); lite(18, 13, "#ff8a3a", 1.6, 8, 1.4); lite(21, 16.5, "#ffc890", 1.8, 9, 3.0);
+    // Dec 2: rubble tufts where wild Alienmon live in the depths (encounters 089)
+    tallGrass(X(5), Z(14.5), 2.0, 1.5, "minegrass", { name: "B3 vent-side rubble", any: true, dens: 40 }); tallGrass(X(21.5), Z(10.5), 2.2, 1.5, "minegrass", { name: "B3 crystal rubble", any: true, dens: 40 }); tallGrass(X(15.5), Z(6), 2.0, 1.3, "minegrass", { name: "B3 ladder rubble", any: true, dens: 40 }); } });
 
 // ================= THE VENT SHAFT (pack 121 to 123): the climb from B3 to the ledge high on the crater wall =================
 defPlace("pyVent", { name: "Vent Shaft", w: 14, d: 18, style: "pymine", indoor: true, wallH: 7.5,

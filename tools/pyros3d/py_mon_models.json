@@ -1,0 +1,27 @@
+{
+ "ashpup": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6r035a-battle-rig-rnd_4da82f6f2f88421f-mx6r011n-yRW4GU4FkO2AsbJSbCLC6nQOotHu75.glb",
+  "yaw": -1.5708,
+  "id": "rnd_4da82f6f2f88421f"
+ },
+ "kindlefly": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6r0gik-battle-rig-rnd_e31a81c1dfce4e5a-mx6r0en6-IXaGfiyNSbjpCzLh8lrVCACEGvC2dT.glb",
+  "yaw": -1.5708,
+  "id": "rnd_e31a81c1dfce4e5a"
+ },
+ "obsidimp": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sg3v1-battle-rig-rnd_8427b24b80944ee9-mx6sg20w-k6ytt03H8G1vdkbkS5pP9aNYOJgPdp.glb",
+  "yaw": -1.5708,
+  "id": "rnd_8427b24b80944ee9"
+ },
+ "smoglet": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sgmmb-battle-rig-rnd_f6c3f441394e4f9e-mx6sgkhc-h6Toq04gRuqkDQwgWeCyAWycEnpuJx.glb",
+  "yaw": -1.5708,
+  "id": "rnd_f6c3f441394e4f9e"
+ },
+ "drillit": {
+  "url": "https://ocejqvdipitcrjfy.public.blob.vercel-storage.com/models/mx6sh0s1-battle-rig-rnd_062098f8f87044d4-mx6sgykh-HIwrUgkySpG8R0r5lSzQliRXIbjBnj.glb",
+  "yaw": -1.5708,
+  "id": "rnd_062098f8f87044d4"
+ }
+}
