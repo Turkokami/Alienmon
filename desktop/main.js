@@ -30,7 +30,7 @@ const ORIGIN = 'app://' + HOST;
 const ROOT = path.join(__dirname, 'app');
 const GAME = path.join(ROOT, 'game');
 const UI = path.join(ROOT, 'ui');
-const WORLDS = [['dustara', 'Dustara'], ['sporeholm', 'Sporeholm'], ['ferrox', 'Ferrox'], ['thalassa', 'Thalassa'], ['neonis', 'Neonis']];
+const WORLDS = [['dustara', 'Dustara'], ['sporeholm', 'Sporeholm'], ['ferrox', 'Ferrox'], ['thalassa', 'Thalassa'], ['neonis', 'Neonis'], ['pyros', 'Pyros']];
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json',

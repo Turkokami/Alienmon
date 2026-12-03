@@ -23,7 +23,8 @@ jobs:
       - name: Download streamed models
         run: |
           mkdir -p desktop/remote-models
-          grep -oE 'https://[a-z0-9]+\.public\.blob\.vercel-storage\.com/[^"]+' sporeholm3d/assets.js | sort -u | while read -r u; do
+          # assets.js now loads from Cloudflare R2 (prepare-game.js fetches those), so finding no Blob links is fine.
+          { grep -oE 'https://[a-z0-9]+\.public\.blob\.vercel-storage\.com/[^"]+' sporeholm3d/assets.js || true; } | sort -u | while read -r u; do
             f="desktop/remote-models/$(basename "$u")"
             [ -s "$f" ] || curl -fsSL --retry 3 -o "$f" "$u"
             ls -la "$f"

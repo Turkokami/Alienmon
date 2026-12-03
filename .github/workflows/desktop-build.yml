@@ -95,7 +95,7 @@ jobs:
         run: |
           mkdir -p selftest
           dir=$(cygpath -w "$PWD/selftest")
-          for w in dustara sporeholm ferrox thalassa neonis; do
+          for w in dustara sporeholm ferrox thalassa neonis pyros; do
             timeout 540 "dist/win-unpacked/Alienmon 3D.exe" --use-angle=swiftshader --enable-unsafe-swiftshader "--selftest=$w,420,$dir\\$w.png" || echo "exit code $?"
             echo "== $w"; cat "selftest/$w.json" || echo "no report"
           done
@@ -108,7 +108,7 @@ jobs:
           f=$(ls Alienmon-3D-Setup-*.exe | head -1)
           gh release create "$TAG" "$f" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
             --title "Alienmon 3D for Windows ($(date -u +%b\ %d))" \
-            --notes "Desktop build of the live worlds (Dustara, Sporeholm, Ferrox, Thalassa, Neonis) from desktop-app ${GITHUB_SHA::7}. Download $f, run it, and pick where to install. The first time it opens it downloads the new Alienmon once; after that it plays offline. Later versions install from the Update button on the start screen."
+            --notes "Desktop build of the live worlds (Dustara, Sporeholm, Ferrox, Thalassa, Neonis, Pyros) from desktop-app ${GITHUB_SHA::7}. Download $f, run it, and pick where to install. The first time it opens it downloads the new Alienmon once; after that it plays offline. Later versions install from the Update button on the start screen."
       - uses: actions/upload-artifact@v4
         if: always()
         with:

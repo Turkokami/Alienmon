@@ -88,7 +88,8 @@ function makePack(found) {
   const scripts = [...new Set([...pageHtml.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]))]
     .filter(f => !f.startsWith('desktop') && fs.existsSync(path.join(SRC, f)));
   if (!scripts.includes('assets.js')) scripts.push('assets.js');
-  const STREAMED = /https:\/\/[a-z0-9]+\.public\.blob\.vercel-storage\.com\/[^"'\s]+/g;
+  // Vercel Blob (older models, the Pyros world) and Cloudflare R2 (models and book voices since late November).
+  const STREAMED = /https:\/\/(?:[a-z0-9]+\.public\.blob\.vercel-storage\.com|pub-[a-z0-9]+\.r2\.dev)\/[^"'\s]+/g;
   fs.mkdirSync(CACHE, { recursive: true });
   fs.rmSync(path.join(OUT, 'm', 'remote'), { recursive: true, force: true });   // no leftovers from an older build
   fs.mkdirSync(path.join(OUT, 'm', 'remote'), { recursive: true });
@@ -107,7 +108,7 @@ function makePack(found) {
       continue;
     }
     for (const u of found) {
-      const name = path.basename(new URL(u).pathname);
+      const name = packName(u);   // plain characters only, so the app's file server finds it (e.g. %2C in a chapter name)
       const cached = path.join(CACHE, name);
       if (!fs.existsSync(cached)) { console.log('Downloading', name); try { download(u, cached); } catch (e) { console.error('Could not download ' + name + '. Run the "Desktop app" workflow, or build on a PC with internet.'); process.exit(1); } }
       fs.copyFileSync(cached, path.join(OUT, 'm', 'remote', name));
@@ -121,7 +122,11 @@ function makePack(found) {
   // Desktop-only switches. The game keeps a few built areas (0 on Low) after you leave them; the desktop app
   // keeps every one, so desktop.js can build them all up front. Fails loudly if the game code moved.
   const gamePath = path.join(OUT, 'game.js');
-  let game = fs.readFileSync(path.join(SRC, 'game.js'), 'utf8');
+  let game = fs.readFileSync(gamePath, 'utf8');   // the copy above, with its streamed models already local
+  // game.js asks R2 for a list of compressed textures (phones and weak GPUs only). Offline there is no list, and the
+  // game then uses the textures inside each model, so point it at a local folder that isn't there.
+  const r2Re = /\bR2="https:\/\/pub-[a-z0-9]+\.r2\.dev\/"/;
+  if (r2Re.test(game)) game = game.replace(r2Re, 'R2="r2-offline/"');
   const cacheRe = /\bht=\{\},X=([A-Za-z_$][\w$]*\?\d+:[A-Za-z_$][\w$]*\?\d+:\d+),/;
   if (!cacheRe.test(game)) { console.error('Could not find the area cache limit in game.js; update prepare-game.js'); process.exit(1); }
   game = game.replace(cacheRe, (m, orig) => `ht=window.__AM_HT={},X=window.AM_DESKTOP?(window.AM_DESKTOP_CACHE??1e9):(${orig}),`);
