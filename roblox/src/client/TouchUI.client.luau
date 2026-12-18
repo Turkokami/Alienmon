@@ -59,8 +59,12 @@ local advance = Instance.new("BindableEvent")
 dialog.Activated:Connect(function() advance:Fire() end)
 
 -- Show lines one at a time; resolves when the player has tapped through them all.
+-- Calls are queued: a second say() waits until the first has finished, so messages never overlap.
+local sayBusy = false
 local function say(lines, waitForTap)
 	if not lines or #lines == 0 then return end
+	while sayBusy do task.wait() end
+	sayBusy = true
 	dialog.Visible = true
 	for _, line in ipairs(lines) do
 		dialogText.Text = line
@@ -75,6 +79,7 @@ local function say(lines, waitForTap)
 		end
 	end
 	dialog.Visible = false
+	sayBusy = false
 end
 
 -- ---------- battle screen ----------
@@ -167,7 +172,8 @@ local function paint(v)
 		local mv = v.player.moves[i]
 		if mv then
 			b.Visible = true
-			b.Text = mv.name .. "\n" .. mv.type .. (mv.power > 0 and ("  " .. mv.power) or "")
+			local typeLabel = (mv.type == "None") and "Normal" or mv.type
+			b.Text = mv.name .. "\n" .. typeLabel .. (mv.power > 0 and ("  " .. mv.power) or "")
 			b.BackgroundColor3 = TypeChart.color(mv.type, 2)
 		else b.Visible = false end
 	end
