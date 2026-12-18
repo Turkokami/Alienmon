@@ -1,5 +1,5 @@
 -- Dustara townsfolk (Act 1 area), shared by everyone: models from the Alienmon 3D game, each with a
--- Talk prompt that reads out their lines. Story cast (Mom, Dr. Vashti, Sola...) are per-player and live
+-- Talk prompt that reads out their lines (with their recorded voice). Story cast (Mom, Dr. Vashti, Sola...) are per-player and live
 -- on the client (StoryClient), because each player sees the cast of their own chapter.
 -- A rigged R15 version in ReplicatedStorage.NpcRigs is used when there is one (idle animation);
 -- otherwise the static mesh from ReplicatedStorage.NpcModels.
@@ -25,13 +25,13 @@ function Townsfolk.place(modelName, x, z, parent, face, ignore)
 	local _, size = m:GetBoundingBox()
 	m:ScaleTo(m:GetScale() * HEIGHT * (KID[modelName] or 1) / math.max(size.Y, 0.1))
 	local pos = World.toStuds(x, z)
-	pos = Vector3.new(pos.X, World.ground(pos, ignore or {}), pos.Z)
-	local _, s2 = m:GetBoundingBox()
-	local at = pos + Vector3.new(0, s2.Y / 2, 0)
-	local look = face or World.toStuds(45, 45, at.Y)
-	look = Vector3.new(look.X, at.Y, look.Z)
+	local groundY = World.ground(pos, ignore or {})
+	local at = Vector3.new(pos.X, groundY, pos.Z)
+	local look = face or World.toStuds(45, 45, groundY)
+	look = Vector3.new(look.X, groundY, look.Z)
 	if (look - at).Magnitude < 0.1 then look = at + Vector3.new(0, 0, -1) end
 	m:PivotTo(CFrame.lookAt(at, look))
+	World.standOn(m, groundY)
 	for _, d in ipairs(m:GetDescendants()) do
 		if d:IsA("BasePart") then d.Anchored = true; d.CanCollide = false; d.CanQuery = true end
 	end
@@ -49,7 +49,7 @@ function Townsfolk.place(modelName, x, z, parent, face, ignore)
 	return m
 end
 
-function Townsfolk.build(Notice)
+function Townsfolk.build(say) -- say(player, speaker, line, voiceFile)
 	local folder = Instance.new("Folder")
 	folder.Name = "Townsfolk"
 	folder.Parent = workspace
@@ -69,7 +69,8 @@ function Townsfolk.build(Notice)
 			prompt.Triggered:Connect(function(player)
 				if #n.lines == 0 then return end
 				k = k % #n.lines + 1
-				Notice:FireClient(player, {n.name .. ": " .. n.lines[k]})
+				local v = n.voices and n.voices[k]
+				say(player, n.name, n.lines[k], v ~= "" and v or nil)
 			end)
 		end
 		if i % 6 == 0 then task.wait() end

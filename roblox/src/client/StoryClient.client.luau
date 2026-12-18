@@ -98,12 +98,17 @@ local function placeActor(a)
 		m.PrimaryPart = m.Body
 	end
 	local pos = World.toStuds(a.x, a.z)
-	pos = Vector3.new(pos.X, World.ground(pos, {actorFolder, player.Character}), pos.Z)
-	local _, s2 = m:GetBoundingBox()
-	local at = pos + Vector3.new(0, s2.Y / 2, 0)
-	local face = World.toStuds(45, 45, at.Y) -- toward the plaza until someone talks to them
-	m:PivotTo(CFrame.lookAt(at, Vector3.new(face.X, at.Y, face.Z)))
+	local groundY = World.ground(pos, {actorFolder, player.Character})
+	local face = World.toStuds(45, 45, groundY) -- toward the plaza until someone talks to them
+	m:PivotTo(CFrame.lookAt(Vector3.new(pos.X, groundY, pos.Z), Vector3.new(face.X, groundY, face.Z)))
+	World.standOn(m, groundY)
 	for _, d in ipairs(m:GetDescendants()) do if d:IsA("BasePart") then d.Anchored = true; d.CanCollide = false end end
+	m.Name = a.id
+	local anchor = m.PrimaryPart or m:FindFirstChild("HumanoidRootPart") or m:FindFirstChildWhichIsA("BasePart")
+	local prompt = new("ProximityPrompt", {ActionText = "Talk", ObjectText = a.name, HoldDuration = 0, MaxActivationDistance = 14, RequiresLineOfSight = false, Parent = anchor})
+	prompt.Triggered:Connect(function() Remotes.StoryTalk:FireServer(a.id) end)
+	m.Parent = actorFolder
+	-- rigged cast: limbs free, idle breathing (loaded once the model is in the world, or it won't play)
 	local hum = m:FindFirstChildOfClass("Humanoid")
 	if hum then
 		local root = m:FindFirstChild("HumanoidRootPart")
@@ -113,11 +118,6 @@ local function placeActor(a)
 		local ok, track = pcall(function() return animator:LoadAnimation(anim) end)
 		if ok and track then track.Looped = true; track:Play() end
 	end
-	m.Name = a.id
-	local anchor = m.PrimaryPart or m:FindFirstChild("HumanoidRootPart") or m:FindFirstChildWhichIsA("BasePart")
-	local prompt = new("ProximityPrompt", {ActionText = "Talk", ObjectText = a.name, HoldDuration = 0, MaxActivationDistance = 14, RequiresLineOfSight = false, Parent = anchor})
-	prompt.Triggered:Connect(function() Remotes.StoryTalk:FireServer(a.id) end)
-	m.Parent = actorFolder
 	return m
 end
 
@@ -234,8 +234,10 @@ local function cut(camId)
 		local p = target.Position
 		local face = Vector3.new(root.Position.X, p.Y, root.Position.Z)
 		if (face - p).Magnitude > 0.5 then m:PivotTo(CFrame.lookAt(p, face)); target = m:GetPivot() end
+		local cf, size = m:GetBoundingBox()
+		target = CFrame.new(target.X, cf.Y - size.Y / 2 + 4, target.Z) * target.Rotation -- eye line from the feet up
 	end
-	local headY = target.Position.Y + 1.6
+	local headY = target.Position.Y + (m and 0.6 or 1.6)
 	local front = target * CFrame.new(2.6, 0, -9.5) -- a little to one side, in front of the face
 	local camPos = Vector3.new(front.X, headY + 1.2, front.Z)
 	camera.CameraType = Enum.CameraType.Scriptable
@@ -324,11 +326,13 @@ end
 Remotes.StoryScene.OnClientEvent:Connect(function(sceneId, ctx) task.spawn(playScene, sceneId, ctx) end)
 
 -- idle talk: one line in the box, no letterbox
-Remotes.StoryLine.OnClientEvent:Connect(function(speaker, text)
+Remotes.StoryLine.OnClientEvent:Connect(function(speaker, text, voiceFile)
 	if playing then return end
 	playing = true
 	box.Visible = true; who.Text = speaker; line.Text = text; nextHint.Visible = true
+	local sound = voiceFile and Voice.play(voiceFile) or nil
 	waitTap(0.3)
+	if sound then Voice.stop(sound) end
 	box.Visible = false
 	playing = false
 end)

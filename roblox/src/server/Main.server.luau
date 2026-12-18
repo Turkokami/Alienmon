@@ -203,7 +203,7 @@ StoryService.init({
 	setFrozen = setFrozen,
 	isBusy = function(player) return battles[player] ~= nil end,
 })
-Townsfolk.build(Notice)
+Townsfolk.build(StoryService.say)
 
 local function onPlayer(player)
 	DataService.load(player)

@@ -18,4 +18,10 @@ function World.ground(pos, ignore)
 	return hit and hit.Position.Y or pos.Y
 end
 
+-- moves a model up or down so its lowest point rests at groundY
+function World.standOn(model, groundY)
+	local cf, size = model:GetBoundingBox()
+	model:PivotTo(model:GetPivot() + Vector3.new(0, groundY - (cf.Y - size.Y / 2), 0))
+end
+
 return World

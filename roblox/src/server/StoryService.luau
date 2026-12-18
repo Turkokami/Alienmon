@@ -125,7 +125,17 @@ local function onTalk(player, actorId)
 	-- side lines: DX-4's morning bit before the starter, otherwise the actor's idle line
 	if actorId == "dx4" and (d.story.step == "intro" or d.story.step == "lab") then play(player, "dxMorning", function() end); return end
 	local lines = Story.talk[actorId]
-	if lines then remotes.StoryLine:FireClient(player, a.name, lines[math.random(#lines)]) end
+	if lines then
+		local k = math.random(#lines)
+		local v = Story.talkVoice and Story.talkVoice[actorId] and Story.talkVoice[actorId][k]
+		remotes.StoryLine:FireClient(player, a.name, lines[k], v ~= "" and v or nil)
+	end
+end
+
+-- one spoken line in the story box (townsfolk, idle talk); voice is a recording's file name or nil
+function StoryService.say(player, speaker, line, voice)
+	if pending[player] then return end
+	remotes.StoryLine:FireClient(player, speaker, line, voice)
 end
 
 function StoryService.init(dependencies)
@@ -135,7 +145,7 @@ function StoryService.init(dependencies)
 	local function rf(n) local r = Instance.new("RemoteFunction"); r.Name = n; r.Parent = folder; remotes[n] = r; return r end
 	re("StoryState")  -- server -> client: {step, objective, target, night, flags, ctx}
 	re("StoryScene")  -- server -> client: sceneId, ctx
-	re("StoryLine")   -- server -> client: speaker, line (idle talk)
+	re("StoryLine")   -- server -> client: speaker, line, voice (idle talk)
 	re("StoryDone")   -- client -> server: sceneId
 	re("StoryTalk")   -- client -> server: actorId
 	rf("StoryChoose") -- client -> server: species -> ctx

@@ -165,6 +165,7 @@ TALK = {
     "vashti": ["The Starfall crater glows purple even in the daytime. Hundreds of seedpods are still unaccounted for."],
 }
 ACTOR_IDS = {a[1]: a[0] for a in ACTORS}  # name -> actor id
+TALK_VOICE = {}
 
 # townsfolk in the Act 1 area, outdoors only
 ACT1 = {"DA1", "DA2", "DA3", "DA4", "DB1", "DB2", "DB3", "DB4", "DC1", "DC2", "DC3", "DC4"}
@@ -179,8 +180,11 @@ for n in npcs:
     if n["name"] in ACTOR_IDS:  # already a story actor (Bram, Referee): their lines become idle talk
         TALK.setdefault(ACTOR_IDS[n["name"]], []).extend(n.get("lines", []))
         continue
-    TOWN.append({"name": n["name"], "model": n["model"], "x": n["x"], "z": n["z"], "lines": n.get("lines", []),
-                 "trainer": bool(n.get("trainer"))})
+    lines = n.get("lines", [])
+    t = {"name": n["name"], "model": n["model"], "x": n["x"], "z": n["z"], "lines": lines, "trainer": bool(n.get("trainer"))}
+    vs = [voice.get(l, "") for l in lines]
+    if any(vs): t["voices"] = vs
+    TOWN.append(t)
 
 def lua(v, ind=""):
     if isinstance(v, dict):
@@ -223,7 +227,9 @@ o.append("\tscenes = {")
 for k, v in SCENES.items():
     o.append(f"\t\t{k} = " + lua(v, "\t") + ",")
 o.append("\t},")
+TV = {k: [voice.get(l, "") for l in v] for k, v in TALK.items()}
 o.append("\ttalk = " + lua(TALK) + ",")
+o.append("\ttalkVoice = " + lua(TV) + ",")
 o.append("\ttown = {")
 for t in TOWN: o.append("\t\t" + lua(t) + ",")
 o.append("\t},")
