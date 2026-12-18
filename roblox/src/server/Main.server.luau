@@ -12,6 +12,8 @@ local Battle = require(Shared.BattleEngine)
 
 local DataService = require(script.Parent.DataService)
 local WorldBuilder = require(script.Parent.WorldBuilder)
+local StoryService = require(script.Parent.StoryService)
+local Townsfolk = require(script.Parent.Townsfolk)
 
 WorldBuilder.build()
 
@@ -29,6 +31,7 @@ local GetProfile = rf("GetProfile")        -- client -> server: party/pods summa
 remotes.Parent = ReplicatedStorage
 
 local battles = {}      -- [player] = Battle
+local battleOpts = {}   -- [player] = {canLose = bool, onEnd = fn(result)} for story battles
 local cooldown = {}     -- [player] = os.clock() when encounters may resume
 
 local function setFrozen(player, frozen)
@@ -72,8 +75,29 @@ local function startWild(player, area)
 	BattleStart:FireClient(player, b:view(), {"A wild " .. e.name .. " appeared!", "Go, " .. (b:P().nick or b:P().species) .. "!"})
 end
 
+-- story and Linker battles: opts = {name, team = {{species, level}}, canLose, intro = {lines}, onEnd = fn(result)}
+local function startTrainer(player, opts)
+	local d = DataService.get(player)
+	local foes = {}
+	for _, t in ipairs(opts.team) do table.insert(foes, Growth.newMon(t[1], t[2], rng)); d.seen[t[1]] = true end
+	local b = Battle.new(d.party, foes, {rng = rng, trainer = {name = opts.name}})
+	battles[player] = b
+	battleOpts[player] = {canLose = opts.canLose, onEnd = opts.onEnd}
+	setFrozen(player, true)
+	local lines = table.clone(opts.intro or {opts.name .. " wants to battle!"})
+	table.insert(lines, "Go, " .. (b:P().nick or b:P().species) .. "!")
+	BattleStart:FireClient(player, b:view(), lines)
+end
+
 local function endBattle(player, result, b)
 	battles[player] = nil
+	local opts = battleOpts[player]
+	battleOpts[player] = nil
+	if opts and opts.canLose and result == "lose" then
+		-- a story battle you may lose: no rush back to the Recovery Bay, your partner hangs on at 1 HP
+		for _, m in ipairs(b.party) do if m.hp <= 0 then m.hp = 1 end end
+		result = "lost_story"
+	end
 	cooldown[player] = os.clock() + 6
 	setFrozen(player, false)
 	local d = DataService.get(player)
@@ -89,6 +113,7 @@ local function endBattle(player, result, b)
 		Notice:FireClient(player, {"You rushed back to the Recovery Bay.", "Your Alienmon are healed."})
 	end
 	if d then d.dust = d.dust + (result == "win" and 15 or 0) end
+	if opts and opts.onEnd then task.defer(opts.onEnd, result == "win" and "win" or "lose") end
 end
 
 BattleAction.OnServerInvoke = function(player, action)
@@ -125,17 +150,10 @@ end
 GetProfile.OnServerInvoke = function(player) return profileView(player) end
 
 -- ---------- starters ----------
+-- Chosen in the story's starter scene (StoryService). The seedpods on Observatory Hill are props now.
 for _, ped in ipairs(CollectionService:GetTagged("StarterPedestal")) do
 	local prompt = ped:FindFirstChildOfClass("ProximityPrompt")
-	prompt.Triggered:Connect(function(player)
-		local d = DataService.get(player)
-		if not d or d.starter then return end
-		local sname = ped:GetAttribute("Species")
-		d.starter = sname
-		local mon = Growth.newMon(sname, 5, rng)
-		DataService.addMon(player, mon)
-		Notice:FireClient(player, {"The seedpod cracks open...", sname .. " chose you as its Linker!", "Walk into the scrub grass to find wild Alienmon."})
-	end)
+	if prompt then prompt:Destroy() end
 end
 
 -- ---------- Recovery Bay ----------
@@ -178,16 +196,25 @@ task.spawn(function()
 	end
 end)
 
-Players.PlayerAdded:Connect(function(player)
-	local d = DataService.load(player)
-	if not d.starter then
-		task.delay(3, function()
-			Notice:FireClient(player, {"Twenty years ago, the sky fell.", "Seedpods scattered across the Kessler system.", "Three seedpods glow on Observatory Hill, just west of the plaza. Pick your partner!"})
-		end)
-	end
-end)
+-- ---------- story ----------
+StoryService.init({
+	DataService = DataService,
+	startTrainer = startTrainer,
+	setFrozen = setFrozen,
+	isBusy = function(player) return battles[player] ~= nil end,
+})
+Townsfolk.build(Notice)
+
+local function onPlayer(player)
+	DataService.load(player)
+	local function ready() task.wait(1); StoryService.playerReady(player) end
+	if player.Character then task.spawn(ready) end
+	player.CharacterAdded:Connect(function() task.spawn(ready) end)
+end
+Players.PlayerAdded:Connect(onPlayer)
 Players.PlayerRemoving:Connect(function(player)
-	battles[player] = nil; cooldown[player] = nil; lastPos[player] = nil
+	battles[player] = nil; battleOpts[player] = nil; cooldown[player] = nil; lastPos[player] = nil
+	StoryService.release(player)
 	DataService.release(player)
 end)
-for _, p in ipairs(Players:GetPlayers()) do DataService.load(p) end
+for _, p in ipairs(Players:GetPlayers()) do task.spawn(onPlayer, p) end

@@ -1,0 +1,2662 @@
+[
+{
+"model": "d003_mom",
+"h": 1.68,
+"scene": "house1f",
+"name": "Mom",
+"lines": [
+"Dr. Vashti's waiting for you at the Observatory. West across the plaza, past the fountain. Go on!",
+"Take a water skin. The sun doesn't care that it's your big day."
+],
+"tag": "fr",
+"look": "Rook's mom: warm, practical, sleeves rolled up, sand-coloured apron over a turquoise top",
+"story": true,
+"quest": "M01",
+"x": 4.6,
+"z": 6.6,
+"d2": "d2_mom"
+},
+{
+"model": "d005_dx_4",
+"h": 1.1,
+"scene": "DB2",
+"name": "DX-4",
+"lines": [
+"Unknown signal detected on the canyon bridge. Recommend investigation. Recommend caution. Recommend snacks.",
+"Three of my parts are missing. One bolt by the bridge, two in the market crates. Probability you will find them: high."
+],
+"tag": "fr",
+"look": "Nana Wren's little scout robot: dented copper body, one big turquoise lens, stubby legs",
+"x": 41.0,
+"z": 56.5,
+"story": true,
+"quest": "M02, S02",
+"d2": "d2_dx4"
+},
+{
+"model": "d007_old_dusty",
+"h": 1.72,
+"scene": "DB2",
+"name": "Old Dusty",
+"lines": [
+"Every crack in that canyon has a story. Sit a while and I'll tell you three.",
+"The fountain's built round a real seedpod shell. Fell the night the stars came down."
+],
+"tag": "fr",
+"look": "weathered old canyon man, wide hat, long grey moustache, patched duster coat",
+"x": 45.0,
+"z": 50.2,
+"story": true,
+"d2": "d2_dusty"
+},
+{
+"model": "n2_story_kit",
+"h": 1.45,
+"scene": "DB2",
+"name": "Kit",
+"lines": [
+"Keeper of the Shards, that's me. Well, I will be. These goggles are my dad's. They're a bit big.",
+"Want to see my Sporix do a spin? Okay, it mostly just sits. But it sits really well."
+],
+"tag": "fr",
+"look": "Kit Briggs, Hank's son (he/him): small boy, oversized welding goggles pushed up on his head, tool belt",
+"x": 52.0,
+"z": 38.6,
+"story": true,
+"d2": "d2_kit"
+},
+{
+"model": "d010_bram",
+"h": 1.78,
+"scene": "DB2",
+"name": "Bram",
+"lines": [
+"The Recovery Bay never closes. Nana Wren used to say a tired partner is a sad partner.",
+"If you ever get stuck out on the trail, come back here. Everyone does."
+],
+"tag": "fr",
+"look": "broad friendly man in a striped vest, arms folded, sun-browned",
+"x": 38.0,
+"z": 41.0,
+"d2": "d2_bram"
+},
+{
+"model": "d009_mr_abernathy",
+"h": 1.7,
+"scene": "DB2",
+"name": "Mr. Abernathy",
+"lines": [
+"Honey rolls! Free for anyone with a brand-new partner. Is that you? It is? Take two.",
+"Desert honey's the secret. The cactus bees work harder than I do."
+],
+"tag": "fr",
+"look": "round cheerful baker, flour on his cheeks, cream apron, turquoise neckerchief",
+"inside": "d_bakery",
+"dx": 0.5,
+"dz": -0.6,
+"d2": "d2_baker"
+},
+{
+"model": "d011_rock_girl",
+"h": 1.3,
+"scene": "DB2",
+"name": "Rock Girl",
+"lines": [
+"This is my Pebblet. It's a rock. No, it's an Alienmon. No, it's both!",
+"Pebblet likes the shade by the post hut. Me too."
+],
+"tag": "fr",
+"look": "girl in a big sun hat, hugging a little rock-type Alienmon (Pebblet, game-placed)",
+"x": 56.6,
+"z": 54.6,
+"d2": "d2_rockgirl"
+},
+{
+"model": "d048_basalt_storm_sentinel",
+"h": 1.8,
+"scene": "DB2",
+"name": "The Watchman",
+"lines": [
+"The bridge road's east. Win a Signal Shard and the sky is yours.",
+"Keep your eyes up. Strange lights over the crater lately."
+],
+"tag": "fr",
+"look": "tall guard in a sand-coloured coat, brass spyglass at his belt, turquoise sash",
+"x": 57.4,
+"z": 46.0,
+"d2": "d2_watchman"
+},
+{
+"model": "d004_dr_imogen_vashti",
+"h": 1.75,
+"scene": "DB1",
+"name": "Dr. Imogen Vashti",
+"lines": [
+"There you are! Three partners are waiting inside, and one of them is yours. Come on.",
+"The telescope points at the crater. Twenty years on, it still glows."
+],
+"tag": "fr",
+"look": "Dr. Imogen Vashti: tall scientist, silver-streaked hair tied back, long white coat over desert clothes",
+"x": 8.0,
+"z": 45.0,
+"story": true,
+"quest": "M01",
+"d2": "d2_vashti"
+},
+{
+"model": "d039_brass_cooling_fan_maker",
+"h": 1.7,
+"scene": "DB1",
+"name": "Lab Aide",
+"lines": [
+"Hundreds of seedpods are still unaccounted for. Every one we find goes in the garden.",
+"Don't touch the blue one. It hums."
+],
+"tag": "fr",
+"look": "young lab aide with clipboard, round glasses, turquoise lab smock",
+"x": 7.5,
+"z": 47.5,
+"d2": "d2_labaide"
+},
+{
+"model": "d030_clay_cistern_mason",
+"h": 1.76,
+"scene": "DB3",
+"name": "Bridge Keeper",
+"lines": [
+"Built by Ferrox steelworkers. Not a rivet has slipped in forty years.",
+"Hear that hum? Some nights the whole bridge sings."
+],
+"tag": "fr",
+"look": "stocky bridge keeper in work overalls, brass keys on a ring, leather gloves",
+"x": 62.5,
+"z": 40.6,
+"d2": "d2_bridgekeeper"
+},
+{
+"model": "d016_crater_stargazer",
+"h": 1.7,
+"scene": "DB3",
+"name": "Nervous Hiker",
+"lines": [
+"I don't look down. I never look down. Did you look down?",
+"The falls up north are even taller. I've heard. From a distance."
+],
+"tag": "fr",
+"look": "thin hiker with a huge backpack, clinging to the strap, sun hat askew",
+"x": 87.0,
+"z": 49.0,
+"d2": "d2_hiker"
+},
+{
+"model": "d002_sola_reyes",
+"h": 1.62,
+"scene": "DB4",
+"name": "Sola Reyes",
+"lines": [
+"Took you long enough. Let's see if Vashti picked you a good one.",
+"...My dad walked into that crater light six years ago. I'm going to find out why."
+],
+"tag": "fr",
+"look": "Sola Reyes: sharp-eyed teen girl, dark braid, red scarf, training gloves",
+"x": 114.4,
+"z": 45.0,
+"story": true,
+"quest": "M03",
+"d2": "d2_sola"
+},
+{
+"model": "d013_snack_trader",
+"h": 1.7,
+"scene": "DB4",
+"name": "Snack Trader",
+"lines": [
+"Roasted cactus nuts! Crunchy, salty, only slightly spiky.",
+"Fenna's spore jars glow all night. Mine just taste good."
+],
+"tag": "fr",
+"look": "snack trader with a paper cone of nuts, striped orange-and-cream cap",
+"x": 93.4,
+"z": 52.4,
+"d2": "d2_snack"
+},
+{
+"model": "n2_story_fenna",
+"h": 1.6,
+"scene": "DB4",
+"name": "Fenna",
+"lines": [
+"Spores from Sporeholm! They glow when they're happy. These ones are very happy.",
+"Someday I'll show you the swamp. You'll love it. Bring boots."
+],
+"tag": "fr",
+"look": "Fenna the Sporeholm spore trader: young woman, mossy green shawl, lantern of glowing jars",
+"x": 104.4,
+"z": 52.4,
+"d2": "d2_fenna"
+},
+{
+"model": "d012_referee",
+"h": 1.75,
+"scene": "DB4",
+"name": "Referee",
+"lines": [
+"Fair fights only in my corral. That means you, Blinkit.",
+"Who knocked over the lemonade again?"
+],
+"tag": "fr",
+"look": "referee in a striped shirt with a brass whistle, wide-brim hat",
+"x": 110.6,
+"z": 38.4,
+"d2": "d2_referee"
+},
+{
+"model": "d014_sheepish_kid",
+"h": 1.25,
+"scene": "DB4",
+"name": "Kid with a Lamb",
+"lines": [
+"This is Biscuit. He's not an Alienmon. He's just a lamb. He's still the best.",
+"Biscuit wants some lemonade."
+],
+"tag": "fr",
+"look": "small kid leading a fluffy lamb on a rope",
+"x": 106.6,
+"z": 52.6,
+"d2": "d2_lambkid"
+},
+{
+"model": "d054_saltstorm_shelter_builder",
+"h": 1.8,
+"scene": "DB4",
+"name": "Miner",
+"lines": [
+"The Sunset Tunnel's lantern-lit all the way. Keep your lantern lit and your partner close.",
+"Red rock's full of surprises. Mostly heavy ones."
+],
+"tag": "fr",
+"look": "miner with a pickaxe on his shoulder, dusty helmet with a crystal lamp",
+"x": 98.6,
+"z": 42.0,
+"d2": "d2_miner"
+},
+{
+"model": "d036_camel_bug_groomer",
+"h": 1.74,
+"scene": "DB4",
+"name": "Drifter",
+"lines": [
+"I came for the quiet. Then I found the Trading Post.",
+"Good inn. Thin walls. Loud snoring."
+],
+"tag": "fr",
+"look": "lean drifter in a dusty long coat and bandana",
+"inside": "d_inn",
+"dx": 0.5,
+"dz": -0.6,
+"d2": "d2_drifter"
+},
+{
+"model": "d045_terracotta_tile_painter",
+"h": 1.72,
+"scene": "DA1",
+"name": "Rune Carver",
+"lines": [
+"Every glyph is carved by hand. The canyon stone remembers the shape.",
+"My apprentice is learning. Slowly. Very slowly."
+],
+"tag": "fr",
+"look": "older stone carver, chisel behind his ear, stone dust on his sleeves",
+"inside": "d_rune",
+"dx": 0.5,
+"dz": -0.6,
+"d2": "d2_runecarver"
+},
+{
+"model": "d038_fossil_brush_apprentice",
+"h": 1.5,
+"scene": "DA1",
+"name": "Rune Apprentice",
+"lines": [
+"I carved a perfect rune today! It's the third one from the left. No, the other left.",
+"Mind the chips. They're sharp."
+],
+"tag": "fr",
+"look": "teen apprentice in a leather apron, practice slab under one arm",
+"x": 9.0,
+"z": 9.6,
+"d2": "d2_apprentice"
+},
+{
+"model": "d023_cactus_nectar_vendor",
+"h": 1.6,
+"scene": "DA1",
+"name": "Old Resident",
+"lines": [
+"Quiet Court's for folks who like a good nap. I like several.",
+"The Old Well was the town's first water. Still the sweetest."
+],
+"tag": "fr",
+"look": "elderly resident in a rocking chair blanket, knitted shawl",
+"x": 12.0,
+"z": 13.0,
+"d2": "d2_oldresident"
+},
+{
+"model": "d033_oasis_orchard_tender",
+"h": 1.62,
+"scene": "DA1",
+"name": "Gardener",
+"lines": [
+"Cactus gardens are easy. Just don't hug them.",
+"That sand garden's shaped like a tortoise shell. Took me all summer."
+],
+"tag": "fr",
+"look": "gardener with a wide straw hat and thick gloves, watering can",
+"x": 26.6,
+"z": 24.4,
+"d2": "d2_gardener"
+},
+{
+"model": "d007_old_dusty",
+"h": 1.72,
+"scene": "DA2",
+"name": "Old Dusty (porch)",
+"lines": [
+"Sit by the fire and I'll tell you about the Starfall, and the four young friends who saw it first.",
+"Some stories are for later. This one's for tonight."
+],
+"tag": "fr",
+"look": "(same model as Old Dusty) at his porch fire pit",
+"x": 34.6,
+"z": 12.0,
+"story": true,
+"d2": "d2_dusty_porch"
+},
+{
+"model": "d037_desert_kite_child",
+"h": 1.3,
+"scene": "DA2",
+"name": "Kid on the Green",
+"lines": [
+"Don't touch the Starfall Stone! It's warm. I touched it.",
+"My dad says the violet glow never fades."
+],
+"tag": "fr",
+"look": "kid with a kite tucked under one arm",
+"x": 44.0,
+"z": 11.0,
+"d2": "d2_greenkid"
+},
+{
+"model": "d027_water_token_clerk",
+"h": 1.74,
+"scene": "DC1",
+"name": "Water Keeper",
+"lines": [
+"The Great Cistern holds a whole summer of rain. Don't swim in it.",
+"There's an old chest on the island. Walk the planks if you're brave."
+],
+"tag": "fr",
+"look": "water keeper in rolled-up trousers, copper bucket in hand",
+"x": 22.0,
+"z": 72.6,
+"d2": "d2_waterkeeper"
+},
+{
+"model": "d017_dune_farmer",
+"h": 1.78,
+"scene": "DC2",
+"name": "Farmer",
+"lines": [
+"Desert melons: sweet as honey and twice as sticky.",
+"The windpump keeps every ditch full. Listen to it creak!"
+],
+"tag": "fr",
+"look": "farmer in overalls and a straw hat, melon under one arm",
+"x": 37.0,
+"z": 81.0,
+"d2": "d2_farmer"
+},
+{
+"model": "d014_sheepish_kid",
+"h": 1.3,
+"scene": "DC2",
+"name": "Farm Kid",
+"lines": [
+"Shoo! The Swarm-types keep sneaking toward the melons from the drift grass.",
+"If you catch one, it can help on the farm. Probably."
+],
+"tag": "fr",
+"look": "farm kid with a broom, freckles, too-big boots",
+"x": 44.0,
+"z": 85.0,
+"d2": "d2_farmkid"
+},
+{
+"model": "d035_solar_oven_cook",
+"h": 1.68,
+"scene": "DC3",
+"name": "Tea Master",
+"lines": [
+"Prickly pear tea, chilled. It cools you from the inside out.",
+"Everyone hides from the heat at noon. Everyone comes out at sundown."
+],
+"tag": "fr",
+"look": "calm tea master with a long apron and copper teapot",
+"inside": "d_tea",
+"dx": 0.5,
+"dz": -0.6,
+"d2": "d2_teamaster"
+},
+{
+"model": "d028_obsidian_bead_cutter",
+"h": 1.7,
+"scene": "DC3",
+"name": "Rock Collector",
+"lines": [
+"Every rock has a name. That one's Gerald.",
+"Gerald is my favourite. Don't tell the others."
+],
+"tag": "fr",
+"look": "rock collector with a magnifying loupe on a cord, vest full of pockets",
+"inside": "d_rock",
+"dx": 0.5,
+"dz": -0.6,
+"d2": "d2_rockcollector"
+},
+{
+"model": "d024_sand_sail_mechanic",
+"h": 1.7,
+"scene": "DC3",
+"name": "Lane Resident",
+"lines": [
+"The lane's quiet in the day and busy at sundown.",
+"Best view of the canyon is from the rail. Bring a scope."
+],
+"tag": "fr",
+"look": "resident fanning herself with a woven fan by the tea terrace",
+"x": 67.0,
+"z": 76.0,
+"d2": "d2_resident"
+},
+{
+"model": "d043_dune_flute_pupil",
+"h": 1.3,
+"scene": "DC3",
+"name": "Kid at the Rail",
+"lines": [
+"I saw a Volt-type spark in the drift grass! Right there! Okay, it's gone now.",
+"Don't lean on the rail. It's very old. And very high."
+],
+"tag": "fr",
+"look": "kid pointing excitedly over the canyon rail",
+"x": 74.0,
+"z": 70.0,
+"d2": "d2_lanekid"
+},
+{
+"model": "d037_desert_kite_child",
+"h": 1.65,
+"scene": "DC4",
+"name": "Linker Cheimi",
+"lines": [
+"The wilds start here. Show me what you've got!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 102.0,
+"z": 70.0,
+"d2": "d2_cheimi",
+"trainer": true
+},
+{
+"model": "d052_heat_shield_caravan_escort",
+"h": 1.7,
+"scene": "DC4",
+"name": "Canyon Scout Baina",
+"lines": [
+"Scouts train on the canyon trails. Let's see if you can keep up."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 114.0,
+"z": 79.0,
+"d2": "d2_baina",
+"trainer": true
+},
+{
+"model": "d037_desert_kite_child",
+"h": 1.65,
+"scene": "DB5",
+"name": "Linker Trialan",
+"lines": [
+"You and your partner look in sync. Let's test it!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 128.5,
+"z": 43.5,
+"d2": "d2_trialan",
+"trainer": true
+},
+{
+"model": "d034_mirage_surveyor",
+"h": 1.7,
+"scene": "DB5",
+"name": "Canyon Scout Shein",
+"lines": [
+"I know every rock out here. Do you know your partner as well?"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 142.5,
+"z": 47.5,
+"d2": "d2_shein",
+"trainer": true
+},
+{
+"model": "d053_dune_seed_custodian",
+"h": 1.66,
+"scene": "DB5",
+"name": "Hiker",
+"lines": [
+"Great view, terrible place to trip. Stay away from the edge!"
+],
+"tag": "fr",
+"look": "hiker with a big backpack, sun hat and walking poles",
+"x": 135.5,
+"z": 41.5,
+"d2": "d2_hiker_b5"
+},
+{
+"model": "d047_steam_coast_navigator",
+"h": 1.66,
+"scene": "DB5",
+"name": "Birdwatcher",
+"lines": [
+"See them riding the warm air over the canyon? Winged Alienmon love the thermals here."
+],
+"tag": "fr",
+"look": "birdwatcher with binoculars, a wide hat and a notebook",
+"x": 146.5,
+"z": 41.5,
+"d2": "d2_birdwatcher"
+},
+{
+"model": "d034_mirage_surveyor",
+"h": 1.7,
+"scene": "DB6",
+"name": "Canyon Scout Flilan",
+"lines": [
+"Hold on! Nobody passes a scout without a battle."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 159.5,
+"z": 47.5,
+"d2": "d2_flilan",
+"trainer": true
+},
+{
+"model": "d039_brass_cooling_fan_maker",
+"h": 1.72,
+"scene": "DB6",
+"name": "Mechanic Tras",
+"lines": [
+"Gears, bolts and battles. That's the life."
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 171.5,
+"z": 42.5,
+"d2": "d2_tras",
+"trainer": true
+},
+{
+"model": "d053_dune_seed_custodian",
+"h": 1.66,
+"scene": "DB6",
+"name": "Researcher",
+"lines": [
+"Different grass patches hold different Alienmon. Try them all and keep notes!"
+],
+"tag": "fr",
+"look": "researcher in a white field coat with a clipboard and a sample case",
+"x": 164.5,
+"z": 41.5,
+"d2": "d2_researcher_b6"
+},
+{
+"model": "d046_salt_bread_cart_pusher",
+"h": 1.66,
+"scene": "DB6",
+"name": "Camper",
+"lines": [
+"I lost my last battle because I wouldn't heal. Pride is not a healing item."
+],
+"tag": "fr",
+"look": "camper in a striped poncho sitting by a bedroll",
+"x": 177.5,
+"z": 48.5,
+"d2": "d2_camper"
+},
+{
+"model": "d034_mirage_surveyor",
+"h": 1.66,
+"scene": "DB7",
+"name": "Tamsin the Explorer",
+"lines": [
+"So you're the new Linker! Let me show you how a capture really works.",
+"First a Tether Pulse to hold them still. Then Stun Spray. Then you ask, with your beam. Never grab."
+],
+"tag": "fr",
+"look": "Tamsin: battered straw hat, a vest covered in patches (one shaped like a question mark), walking stick",
+"x": 193.5,
+"z": 41.5,
+"story": true,
+"quest": "S04",
+"d2": "d2_tamsin"
+},
+{
+"model": "d033_oasis_orchard_tender",
+"h": 1.66,
+"scene": "DB7",
+"name": "Gardener",
+"lines": [
+"These cacti store water for months. Some Alienmon nest right inside them, so tread gently."
+],
+"tag": "fr",
+"look": "gardener with a wide straw hat, thick gloves and a watering can",
+"x": 185.5,
+"z": 42.5,
+"d2": "d2_gardener"
+},
+{
+"model": "d044_windmill_tender",
+"h": 1.66,
+"scene": "DB7",
+"name": "Explorer",
+"lines": [
+"Keep going east. The Sunset Tunnel is just past the big cactus arch."
+],
+"tag": "fr",
+"look": "explorer with a compass on a cord and a rolled map",
+"x": 206.5,
+"z": 43.5,
+"d2": "d2_explorer_b7"
+},
+{
+"model": "d039_brass_cooling_fan_maker",
+"h": 1.72,
+"scene": "DB7",
+"name": "Mechanic Vei",
+"lines": [
+"I fixed my partner's antenna myself. Watch it spark!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 202.5,
+"z": 45.5,
+"d2": "d2_vei",
+"trainer": true
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "DB7",
+"name": "Linker",
+"lines": [
+"I came all this way to find a good battle."
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 193.5,
+"z": 55.5,
+"d2": "d2_linker_db7",
+"trainer": true
+},
+{
+"model": "d032_dust_bell_ringer",
+"h": 1.66,
+"scene": "DB8",
+"name": "Lantern Keeper",
+"lines": [
+"Keep your lantern lit and your partner close.",
+"The tunnel runs under the canyon and the sea. It's a long walk, but it's safe if you stay on the rails."
+],
+"tag": "fr",
+"look": "old lantern keeper with a long grey beard, a leather apron and a lit brass lantern",
+"x": 231.5,
+"z": 40.5,
+"story": true,
+"quest": "M04",
+"d2": "d2_lantern_keeper"
+},
+{
+"model": "d052_heat_shield_caravan_escort",
+"h": 1.7,
+"scene": "DB8",
+"name": "Canyon Scout Skail",
+"lines": [
+"Scouts train on the canyon trails. Let's see if you can keep up."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 218.5,
+"z": 47.5,
+"d2": "d2_skail",
+"trainer": true
+},
+{
+"model": "d039_brass_cooling_fan_maker",
+"h": 1.72,
+"scene": "DB8",
+"name": "Mechanic Fleine",
+"lines": [
+"My partner and I tune engines all day. Time to tune up for a battle!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 223.5,
+"z": 49.5,
+"d2": "d2_fleine",
+"trainer": true
+},
+{
+"model": "d025_salt_flat_runner",
+"h": 1.66,
+"scene": "DC5",
+"name": "Coliseum Fan",
+"lines": [
+"This is the loudest place in Dustara. You can hear it from the Oasis!"
+],
+"tag": "fr",
+"look": "excited fan with a foam hand and a turquoise team scarf",
+"x": 132.5,
+"z": 76.5,
+"d2": "d2_fan"
+},
+{
+"model": "d019_sand_ranger",
+"h": 1.66,
+"scene": "DC5",
+"name": "Canyon Scout",
+"lines": [
+"Coliseum champs train out on the canyon trails. That's how they get so tough."
+],
+"tag": "fr",
+"look": "canyon scout with a red bandana leaning on a planter",
+"x": 140.5,
+"z": 80.5,
+"d2": "d2_scout_c5"
+},
+{
+"model": "d013_snack_trader",
+"h": 1.66,
+"scene": "DC5",
+"name": "Snack Trader",
+"lines": [
+"Cactus chips! Crunchy, salty, and only a little bit spiky."
+],
+"tag": "fr",
+"look": "snack trader under a striped awning with a tray of cactus chips",
+"x": 127.5,
+"z": 78.5,
+"d2": "d2_snack_trader"
+},
+{
+"model": "d030_clay_cistern_mason",
+"h": 1.66,
+"scene": "DC6",
+"name": "Prospector",
+"lines": [
+"The rocks glow red when the sun hits 'em. Pretty, but don't wander too deep alone."
+],
+"tag": "fr",
+"look": "prospector with a dusty hat, a pickaxe on his shoulder and a gold pan",
+"x": 172.5,
+"z": 73.5,
+"d2": "d2_prospector"
+},
+{
+"model": "d053_dune_seed_custodian",
+"h": 1.66,
+"scene": "DC6",
+"name": "Hiker",
+"lines": [
+"Those caves are too twisty for me. I'm heading home for lunch."
+],
+"tag": "fr",
+"look": "tired hiker turning back, map upside down",
+"x": 162.5,
+"z": 80.5,
+"d2": "d2_hiker_c6"
+},
+{
+"model": "d043_dune_flute_pupil",
+"h": 1.65,
+"scene": "DD4",
+"name": "Linker Noly",
+"lines": [
+"Linkers on this trail battle anyone who passes. That's you!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 100.5,
+"z": 100.5,
+"d2": "d2_noly",
+"trainer": true
+},
+{
+"model": "d019_sand_ranger",
+"h": 1.7,
+"scene": "DD4",
+"name": "Canyon Scout Dir",
+"lines": [
+"I know every rock out here. Do you know your partner as well?"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 108.5,
+"z": 111.5,
+"d2": "d2_dir",
+"trainer": true
+},
+{
+"model": "d026_dune_herder",
+"h": 1.7,
+"scene": "DD5",
+"name": "Canyon Scout Dru",
+"lines": [
+"Hold on! Nobody passes a scout without a battle."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 130.5,
+"z": 99.5,
+"d2": "d2_dru",
+"trainer": true
+},
+{
+"model": "d024_sand_sail_mechanic",
+"h": 1.72,
+"scene": "DD5",
+"name": "Mechanic Mol",
+"lines": [
+"Gears, bolts and battles. That's the life."
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 141.5,
+"z": 109.5,
+"d2": "d2_mol",
+"trainer": true
+},
+{
+"model": "d024_sand_sail_mechanic",
+"h": 1.72,
+"scene": "DD6",
+"name": "Mechanic Viox",
+"lines": [
+"I fixed my partner's antenna myself. Watch it spark!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 158.5,
+"z": 104.5,
+"d2": "d2_viox",
+"trainer": true
+},
+{
+"model": "d043_dune_flute_pupil",
+"h": 1.65,
+"scene": "DD6",
+"name": "Linker Fedra",
+"lines": [
+"You and your partner look in sync. Let's test it!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 168.5,
+"z": 110.5,
+"d2": "d2_fedra",
+"trainer": true
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "DD7",
+"name": "Linker Fle",
+"lines": [
+"I came all this way to find a good battle."
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 188.5,
+"z": 104.5,
+"d2": "d2_fle",
+"trainer": true
+},
+{
+"model": "d052_heat_shield_caravan_escort",
+"h": 1.7,
+"scene": "DD7",
+"name": "Canyon Scout Fliar",
+"lines": [
+"Scouts train on the canyon trails. Let's see if you can keep up."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 195.5,
+"z": 111.5,
+"d2": "d2_fliar",
+"trainer": true
+},
+{
+"model": "d015_canyon_courier",
+"h": 1.65,
+"scene": "DE3",
+"name": "Linker Brane",
+"lines": [
+"Linkers on this trail battle anyone who passes. That's you!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 70.5,
+"z": 136.5,
+"d2": "d2_brane",
+"trainer": true
+},
+{
+"model": "d034_mirage_surveyor",
+"h": 1.7,
+"scene": "DE3",
+"name": "Canyon Scout Shine",
+"lines": [
+"I know every rock out here. Do you know your partner as well?"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 80.5,
+"z": 142.5,
+"d2": "d2_shine",
+"trainer": true
+},
+{
+"model": "d051_glass_dune_pathfinder",
+"h": 1.65,
+"scene": "DE4",
+"name": "Linker Nelo",
+"lines": [
+"You and your partner look in sync. Let's test it!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 100.5,
+"z": 129.5,
+"d2": "d2_nelo",
+"trainer": true
+},
+{
+"model": "d026_dune_herder",
+"h": 1.7,
+"scene": "DE4",
+"name": "Canyon Scout Meidra",
+"lines": [
+"Hold on! Nobody passes a scout without a battle."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 106.5,
+"z": 141.5,
+"d2": "d2_meidra",
+"trainer": true
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DE5",
+"name": "Mechanic Bra",
+"lines": [
+"My partner and I tune engines all day. Time to tune up for a battle!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 133.5,
+"z": 129.5,
+"d2": "d2_bra",
+"trainer": true
+},
+{
+"model": "d043_dune_flute_pupil",
+"h": 1.65,
+"scene": "DE5",
+"name": "Linker Nix",
+"lines": [
+"I came all this way to find a good battle."
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 137.5,
+"z": 141.5,
+"d2": "d2_nix",
+"trainer": true
+},
+{
+"model": "d026_dune_herder",
+"h": 1.7,
+"scene": "DE6",
+"name": "Canyon Scout Broven",
+"lines": [
+"Scouts train on the canyon trails. Let's see if you can keep up."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 164.5,
+"z": 128.5,
+"d2": "d2_broven",
+"trainer": true
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DE6",
+"name": "Mechanic Bran",
+"lines": [
+"Gears, bolts and battles. That's the life."
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 172.5,
+"z": 135.5,
+"d2": "d2_bran",
+"trainer": true
+},
+{
+"model": "d021_mesa_mechanic",
+"h": 1.72,
+"scene": "DE7",
+"name": "Mechanic Giara",
+"lines": [
+"I fixed my partner's antenna myself. Watch it spark!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 190.5,
+"z": 135.5,
+"d2": "d2_giara",
+"trainer": true
+},
+{
+"model": "d025_salt_flat_runner",
+"h": 1.65,
+"scene": "DE7",
+"name": "Linker Fara",
+"lines": [
+"Linkers on this trail battle anyone who passes. That's you!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 200.5,
+"z": 133.5,
+"d2": "d2_fara",
+"trainer": true
+},
+{
+"model": "d038_fossil_brush_apprentice",
+"h": 1.66,
+"scene": "DE7",
+"name": "Dig Lead",
+"lines": [
+"Hundreds of seedpods fell with the Starfall. We've only found a handful. Each one is a little piece of the story."
+],
+"tag": "fr",
+"look": "Vashti's dig team lead: dusty khaki shirt, brush in a top pocket, sun visor",
+"x": 195.5,
+"z": 130.5,
+"d2": "d2_dig_lead"
+},
+{
+"model": "d026_dune_herder",
+"h": 1.66,
+"scene": "DF3",
+"name": "Oasis Hermit",
+"lines": [
+"Not many folks wander off the Oasis Shore this far. Rare Bio-types nap in the palm shade here. Shh."
+],
+"tag": "fr",
+"look": "Oasis Hermit: long white hair, palm-leaf hat, bare feet, kind eyes",
+"x": 69.5,
+"z": 169.5,
+"d2": "d2_hermit"
+},
+{
+"model": "d044_windmill_tender",
+"h": 1.66,
+"scene": "DF3",
+"name": "Drifter",
+"lines": [
+"I came for the quiet. Stayed for the coconuts."
+],
+"tag": "fr",
+"look": "drifter with a patched cloak lying back against a palm, a coconut beside him",
+"x": 80.5,
+"z": 164.5,
+"d2": "d2_drifter"
+},
+{
+"model": "d021_mesa_mechanic",
+"h": 1.72,
+"scene": "DF4",
+"name": "Mechanic Mialo",
+"lines": [
+"My partner and I tune engines all day. Time to tune up for a battle!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 100.5,
+"z": 160.5,
+"d2": "d2_mialo",
+"trainer": true
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "DF4",
+"name": "Linker Grulan",
+"lines": [
+"You and your partner look in sync. Let's test it!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 102.5,
+"z": 172.5,
+"d2": "d2_grulan",
+"trainer": true
+},
+{
+"model": "d019_sand_ranger",
+"h": 1.66,
+"scene": "DF5",
+"name": "Tower Aide",
+"lines": [
+"The Relay Tower isn't on any Keeper's circuit. Just trainers who like a climb, and a prize at the top."
+],
+"tag": "fr",
+"look": "tower aide in a sand-coloured uniform with a turquoise sash and a badge",
+"x": 136.5,
+"z": 161.5,
+"story": true,
+"d2": "d2_tower_aide"
+},
+{
+"model": "d043_dune_flute_pupil",
+"h": 1.65,
+"scene": "DG4",
+"name": "Linker Nemi",
+"lines": [
+"I came all this way to find a good battle."
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 103.5,
+"z": 186.5,
+"d2": "d2_nemi",
+"trainer": true
+},
+{
+"model": "d052_heat_shield_caravan_escort",
+"h": 1.7,
+"scene": "DG4",
+"name": "Canyon Scout Thuly",
+"lines": [
+"I know every rock out here. Do you know your partner as well?"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 108.5,
+"z": 196.5,
+"d2": "d2_thuly",
+"trainer": true
+},
+{
+"model": "d054_saltstorm_shelter_builder",
+"h": 1.68,
+"scene": "sunset1",
+"name": "Miner",
+"lines": [
+"The lanterns down here run on crystal shards. Don't ask me how. They just do."
+],
+"tag": "fr",
+"look": "miner with a hard hat, a lantern on his belt and a dusty beard",
+"x": 12.2,
+"z": 20.2,
+"d2": "d2_miner_tunnel"
+},
+{
+"model": "d050_deep_well_diver",
+"h": 1.68,
+"scene": "sunset2",
+"name": "Old Miner",
+"lines": [
+"Feel that? You can feel the heat from here. The Molten Frontier is right above us."
+],
+"tag": "fr",
+"look": "old miner leaning on a pick, grey moustache, a faded turquoise neckerchief",
+"x": 11.6,
+"z": 8.8,
+"d2": "d2_old_miner"
+},
+{
+"model": "d054_saltstorm_shelter_builder",
+"h": 1.68,
+"scene": "redcave1",
+"name": "Miner",
+"lines": [
+"Magma-types like the warm walls in here. Keep your eyes open."
+],
+"tag": "fr",
+"look": "miner with goggles pushed up and red dust on her overalls",
+"x": 21.2,
+"z": 22.2,
+"d2": "d2_miner_redcave"
+},
+{
+"model": "d054_saltstorm_shelter_builder",
+"h": 1.68,
+"scene": "redcave2",
+"name": "Spelunker",
+"lines": [
+"Check the stash crates along the walls. Somebody always leaves something behind."
+],
+"tag": "fr",
+"look": "spelunker with a helmet lamp, coiled rope and knee pads",
+"x": 10.2,
+"z": 9.4,
+"d2": "d2_spelunker"
+},
+{
+"model": "d028_obsidian_bead_cutter",
+"h": 1.68,
+"scene": "redcave3",
+"name": "Rock Hound",
+"lines": [
+"I found three shiny rocks today! Well, two shiny. One kinda dull."
+],
+"tag": "fr",
+"look": "Rock Hound: big round glasses, a vest full of pockets, a rock in each hand",
+"x": 31.6,
+"z": 18.6,
+"d2": "d2_rock_hound"
+},
+{
+"model": "d057_sunwell_rescue_climber",
+"h": 1.68,
+"scene": "trial",
+"name": "Climber",
+"lines": [
+"Sandbags, crates, cactus pots... the stairs are top-right, if you can find the way through!"
+],
+"tag": "fr",
+"look": "climber with chalky hands, a harness and a coil of rope",
+"x": 14.2,
+"z": 25.8,
+"d2": "d2_climber"
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "trial",
+"name": "Linker Baine",
+"lines": [
+"Halfway up already? Let's see if you've got the legs for the rest!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 5.5,
+"z": 20.0,
+"d2": "d2_baine",
+"trainer": true
+},
+{
+"model": "d052_heat_shield_caravan_escort",
+"h": 1.7,
+"scene": "trial",
+"name": "Canyon Scout Skiadra",
+"lines": [
+"Scouts climb this tower for fun. Battle me and find out why!"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 16.5,
+"z": 15.5,
+"d2": "d2_skiadra",
+"trainer": true
+},
+{
+"model": "d024_sand_sail_mechanic",
+"h": 1.72,
+"scene": "trial",
+"name": "Mechanic Driorin",
+"lines": [
+"I keep the old relay humming. You'll have to get past me to see it."
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 10.5,
+"z": 7.5,
+"d2": "d2_driorin",
+"trainer": true
+},
+{
+"model": "d057_sunwell_rescue_climber",
+"h": 1.7,
+"scene": "summit",
+"name": "Canyon Scout Reik",
+"lines": [
+"You made it to the top! One more battle, then the prize is yours."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and a long brown coat flapping in the wind (trainer spot)",
+"x": 10.0,
+"z": 10.0,
+"d2": "d2_reik",
+"trainer": true
+},
+{
+"model": "d023_cactus_nectar_vendor",
+"h": 1.68,
+"scene": "colLobby",
+"name": "Receptionist",
+"lines": [
+"Welcome to the Canyon Coliseum! Heal up before you step in."
+],
+"tag": "fr",
+"look": "receptionist in a purple uniform with gold trim and a turquoise badge",
+"x": 2.4,
+"z": 9.5,
+"d2": "d2_col_receptionist"
+},
+{
+"model": "d028_obsidian_bead_cutter",
+"h": 1.68,
+"scene": "colLobby",
+"name": "Fan",
+"lines": [
+"Did you hear that cheer? Somebody just won big in there!"
+],
+"tag": "fr",
+"look": "fan with a purple foam hand and a sun visor",
+"x": 13.6,
+"z": 13.4,
+"d2": "d2_col_fan"
+},
+{
+"model": "d023_cactus_nectar_vendor",
+"h": 1.68,
+"scene": "linkerLobby",
+"name": "Receptionist",
+"lines": [
+"Welcome to the Linker Arena, home of real-time battles! Sign up at the arches."
+],
+"tag": "fr",
+"look": "Linker Arena receptionist in a turquoise vest with a sign-up tablet",
+"x": 9.9,
+"z": 5.0,
+"d2": "d2_linker_receptionist"
+},
+{
+"model": "d023_cactus_nectar_vendor",
+"h": 1.68,
+"scene": "DFC1",
+"name": "Guard",
+"lines": [
+"So you're the new Linker. Helix runs a forge fortress up the ridge. Stay sharp out here."
+],
+"tag": "fr",
+"look": "Frontier guard: sun-faded turquoise coat, a lantern on a pole, a weathered face",
+"x": 16.0,
+"z": 338.6,
+"story": true,
+"quest": "M04",
+"d2": "d2_frontier_guard"
+},
+{
+"model": "d036_camel_bug_groomer",
+"h": 1.68,
+"scene": "DFC1",
+"name": "Traveller",
+"lines": [
+"Head east along the coast. Palm Isle has a Recovery Hut, and Port Ember's past that."
+],
+"tag": "fr",
+"look": "traveller with a big pack and a palm-leaf hat",
+"x": 22.5,
+"z": 331.5,
+"d2": "d2_traveller_fc1"
+},
+{
+"model": "d054_saltstorm_shelter_builder",
+"h": 1.68,
+"scene": "DFC1",
+"name": "Miner",
+"lines": [
+"The ground's been rumbling ever since Helix started digging up on the ridge."
+],
+"tag": "fr",
+"look": "miner with a soot-streaked hard hat and a pick",
+"x": 8.5,
+"z": 337.5,
+"d2": "d2_miner_fc1"
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "DFC1",
+"name": "Linker",
+"lines": [
+"Welcome to the far side! Let's see what Dustmere taught you."
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 24.5,
+"z": 337.5,
+"d2": "d2_linker_dfc1",
+"trainer": true
+},
+{
+"model": "d028_obsidian_bead_cutter",
+"h": 1.68,
+"scene": "DFC2",
+"name": "Ash Walker",
+"lines": [
+"The ash makes everything look grey, but the Alienmon out here are anything but dull."
+],
+"tag": "fr",
+"look": "ash walker in a grey hooded cloak with dust goggles",
+"x": 36.5,
+"z": 331.5,
+"d2": "d2_ash_walker"
+},
+{
+"model": "d047_steam_coast_navigator",
+"h": 1.68,
+"scene": "DFC2",
+"name": "Sporefolk Traveller",
+"lines": [
+"These red blooms drink the lava's heat. Back home on Sporeholm nothing grows this bold."
+],
+"tag": "fr",
+"look": "Sporefolk traveller with a little cap-shaped hat and a sketchbook, studying a red bloom",
+"x": 51.5,
+"z": 338.5,
+"d2": "d2_sporefolk_traveller"
+},
+{
+"model": "d019_sand_ranger",
+"h": 1.7,
+"scene": "DFC2",
+"name": "Canyon Scout",
+"lines": [
+"Even the scouts come out here to toughen up. Ready?"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 41.5,
+"z": 337.5,
+"d2": "d2_canyon_scout_dfc2",
+"trainer": true
+},
+{
+"model": "d029_sunshade_weaver",
+"h": 1.6,
+"scene": "DFC3",
+"name": "Swarm Spotter Wick",
+"lines": [
+"Fire bugs, the hottest bugs! Let's battle!"
+],
+"tag": "fr",
+"look": "trainer: bug-catcher in a mesh-brimmed hat with a big jar on his belt (trainer spot)",
+"x": 68.5,
+"z": 337.5,
+"d2": "d2_wick",
+"trainer": true
+},
+{
+"model": "d036_camel_bug_groomer",
+"h": 1.68,
+"scene": "DFC3",
+"name": "Nomad",
+"lines": [
+"Out here, Hydro moves are worth their weight in gold. Remember that."
+],
+"tag": "fr",
+"look": "nomad in layered scarves with a walking staff",
+"x": 77.5,
+"z": 331.5,
+"d2": "d2_nomad"
+},
+{
+"model": "d047_steam_coast_navigator",
+"h": 1.68,
+"scene": "DFC3",
+"name": "Geologist",
+"lines": [
+"Five vents, and they breathe in turn. I've been counting for a week. Never misses a beat."
+],
+"tag": "fr",
+"look": "geologist with a clipboard, a stopwatch and a dusty field vest",
+"x": 75.2,
+"z": 338.4,
+"d2": "d2_geologist"
+},
+{
+"model": "d029_sunshade_weaver",
+"h": 1.68,
+"scene": "DFC4",
+"name": "Nurse Coral",
+"lines": [
+"Rest here, Linker. Nana Wren taught me everything I know about healing."
+],
+"tag": "fr",
+"look": "Nurse Coral, Nana Wren's old apprentice: turquoise scrubs, a shell necklace, a warm smile",
+"inside": "d_bay",
+"dx": 0.0,
+"dz": -0.8,
+"story": true,
+"quest": "M04",
+"d2": "d2_nurse_coral"
+},
+{
+"model": "d044_windmill_tender",
+"h": 1.68,
+"scene": "DFC4",
+"name": "Islander",
+"lines": [
+"Palm Isle is the only green spot for miles. We like it that way."
+],
+"tag": "fr",
+"look": "islander in a woven sun hat, barefoot, carrying a fishing spear",
+"x": 111.5,
+"z": 332.5,
+"d2": "d2_islander"
+},
+{
+"model": "d031_caravan_negotiator",
+"h": 1.68,
+"scene": "DFC4",
+"name": "Fruit Picker",
+"lines": [
+"Fire-coconuts! Crunchy outside, molten inside. Let them cool first!"
+],
+"tag": "fr",
+"look": "fruit picker with a basket of glowing orange fire-coconuts",
+"x": 108.4,
+"z": 341.0,
+"d2": "d2_fruit_picker"
+},
+{
+"model": "d026_dune_herder",
+"h": 1.68,
+"scene": "DFC4",
+"name": "Explorer",
+"lines": [
+"The Recovery Hut needs herbs. Catch a Bio-type and it'll help them grow in the garden."
+],
+"tag": "fr",
+"look": "explorer with a satchel of seed packets and a trowel",
+"x": 99.4,
+"z": 338.6,
+"story": true,
+"quest": "S12",
+"d2": "d2_explorer_fc4"
+},
+{
+"model": "d056_ashwind_pilgrim",
+"h": 1.68,
+"scene": "DFC4",
+"name": "Pilgrim Oro",
+"lines": [
+"The island spirits test every traveller. Will you pass?"
+],
+"tag": "fr",
+"look": "Pilgrim Oro: white robes, a carved walking stick, turquoise beads",
+"x": 104.8,
+"z": 338.4,
+"story": true,
+"d2": "d2_pilgrim_oro"
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "DFC4",
+"name": "Linker",
+"lines": [
+"The island breeze makes my Alienmon fast. Can you keep up?"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 110.5,
+"z": 337.5,
+"d2": "d2_linker_dfc4",
+"trainer": true
+},
+{
+"model": "d044_windmill_tender",
+"h": 1.68,
+"scene": "DFC5",
+"name": "Sailor",
+"lines": [
+"Only cleared Linkers ride the harbor boat. Come back when the gate wakes for you."
+],
+"tag": "fr",
+"look": "sailor in a striped shirt and a white cap, coiled rope over one shoulder",
+"x": 147.0,
+"z": 330.2,
+"story": true,
+"quest": "Thalassa gate (2 Shards)",
+"d2": "d2_sailor"
+},
+{
+"model": "d024_sand_sail_mechanic",
+"h": 1.68,
+"scene": "DFC5",
+"name": "Dock Mechanic",
+"lines": [
+"Helix boats! Loud, smoky, and they never tie up properly."
+],
+"tag": "fr",
+"look": "dock mechanic with an oily rag and a big wrench",
+"x": 123.4,
+"z": 330.4,
+"story": true,
+"d2": "d2_dock_mechanic"
+},
+{
+"model": "d047_steam_coast_navigator",
+"h": 1.68,
+"scene": "DFC5",
+"name": "Squid Sailor",
+"lines": [
+"The ferry crew could use a Mega Gel. Bring one, and I'll put in a good word."
+],
+"tag": "fr",
+"look": "Squid Sailor: a gentle squid-like sailor in a captain's coat and cap",
+"x": 129.8,
+"z": 334.2,
+"story": true,
+"quest": "S14",
+"d2": "d2_squid_sailor"
+},
+{
+"model": "d036_camel_bug_groomer",
+"h": 1.68,
+"scene": "DFC6",
+"name": "Deckhand",
+"lines": [
+"Careful near the reefs. The sea down there is hot enough to boil soup!"
+],
+"tag": "fr",
+"look": "deckhand with rolled sleeves and a bucket",
+"x": 156.5,
+"z": 334.5,
+"d2": "d2_deckhand"
+},
+{
+"model": "d047_steam_coast_navigator",
+"h": 1.68,
+"scene": "DFC6",
+"name": "Squid Sailor",
+"lines": [
+"All aboard for Glyphos... once you've earned four Shards."
+],
+"tag": "fr",
+"look": "Squid Sailor at the ferry gangway (same character as in Port Ember)",
+"x": 164.6,
+"z": 345.6,
+"story": true,
+"quest": "S14, Deep Sea Ferry",
+"d2": "d2_squid_sailor_ferry"
+},
+{
+"model": "d057_sunwell_rescue_climber",
+"h": 1.68,
+"scene": "DFB6",
+"name": "Climber",
+"lines": [
+"Helix guards everywhere up there. Keep your head down."
+],
+"tag": "fr",
+"look": "climber with a coil of rope and chalky hands",
+"x": 158.5,
+"z": 301.5,
+"d2": "d2_climber_fb6"
+},
+{
+"model": "d026_dune_herder",
+"h": 1.68,
+"scene": "DFB6",
+"name": "Researcher Kel",
+"lines": [
+"Lava-forged Alienmon have incredible stats. I need more data!"
+],
+"tag": "fr",
+"look": "Researcher Kel: lab coat singed at the hem, heat-proof gloves, a notebook",
+"x": 169.5,
+"z": 305.5,
+"d2": "d2_researcher_kel"
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DFB6",
+"name": "Mechanic",
+"lines": [
+"I fix pumps on the bridges. Battling is my break!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 164.5,
+"z": 312.5,
+"d2": "d2_mechanic_dfb6",
+"trainer": true
+},
+{
+"model": "d034_mirage_surveyor",
+"h": 1.68,
+"scene": "DFB5",
+"name": "Scout",
+"lines": [
+"I've seen Helix grunts hauling crates toward the fortress. Lots of them."
+],
+"tag": "fr",
+"look": "scout lying low with a spyglass",
+"x": 140.5,
+"z": 301.5,
+"d2": "d2_scout_fb5"
+},
+{
+"model": "d046_salt_bread_cart_pusher",
+"h": 1.68,
+"scene": "DFB5",
+"name": "Wanderer",
+"lines": [
+"Keep west. The Forge Gate's first, then the fortress, then the bridges up to the shuttle pad."
+],
+"tag": "fr",
+"look": "wanderer with a patched cloak and a lantern",
+"x": 125.5,
+"z": 301.5,
+"d2": "d2_wanderer"
+},
+{
+"model": "d026_dune_herder",
+"h": 1.7,
+"scene": "DFB5",
+"name": "Canyon Scout",
+"lines": [
+"The ridge winds make scouts tough. Let's go!"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 133.5,
+"z": 308.5,
+"d2": "d2_canyon_scout_dfb5",
+"trainer": true
+},
+{
+"model": "d054_saltstorm_shelter_builder",
+"h": 1.68,
+"scene": "DFB4",
+"name": "Forge Miner Dax",
+"lines": [
+"Hank's tower is past this gate. Beat me and I'll let you through.",
+"Beat all five Frontier trainers and come tell me about it."
+],
+"tag": "fr",
+"look": "Forge Miner Dax: huge, soot-dark beard, leather apron, a pickaxe over one shoulder",
+"x": 104.5,
+"z": 299.8,
+"story": true,
+"quest": "M04 gate, S10",
+"trainer": true,
+"d2": "d2_forge_miner_dax"
+},
+{
+"model": "d048_basalt_storm_sentinel",
+"h": 1.68,
+"scene": "DFB4",
+"name": "Gate Guard",
+"lines": [
+"No clearance, no passage."
+],
+"tag": "fr",
+"look": "gate guard in a riveted helmet holding a lantern staff",
+"x": 99.5,
+"z": 300.5,
+"d2": "d2_gate_guard"
+},
+{
+"model": "d055_scorpion_shell_packer",
+"h": 1.68,
+"scene": "DFB4",
+"name": "Forge Worker",
+"lines": [
+"The Ferrox side runs hotter than this. Hard to believe, I know."
+],
+"tag": "fr",
+"look": "forge worker with tongs and a heat-scarred apron",
+"x": 111.5,
+"z": 308.5,
+"d2": "d2_forge_worker"
+},
+{
+"model": "n2_story_grunt",
+"h": 1.68,
+"scene": "DFB3",
+"name": "Helix Grunt",
+"lines": [
+"Halt! This forge belongs to the Helix Directive!"
+],
+"tag": "fr",
+"look": "Helix Grunt: black-and-white uniform, orange ring-and-slash shoulder patch, visor down",
+"x": 67.0,
+"z": 307.0,
+"story": true,
+"quest": "M13",
+"trainer": true,
+"d2": "d2_helix_grunt"
+},
+{
+"model": "d031_caravan_negotiator",
+"h": 1.68,
+"scene": "DFB3",
+"name": "Grub",
+"lines": [
+"I used to work in the Forge. I know a way in.",
+"Bring me five scrap cogs and I'll trade you something special."
+],
+"tag": "fr",
+"look": "Grub: wiry, oil-smudged, a too-big Helix jacket, a sack of scrap",
+"x": 76.5,
+"z": 307.0,
+"story": true,
+"quest": "M13, S16",
+"d2": "d2_grub"
+},
+{
+"model": "d026_dune_herder",
+"h": 1.68,
+"scene": "DFB3",
+"name": "Refugee",
+"lines": [
+"We had to leave everything when Helix came. Someday we'll go home."
+],
+"tag": "fr",
+"look": "refugee with a bundle on her back and a tired smile",
+"x": 84.5,
+"z": 304.5,
+"d2": "d2_refugee"
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.68,
+"scene": "DFB2",
+"name": "Bridge Tech",
+"lines": [
+"The pumps keep these bridges cool. If they stop, run."
+],
+"tag": "fr",
+"look": "bridge tech in a hard hat with a pressure gauge",
+"x": 40.6,
+"z": 308.0,
+"d2": "d2_bridge_tech"
+},
+{
+"model": "d021_mesa_mechanic",
+"h": 1.68,
+"scene": "DFB1",
+"name": "Technician",
+"lines": [
+"Wild Alienmon keep chewing my relay cables!",
+"The dish keeps catching a pulse from the Starfall crater. Same rhythm every night."
+],
+"tag": "fr",
+"look": "technician with a headset and a spool of cable",
+"x": 10.4,
+"z": 303.4,
+"story": true,
+"quest": "S11",
+"d2": "d2_technician"
+},
+{
+"model": "d037_desert_kite_child",
+"h": 1.65,
+"scene": "DFB1",
+"name": "Linker Lona",
+"lines": [
+"The shuttle pad's up those stairs. You'll have to get past me first!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 14.5,
+"z": 295.4,
+"d2": "d2_lona",
+"trainer": true
+},
+{
+"model": "d048_basalt_storm_sentinel",
+"h": 1.68,
+"scene": "DFA1",
+"name": "Pad Controller",
+"lines": [
+"The board says not yet."
+],
+"tag": "fr",
+"look": "pad controller in a white jumpsuit with a clipboard",
+"x": 24.5,
+"z": 271.5,
+"d2": "d2_pad_controller"
+},
+{
+"model": "n2_story_grunt",
+"h": 1.68,
+"scene": "DFA1",
+"name": "Helix Deserter",
+"lines": [
+"I walked away from Helix. Best thing I ever did."
+],
+"tag": "fr",
+"look": "Helix deserter with the ring-and-slash patch torn off his jacket",
+"x": 6.5,
+"z": 276.5,
+"d2": "d2_helix_deserter"
+},
+{
+"model": "n2_story_strand",
+"h": 1.68,
+"scene": "DFA1",
+"name": "Strand",
+"lines": [
+"When you've got eight Shards, I'll fly you past the cordon."
+],
+"tag": "fr",
+"look": "Strand: pilot's jacket, scarf, goggles pushed up, a confident grin",
+"x": 14.5,
+"z": 273.0,
+"story": true,
+"quest": "M18",
+"d2": "d2_strand"
+},
+{
+"model": "d049_sun_disc_procession_leader",
+"h": 1.68,
+"scene": "DFA2",
+"name": "Lantern Keeper",
+"lines": [
+"The dark in there plays tricks on you."
+],
+"tag": "fr",
+"look": "lantern keeper with a hooded coat and a violet-glass lantern",
+"x": 38.6,
+"z": 270.8,
+"d2": "d2_lantern_keeper_fa2"
+},
+{
+"model": "d054_saltstorm_shelter_builder",
+"h": 1.68,
+"scene": "DFA2",
+"name": "Miner",
+"lines": [
+"I dropped my lucky pick just inside the tunnel. Can you fetch it?"
+],
+"tag": "fr",
+"look": "worried miner patting his empty belt loop",
+"x": 50.5,
+"z": 270.5,
+"story": true,
+"quest": "S13",
+"d2": "d2_miner_fa2"
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DFA2",
+"name": "Mechanic",
+"lines": [
+"Even the dark can't stop a good battle!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 52.5,
+"z": 277.5,
+"d2": "d2_mechanic_dfa2",
+"trainer": true
+},
+{
+"model": "d055_scorpion_shell_packer",
+"h": 1.68,
+"scene": "DFA3",
+"name": "Mine Foreman",
+"lines": [
+"Hard hats mandatory. That door stays shut till the murals say otherwise."
+],
+"tag": "fr",
+"look": "mine foreman in a yellow hard hat with a whistle",
+"x": 81.5,
+"z": 272.5,
+"d2": "d2_mine_foreman"
+},
+{
+"model": "d032_dust_bell_ringer",
+"h": 1.68,
+"scene": "DFA3",
+"name": "Ystran Echo",
+"lines": [
+"The mountain's heart burns like Ystra's dying sun..."
+],
+"tag": "fr",
+"look": "a faint, shimmering shape beside the Echo Stone (a voice more than a person)",
+"x": 72.0,
+"z": 279.2,
+"story": true,
+"d2": "d2_ystran_echo"
+},
+{
+"model": "d004_dr_imogen_vashti",
+"h": 1.75,
+"scene": "vashtiLab",
+"name": "Dr. Imogen Vashti",
+"lines": [
+"Three partners, three capsules. Take your time. The one that chooses you back is the right one."
+],
+"tag": "fr",
+"look": "Dr. Imogen Vashti: tall scientist, silver-streaked hair tied back, long white coat over desert clothes",
+"x": 6.0,
+"z": 7.6,
+"story": true,
+"quest": "M01 (starter choice)",
+"d2": "d2_vashti"
+},
+{
+"model": "d039_brass_cooling_fan_maker",
+"h": 1.7,
+"scene": "vashtiLab",
+"name": "Lab Aide",
+"lines": [
+"Hundreds of seedpods are still unaccounted for. Every one we find goes in the garden.",
+"Don't touch the blue one. It hums."
+],
+"tag": "fr",
+"look": "young lab aide with clipboard, round glasses, turquoise lab smock",
+"x": 11.0,
+"z": 7.9,
+"d2": "d2_labaide"
+},
+{
+"model": "d022_desert_elder",
+"h": 1.68,
+"scene": "DC7",
+"name": "Hamlet Elder",
+"lines": [
+"Sandglass is small, but nobody leaves hungry. Rest a while before the caves."
+],
+"tag": "fr",
+"look": "hamlet elder with a white braid, a woven shawl and a walking stick",
+"x": 194.5,
+"z": 73.5,
+"d2": "d2_hamlet_elder"
+},
+{
+"model": "d050_deep_well_diver",
+"h": 1.68,
+"scene": "DC7",
+"name": "Well Keeper",
+"lines": [
+"This well never runs dry. Some say a Hydro-type lives at the bottom. I've never looked."
+],
+"tag": "fr",
+"look": "well keeper with a rope coil and two clay jugs",
+"x": 199.5,
+"z": 79.5,
+"d2": "d2_well_keeper"
+},
+{
+"model": "d027_water_token_clerk",
+"h": 1.68,
+"scene": "DC7",
+"name": "Hut Keeper",
+"lines": [
+"Your partners look tired. Let me help."
+],
+"tag": "fr",
+"look": "Sandglass hut keeper in a turquoise apron with a satchel of herbs",
+"inside": "d_bay",
+"dx": 0.0,
+"dz": -0.8,
+"d2": "d2_hut_keeper"
+},
+{
+"model": "d043_dune_flute_pupil",
+"h": 1.2,
+"scene": "DC7",
+"name": "Hamlet Kid",
+"lines": [
+"I raced a Dunetrot to the windmills and almost won!"
+],
+"tag": "fr",
+"look": "hamlet kid with a paper windmill on a stick",
+"x": 204.5,
+"z": 81.5,
+"d2": "d2_hamlet_kid"
+},
+{
+"model": "d037_desert_kite_child",
+"h": 1.65,
+"scene": "DC7",
+"name": "Linker",
+"lines": [
+"Sandglass is my home turf. Let's battle!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 187.5,
+"z": 75.5,
+"d2": "d2_linker_dc7",
+"trainer": true
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DC8",
+"name": "Mechanic",
+"lines": [
+"These old windpumps squeak all day. My partner keeps them turning. Ready?"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 220.5,
+"z": 75.5,
+"d2": "d2_mechanic_dc8",
+"trainer": true
+},
+{
+"model": "d053_dune_seed_custodian",
+"h": 1.68,
+"scene": "DC8",
+"name": "Hiker",
+"lines": [
+"The wind up here never stops. The grass in every corner is full of Alienmon."
+],
+"tag": "fr",
+"look": "hiker with a wide hat and a canteen",
+"x": 225.5,
+"z": 81.5,
+"d2": "d2_hiker_dc8"
+},
+{
+"model": "d019_sand_ranger",
+"h": 1.7,
+"scene": "DC8",
+"name": "Canyon Scout",
+"lines": [
+"Scouts love a windy mesa. Can you keep your footing?"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 225.5,
+"z": 66.5,
+"d2": "d2_canyon_scout_dc8",
+"trainer": true
+},
+{
+"model": "d025_salt_flat_runner",
+"h": 1.68,
+"scene": "DD8",
+"name": "Salt Gatherer",
+"lines": [
+"Salt from these pans goes all the way to Dustmere. Mind your step, it's slippery when it's warm."
+],
+"tag": "fr",
+"look": "salt gatherer with a wooden rake and a basket of white crystals",
+"x": 229.5,
+"z": 105.5,
+"d2": "d2_salt_gatherer"
+},
+{
+"model": "d037_desert_kite_child",
+"h": 1.65,
+"scene": "DD8",
+"name": "Linker",
+"lines": [
+"The salt glitter makes it hard to see. Good luck dodging!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 220.5,
+"z": 104.5,
+"d2": "d2_linker_dd8",
+"trainer": true
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DD8",
+"name": "Mechanic",
+"lines": [
+"My partner loves the salt. Says it's crunchy."
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 225.5,
+"z": 114.5,
+"d2": "d2_mechanic_dd8",
+"trainer": true
+},
+{
+"model": "d051_glass_dune_pathfinder",
+"h": 1.68,
+"scene": "DE8",
+"name": "Glass Collector",
+"lines": [
+"Crater glass! The violet pieces hum if you hold them to your ear. Try it."
+],
+"tag": "fr",
+"look": "glass collector with a cloth bag and a little brush",
+"x": 225.5,
+"z": 128.5,
+"d2": "d2_glass_collector"
+},
+{
+"model": "d043_dune_flute_pupil",
+"h": 1.65,
+"scene": "DE8",
+"name": "Linker",
+"lines": [
+"The dunes keep moving, but I don't. Battle!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 218.5,
+"z": 134.5,
+"d2": "d2_linker_de8",
+"trainer": true
+},
+{
+"model": "d031_caravan_negotiator",
+"h": 1.68,
+"scene": "DF6",
+"name": "Caravan Leader",
+"lines": [
+"We rest here between the Hoodoos and the Thorn Flats. Pull up a crate by the fire."
+],
+"tag": "fr",
+"look": "caravan leader in a long striped coat with a brass compass",
+"x": 164.5,
+"z": 161.5,
+"d2": "d2_caravan_leader"
+},
+{
+"model": "d018_spice_vendor",
+"h": 1.68,
+"scene": "DF6",
+"name": "Spice Trader",
+"lines": [
+"Cactus pepper, mesa mint, sunset salt. A pinch makes any stew sing."
+],
+"tag": "fr",
+"look": "spice trader with a red sash and jars of bright powders",
+"x": 161.5,
+"z": 169.5,
+"d2": "d2_spice_trader"
+},
+{
+"model": "d041_sand_glass_storyteller",
+"h": 1.68,
+"scene": "DF6",
+"name": "Storyteller",
+"lines": [
+"Did you hear about the night the stars fell? Sit, sit. It's a long one."
+],
+"tag": "fr",
+"look": "storyteller wrapped in a patchwork blanket, sitting by the fire",
+"x": 166.5,
+"z": 171.5,
+"d2": "d2_storyteller"
+},
+{
+"model": "d023_cactus_nectar_vendor",
+"h": 1.68,
+"scene": "DF6",
+"name": "Bunkhouse Keeper",
+"lines": [
+"Beds are free for Linkers. Just don't snore."
+],
+"tag": "fr",
+"look": "bunkhouse keeper with a ring of keys and a friendly grin",
+"inside": "d_inn",
+"dx": 0.0,
+"dz": -0.8,
+"d2": "d2_bunkhouse_keeper"
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DF6",
+"name": "Mechanic",
+"lines": [
+"I fix the caravan wheels. Now let's see how your wheels turn!"
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 174.5,
+"z": 165.5,
+"d2": "d2_mechanic_df6",
+"trainer": true
+},
+{
+"model": "d019_sand_ranger",
+"h": 1.7,
+"scene": "DF6",
+"name": "Canyon Scout",
+"lines": [
+"Caravans need scouts. Show me what you've got."
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 160.5,
+"z": 165.5,
+"d2": "d2_canyon_scout_df6",
+"trainer": true
+},
+{
+"model": "d040_dried_flower_perfumer",
+"h": 1.68,
+"scene": "DF7",
+"name": "Botanist",
+"lines": [
+"Every thorn here protects something. Usually a sleeping Alienmon. Walk softly."
+],
+"tag": "fr",
+"look": "botanist in a sun hat with thick gloves and a notebook",
+"x": 190.5,
+"z": 165.5,
+"d2": "d2_botanist"
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "DF7",
+"name": "Linker",
+"lines": [
+"The thorns don't bother me. Do they bother you?"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 201.5,
+"z": 157.5,
+"d2": "d2_linker_df7",
+"trainer": true
+},
+{
+"model": "d019_sand_ranger",
+"h": 1.7,
+"scene": "DF7",
+"name": "Canyon Scout",
+"lines": [
+"I map every trail in the flats. This one ends with a battle!"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 184.5,
+"z": 165.5,
+"d2": "d2_canyon_scout_df7",
+"trainer": true
+},
+{
+"model": "d017_dune_farmer",
+"h": 1.68,
+"scene": "DG5",
+"name": "Farmer",
+"lines": [
+"The creek runs red from the iron in the clay. Our melons love it."
+],
+"tag": "fr",
+"look": "farmer in a straw hat and dusty overalls, holding a melon",
+"x": 134.5,
+"z": 203.5,
+"d2": "d2_farmer_dg5"
+},
+{
+"model": "d014_sheepish_kid",
+"h": 1.2,
+"scene": "DG5",
+"name": "Farm Kid",
+"lines": [
+"I'm going to be a Linker when I'm big. Then I'll battle you!"
+],
+"tag": "fr",
+"look": "farm kid with a bucket and muddy boots",
+"x": 141.5,
+"z": 200.5,
+"d2": "d2_farm_kid_dg5"
+},
+{
+"model": "d047_steam_coast_navigator",
+"h": 1.68,
+"scene": "DG5",
+"name": "Creek Fisher",
+"lines": [
+"Nothing bites in a rust-red creek. I come for the quiet."
+],
+"tag": "fr",
+"look": "creek fisher with a bamboo rod and a tackle box",
+"x": 130.5,
+"z": 193.5,
+"d2": "d2_creek_fisher"
+},
+{
+"model": "d020_seedpod_hunter",
+"h": 1.65,
+"scene": "DG5",
+"name": "Linker",
+"lines": [
+"Rust Creek's quiet, but I'm not. Let's go!"
+],
+"tag": "fr",
+"look": "trainer: young Linker with goggles and a turquoise jacket (trainer spot)",
+"x": 135.5,
+"z": 187.5,
+"d2": "d2_linker_dg5",
+"trainer": true
+},
+{
+"model": "d027_water_token_clerk",
+"h": 1.68,
+"scene": "DD3",
+"name": "Waystation Keeper",
+"lines": [
+"Travellers between the slope and the ruins always stop here. Tea?"
+],
+"tag": "fr",
+"look": "waystation keeper with a lantern and a pot of tea",
+"inside": "d_hut",
+"dx": 0.0,
+"dz": -0.6,
+"d2": "d2_waystation_keeper"
+},
+{
+"model": "d034_mirage_surveyor",
+"h": 1.68,
+"scene": "DD3",
+"name": "Wind Listener",
+"lines": [
+"The wind sings different notes through each arch. Sonic-types love it here."
+],
+"tag": "fr",
+"look": "a quiet woman with her eyes closed, listening to the arches",
+"x": 81.5,
+"z": 103.5,
+"d2": "d2_wind_listener"
+},
+{
+"model": "d026_dune_herder",
+"h": 1.7,
+"scene": "DD3",
+"name": "Canyon Scout",
+"lines": [
+"The gulch winds can push you around. Hold steady!"
+],
+"tag": "fr",
+"look": "trainer: canyon scout with a red bandana and climbing rope (trainer spot)",
+"x": 73.5,
+"z": 111.5,
+"d2": "d2_canyon_scout_dd3",
+"trainer": true
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.72,
+"scene": "DD3",
+"name": "Mechanic",
+"lines": [
+"I came to fix the waystation lamp. Battle first, then lamp."
+],
+"tag": "fr",
+"look": "trainer: mechanic in rust-orange overalls with a tool belt and welding goggles (trainer spot)",
+"x": 85.5,
+"z": 105.5,
+"d2": "d2_mechanic_dd3",
+"trainer": true
+},
+{
+"model": "d040_dried_flower_perfumer",
+"h": 1.66,
+"scene": "recoveryBay",
+"name": "Nurse",
+"lines": [
+"Your partners are all patched up. Come back any time, day or night.",
+"The Recovery Bay never closes. Nana Wren made sure of that."
+],
+"tag": "fr",
+"x": 7.0,
+"z": 3.6
+},
+{
+"model": "d023_cactus_nectar_vendor",
+"h": 1.66,
+"scene": "DB2",
+"name": "Clerk",
+"lines": [
+"Gels, Revive Sparks, Stasis Pods. Everything a new Linker needs."
+],
+"tag": "fr",
+"inside": "d_shop",
+"dx": 0,
+"dz": -0.6
+},
+{
+"model": "d029_sunshade_weaver",
+"h": 1.66,
+"scene": "DB4",
+"name": "Nurse",
+"lines": [
+"Trading Post Recovery Bay. Battles in the corral keep me busy!"
+],
+"tag": "fr",
+"inside": "d_bay",
+"dx": 0,
+"dz": -0.6
+},
+{
+"model": "d033_oasis_orchard_tender",
+"h": 1.66,
+"scene": "DC7",
+"name": "Healer",
+"lines": [
+"Sandglass Recovery Hut. Rest here, traveller."
+],
+"tag": "fr",
+"inside": "d_bay",
+"dx": 0.95,
+"dz": -0.5
+},
+{
+"model": "d046_salt_bread_cart_pusher",
+"h": 1.66,
+"scene": "DC7",
+"name": "Clerk",
+"lines": [
+"Sandglass Supply. Fresh from the caravans."
+],
+"tag": "fr",
+"inside": "d_shop",
+"dx": 0,
+"dz": -0.6
+},
+{
+"model": "d027_water_token_clerk",
+"h": 1.66,
+"scene": "DF5",
+"name": "Clerk",
+"lines": [
+"Tower Supply. Climbers always need more Gels."
+],
+"tag": "fr",
+"inside": "d_shop",
+"dx": 0,
+"dz": -0.6
+},
+{
+"model": "d031_caravan_negotiator",
+"h": 1.66,
+"scene": "DF6",
+"name": "Provisioner",
+"lines": [
+"The Caravan Trader! Pods, gels, a bit of everything."
+],
+"tag": "fr",
+"inside": "d_shop",
+"dx": 0,
+"dz": -0.6
+},
+{
+"model": "d029_sunshade_weaver",
+"h": 1.66,
+"scene": "DFC5",
+"name": "Nurse",
+"lines": [
+"Port Ember Recovery Bay. The heat is hard on Bio-types, so rest them often."
+],
+"tag": "fr",
+"inside": "d_bay",
+"dx": 0,
+"dz": -0.6
+},
+{
+"model": "d042_copper_washbasin_maker",
+"h": 1.66,
+"scene": "DFC5",
+"name": "Clerk",
+"lines": [
+"Harbor Store. Everything's salt-proof."
+],
+"tag": "fr",
+"inside": "d_shop",
+"dx": 0,
+"dz": -0.6
+},
+{
+"model": "d040_dried_flower_perfumer",
+"h": 1.66,
+"scene": "colLobby",
+"name": "Nurse",
+"lines": [
+"Coliseum medic. Lie your partners on the bed and they'll be good as new."
+],
+"tag": "fr",
+"x": 15.5,
+"z": 8.6
+}
+]

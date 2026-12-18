@@ -1,0 +1,659 @@
+{
+ "intro": {
+  "args": "",
+  "lines": [
+   {
+    "fn": "() => chapterCard(1, \"The Night the Bridge Hummed\")"
+   },
+   {
+    "cam": "rook"
+   },
+   "Rook is standing in a forest made of glass. Crystal trees chime in the wind, and a huge tired red sun hangs low in the sky.",
+   "The whole forest sings. It sounds like someone saying goodbye.",
+   "A voice whispers, very close: Find the one who listens. Please.",
+   "...and his head goes BONK against the top bunk.",
+   "Today is Rook's sixteenth birthday. In Dustmere, that's the day you climb the hundred and twelve steps to the Observatory and meet your very first Alienmon.",
+   "He slept through all three alarms.",
+   {
+    "cam": "mom0"
+   },
+   "Mom: Happy birthday, sweetheart! I made your favorite. Cactus-berry pancakes with...",
+   "Rook: MOM I'M LATE!",
+   "Mom: Make a wish!",
+   "Rook closes his eyes. I wish, he thinks, that my partner likes me."
+  ],
+  "next": "lab",
+  "objective": "Run up to Dr. Vashti's Observatory on Observatory Hill (west of the plaza)",
+  "tail": ",\n    () => { ST.step = \"lab\"; save(); objective(\"Run up to Dr. Vashti's Observatory on Observatory Hill (west of the plaza)\", () => sceneCenter(\"DB1\")); }"
+ },
+ "dxMorning": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "dx4"
+   },
+   "DX-4: GOOD MORNING, ROOK. HAPPY BIRTHDAY. YOU ARE LATE.",
+   "Rook: I KNOW!",
+   "DX-4: STATISTICALLY, RUNNING DOES NOT MAKE YOU LESS LATE. IT ONLY MAKES YOU SWEATIER."
+  ],
+  "tail": ""
+ },
+ "starter": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "solaLab"
+   },
+   "Sola: You KNOW something about my dad! You always change the subject!",
+   "Dr. Vashti: Sola, dear. I've told you everything I can.",
+   "Sola: Everything you can. Not everything you know.",
+   {
+    "cam": "vashti"
+   },
+   "Dr. Vashti: Ah! There he is! The birthday boy! Come in, come in. I think one of them was getting worried you weren't coming.",
+   {
+    "cam": "solaLab"
+   },
+   "Sola: Wow. Very impressive.",
+   "Rook: I overslept.",
+   "Sola: I can tell.",
+   "Dr. Vashti: Sola waited a whole week so she could choose on the same day as you, Rook. Wasn't that thoughtful?",
+   "Sola: It wasn't thoughtful. I wanted to see which one you picked, so I could pick the one that beats it.",
+   {
+    "cam": "vashti"
+   },
+   "Three glass capsules glow on velvet cushions. A swirl of living fire with one big eye. A wobbly blue jelly with a bubble for a heart. A shy puffball under a red, spotted mushroom cap.",
+   "Dr. Vashti: Plazmo. Gloopa. And Sporix. Plasma, Hydro and Bio. They each came to us from the Starfall.",
+   "Dr. Vashti: Don't choose with your head. Your head will tell you which one wins the most battles. Choose with your heart.",
+   "The little fireball floats right up to the glass. Its flames shoot up, and its two sparks spin so fast they blur.",
+   "Rook: Plazmo. Want to be my partner, buddy?",
+   {
+    "fn": "() => { if (!has(\"Plazmo\")) { const m = addPartner(\"Plazmo\", 5); m.hp = 999; R.healAll && R.healAll(); } R.give(\"gel\", 2); }"
+   },
+   "Plazmo shoots out like a firework, loops three times round Rook's head, and settles in his hands, warm as a mug of cocoa.",
+   "Then its little body scrunches up. Ah... ah... AH-CHOOOOO!",
+   "A shower of sparks lands right on Dr. Vashti's notes. Fwoomp.",
+   "Dr. Vashti: My notes!",
+   "Rook laughs. Dr. Vashti laughs too, covered in glowing purple sand.",
+   {
+    "cam": "solaLab"
+   },
+   "Sola: I'll take this one. Gloopa. Water beats fire. It's the one that beats yours.",
+   "Sola tucks Gloopa inside her father's big jacket and walks out without saying goodbye.",
+   "Nobody looks at the third capsule. Inside it, little Sporix pulls its cap down over its eyes... and quietly slips out the door."
+  ],
+  "next": "home1",
+  "objective": "It's been a big day. Head home (your house, by the plaza)",
+  "tail": ",\n    () => { ST.step = \"home1\"; save(); objective(\"It's been a big day. Head home (your house, by the plaza)\", () => atG(34.7, 55.2)); }"
+ },
+ "nightFalls": {
+  "args": "",
+  "lines": [
+   {
+    "fn": "() => fade(1200)"
+   },
+   {
+    "fn": "() => night(true)"
+   },
+   {
+    "cam": "plazmo"
+   },
+   "That night Plazmo curls up on Rook's pillow like a night-light. Rook is almost asleep when he hears it.",
+   "A hum. Low and deep, like a giant singing with its mouth closed. The window glass trembles.",
+   "Far below, at the bottom of the canyon, the old stone bridge is glowing. Its carved marks light up one by one, bright electric blue.",
+   "Rook: Plazmo. Are you thinking what I'm thinking?",
+   "Plazmo's sparks go whirrrrr. That's definitely a yes."
+  ],
+  "next": "bridge",
+  "objective": "Sneak down to the old stone bridge (Dustmere Bridge, east of the plaza)",
+  "tail": ",\n    () => { ST.step = \"bridge\"; save(); objective(\"Sneak down to the old stone bridge (Dustmere Bridge, east of the plaza)\", () => atG(75.0, 44.5)); }"
+ },
+ "dxNight": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "dx4n"
+   },
+   "One of the shadows on the path moves.",
+   "Rook: DX-4! You scared me half to death!",
+   "DX-4: APOLOGIES. I AM UNABLE TO SCARE ANYONE HALF TO DEATH. I CAN ONLY SCARE THEM SOME OF THE WAY.",
+   "DX-4: AT 9:42 P.M. MY SENSORS DETECTED AN UNKNOWN FREQUENCY. SOMETHING IS SENDING A SIGNAL.",
+   "DX-4: FREQUENCY TYPE: FRIENDLY.",
+   "Rook: Friendly is good. Right?",
+   "DX-4: ...PROBABLY.",
+   "DX-4: IF YOU DO NOT RETURN IN THIRTY MINUTES, I WILL WAKE YOUR MOTHER. I SUGGEST YOU RETURN IN TWENTY-NINE."
+  ],
+  "tail": ", () => { ST.flags.dxNight = 1; save(); }"
+ },
+ "zibArrives": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "rook"
+   },
+   "The hum comes up through Rook's boots, into his chest, until his own heart is humming along. Then, all at once, it stops.",
+   "Something is falling out of the sky, slow as a feather. A little round saucer with lights blinking round its rim. It wobbles, nearly hits the canyon wall, and squeaks.",
+   {
+    "fn": "() => { zib.hidden = false; setMood(\"rainbow\"); }"
+   },
+   {
+    "cam": "zib"
+   },
+   "It circles Rook's head once. Twice. Three times. Then it lands on his shoulder, gentle as a leaf.",
+   "Zib: Bip!",
+   "Rook: Um. Hi. I'm Rook.",
+   {
+    "fn": "() => setMood(\"gold\")"
+   },
+   "Plazmo leans in for a closer look... and scrunches up. Ah... AH-CHOOO!",
+   "Zib: Bip-bip-bip-BIP!",
+   "The saucer dives inside Rook's collar. Rook laughs so hard he has to sit down on the bridge.",
+   "Rook: You need a name. How about... Zib?",
+   {
+    "fn": "() => { setMood(\"rainbow\"); hum(3); }"
+   },
+   "Every light on the little saucer flashes at once, red and blue and green and gold. Bip-bip-bip-BIIIIP!",
+   "Rook: I'll take that as a yes.",
+   {
+    "fn": "() => setMood(\"gold\")"
+   }
+  ],
+  "next": "home2",
+  "objective": "Get home before DX-4 wakes your mother!",
+  "tail": ",\n    () => { ST.step = \"home2\"; ST.flags.zib = 1; save(); objective(\"Get home before DX-4 wakes your mother!\", () => atG(34.7, 55.2)); }"
+ },
+ "morning2": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "rook"
+   },
+   "Rook gets home with exactly one minute to spare.",
+   {
+    "fn": "() => fade(1200)"
+   },
+   {
+    "fn": "() => night(false)"
+   },
+   "The next morning he doesn't oversleep. He's out the door the moment the sky turns pink, with Zib clinging to the brim of his cap."
+  ],
+  "next": "scan",
+  "objective": "Show Zib to Dr. Vashti at the Observatory",
+  "tail": ",\n    () => { ST.step = \"scan\"; save(); objective(\"Show Zib to Dr. Vashti at the Observatory\", () => sceneCenter(\"DB1\")); }"
+ },
+ "scanScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "vashti"
+   },
+   "Dr. Vashti is asleep at her desk with a pencil stuck to her cheek. She sees Zib, and stops talking for a long, long time. Her hands are trembling.",
+   "Dr. Vashti: Just... surprised. Well! Let's have a look at our little visitor, shall we?",
+   "She scans Zib with every gadget she owns. A brass tube that goes ping. Goggles with nine lenses. A machine that quacks like a duck.",
+   "NO MATCH FOUND.",
+   "Dr. Vashti: It's not in any database. There are over three hundred known species of Alienmon, and it isn't any of them.",
+   "Rook: So he's a mystery! The best mystery ever. Come on, Zib, let's show Mom!",
+   "After he's gone, Dr. Vashti points her telescope down at the old bridge. She takes out a faded photograph of four children in the desert, lit by a purple glow.",
+   "Dr. Vashti: After twenty years... hello again, little one."
+  ],
+  "next": "mom",
+  "objective": "Go home and show Mom",
+  "tail": ",\n    () => { ST.step = \"mom\"; save(); objective(\"Go home and show Mom\", () => atG(34.7, 55.2)); }"
+ },
+ "momScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "mom"
+   },
+   "Mom screams when Zib flies in. Then she screams again, higher. Then she sits down and laughs until she cries.",
+   "Mom: Oh, he's darling. Your Nana Wren would have loved him.",
+   "Someone knocks at the door. It's little Bram from down the street, out of breath.",
+   {
+    "cam": "bram"
+   },
+   "Bram: Rook! Sola Reyes is at the Trading Post. She says she's waiting for you.",
+   "Rook: Waiting for me? For what?",
+   "Bram: For a battle."
+  ],
+  "next": "rival",
+  "objective": "Meet Sola in the Trading Post corral (across the bridge, east)",
+  "tail": ",\n    () => { ST.step = \"rival\"; save(); chapterCard(3, \"Canyon Rivals\"); objective(\"Meet Sola in the Trading Post corral (across the bridge, east)\", actorPos(\"sola\", \"DB4\")); }"
+ },
+ "rivalScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "sola"
+   },
+   "Half the town is here. Kids on the corral fence. A trader selling roasted cactus nuts: Battle snacks! Get your battle snacks!",
+   "Sola: Heard you found some weird little robot last night.",
+   "Rook: He's not a robot. He's Zib.",
+   "Zib: Bip.",
+   "Sola: Whatever. You and me. Right now. Unless you're scared.",
+   "Rook: We're not scared.",
+   {
+    "cam": "referee"
+   },
+   "Referee: One-on-one! No hitting trainers, no fighting dirty, and no knocking over my lemonade stand AGAIN!",
+   "Referee: BEGIN!"
+  ],
+  "next": "rivalB",
+  "tail": ",\n    () => { ST.step = \"rivalB\"; save(); R.startTrainer({ name: \"Sola\", npc: ACT.sola.G, team: [[\"Gloopa\", 6]], prize: 200, canLose: true, intro: [\"Sola wants to battle!\"], loseLines: [\"The last Bubble Wave crashes down. KER-SPLOOOOSH.\", \"Plazmo's flame shrinks to the size of a candle.\"], winLines: [\"Gloopa sags into a puddle. Sola stares at Rook.\"], onWin: () => afterRival(true), onLose: () => a"
+ },
+ "afterRival": {
+  "args": "won: boolean",
+  "lines": [
+   {
+    "cam": "sola"
+   }
+  ],
+  "next": "bay",
+  "objective": "Take Plazmo to the Dustmere Recovery Bay (the dome with the blue cross, plaza)",
+  "tail": ".concat(won ? [\"Plazmo did it. But it took everything he had.\"] as any : [\"Rook runs out and scoops Plazmo up, barely warm. I'm sorry, buddy. That was my fault.\"] as any).concat([SO + \": My dad... would've laughed at you.\", \"She walks out of the corral. For a second Rook sees her face. Her eyes are shining, and she wipes them fast with the sleeve of her father's jacket.\", \"She isn't angry, he real"
+ },
+ "bayScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "rook"
+   },
+   {
+    "fn": "() => { R.healAll && R.healAll(); }"
+   },
+   "A nurse with kind eyes lays Plazmo in a machine like a giant glass seashell. It hums and glows gold, and Plazmo shoots out good as new.",
+   "But something did happen today. Rook knows it, and Plazmo knows it too.",
+   {
+    "fn": "() => fade(1000)"
+   },
+   {
+    "fn": "() => night(true)"
+   },
+   "That night, behind the house, under the two moons of Dustara, one gold and one silver.",
+   "Rook: I kept yelling the same thing. Spark Burst, Spark Burst, Spark Burst. That's not brave. That's just not thinking.",
+   "Rook: Sola didn't shout. She watched, and waited, and then did the thing that would work. We have to be like that.",
+   "They practice for hours. Pebbles, pinecones, then wadded-up socks, which flop around in the air. Plazmo dodges every one. Look first. Then move.",
+   "Rook: Think first. Then act.",
+   {
+    "fn": "() => fade(1200)"
+   },
+   {
+    "fn": "() => night(false)"
+   },
+   "In the morning Dr. Vashti straps a Linker on Rook's wrist: brass and glass, with a little lens that glows cyan.",
+   "Dr. Vashti: It lets you talk to your partners. It keeps them safe when they're tired. And if you meet a wild Alienmon who wants to come along with you, it lets you ask them.",
+   {
+    "fn": "() => { R.S.pods.stasis = (R.S.pods.stasis || 0) + 10; R.give(\"tether\", 3); R.give(\"stun\", 2); R.showBanner(\"LINKER SYNCED · 10 STASIS PODS\", \"#5af0e0\"); }"
+   },
+   "Dr. Vashti: The Cactus Gardens are east along the Rimwalk Trail. There's an old explorer out there who might show you how it's done."
+  ],
+  "next": "garden",
+  "objective": "Head east along the Rimwalk Trail to the Cactus Gardens",
+  "tail": ",\n    () => { ST.step = \"garden\"; ST.act = 2; refreshOpen(); save(); chapterCard(4, \"The Cactus Garden Catch\"); objective(\"Head east along the Rimwalk Trail to the Cactus Gardens\", actorPos(\"tamsin\", \"DB7\")); }"
+ },
+ "tamsinScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "tamsin"
+   },
+   "An explorer sits on a flat rock eating an apple. Her vest is covered in patches: mountains, waves, a gear, a mushroom, and one big question mark.",
+   "Tamsin: First catch? You're wearing it upside down.",
+   "Rook goes bright red and flips his Linker round.",
+   "Tamsin: Name's Tamsin. Forty years exploring the Kessler worlds. That patch? The world I never found. The one they all came from.",
+   "Tamsin: Rule one. A capture isn't taking. It's asking. The Linker isn't a net. It's a door.",
+   "Tamsin: Rule two. Tire them out a little first, so they slow down and actually look at you. Never hurt. Just tired.",
+   "Tamsin: Rule three. Aim, press, fire the Transfer Beam. If they want to come, they'll come. If they don't, you say thank you anyway.",
+   "Tamsin: Go on, then. The drift grass is waiting."
+  ],
+  "next": "field",
+  "objective": "Field test: catch a wild Alienmon in the drift grass (Tether Pulse, Stun Spray, then your beam)",
+  "tail": ",\n    () => { ST.step = \"field\"; ST.flags.ftBase = caught(); save(); objective(\"Field test: catch a wild Alienmon in the drift grass (Tether Pulse, Stun Spray, then your beam)\", () => null); }"
+ },
+ "fieldDone": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "tamsin"
+   },
+   "Tamsin: Textbook! See? It said yes.",
+   "Tamsin: Keep these. And watch that big barrel cactus by the canyon wall. There's a grumpy little one living under it.",
+   {
+    "fn": "() => { R.give(\"tether\", 2); R.give(\"stun\", 2); }"
+   }
+  ],
+  "next": "cactling",
+  "objective": "Say hello to the grumpy Cactling by the canyon wall (Cactus Gardens)",
+  "tail": ",\n    () => { ST.step = \"cactling\"; save(); objective(\"Say hello to the grumpy Cactling by the canyon wall (Cactus Gardens)\", actorPos(\"cactling\", \"DB7\")); }"
+ },
+ "cactScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "cactling"
+   },
+   "It's sitting in the shade of a big barrel cactus. One green eye at the heart of a creamy flower, and an expression that says, very clearly: Go away.",
+   "Rook: Hi there. I'm Rook. This is Plazmo. And that's Zib.",
+   "The Cactling bristles and throws a handful of needles. Thunk-thunk-thunk. They're not needles. They're darts.",
+   "Rook feels the old words climbing up his throat. Again! Harder! He swallows them. He watches.",
+   "Rook: Every time it throws, it winds up first. Plazmo, dodge one more. Then a little spark. Gentle.",
+   "Pip. The Cactling sits down on its bottom, surprised.",
+   "Then, high above, a loud CRACK. A rock as big as a watermelon breaks off the canyon wall, tumbling straight at Zib.",
+   "Rook: ZIB! MOVE!",
+   "Zib freezes, his lights white with fear. And a small green blur shoots past Rook's feet.",
+   "The Cactling leaps onto the rock, curls into a spiky ball in front of Zib, and takes the falling stone right on its back. THUNK.",
+   {
+    "fn": "() => { R.burst(P.position.clone().setY(P.position.y + 1), \"#c8a070\", 40); }"
+   },
+   "For a long moment it doesn't move. Then it uncurls, a bare scuffed patch on its back, one petal gone.",
+   "Zib: ...Bip.",
+   "It's the gentlest bip Rook has ever heard. The Cactling limps over, sits in front of Rook's boots, folds its stubby arms. Well? Are you going to ask me or not?",
+   "Rook: Thank you for protecting my friend. That was the bravest thing I've ever seen. We're going on a big adventure soon. I'd really like it if you came with us.",
+   {
+    "fn": "() => { if (!has(\"Cactling\")) addPartner(\"Cactling\", 6); if (ACT.cactling.G) ACT.cactling.G.visible = false; R.burst(P.position.clone().setY(P.position.y + 1), \"#9af0ff\", 50); }"
+   },
+   "CACTLING. PARTNER CONFIRMED.",
+   {
+    "cam": "tamsin"
+   },
+   "Tamsin: No. It chose you. That's the best kind of catch there is.",
+   "Tamsin: Something tells me you're going to need all the friends you can get."
+  ],
+  "next": "map",
+  "objective": "Dr. Vashti is calling on your Linker. Go back to the Observatory",
+  "tail": ",\n    () => { ST.step = \"map\"; save(); objective(\"Dr. Vashti is calling on your Linker. Go back to the Observatory\", () => sceneCenter(\"DB1\")); }"
+ },
+ "mapScene": {
+  "args": "",
+  "lines": [
+   {
+    "fn": "() => chapterCard(5, \"Leaving Dustmere\")"
+   },
+   {
+    "cam": "vashti"
+   },
+   "A map of the Kessler system covers the whole table. The sun in the middle, and fourteen worlds round it. Dustara is the red one, third ring.",
+   "Dr. Vashti: Eight Relay Towers. Each has a Keeper and a crystal heart. Win, and the Keeper gives you a Signal Shard.",
+   "She points her brass tube at Zib. Ping. Then at the eight tower lights on the map. Ping. Exactly the same note.",
+   "Dr. Vashti: Zib's frequency and the towers' frequency. They match, like two notes in the same song.",
+   "Rook: So if I want to find out where Zib came from... I should go to the towers.",
+   "Dr. Vashti: I'd rather you went with a map. And Rook... Sola left this morning, on the dawn freight wagon. I don't think it's Signal Shards she's looking for.",
+   "Rook: Her dad.",
+   "Dr. Vashti: Go home and pack. You'll want more socks than you think."
+  ],
+  "next": "pack",
+  "objective": "Go home: Mom has something for you",
+  "tail": ",\n    () => { ST.step = \"pack\"; save(); objective(\"Go home: Mom has something for you\", () => atG(34.7, 55.2)); }"
+ },
+ "packScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "mom"
+   },
+   "Mom: Fourteen pairs of socks. One for every world. Boys lose socks the way trees lose leaves.",
+   "She kneels down and presses something into his hand: an old brass badge shaped like a cross, with a tiny bird in the middle and a stone that glows soft blue.",
+   "Mom: This belonged to your Nana Wren. She was the very first nurse at the Recovery Bay. She healed Alienmon for forty years.",
+   "Mom: She used to say it wasn't a badge at all. It was a promise.",
+   "Rook: A promise to do what?",
+   "Mom: Never give up on anybody.",
+   {
+    "fn": "() => { ST.flags.badge = 1; addKeys(); R.showBanner(\"NANA WREN'S BADGE\", \"#8ad8ff\"); }"
+   },
+   "Rook pins it over his heart and hugs her for a very long time. Cactling leans its prickly side very gently against her ankle. Ow. That's lovely. Ow.",
+   {
+    "fn": "() => fade(1000)"
+   },
+   {
+    "fn": "() => night(true)"
+   }
+  ],
+  "next": "bonfire",
+  "objective": "The whole town is at the Bonfire Ring tonight (Dustmere Plaza)",
+  "tail": ",\n    () => { ST.step = \"bonfire\"; save(); objective(\"The whole town is at the Bonfire Ring tonight (Dustmere Plaza)\", () => atG(40.7, 49.0)); }"
+ },
+ "bonfireScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "dxFire"
+   },
+   "Somebody brought a guitar. Somebody brought a pot of spicy bean stew. Mr. Abernathy brought warm honey rolls.",
+   "DX-4: I HAVE CALCULATED THAT THE PLAZA WILL BE EIGHTEEN PERCENT QUIETER WITHOUT YOU. I HAD EXPECTED TO FIND THIS RESTFUL. I DO NOT.",
+   "Rook: I think it means you'll miss me.",
+   "DX-4: ...PROBABLY.",
+   "DX-4: A FREQUENCY COMPASS. I BUILT IT LAST NIGHT. IF ZIB BECOMES LOST, IT WILL HELP YOU FIND HIM.",
+   {
+    "fn": "() => { ST.flags.compass = 1; addKeys(); R.showBanner(\"FREQUENCY COMPASS\", \"#ffd860\"); }"
+   },
+   {
+    "cam": "dustyFire"
+   },
+   "Old Dusty: Twenty years ago, stars fell from the sky. And the next morning, four kids, not much older than you, walked all the way out to the Starfall Crater.",
+   "Old Dusty: At the bottom, in the purple glow, they found the biggest star-seed of all. When they touched it, it cracked open like an egg.",
+   "Old Dusty: Some folks say there was a flat stone inside. Smooth as glass, with writing nobody had ever seen.",
+   "Rook: Who were they? The four kids?",
+   "Old Dusty: That... is a story for another night.",
+   "Everybody groans. At the edge of the firelight, someone with silver hair turns and walks quickly away into the dark.",
+   {
+    "fn": "() => { ST.flags.vashtiGone = 1; }"
+   }
+  ],
+  "next": "tunnel",
+  "objective": "Head east through the canyon to the Sunset Tunnel (past the Cactus Gardens)",
+  "tail": ",\n    () => { ST.step = \"tunnel\"; ST.act = 3; refreshOpen(); save(); fade(1200).then(() => night(false)); objective(\"Head east through the canyon to the Sunset Tunnel (past the Cactus Gardens)\", () => atG(234.5, 44.5)); }"
+ },
+ "keeperTalk": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "keeper"
+   },
+   "Lantern Keeper: Keep your lantern lit and your partner close. Half a day from end to end, under the mountains and under the sea. People say it's haunted."
+  ],
+  "tail": ""
+ },
+ "ambushScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "rook"
+   },
+   {
+    "fn": "() => dark(true)"
+   },
+   "Far ahead, the blue lanterns go out one by one. Fft. Fft. Fft. Then the ones behind them too.",
+   "Click-click. A gold and olive flier with two dish-shaped wings floats into Plazmo's light. Its dishes swivel until both point straight at Zib.",
+   {
+    "cam": "pell"
+   },
+   "Pell: Easy. Nobody needs to move fast. Helix Directive, Field Division. Second Class. My name is Pell. That's Strand.",
+   "Pell: Your friend there has been singing on a frequency we've been waiting a very long time to hear.",
+   "Pell: Hand over the scout. Helix pays well for strays. You walk out the far end with your Plasma-type and your cactus, and nobody gets hurt.",
+   "Rook: He's not a stray. He's my friend.",
+   "Pell: Everything's somebody's friend. That's never stopped anybody yet.",
+   {
+    "cam": "strand"
+   },
+   "Strand: Pell. He's a kid.",
+   "Pell: And that is priority number one for Phase Two. Drone. Take it."
+  ],
+  "next": "ambushB",
+  "tail": ",\n    () => { ST.step = \"ambushB\"; save(); R.startTrainer({ name: \"Pell\", npc: ACT.pell.G, team: [[\"Skitterbit\", 7], [\"Skitterdrone\", 9]], prize: 400, canLose: true, intro: [\"Helix agent Pell wants to battle!\"], loseLines: [\"Plazmo is down... then Cactling flings needles and Plazmo flings sparks, side by side, straight into the drone's dishes. KZZT!\"], winLines: [\"The drone drops out of the air, b"
+ },
+ "afterAmbush": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "pell"
+   },
+   {
+    "fn": "() => dark(false)"
+   },
+   "Pell looks at Plazmo, blazing. At Cactling with every needle pointed at him. At Strand, whose launcher still points a step to the left of Rook's boot.",
+   "Pell: Strand. Get the drone. We're done here.",
+   "Pell: That was good, Rook. Remember it. Because it's the last time it's going to be this easy. Helix doesn't lose things. We just collect them later.",
+   {
+    "cam": "strand"
+   },
+   "Strand scoops up the little drone in both hands, carefully, the way you'd hold a hurt bird.",
+   "Strand: Go home, kid. Please.",
+   {
+    "fn": "() => { ST.beat.pell = 1; if (ACT.pell.G) ACT.pell.G.visible = false; if (ACT.strand.G) ACT.strand.G.visible = false; if (ACT.drone.G) ACT.drone.G.visible = false; }"
+   },
+   "One by one, the blue lanterns flicker back to life.",
+   "What was Phase Two? Who was the Director? And why, out of every Alienmon on fourteen worlds, did they want Zib?"
+  ],
+  "next": "stowaway",
+  "objective": "Follow the tunnel to the far end (Sunset Tunnel B2)",
+  "tail": ",\n    () => { ST.step = \"stowaway\"; save(); objective(\"Follow the tunnel to the far end (Sunset Tunnel B2)\", () => null); }"
+ },
+ "stowawayScene": {
+  "args": "",
+  "lines": [
+   {
+    "fn": "() => chapterCard(6, \"The Stowaway\")"
+   },
+   {
+    "cam": "rook"
+   },
+   "Rook's satchel gives a little wiggle. Something inside it goes... squeak.",
+   "Under the squashed sandwich, with crumbs down its front, are two round terrified eyes under a red, spotted cap.",
+   "Rook: ...Sporix? You followed me? All the way from Dustmere?",
+   "Its cap droops lower and lower until it covers its eyes. Nobody picked it. Nobody wanted it.",
+   "Rook: Hey. It's okay. Nobody's mad. You can come with us, as long as you want. You're not left behind.",
+   {
+    "fn": "() => { ST.flags.sporix = 1; }"
+   },
+   {
+    "cam": "sporix"
+   },
+   "Plazmo floats closer to say hello, and Sporix dives straight back into the bag. Fire beats plants.",
+   "Then Cactling takes the very last cookie from the tin, breaks it in half, and holds one half out. Take it before I change my mind.",
+   "Sporix takes it."
+  ],
+  "next": "coral",
+  "objective": "Out the far end of the tunnel and onto the Molten Frontier. Find help for Sporix!",
+  "tail": ",\n    () => { ST.step = \"coral\"; save(); objective(\"Out the far end of the tunnel and onto the Molten Frontier. Find help for Sporix!\", () => atG(105.6, 332.6)); }"
+ },
+ "frontierView": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "rook"
+   },
+   "Rivers of lava pour down black mountains into a sea the brightest turquoise Rook has ever seen. Where they meet, white steam rolls over the water like cotton.",
+   "Plazmo glows brighter and brighter, as if he's finally walked into a room full of cousins.",
+   {
+    "cam": "sporix"
+   },
+   "But inside the satchel, Sporix has gone very quiet. Its cap has faded to a dusty pink. It's panting, fast and shallow.",
+   "Rook: It's the heat! You need water and shade...",
+   "Zib shoots up high, then zooms back, flashing blue. On the nearest island, under the palms: a little round hut with a blue cross over the door.",
+   "Rook: The Palm Isle Recovery Hut. Hang on, Sporix!"
+  ],
+  "tail": ", () => { ST.flags.frontier = 1; save(); }"
+ },
+ "coralScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "coral"
+   },
+   "Nurse Coral: Give him here, love. Quick now.",
+   {
+    "fn": "() => { R.healAll && R.healAll(); }"
+   },
+   "She lays Sporix in a seashell lined with damp moss and slides it into a green glass healing shell. Slowly, so slowly, the red comes back into its cap.",
+   "Nurse Coral: There now. Bio-types and the Frontier don't mix. You did right, bringing him straight here.",
+   "Then she sees the brass badge on Rook's strap, and her hand goes to her mouth.",
+   "Nurse Coral: That's Nana Wren's badge. I was her apprentice! Every bandage I ever wrapped, she taught me how.",
+   "Nurse Coral: She healed the very first Alienmon that fell in the Starfall. Sat up with it three whole nights, and on the fourth morning its light came back on.",
+   "Nurse Coral: She wrote it all down in a little blue notebook, and kept it on that funny old starship of hers. Cream and pink, like a cake.",
+   "Rook: Nana Wren had a STARSHIP?",
+   {
+    "fn": "() => fade(1000)"
+   },
+   {
+    "fn": "() => night(true)"
+   },
+   "That night, on the porch, Sporix leans its soft little body against Rook's arm.",
+   "DX-4's compass hangs round Rook's neck. Its needle isn't pointing at Zib. It's pointing up, at the ridge, at a giant stone ring standing on its edge.",
+   "One mark on the ring flickers blue. Just once. Like something waking up.",
+   {
+    "fn": "() => fade(1200)"
+   },
+   {
+    "fn": "() => night(false)"
+   },
+   {
+    "fn": "() => chapterCard(7, \"The Gate That Woke\")"
+   },
+   "Nurse Coral: A mist bottle for the little one. One squirt whenever its cap goes pink. And mind that ridge. The gate's been humming, and nobody likes a gate that hums."
+  ],
+  "next": "gate",
+  "objective": "Climb the ridge path to the Forge Gate (Forge Mining Camp)",
+  "tail": ",\n    () => { ST.step = \"gate\"; save(); objective(\"Climb the ridge path to the Forge Gate (Forge Mining Camp)\", actorPos(\"dax\", \"DFB4\")); }"
+ },
+ "gateScene": {
+  "args": "",
+  "lines": [
+   {
+    "cam": "dax"
+   },
+   "Forge Miner Dax: Name's Forge Miner Dax. This is Rumbler, my Dunetrot. And nobody gets near the Forge Gate without beating me first.",
+   {
+    "cam": "kit"
+   },
+   "Kit: It's a big old rock that doesn't do anything.",
+   "A kid wriggles out from under a stone box at the base of the ring: oil on his nose, brass goggles, and the biggest toolbelt Rook has ever seen.",
+   "Kit: Kit. Kit Briggs. I've been trying to fix this console for three weeks. It's dead. Totally, completely dead.",
+   "Rook: Where are you from?",
+   "Kit: ...Nowhere. A scrap world. Doesn't matter.",
+   {
+    "fn": "() => { zib.target = \"gate\"; setMood(\"blue\"); }"
+   },
+   {
+    "cam": "zib"
+   },
+   "Zib drifts toward the great stone ring, curious, and the nearest carved mark lights up blue. Then the next. And the next, racing all the way round.",
+   {
+    "fn": "() => { ST.flags.gateLit = 1; if (ACT.gateFx.G) ACT.gateFx.G.visible = true; }"
+   },
+   "From deep inside the dead console comes a sound like a hundred tiny bells.",
+   "Kit: ...Okay. It's not totally dead.",
+   "Kit: There's a picture in the crystals! A circle, with eight smaller circles round it. Eight of something, all hooked together.",
+   "Then: CRACK. A loose iron beam swings down off the scaffolding, straight at Kit.",
+   "Something round shoots out of Rook's satchel. Sporix plants its feet, puffs its cap up twice its size... FWOOOOMPH!",
+   {
+    "fn": "() => { R.burst(P.position.clone().setY(P.position.y + 1.5), \"#ffd860\", 70); }"
+   },
+   "A cloud of golden spores, thick as whipped cream. The beam sinks into it like a spoon into pudding, and Kit rolls clear.",
+   "Then Sporix toddles over and climbs right into Kit's lap.",
+   "Kit: It... picked me? Nobody's ever picked me first. Not for anything.",
+   "Rook: Looks like it waited for the right person.",
+   "Kit unwraps a homemade Linker of brass, copper and an old clock. A wobbly cyan beam, a tinkle of wind chimes, and one slightly worrying clunk.",
+   "SPORIX. PARTNER CONFIRMED.",
+   {
+    "fn": "() => { ST.flags.kitSporix = 1; zib.target = null; setMood(\"gold\"); }"
+   },
+   {
+    "cam": "dax"
+   },
+   "Forge Miner Dax: Well. Looks like your little saucer woke up my gate. Rules are rules, kid. Rumbler! Let's see what this one's made of."
+  ],
+  "next": "dax",
+  "tail": ",\n    () => { ST.step = \"dax\"; save(); daxBattle(); }"
+ },
+ "endScene": {
+  "args": "",
+  "lines": [
+   {
+    "error": "SyntaxError: Missing initializer in const declaration"
+   }
+  ],
+  "next": "done",
+  "objective": "",
+  "tail": ",\n    () => { ST.step = \"done\"; ST.flags.dustaraDone = 1; save(); addKeys(); objective(\"\"); endCard.innerHTML = \"<h1>DUSTARA</h1><div style='font-size:20px;margin-bottom:10px'>Chapters 1 to 7 complete</div><div style='opacity:.85;max-width:560px;line-height:1.5'>Through the Forge Gate lies Ferrox, Kit's home world: the Iron Orphans of the Scrap Route, Kit's first catch, a battle with his dad Hank "
+ }
+}
