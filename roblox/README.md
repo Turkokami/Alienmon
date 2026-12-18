@@ -65,3 +65,16 @@ Test on a tablet with Studio's **Device emulator** (Test → Device) set to iPad
 
 ### Decision needed from the owner
 Roblox players normally play as their own avatar. Options: the player is **their own Linker** (Rook, Kit and Sola appear as story characters), or the player **plays as Rook** in story mode. The web game's CLAUDE.md treats the player as a silent protagonist, which fits the first option.
+
+
+## 3D battles (Dec 2026)
+Battles are staged in the world, not on a flat screen. `src/client/BattleStage.luau` turns Rook toward the most
+open direction, places his partner beside him and the wild Alienmon ~20 studs ahead, and finds a camera spot with a
+clear view of both. Models live in `ReplicatedStorage.MonModels.<Species>` (12 Dustara-area species so far, IDs in
+`mons/assets.json`); anything without a model gets a glowing type-coloured stand-in.
+
+- Models: Sporeholm_3D_Game GLBs cut to <=8k tris / 512 px by `tools/mon_opt.mjs`, uploaded at about one a minute,
+  inserted with `tools/studio/MonImporter.luau` (lives in ServerStorage). Raw models face +X, so the importer turns
+  the mesh's PivotOffset 90 deg: `PivotTo(cf)` then makes a creature face `cf.LookVector`.
+- Each battle event from `BattleEngine` carries `at`, the dialogue line it belongs to. The HUD plays the lunge,
+  projectile, beam or faint and moves the HP bar while that line is on screen.

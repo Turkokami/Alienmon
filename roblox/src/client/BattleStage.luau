@@ -19,6 +19,12 @@ local bobConn = nil
 local savedCamType = nil
 local anchor = nil -- CFrame the stage is built around
 
+-- fetch every creature mesh and texture up front so a wild Alienmon never pops in blank
+task.spawn(function()
+	local lib = ReplicatedStorage:WaitForChild("MonModels", 30)
+	if lib then pcall(function() game:GetService("ContentProvider"):PreloadAsync(lib:GetDescendants()) end) end
+end)
+
 local TARGET_HEIGHT = 5.5
 local savedWalk = nil
 
@@ -128,8 +134,26 @@ function Stage.start(view)
 	-- camera behind and to the right of Rook, looking down the battle line
 	savedCamType = camera.CameraType
 	camera.CameraType = Enum.CameraType.Scriptable
-	local camPos = (anchor * CFrame.new(7, 7.5, 9)).Position
+	-- camera: behind Rook's right shoulder by default; if rock or a wall blocks the view of the
+	-- battle line from there, try the other shoulder, then higher and further back
 	local focus = (anchor * CFrame.new(-1, 2.5, -13)).Position
+	local camRp = RaycastParams.new()
+	camRp.FilterType = Enum.RaycastFilterType.Exclude
+	camRp.FilterDescendantsInstances = {char, folder}
+	camRp.IgnoreWater = true
+	local function clearFrom(pos)
+		for _, target in ipairs({focus, (anchor * CFrame.new(-4.5, 2, -5)).Position, root.Position + Vector3.new(0, 1.5, 0)}) do
+			local d = target - pos
+			if workspace:Raycast(pos, d * 0.95, camRp) then return false end
+		end
+		return true
+	end
+	local camPos
+	for _, off in ipairs({Vector3.new(7, 7.5, 9), Vector3.new(-9, 7.5, 7), Vector3.new(2, 10, 11), Vector3.new(4, 13, 5), Vector3.new(0, 16, 2)}) do
+		local c = (anchor * CFrame.new(off)).Position
+		if clearFrom(c) then camPos = c break end
+	end
+	camPos = camPos or (anchor * CFrame.new(0, 16, 2)).Position -- straight overhead always sees the line
 	TweenService:Create(camera, TweenInfo.new(0.6, Enum.EasingStyle.Quad), {CFrame = CFrame.lookAt(camPos, focus)}):Play()
 	-- idle: gentle bob and breathe
 	bobConn = RunService.RenderStepped:Connect(function()
