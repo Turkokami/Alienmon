@@ -25,7 +25,7 @@ return {
 		{id = "mom", objective = "Go home and show Mom", target = "mom", trigger = {kind = "talk", actor = "mom"}, scene = "momScene", next = "rival"},
 		{id = "rival", objective = "Meet Sola in the Trading Post corral (across the bridge, east)", target = "sola", trigger = {kind = "talk", actor = "sola"}, scene = "rivalScene", next = "rivalB"},
 		{id = "rivalB", objective = "", trigger = {kind = "battle"}, next = "bay"},
-		{id = "bay", objective = "Take {starter} to the Dustmere Recovery Bay (the dome with the blue cross, plaza)", target = "bay", trigger = {kind = "near", spot = "bay", r = 7}, scene = "bayScene", next = "garden"},
+		{id = "bay", objective = "Take {starter} to the Dustmere Recovery Bay (the dome with the blue cross, plaza)", target = "bay", trigger = {kind = "near", spot = "bay", r = 9}, scene = "bayScene", next = "garden"},
 		{id = "garden", objective = "Head east along the Rimwalk Trail to the Cactus Gardens", trigger = {kind = "none"}},
 	},
 	scenes = {

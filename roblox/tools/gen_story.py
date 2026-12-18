@@ -77,7 +77,7 @@ STEPS = [
     ("mom", "Go home and show Mom", "mom", ("talk", "mom"), "momScene", "rival"),
     ("rival", "Meet Sola in the Trading Post corral (across the bridge, east)", "sola", ("talk", "sola"), "rivalScene", "rivalB"),
     ("rivalB", "", None, ("battle",), None, "bay"),
-    ("bay", "Take {starter} to the Dustmere Recovery Bay (the dome with the blue cross, plaza)", "bay", ("near", "bay", 7), "bayScene", "garden"),
+    ("bay", "Take {starter} to the Dustmere Recovery Bay (the dome with the blue cross, plaza)", "bay", ("near", "bay", 9), "bayScene", "garden"),
     ("garden", "Head east along the Rimwalk Trail to the Cactus Gardens", None, ("none",), None, None),
 ]
 

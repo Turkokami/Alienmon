@@ -179,17 +179,15 @@ function StoryService.init(dependencies)
 				if d and d.story and root and not pending[player] and not deps.isBusy(player) then
 					local step = STEP[d.story.step]
 					local t = step and step.trigger
-					if t and t.kind == "near" then
+					local flat = Vector3.new(root.Position.X, 0, root.Position.Z)
+					local a = ACTOR.dx4n
+					if d.story.step == "bridge" and not d.story.flags.dxNight and (flat - World.toStuds(a.x, a.z)).Magnitude < 5 * World.SCALE then
+						-- DX-4 waits on the path to the bridge (a side scene; the step does not change)
+						d.story.flags.dxNight = true
+						play(player, "dxNight", function() end)
+					elseif t and t.kind == "near" then
 						local s = Story.spots[t.spot]
-						local flat = Vector3.new(root.Position.X, 0, root.Position.Z)
 						if (flat - World.toStuds(s.x, s.z)).Magnitude < t.r * World.SCALE then runStep(player, step) end
-					elseif d.story.step == "bridge" and not d.story.flags.dxNight then
-						local a = ACTOR.dx4n
-						local flat = Vector3.new(root.Position.X, 0, root.Position.Z)
-						if (flat - World.toStuds(a.x, a.z)).Magnitude < 5 * World.SCALE then
-							d.story.flags.dxNight = true
-							play(player, "dxNight", function() end)
-						end
 					end
 				end
 			end

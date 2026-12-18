@@ -335,6 +335,9 @@ local function playScene(sceneId, ctx)
 	end
 	box.Visible = false
 	letterbox(false)
+	-- hand the camera back from behind Rook, not from wherever the last shot was
+	local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+	if root then camera.CFrame = CFrame.lookAt(root.Position - root.CFrame.LookVector * 12 + Vector3.new(0, 5, 0), root.Position + Vector3.new(0, 2, 0)) end
 	camera.CameraType = Enum.CameraType.Custom
 	local hum = player.Character and player.Character:FindFirstChildOfClass("Humanoid")
 	if hum then camera.CameraSubject = hum end
