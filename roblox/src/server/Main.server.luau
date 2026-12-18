@@ -182,7 +182,7 @@ Players.PlayerAdded:Connect(function(player)
 	local d = DataService.load(player)
 	if not d.starter then
 		task.delay(3, function()
-			Notice:FireClient(player, {"Twenty years ago, the sky fell.", "Seedpods scattered across the Kessler system.", "Three seedpods wait for you at the Crater Observatory, just north of here. Pick your partner!"})
+			Notice:FireClient(player, {"Twenty years ago, the sky fell.", "Seedpods scattered across the Kessler system.", "Three seedpods glow on Observatory Hill, just west of the plaza. Pick your partner!"})
 		end)
 	end
 end)

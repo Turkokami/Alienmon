@@ -22,6 +22,7 @@ end
 
 function WorldBuilder.build()
 	if workspace:FindFirstChild("Dustara_Greybox") then return end
+	if workspace:FindFirstChild("Dustara") then return end -- Dustara real map present
 	local root = Instance.new("Folder")
 	root.Name = "Dustara_Greybox"
 
