@@ -7,6 +7,7 @@ local Moves = require(Data.Moves)
 local Traits = require(Data.Traits)
 local TypeChart = require(script.Parent.TypeChart)
 local Growth = require(script.Parent.Growth)
+local Items = require(Data.Items)
 
 local Battle = {}
 Battle.__index = Battle
@@ -259,6 +260,44 @@ function Battle:startSync(podKey)
 	return {c = c, w = w, speed = self.sync.speed}
 end
 
+-- Item on one of your own Alienmon (in or out of battle). Returns true if it was used up.
+-- team: the whole party, for Full Gel.
+function Battle.useOn(it, m, L, team)
+	if it.heal and it.use == "team" then
+		local any = false
+		for _, x in ipairs(team or {m}) do
+			if x.hp > 0 and x.hp < maxHp(x) then x.hp = maxHp(x); any = true end
+		end
+		if not any then table.insert(L, "Your team is already at full health."); return false end
+		table.insert(L, "The whole team was fully healed!")
+		return true
+	end
+	if not m then return false end
+	if it.revive then
+		if m.hp > 0 then table.insert(L, name(m) .. " hasn't fainted."); return false end
+		m.hp = max(1, floor(maxHp(m) * it.revive)); m.status = nil
+		table.insert(L, name(m) .. " was revived!")
+		return true
+	end
+	if it.cure then
+		if not m.status then table.insert(L, name(m) .. " has no status to cure."); return false end
+		m.status = nil
+		table.insert(L, name(m) .. " is feeling better!")
+		return true
+	end
+	if it.heal then
+		if m.hp <= 0 then table.insert(L, name(m) .. " has fainted. It needs a Revive Spark."); return false end
+		local mx = maxHp(m)
+		if m.hp >= mx then table.insert(L, name(m) .. "'s HP is already full."); return false end
+		local before = m.hp
+		m.hp = min(mx, m.hp + it.heal)
+		table.insert(L, name(m) .. " recovered " .. (m.hp - before) .. " HP!")
+		return true
+	end
+	table.insert(L, "That can't be used here.")
+	return false
+end
+
 -- Player stopped the cursor at x (0..150). Returns ok, tier text.
 function Battle:lockSync(x)
 	local S, e = self.sync, self:E()
@@ -309,6 +348,35 @@ function Battle:turn(action)
 			return {lines = L, events = ev, result = "caught", caught = e}
 		end
 		table.insert(L, "...the signal broke. " .. e.species .. " is still free!")
+	elseif action.kind == "item" then
+		-- uses the turn: the foe still acts afterwards. result.used tells the server to spend the item.
+		local it = Items.byKey[action.key]
+		if not it or it.pod or it.use == "field" then return {lines = {"That can't be used in battle."}, events = ev} end
+		if it.battle then
+			if self.trainer then return {lines = {"You can't use that on another Linker's Alienmon!"}, events = ev} end
+			table.insert(L, "You used a " .. it.n .. "!")
+			if it.battle == "tether" then
+				local dmg = min(max(1, floor(maxHp(e) * 0.25)), e.hp - 1)
+				if dmg > 0 then
+					e.hp = e.hp - dmg
+					table.insert(L, name(e) .. " was weakened! It has " .. e.hp .. " HP left.")
+					self:hpEvent(e, L, ev)
+				else table.insert(L, name(e) .. " can't be weakened any further.") end
+			elseif it.battle == "stun" then
+				local before = e.status
+				self:inflict(e, "shock", L)
+				if e.status == before then table.insert(L, "It had no effect on " .. name(e) .. ".") end
+			end
+		else
+			local m = self.party[action.index or self.pi]
+			if not m then return {lines = {"Pick an Alienmon."}, events = ev} end
+			local tmp = {}
+			if not Battle.useOn(it, m, tmp, self.party) then return {lines = tmp, events = ev} end
+			table.insert(L, "You used a " .. it.n .. "!")
+			for _, l in ipairs(tmp) do table.insert(L, l) end
+			if m == p or it.use == "team" then self:hpEvent(p, L, ev) end
+		end
+		self.usedItem = action.key
 	elseif action.kind == "move" then
 		local mi = p.moves[action.slot]
 		if not mi then return {lines = {"Pick a move."}, events = ev} end
@@ -329,7 +397,9 @@ function Battle:turn(action)
 	end
 	if p.hp > 0 and e.hp > 0 then self:endTurn(L, ev) end
 
-	return self:resolve(L, ev)
+	local res = self:resolve(L, ev)
+	res.used = self.usedItem; self.usedItem = nil
+	return res
 end
 
 function Battle:resolve(L, ev)
@@ -383,7 +453,7 @@ function Battle:view()
 			exp = m.exp, expNext = Growth.expFor(m.species, m.level + 1), expThis = Growth.expFor(m.species, m.level)}
 	end
 	local party = {}
-	for i, m in ipairs(self.party) do party[i] = {species = m.species, level = m.level, hp = m.hp, maxHp = maxHp(m)} end
+	for i, m in ipairs(self.party) do party[i] = {species = m.species, nick = m.nick, level = m.level, hp = m.hp, maxHp = maxHp(m), status = m.status, types = sp(m).types} end
 	return {player = card(self:P()), foe = card(self:E()), party = party, pi = self.pi, trainer = self.trainer and self.trainer.name, foesLeft = #self.foes - self.ei}
 end
 

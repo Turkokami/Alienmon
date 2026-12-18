@@ -2,6 +2,8 @@
 -- session-cached on the server, autosaved every 2 minutes and on leave.
 local DataStoreService = game:GetService("DataStoreService")
 
+local Items = require(game:GetService("ReplicatedStorage").Shared.Data.Items)
+
 local DataService = {}
 local SAVE_VERSION = 1
 local store = nil
@@ -10,7 +12,7 @@ pcall(function() store = DataStoreService:GetDataStore("AlienmonSave_v1") end)
 local sessions = {}
 
 local function blank()
-	return {v = SAVE_VERSION, party = {}, box = {}, pods = {stasis = 10, harmonic = 5, singularity = 2}, dust = 200, seen = {}, caught = {}, starter = nil, shards = 0}
+	return {v = SAVE_VERSION, party = {}, box = {}, pods = {stasis = 10, harmonic = 5, singularity = 2}, items = table.clone(Items.START), dust = 200, seen = {}, caught = {}, starter = nil, shards = 0, jam = 0}
 end
 
 local function withRetry(fn)
@@ -32,6 +34,9 @@ function DataService.load(player)
 		if ok then data = res end
 	end
 	if type(data) ~= "table" or data.v ~= SAVE_VERSION then data = blank() end
+	-- saves from before the Bag existed get the web game's starting items
+	if type(data.items) ~= "table" then data.items = table.clone(Items.START) end
+	data.jam = data.jam or 0
 	sessions[player] = data
 	return data
 end

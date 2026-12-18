@@ -14,6 +14,7 @@ local DataService = require(script.Parent.DataService)
 local WorldBuilder = require(script.Parent.WorldBuilder)
 local StoryService = require(script.Parent.StoryService)
 local Townsfolk = require(script.Parent.Townsfolk)
+local LinkerService = require(script.Parent.LinkerService)
 
 WorldBuilder.build()
 
@@ -39,16 +40,6 @@ local function setFrozen(player, frozen)
 	if hum then hum.WalkSpeed = frozen and 0 or 16; hum.JumpPower = frozen and 0 or 50 end
 end
 
-local function profileView(player)
-	local d = DataService.get(player)
-	if not d then return nil end
-	local party = {}
-	for i, m in ipairs(d.party) do party[i] = {species = m.species, nick = m.nick, level = m.level, hp = m.hp, maxHp = Growth.stat(m, 1), types = Species.byName[m.species].types} end
-	local caught = 0
-	for _ in pairs(d.caught) do caught = caught + 1 end
-	return {party = party, pods = d.pods, dust = d.dust, caught = caught, total = #Species.list, starter = d.starter}
-end
-
 local function weightedPick(pool, rng)
 	local total = 0
 	for _, e in ipairs(pool) do total = total + e.weight end
@@ -68,6 +59,7 @@ local function startWild(player, area)
 	if not a or #a.pool == 0 then return end
 	local e = weightedPick(a.pool, rng)
 	local foe = Growth.newMon(e.name, rng:NextInteger(e.min, e.max), rng)
+	if LinkerService.jammed(player, foe.level) then return end
 	d.seen[e.name] = true
 	local b = Battle.new(d.party, {foe}, {rng = rng})
 	battles[player] = b
@@ -123,8 +115,18 @@ BattleAction.OnServerInvoke = function(player, action)
 	elseif action.kind == "swap" then action = {kind = "swap", index = tonumber(action.index)}
 	elseif action.kind == "sync" then action = {kind = "sync", x = tonumber(action.x)}
 	elseif action.kind == "run" then action = {kind = "run"}
+	elseif action.kind == "item" then
+		local d = DataService.get(player)
+		local key = tostring(action.key)
+		if not d or (d.items[key] or 0) <= 0 then return false end
+		action = {kind = "item", key = key, index = tonumber(action.index)}
 	else return false end
 	local res = b:turn(action)
+	if res.used then
+		local d = DataService.get(player)
+		d.items[res.used] = math.max(0, (d.items[res.used] or 0) - 1)
+		res.used = nil
+	end
 	res.view = b:view()
 	BattleUpdate:FireClient(player, res)
 	-- evolutions after a win
@@ -147,7 +149,7 @@ SyncStart.OnServerInvoke = function(player, podKey)
 	return b:startSync(podKey)
 end
 
-GetProfile.OnServerInvoke = function(player) return profileView(player) end
+GetProfile.OnServerInvoke = function(player) return LinkerService.profile(player) end
 
 -- ---------- starters ----------
 -- Chosen in the story's starter scene (StoryService). The seedpods on Observatory Hill are props now.
@@ -189,6 +191,7 @@ task.spawn(function()
 			if d and d.starter and root and not battles[player] and os.clock() > (cooldown[player] or 0) then
 				local moved = lastPos[player] and (root.Position - lastPos[player]).Magnitude or 0
 				lastPos[player] = root.Position
+				if moved > 1.5 and moved < 40 then LinkerService.walked(player, moved) end
 				local z = moved > 1.5 and zoneAt(root.Position)
 				if z and rng:NextNumber() < 0.12 then startWild(player, z:GetAttribute("Area")) end
 			end
@@ -204,6 +207,12 @@ StoryService.init({
 	isBusy = function(player) return battles[player] ~= nil end,
 })
 Townsfolk.build(StoryService.say)
+LinkerService.init({
+	DataService = DataService,
+	isBusy = function(player) return battles[player] ~= nil end,
+	notice = function(player, lines) Notice:FireClient(player, lines) end,
+	say = StoryService.say,
+})
 
 local function onPlayer(player)
 	DataService.load(player)
@@ -215,6 +224,7 @@ Players.PlayerAdded:Connect(onPlayer)
 Players.PlayerRemoving:Connect(function(player)
 	battles[player] = nil; battleOpts[player] = nil; cooldown[player] = nil; lastPos[player] = nil
 	StoryService.release(player)
+	LinkerService.release(player)
 	DataService.release(player)
 end)
 for _, p in ipairs(Players:GetPlayers()) do task.spawn(onPlayer, p) end

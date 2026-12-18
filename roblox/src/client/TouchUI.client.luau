@@ -133,6 +133,7 @@ end
 local beamBtn = button({parent = controls, size = UDim2.fromOffset(200, 118), anchor = Vector2.new(0, 1), pos = UDim2.new(0, 24, 1, -156), text = "Beam", color = ACCENT})
 local partyBtn = button({parent = controls, size = UDim2.fromOffset(200, 118), anchor = Vector2.new(0, 1), pos = UDim2.new(0, 24, 1, -24), text = "Party"})
 local runBtn = button({parent = controls, size = UDim2.fromOffset(150, 118), anchor = Vector2.new(0, 1), pos = UDim2.new(0, 240, 1, -24), text = "Run", color = Color3.fromRGB(255, 200, 200)})
+local bagBtn = button({parent = controls, size = UDim2.fromOffset(150, 118), anchor = Vector2.new(0, 1), pos = UDim2.new(0, 240, 1, -156), text = "Bag", color = Color3.fromRGB(255, 210, 63)})
 
 -- Party picker
 local partyPanel = new("Frame", {BackgroundColor3 = PAPER, Size = UDim2.fromOffset(560, 600), Position = UDim2.fromScale(0.5, 0.5), AnchorPoint = Vector2.new(0.5, 0.5),
@@ -295,6 +296,11 @@ function _G.AlienmonOpenParty(forced)
 	partyPanel.Visible = true
 end
 partyBtn.Activated:Connect(function() if not busy then _G.AlienmonOpenParty(false) end end)
+bagBtn.Activated:Connect(function()
+	if busy or not view or not _G.AlienmonOpenBattleBag then return end
+	setControls(false)
+	_G.AlienmonOpenBattleBag(view, send, function() setControls(true) end)
+end)
 
 -- Beam: pick the strongest pod you have, then the Sync bar
 local syncRun = nil
@@ -330,35 +336,4 @@ beamBtn.Activated:Connect(function()
 	end)
 end)
 
--- ---------- overworld HUD: Linker button (party + Xenodex count) ----------
-local linker = button({parent = gui, size = UDim2.fromOffset(150, 90), anchor = Vector2.new(1, 0), pos = UDim2.new(1, -20, 0, 70), text = "Linker", color = ACCENT})
-local linkerPanel = new("Frame", {BackgroundColor3 = PAPER, Size = UDim2.fromOffset(560, 640), Position = UDim2.fromScale(0.5, 0.5), AnchorPoint = Vector2.new(0.5, 0.5),
-	Visible = false, ZIndex = 50, Parent = gui}, {corner(22), stroke(INK, 5), new("UIListLayout", {Padding = UDim.new(0, 10), HorizontalAlignment = Enum.HorizontalAlignment.Center}),
-	new("UIPadding", {PaddingTop = UDim.new(0, 16)})})
-linker.Activated:Connect(function()
-	if battle.Visible then return end
-	if linkerPanel.Visible then linkerPanel.Visible = false return end
-	for _, c in ipairs(linkerPanel:GetChildren()) do if c:IsA("TextLabel") or c:IsA("TextButton") then c:Destroy() end end
-	local prof = Remotes.GetProfile:InvokeServer()
-	if not prof then return end
-	new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.new(0.9, 0, 0, 50), Font = FONT, TextScaled = true, TextColor3 = INK, ZIndex = 51,
-		Text = "Xenodex " .. prof.caught .. " / " .. prof.total .. "    Stardust " .. prof.dust, Parent = linkerPanel})
-	new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.new(0.9, 0, 0, 40), Font = FONT, TextScaled = true, TextColor3 = INK, ZIndex = 51,
-		Text = "Pods  S " .. (prof.pods.stasis or 0) .. "  H " .. (prof.pods.harmonic or 0) .. "  Sg " .. (prof.pods.singularity or 0), Parent = linkerPanel})
-	for _, m in ipairs(prof.party) do
-		local l = new("TextLabel", {BackgroundColor3 = TypeChart.color(m.types[1], 2), Size = UDim2.new(0.92, 0, 0, 72), Font = FONT, TextScaled = true, TextColor3 = INK, ZIndex = 51,
-			Text = (m.nick or m.species) .. "   Lv " .. m.level .. "   " .. m.hp .. "/" .. m.maxHp, Parent = linkerPanel}, {corner(14), stroke(INK, 3)})
-		l.TextWrapped = true
-	end
-	local close = button({parent = linkerPanel, size = UDim2.new(0.5, 0, 0, 70), text = "Close"})
-	close.ZIndex = 51
-	close.Activated:Connect(function() linkerPanel.Visible = false end)
-	linkerPanel.Visible = true
-end)
-
--- Hide the Roblox jump button while in battle (thumbstick already locked by WalkSpeed 0).
-battle:GetPropertyChangedSignal("Visible"):Connect(function()
-	linker.Visible = not battle.Visible
-end)
-
-
+-- The overworld Linker menu (Party, Xenodex, Bag) and the shop live in LinkerMenu.client.luau.

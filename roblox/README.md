@@ -94,3 +94,14 @@ Sola in the corral, and the Recovery Bay night. Data is generated from the Alien
   (`voice/index.json` -> `Data/VoiceIndex.luau`, ids in `Data/Audio.luau`). A line's recording plays only when the
   shown text is exactly what was recorded (so non-Plazmo starter paths play the changed lines silently).
 - Music: Dustara theme, Battle Spark, Victory! (`Music.client.luau`), ducked under voice.
+
+## Linker menu, Xenodex, Bag and Supply shop (step 5)
+
+- **Linker button** (top right) opens one touch-first hub with three tabs. Every control is at least ~72 px at tablet scale, and the panel scales down to fit phones in landscape.
+  - **Party**: cards with HP, status, lead and fainted states. Tap a card for its summary: a turning 3D model, EXP to the next level, stats, moves and lore. **Make lead** swaps that Alienmon to the front.
+  - **Xenodex**: all 322 species by number, with All / Seen / Linked filters. Seen Alienmon show a black silhouette; linked ones show the full model, lore and evolution.
+  - **Bag**: Items and Pods. Healing items ask which Alienmon to use them on.
+- **Battle Bag**: the gold **Bag** button beside Beam/Run. Using an item takes the turn. Tether Pulse and Stun Spray only work on wild Alienmon.
+- **Supply stall** beside the Recovery Bay, staffed by the clerk from the 3D game. Items, prices and shelf tiers match the web game (`src/progression.js`): the shelves fill as the player earns Star Shards. Ether Gel is left out because the Roblox battles have no PP.
+- Data: `src/shared/Data/Items.luau`. Server: `src/server/LinkerService.luau`. Client: `src/client/LinkerMenu.client.luau`. Saves made before the Bag existed get the web game's starting items.
+- Studio test hook: `ServerStorage.LinkerDebug:Invoke(player, "team")` (or `"shards"`) sets up a test save during a Studio playtest. It only exists in Studio.
