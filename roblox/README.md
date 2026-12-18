@@ -78,3 +78,19 @@ clear view of both. Models live in `ReplicatedStorage.MonModels.<Species>` (12 D
   the mesh's PivotOffset 90 deg: `PivotTo(cf)` then makes a creature face `cf.LookVector`.
 - Each battle event from `BattleEngine` carries `at`, the dialogue line it belongs to. The HUD plays the lunge,
   projectile, beam or faint and moves the HP bar while that line is on screen.
+
+
+## Story, NPCs, voice and music (Dec 2026)
+Book 1 Act 1 (chapters 1-3) plays in Dustara: the birthday intro, the starter at Dr. Vashti's Observatory (any of
+the three; Sola takes the counter, per the canon rule), the humming bridge and Zib, Mom, the rival battle with
+Sola in the corral, and the Recovery Bay night. Data is generated from the Alienmon 3D story by
+`tools/gen_story.py` into `Data/StoryDustara.luau`; `StoryService` (server) owns each player's step, and
+`StoryClient` plays scenes (letterbox, speaker, tap to advance, camera cuts, objective bar with compass).
+- Story cast is spawned per player on the client; townsfolk (`Townsfolk.luau`) are shared and talk with a prompt.
+- NPC models: Alienmon 3D GLBs cut to 9k (cast) / 6k (townsfolk) tris, rigged with Studio's avatar auto-setup
+  (ReplicatedStorage.NpcRigs, arms lowered and pivot turned by ServerStorage.RigPrep), Roblox's R15 idle.
+  Unrigged models stand static from ReplicatedStorage.NpcModels.
+- Voice: Roblox limits audio uploads, so recorded lines are stitched into three ~3.5 min OGG sheets
+  (`voice/index.json` -> `Data/VoiceIndex.luau`, ids in `Data/Audio.luau`). A line's recording plays only when the
+  shown text is exactly what was recorded (so non-Plazmo starter paths play the changed lines silently).
+- Music: Dustara theme, Battle Spark, Victory! (`Music.client.luau`), ducked under voice.

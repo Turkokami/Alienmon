@@ -238,8 +238,18 @@ local function cut(camId)
 		target = CFrame.new(target.X, cf.Y - size.Y / 2 + 4, target.Z) * target.Rotation -- eye line from the feet up
 	end
 	local headY = target.Position.Y + (m and 0.6 or 1.6)
-	local front = target * CFrame.new(2.6, 0, -9.5) -- a little to one side, in front of the face
-	local camPos = Vector3.new(front.X, headY + 1.2, front.Z)
+	local head = Vector3.new(target.X, headY, target.Z)
+	-- in front of the face, a little to one side; if a wall, cactus or roof is in the way, try other spots
+	local rp = RaycastParams.new()
+	rp.FilterType = Enum.RaycastFilterType.Exclude
+	rp.FilterDescendantsInstances = {actorFolder, char, zib}
+	local camPos
+	for _, off in ipairs({Vector3.new(2.6, 1.2, -9.5), Vector3.new(-2.6, 1.2, -9.5), Vector3.new(0, 1.0, -6), Vector3.new(4, 3, -6), Vector3.new(0, 6, -4)}) do
+		local f = target * CFrame.new(off.X, 0, off.Z)
+		local c = Vector3.new(f.X, headY + off.Y, f.Z)
+		if not workspace:Raycast(c, (head - c) * 0.95, rp) then camPos = c break end
+	end
+	camPos = camPos or Vector3.new((target * CFrame.new(0, 0, -4)).X, headY + 6, (target * CFrame.new(0, 0, -4)).Z)
 	camera.CameraType = Enum.CameraType.Scriptable
 	TweenService:Create(camera, TweenInfo.new(0.45, Enum.EasingStyle.Quad), {CFrame = CFrame.lookAt(camPos, Vector3.new(target.X, headY, target.Z))}):Play()
 end
@@ -254,7 +264,16 @@ local function chapter(n, title)
 	TweenService:Create(card, TweenInfo.new(0.8), {BackgroundTransparency = 1, TextTransparency = 1}):Play()
 end
 
+local function hudButtons(show)
+	local ui = player.PlayerGui:FindFirstChild("AlienmonUI")
+	if not ui then return end
+	for _, c in ipairs(ui:GetChildren()) do
+		if c:IsA("TextButton") and c.Text == "Linker" then c.Visible = show end
+	end
+end
+
 local function letterbox(on)
+	hudButtons(not on)
 	TweenService:Create(barTop, TweenInfo.new(0.4), {Position = on and UDim2.new() or UDim2.new(0, 0, -0.1, 0)}):Play()
 	TweenService:Create(barBot, TweenInfo.new(0.4), {Position = on and UDim2.new(0, 0, 0.9, 0) or UDim2.new(0, 0, 1, 0)}):Play()
 	obj.Visible = (not on) and state.objective ~= nil
