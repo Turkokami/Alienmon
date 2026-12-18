@@ -1,0 +1,67 @@
+# Alienmon for Roblox (touch / tablet build)
+
+A Roblox version of Alienmon built for phones and tablets first. The code lives here as plain
+Luau files and syncs into Roblox Studio with **Rojo**, so it stays in git next to the web game.
+
+## The fidelity decision
+
+**Base it on Alienmon 3D's world, and on the Game Boy version's rules.**
+
+| Take from | What | Why |
+| --- | --- | --- |
+| **Alienmon 3D** | The free-roam 3D worlds (Dustara first), the town/interior layouts, the rigged character and creature models, the Book 1 cutscene art | Roblox is a 3D engine with a built-in touch thumbstick and camera. A 2D pixel game on Roblox has to be faked in GUI and gives up multiplayer, avatars and discovery, which are the reasons to be on Roblox. |
+| **The Game Boy version** | Turn-based battles, the 4-move menu, the Sync-bar capture, the 14-type chart, the progression curves, the 322-species data | Turn-based battles are naturally touch-friendly: one tap per decision, no aiming. Real-time Linker Arena combat on a touchscreen needs a virtual stick plus several action buttons and plays poorly for young kids on tablets. |
+| **Neither, cut for mobile** | Console-level PBR interiors, high-poly HD models, post-processing | Roblox caps a single mesh at 20,000 triangles and textures at 1024×1024, and much of the audience plays on low-end phones. |
+
+### Fidelity targets for Roblox
+- **Creatures:** about 3,000–6,000 triangles each, one 512×512 texture (1024 for legendaries). Retopologize the existing Tripo/Squatch Studio models; keep the T-pose rigs.
+- **Characters:** about 5,000–8,000 triangles, 512×512. Keep Rook's proportions and anime look.
+- **Worlds:** modular kit pieces under 2,000 triangles, reused heavily; terrain or flat-shaded parts for ground. StreamingEnabled is on.
+- **Look:** flat colour plus a light outline (Highlight or toon textures) instead of PBR. Reads clearly on a small screen.
+
+### Touch rules used in this build
+- Every button is at least 72 px at tablet scale; the UI scales with screen size (`UIScale`).
+- Moves are a 2×2 grid under the right thumb; Beam, Party and Run sit under the left thumb.
+- Dialogue advances on a tap anywhere in the box.
+- Capture is the Sync bar: tap **LOCK** while the cursor is inside the window. No throwing, no live catch-percentage display (these keep clear of the throw-to-capture mechanics in the Nintendo v. Pocketpair patent case flagged in the build research).
+- Movement uses Roblox's own thumbstick; the character is frozen during battles.
+
+## What is in this first build
+
+- `src/shared/Data/` — generated from the web game's canon data: all **322 species**, 129 moves, 57 traits and every planet's tier-1 encounter table. Regenerate with `node roblox/tools/gen_data.js` from the repo root whenever `data/` changes.
+- `src/shared/BattleEngine.luau` — the web game's battle rules ported to Luau: damage formula, STAB, type chart, crits, statuses, stat stages, the main traits, AI move choice, EXP split, Sync-bar capture odds.
+- `src/shared/Growth.luau` — the six growth curves, stats with Potential and Training Points, learnsets, level-up, evolution.
+- `src/server/` — server-owned battles (clients only send a move slot / swap / sync stop / run), DataStore saves with autosave, wild encounters in tagged zones, Recovery Bay, starter choice.
+- `src/server/WorldBuilder.luau` — a greybox of the Dustmere edge so the whole loop is playable on day one: three starter seedpods (Sporix, Plazmo, Gloopa), four scrub-grass zones using Dustara's encounter table, a Recovery Bay.
+- `src/client/TouchUI.client.luau` — the touch battle screen, Sync bar, party swap and Linker panel.
+
+The battle engine was run in a Lua VM for 200 simulated battles (wins, captures, level-ups and move learning all worked). It has **not yet been run inside Roblox Studio**, so expect a round of small fixes on first play.
+
+Creatures show as type-coloured orbs with their names until the models are imported (next step).
+
+## Open it in Roblox Studio
+
+**Option A — Rojo (keeps Studio in sync with this folder)**
+1. Install Aftman (https://github.com/LPGhatguy/aftman), then run `aftman install` in this folder. Or install Rojo directly.
+2. Install the Rojo plugin in Studio (Plugins → Manage Plugins, or `rojo plugin install`).
+3. In this folder run `rojo serve`. In Studio open a new Baseplate, click **Rojo → Connect**.
+4. Press Play. Walk north to the three seedpods, pick a partner, then walk into the darker scrub grass.
+5. For saves while testing: Game Settings → Security → **Enable Studio Access to API Services**.
+
+To make a place file without live sync: `rojo build -o Alienmon.rbxlx` and open it in Studio.
+
+**Option B — let Claude work inside Studio directly**
+Roblox Studio has a built-in MCP server. On the computer with Studio:
+1. Open **Assistant → … → Manage MCP Servers** and turn on **Enable Studio as MCP server**, then use quick connect for **Claude Desktop**.
+2. Open this chat in the Claude desktop app on that computer. Claude can then read the place, run Luau, playtest, and import models.
+
+Test on a tablet with Studio's **Device emulator** (Test → Device) set to iPad and a phone before publishing.
+
+## Next steps
+1. Import Dustara's world kit and Rook/NPC models at the Roblox budgets above; replace the greybox, keeping the tags (`EncounterZone` + `Area`, `RecoveryBay`, `StarterPedestal` + `Species`).
+2. Replace the battle orbs with ViewportFrame scenes showing the creature models (idle, attack, hit, faint clips).
+3. Port quests/story from `data/story.json` and `data/quests.json` (Dustara chapter first), then Keepers and Relay Towers.
+4. Decide the player-character question (see below), add trading between players and co-op Keeper raids once the single-player loop is solid.
+
+### Decision needed from the owner
+Roblox players normally play as their own avatar. Options: the player is **their own Linker** (Rook, Kit and Sola appear as story characters), or the player **plays as Rook** in story mode. The web game's CLAUDE.md treats the player as a silent protagonist, which fits the first option.
