@@ -10,6 +10,8 @@ local player = Players.LocalPlayer
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local TypeChart = require(Shared.TypeChart)
 local Remotes = ReplicatedStorage:WaitForChild("Remotes")
+local Moves = require(Shared.Data.Moves)
+local Stage = require(script.Parent:WaitForChild("BattleStage"))
 
 local INK = Color3.fromRGB(27, 20, 36)
 local PAPER = Color3.fromRGB(248, 244, 255)
@@ -115,6 +117,8 @@ local function creatureOrb(pos, size)
 end
 local foeOrb, foeOrbL = creatureOrb(UDim2.fromScale(0.68, 0.24), 220)
 local myOrb, myOrbL = creatureOrb(UDim2.fromScale(0.28, 0.5), 260)
+-- The creatures now stand in the world (BattleStage); the orbs stay only as a hidden fallback.
+foeOrb.Visible = false; myOrb.Visible = false
 
 -- Controls
 local controls = new("Frame", {BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 300), Position = UDim2.new(0, 0, 1, 0), AnchorPoint = Vector2.new(0, 1), Parent = battle})
@@ -191,14 +195,16 @@ local function shake(orb)
 	orb.Position = p
 end
 
-local function playEvents(events)
-	for _, e in ipairs(events) do
-		if e.kind == "hit" then task.spawn(shake, e.target == "foe" and foeOrb or myOrb)
-		elseif e.kind == "beam" then
-			local t = TweenService:Create(foeOrb, TweenInfo.new(0.4), {BackgroundTransparency = e.ok and 1 or 0.5})
-			t:Play(); t.Completed:Wait()
-			if not e.ok then foeOrb.BackgroundTransparency = 0 end
-		end
+local MOVE_TYPES = {}
+for i, mv in ipairs(Moves) do MOVE_TYPES[i] = mv.t end
+
+local function playEvents(events, v)
+	Stage.play(events, MOVE_TYPES)
+	if v then
+		local fainted = {}
+		if v.foe.hp <= 0 then table.insert(fainted, {kind = "faint", who = "foe"}) end
+		if v.player.hp <= 0 then table.insert(fainted, {kind = "faint", who = "player"}) end
+		if #fainted > 0 then Stage.play(fainted) else Stage.sync(v) end
 	end
 end
 
@@ -213,7 +219,7 @@ end
 Remotes.BattleUpdate.OnClientEvent:Connect(function(res)
 	busy = true
 	setControls(false)
-	task.spawn(playEvents, res.events)
+	task.spawn(playEvents, res.events, res.view)
 	say(res.lines)
 	paint(res.view)
 	if res.result == "need_swap" then
@@ -221,7 +227,7 @@ Remotes.BattleUpdate.OnClientEvent:Connect(function(res)
 		_G.AlienmonOpenParty(true)
 	elseif res.result then
 		battle.Visible = false
-		foeOrb.BackgroundTransparency = 0
+		Stage.stop()
 		busy = false
 	else
 		busy = false
@@ -231,7 +237,7 @@ end)
 
 Remotes.BattleStart.OnClientEvent:Connect(function(v, lines)
 	paint(v)
-	foeOrb.BackgroundTransparency = 0
+	Stage.start(v)
 	battle.Visible = true
 	setControls(false)
 	say(lines)

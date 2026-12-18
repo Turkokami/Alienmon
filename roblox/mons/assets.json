@@ -1,0 +1,6 @@
+{
+  "_note": "Battle models in ReplicatedStorage.MonModels. Source: Sporeholm_3D_Game (assets_mons.js, assets_rpg.js, mon_models), cut to <=8k tris (Sporix 15.7k) and 512px textures by tools/mon_opt.mjs.",
+  "Sporix": 93429490162510,
+  "Plazmo": 137250879517265,
+  "Gloopa": 130578755691674
+}
