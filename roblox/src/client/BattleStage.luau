@@ -98,7 +98,29 @@ function Stage.start(view)
 	if hum then savedWalk = hum.WalkSpeed; hum.WalkSpeed = 0; hum.JumpPower = 0 end
 	local look = root.CFrame.LookVector * Vector3.new(1, 0, 1)
 	if look.Magnitude < 0.1 then look = Vector3.new(0, 0, -1) end
-	anchor = CFrame.lookAt(root.Position, root.Position + look.Unit)
+	look = look.Unit
+	-- face the most open direction so cliffs and houses never hide the wild Alienmon
+	local rp = RaycastParams.new()
+	rp.FilterType = Enum.RaycastFilterType.Exclude
+	rp.FilterDescendantsInstances = {char, folder}
+	rp.IgnoreWater = true
+	local best, bestScore = look, -1
+	for k = 0, 11 do
+		local dir = (CFrame.Angles(0, k * math.pi / 6, 0) * CFrame.new(Vector3.zero, look)).LookVector
+		local clear = 0
+		for _, h in ipairs({2, 5}) do
+			local hit = workspace:Raycast(root.Position + Vector3.new(0, h, 0), dir * 28, rp)
+			clear += hit and (hit.Position - root.Position).Magnitude or 28
+		end
+		-- the camera sits behind and to the right; it needs room too
+		local back = workspace:Raycast(root.Position + Vector3.new(0, 6, 0), (-dir * 9) + (dir:Cross(Vector3.yAxis) * 7), rp)
+		if not back then clear += 6 end
+		local score = clear - k % 6 * 0.01 -- prefer the way Rook already faces on ties
+		if score > bestScore then best, bestScore = dir, score end
+	end
+	look = best
+	root.CFrame = CFrame.lookAt(root.Position, root.Position + look)
+	anchor = CFrame.lookAt(root.Position, root.Position + look)
 	local foeCF = anchor * CFrame.new(0, 0, -20)
 	local myCF = anchor * CFrame.new(-4.5, 0, -5)
 	place("foe", view.foe.species, view.foe.types, CFrame.lookAt(foeCF.Position, myCF.Position))

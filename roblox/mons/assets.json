@@ -1,6 +1,10 @@
 {
-  "_note": "Battle models in ReplicatedStorage.MonModels. Source: Sporeholm_3D_Game (assets_mons.js, assets_rpg.js, mon_models), cut to <=8k tris (Sporix 15.7k) and 512px textures by tools/mon_opt.mjs.",
+  "_note": "Battle models in ReplicatedStorage.MonModels (imported by ServerStorage.MonImporter: pivot turned 180 deg so they face -Z). Source: Sporeholm_3D_Game, cut by tools/mon_opt.mjs.",
   "Sporix": 93429490162510,
   "Plazmo": 137250879517265,
-  "Gloopa": 130578755691674
+  "Gloopa": 130578755691674,
+  "Chirpod": 77519221302615,
+  "Pebblet": 109339887951401,
+  "Liftant": 124705981733063,
+  "Cactling": 117885369133649
 }

@@ -85,8 +85,8 @@ local function say(lines, waitForTap)
 end
 
 -- ---------- battle screen ----------
-local battle = new("Frame", {Name = "Battle", BackgroundColor3 = Color3.fromRGB(244, 217, 160), Size = UDim2.fromScale(1, 1), Visible = false, Parent = gui})
-new("UIGradient", {Color = ColorSequence.new(Color3.fromRGB(255, 226, 170), Color3.fromRGB(214, 160, 92)), Rotation = 90, Parent = battle})
+-- transparent: the battle itself is staged in the 3D world behind the HUD (BattleStage)
+local battle = new("Frame", {Name = "Battle", BackgroundTransparency = 1, Size = UDim2.fromScale(1, 1), Visible = false, Parent = gui})
 
 local function statusCard(anchorRight)
 	local f = new("Frame", {BackgroundColor3 = PAPER, Size = UDim2.fromOffset(380, 120), AnchorPoint = anchorRight and Vector2.new(1, 0) or Vector2.zero,
