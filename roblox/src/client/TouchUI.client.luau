@@ -63,14 +63,15 @@ dialog.Activated:Connect(function() advance:Fire() end)
 -- Show lines one at a time; resolves when the player has tapped through them all.
 -- Calls are queued: a second say() waits until the first has finished, so messages never overlap.
 local sayBusy = false
-local function say(lines, waitForTap)
+local function say(lines, waitForTap, onLine)
 	if not lines or #lines == 0 then return end
 	while sayBusy do task.wait() end
 	sayBusy = true
 	dialog.Visible = true
-	for _, line in ipairs(lines) do
+	for i, line in ipairs(lines) do
 		dialogText.Text = line
 		dialogArrow.Visible = waitForTap ~= false
+		if onLine then dialogArrow.Visible = false; onLine(i); dialogArrow.Visible = waitForTap ~= false end
 		if waitForTap == false then task.wait(1.1) else
 			local t0 = os.clock()
 			local con
@@ -105,7 +106,7 @@ local function statusCard(anchorRight)
 end
 
 local foeCard = statusCard(false); foeCard.frame.Position = UDim2.fromOffset(40, 40)
-local myCard = statusCard(true); myCard.frame.Position = UDim2.new(1, -40, 0.42, 0)
+local myCard = statusCard(true); myCard.frame.Position = UDim2.new(1, -40, 0, 40) -- top corners: the battle line stays clear
 
 -- Creature stand-ins: type-coloured orbs with the name. Swap for ViewportFrames with the 3D models
 -- (see roblox/README.md, "Models").
@@ -167,6 +168,12 @@ local function paintCard(card, m)
 	card.types.Text = table.concat(m.types, " / ") .. (m.status and ("  " .. string.upper(m.status)) or "")
 end
 
+local function setHp(card, hp, max)
+	local f = math.clamp(hp / math.max(max, 1), 0, 1)
+	TweenService:Create(card.fill, TweenInfo.new(0.45), {Size = UDim2.fromScale(f, 1), BackgroundColor3 = hpColor(f)}):Play()
+	card.hp.Text = hp .. " / " .. max
+end
+
 local function paint(v)
 	view = v
 	paintCard(foeCard, v.foe); paintCard(myCard, v.player)
@@ -198,13 +205,29 @@ end
 local MOVE_TYPES = {}
 for i, mv in ipairs(Moves) do MOVE_TYPES[i] = mv.t end
 
-local function playEvents(events, v)
-	Stage.play(events, MOVE_TYPES)
-	if v then
-		local fainted = {}
-		if v.foe.hp <= 0 then table.insert(fainted, {kind = "faint", who = "foe"}) end
-		if v.player.hp <= 0 then table.insert(fainted, {kind = "faint", who = "player"}) end
-		if #fainted > 0 then Stage.play(fainted) else Stage.sync(v) end
+-- Each event carries `at`, the dialogue line it belongs to (BattleEngine). While that line is on
+-- screen the stage animates it and the HP bar moves, so words and action stay together.
+local function lineHook(events, v)
+	local byLine = {}
+	for _, e in ipairs(events or {}) do
+		local k = e.at or 0
+		byLine[k] = byLine[k] or {}
+		table.insert(byLine[k], e)
+	end
+	local function run(list)
+		for _, e in ipairs(list or {}) do
+			if e.kind == "hit" or e.kind == "beam" or e.kind == "faint" then Stage.play({e}, MOVE_TYPES) end
+			if (e.kind == "hit" or e.kind == "hp") and e.hp then
+				local who = e.target or e.who
+				setHp(who == "foe" and foeCard or myCard, e.hp, e.max)
+			elseif e.kind == "swap" or e.kind == "foe_out" or e.kind == "evolve" then
+				Stage.sync(v)
+			end
+		end
+	end
+	return function(i)
+		if i == 1 then run(byLine[0]) end
+		run(byLine[i])
 	end
 end
 
@@ -219,8 +242,8 @@ end
 Remotes.BattleUpdate.OnClientEvent:Connect(function(res)
 	busy = true
 	setControls(false)
-	task.spawn(playEvents, res.events, res.view)
-	say(res.lines)
+	say(res.lines, nil, lineHook(res.events, res.view))
+	Stage.sync(res.view)
 	paint(res.view)
 	if res.result == "need_swap" then
 		busy = false

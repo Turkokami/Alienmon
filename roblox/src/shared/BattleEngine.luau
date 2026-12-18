@@ -131,14 +131,25 @@ function Battle:canAct(a, L)
 	return true
 end
 
+function Battle:side(m) return (m == self:E()) and "foe" or "player" end
+-- "X fainted!" plus the matching event, so the client drops the model on that line
+function Battle:fainted(m, L, events)
+	table.insert(L, name(m) .. " fainted!")
+	if events then table.insert(events, {at = #L, kind = "faint", who = self:side(m)}) end
+end
+-- HP changed outside a hit (burn, poison, recoil, healing): move the bar on this line
+function Battle:hpEvent(m, L, events)
+	if events then table.insert(events, {at = #L, kind = "hp", who = self:side(m), hp = m.hp, max = maxHp(m)}) end
+end
+
 -- One attack. Returns lines plus an fx event for the client to animate.
 function Battle:act(a, d, mi, L, events)
 	local mv = Moves[mi]
 	if a.hp <= 0 then return end
-	if not self:canAct(a, L) then if a.hp <= 0 then table.insert(L, name(a) .. " fainted!") end return end
+	if not self:canAct(a, L) then self:hpEvent(a, L, events); if a.hp <= 0 then self:fainted(a, L, events) end return end
 	table.insert(L, name(a) .. " used " .. mv.n .. "!")
 	local fx = mv.fx or {}
-	if self:R() * 100 > mv.a * stageMul(a.bs.acc or 0) then table.insert(L, "It missed!"); table.insert(events, {kind = "miss", move = mi}); return end
+	if self:R() * 100 > mv.a * stageMul(a.bs.acc or 0) then table.insert(L, "It missed!"); table.insert(events, {at = #L, kind = "miss", move = mi}); return end
 	if mv.p == 0 then
 		if fx.heal then if a.hp >= maxHp(a) then table.insert(L, "But its HP is already full!") else heal(a, fx.heal, L) end end
 		if fx.self then stages(a, fx.self, L) end
@@ -148,7 +159,7 @@ function Battle:act(a, d, mi, L, events)
 			self:inflict(d, fx.s, L)
 			if bs == d.status and bc == d.cf then table.insert(L, "But it had no effect.") end
 		end
-		table.insert(events, {kind = "status", move = mi})
+		table.insert(events, {at = #L, kind = "status", move = mi})
 		return
 	end
 	local dt, at = trait(d), trait(a)
@@ -173,7 +184,7 @@ function Battle:act(a, d, mi, L, events)
 	local sturdy = false
 	if dt.k == "sturdy" and d.hp >= maxHp(d) and dmg >= d.hp and not d.sturdyUsed then dmg = d.hp - 1; d.sturdyUsed = true; sturdy = true end
 	d.hp = max(0, d.hp - dmg)
-	table.insert(events, {kind = "hit", move = mi, eff = e, crit = crit > 1, target = (d == self:E()) and "foe" or "player", dmg = dmg})
+	table.insert(events, {at = #L, kind = "hit", move = mi, eff = e, crit = crit > 1, target = (d == self:E()) and "foe" or "player", dmg = dmg, hp = d.hp, max = maxHp(d)})
 	if crit > 1 then table.insert(L, "A critical hit!") end
 	if e > 1 then table.insert(L, "It's super effective!") elseif e < 1 then table.insert(L, "It's not very effective...") end
 	if sturdy then table.insert(L, name(d) .. " held on with " .. dt.name .. "!") end
@@ -193,8 +204,9 @@ function Battle:act(a, d, mi, L, events)
 			self:inflict(a, dt.v, L)
 		end
 	end
-	if d.hp <= 0 then table.insert(L, name(d) .. " fainted!") end
-	if a.hp <= 0 then table.insert(L, name(a) .. " fainted!") end
+	self:hpEvent(a, L, events) -- recoil, drain and contact traits
+	if d.hp <= 0 then self:fainted(d, L, events) end
+	if a.hp <= 0 then self:fainted(a, L, events) end
 end
 
 function Battle:aiMove(a, d)
@@ -218,7 +230,7 @@ function Battle:aiMove(a, d)
 	return best
 end
 
-function Battle:endTurn(L)
+function Battle:endTurn(L, events)
 	for _, m in ipairs({self:P(), self:E()}) do
 		if m.hp > 0 then
 			local mx, tr = maxHp(m), trait(m)
@@ -227,7 +239,8 @@ function Battle:endTurn(L)
 			if m.hp > 0 and (tr.k == "heal" or tr.k == "guardian" or tr.k == "harmonic") then heal(m, 1 / 16, L, "restored HP with " .. tr.name .. "!") end
 			if m.hp > 0 and tr.k == "genesis" then heal(m, 1 / 8, L, "restored HP with " .. tr.name .. "!") end
 			if m.hp > 0 and tr.k == "speed" and m.bs.spe < 6 then m.bs.spe = m.bs.spe + 1; table.insert(L, name(m) .. "'s " .. tr.name .. " raised its Speed!") end
-			if m.hp <= 0 then table.insert(L, name(m) .. " fainted!") end
+			self:hpEvent(m, L, events)
+			if m.hp <= 0 then self:fainted(m, L, events) end
 		end
 	end
 end
@@ -281,14 +294,14 @@ function Battle:turn(action)
 		self.pi = action.index; self.participants[self.pi] = true
 		resetStages(m)
 		table.insert(L, "Go, " .. name(m) .. "!")
-		table.insert(ev, {kind = "swap", index = self.pi})
+		table.insert(ev, {at = #L, kind = "swap", index = self.pi})
 		p = m
 	elseif action.kind == "sync" then
 		if self.trainer then return {lines = {"You can't link another Linker's Alienmon!"}, events = ev} end
 		local ok, tier = self:lockSync(action.x or -999)
 		table.insert(L, "You tuned your Linker to " .. e.species .. "'s frequency.")
 		table.insert(L, tier); table.insert(L, "Transfer beam fired!")
-		table.insert(ev, {kind = "beam", ok = ok})
+		table.insert(ev, {at = #L, kind = "beam", ok = ok})
 		if ok then
 			e.status = nil; e.cf = 0
 			table.insert(L, "Linked! " .. e.species .. " joined your team!")
@@ -314,7 +327,7 @@ function Battle:turn(action)
 	else
 		foeStep()
 	end
-	if p.hp > 0 and e.hp > 0 then self:endTurn(L) end
+	if p.hp > 0 and e.hp > 0 then self:endTurn(L, ev) end
 
 	return self:resolve(L, ev)
 end
@@ -336,7 +349,7 @@ function Battle:resolve(L, ev)
 					if dropped then table.insert(L, name(m) .. " forgot " .. Moves[dropped].n .. ".") end
 					table.insert(L, name(m) .. " learned " .. Moves[x.move].n .. "!")
 				elseif x.kind == "evolve" then
-					table.insert(ev, {kind = "evolve", index = i, from = m.species, into = x.into})
+					table.insert(ev, {at = #L, kind = "evolve", index = i, from = m.species, into = x.into})
 				end
 			end
 		end
@@ -345,7 +358,7 @@ function Battle:resolve(L, ev)
 			resetStages(self:E())
 			table.insert(L, self.trainer.name .. " sent out " .. name(self:E()) .. "!")
 			self.participants = {[self.pi] = true}
-			table.insert(ev, {kind = "foe_out"})
+			table.insert(ev, {at = #L, kind = "foe_out"})
 			return {lines = L, events = ev}
 		end
 		self.over = "win"

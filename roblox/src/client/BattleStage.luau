@@ -146,8 +146,9 @@ end
 function Stage.sync(view)
 	if not folder then return end
 	local mine, foe = slots.player, slots.foe
-	if mine and mine.species ~= view.player.species then place("player", view.player.species, view.player.types, mine.base) end
-	if foe and foe.species ~= view.foe.species then place("foe", view.foe.species, view.foe.types, foe.base) end
+	-- a fainted Alienmon stays down until something new comes out
+	if mine and mine.species ~= view.player.species and view.player.hp > 0 then place("player", view.player.species, view.player.types, mine.base) end
+	if foe and foe.species ~= view.foe.species and view.foe.hp > 0 then place("foe", view.foe.species, view.foe.types, foe.base) end
 end
 
 local function flash(model, color)
