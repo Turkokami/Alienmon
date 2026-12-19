@@ -14,6 +14,7 @@ WorldService.TITLES = {dustara = "Dustara"}
 -- playtest switch, like UNLOCK_ALL in the web game: every planet open. Set false to lock by Star Shards.
 WorldService.UNLOCK_ALL = true
 
+local Interiors = require(script.Parent.Interiors)
 local DataService, isBusy, notice, healAll, openShop
 local spawns = {} -- key -> Vector3
 local DUSTARA_PAD = nil
@@ -67,20 +68,16 @@ local function wireDoor(door)
 	local service = door:GetAttribute("Service")
 	if door:FindFirstChildOfClass("ProximityPrompt") then return end
 	local p = Instance.new("ProximityPrompt")
-	p.ActionText = service == "heal" and "Heal team" or "Shop"
+	p.ActionText = "Enter"
 	p.ObjectText = service == "heal" and "Recovery Bay" or "Supply"
 	p.HoldDuration = 0
 	p.MaxActivationDistance = 12
 	p.RequiresLineOfSight = false
 	p.Parent = door
+	-- walk-in rooms (Interiors.luau): the door takes you inside, the nurse or the clerk does the rest
 	p.Triggered:Connect(function(player)
 		if isBusy(player) then return end
-		if service == "heal" then
-			healAll(player)
-			notice(player, {"Your Alienmon were healed. They're good as new!"})
-		else
-			openShop(player)
-		end
+		Interiors.enter(player, service == "heal" and "heal" or "shop", door)
 	end)
 end
 
@@ -145,6 +142,7 @@ function WorldService.init(deps)
 	for _, pad in ipairs(CollectionService:GetTagged("ShipPad")) do
 		if pad ~= DUSTARA_PAD then wirePad(pad, shipOpen) end
 	end
+	Interiors.init({isBusy = isBusy, notice = notice, healAll = healAll, openShop = openShop})
 	for _, door in ipairs(CollectionService:GetTagged("ServiceDoor")) do wireDoor(door) end
 
 	-- which world each player is in, and a net under every cliff and void
@@ -152,7 +150,8 @@ function WorldService.init(deps)
 		while true do
 			for _, player in ipairs(Players:GetPlayers()) do
 				local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
-				if root then
+				-- inside a Bay or Supply room the player still counts as being in the world outside
+				if root and not player:GetAttribute("Indoors") then
 					local key = worldAt(root.Position)
 					if player:GetAttribute("World") ~= key then
 						player:SetAttribute("World", key)

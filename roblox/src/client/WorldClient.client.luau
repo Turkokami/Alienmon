@@ -46,6 +46,28 @@ end
 player:GetAttributeChangedSignal("World"):Connect(function() apply(player:GetAttribute("World")) end)
 apply(player:GetAttribute("World") or "dustara")
 
+-- walk-in Recovery Bay and Supply rooms (server Interiors.luau): no outdoor haze inside, a touch less
+-- exposure for the bright walls, and the camera swung round behind Rook on the way in and out
+local function indoors()
+	local inside = player:GetAttribute("Indoors") ~= nil
+	if inside then
+		atm.Density = 0; atm.Haze = 0; atm.Glare = 0
+		Lighting.ExposureCompensation = -0.45
+	else
+		Lighting.ExposureCompensation = 0
+		local L = LOOK[current] or LOOK.dustara
+		atm.Density = L.density; atm.Haze = L.haze; atm.Glare = L.glare
+	end
+	task.delay(0.15, function()
+		local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+		local cam = workspace.CurrentCamera
+		if root and cam.CameraType == Enum.CameraType.Custom then
+			cam.CFrame = CFrame.lookAt((root.CFrame * CFrame.new(0, 6, 14)).Position, root.Position + root.CFrame.LookVector * 6 + Vector3.new(0, 2, 0))
+		end
+	end)
+end
+player:GetAttributeChangedSignal("Indoors"):Connect(indoors)
+
 -- ---------- the ship's star chart ----------
 local INK = C(27, 20, 36)
 local PAPER = C(248, 244, 255)

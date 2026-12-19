@@ -67,12 +67,24 @@ Test on a tablet with Studio's **Device emulator** (Test → Device) set to iPad
 Roblox players normally play as their own avatar. Options: the player is **their own Linker** (Rook, Kit and Sola appear as story characters), or the player **plays as Rook** in story mode. The web game's CLAUDE.md treats the player as a silent protagonist, which fits the first option.
 
 
+## Walk-in Recovery Bay and Supply (Dec 19, 2026)
+Every town's Bay and Supply door on the 13 planets now leads inside (`src/server/Interiors.luau`): two shared rooms
+built at runtime far above the worlds, 76 x 60 studs with 26-stud ceilings so the camera never feels cramped.
+- Recovery Bay: curved counter with the nurse, a six-pod healing machine, benches, plants, posters. Heal at the counter.
+- Supply: shelf aisles, a fridge wall, a capture-pod display, the counter with the clerk. Shop at the counter.
+- The glowing ring inside the door takes you back out to the door you came in by (it arms once you step off it).
+- While indoors the player still counts as being in the world outside; the client drops the outdoor haze and swings
+  the camera behind Rook on the way in and out.
+- Studio test hook: `ServerStorage.InteriorDebug:Invoke(player, "heal"|"shop", door)` or `(player, "leave")`.
+
 ## 3D battles (Dec 2026)
 Battles are staged in the world, not on a flat screen. `src/client/BattleStage.luau` turns Rook toward the most
 open direction, places his partner beside him and the wild Alienmon ~20 studs ahead, and finds a camera spot with a
-clear view of both. Models live in `ReplicatedStorage.MonModels.<Species>` (55 species: the 12 Dustara-area ones plus 43
-added Dec 18, IDs in `mons/assets.json`); anything without a model gets a glowing type-coloured stand-in.
-Those 55 are every Alienmon with a 3D model in Sporeholm_3D_Game; the other species need models made first.
+clear view of both. Models live in `ReplicatedStorage.MonModels.<Species>` (133 species, IDs in `mons/assets.json`);
+anything without a model gets a glowing type-coloured stand-in. Every Alienmon you can meet on the first six worlds
+(Dustara, Ferrox, Sporeholm, Thalassa, Neonis, Glyphos), wild or on a trainer's team, has a model, and so do the three
+starter lines. The Dec 19 batch came from the Tripo models already in Squatch Studio (sources in `mons/mons3_sources.txt`).
+Imported SurfaceAppearances sometimes render plain grey, so the importer swaps them for the colour map as TextureID.
 Some models face the wrong way after import: `MonImporter.FACING` holds their extra turns. Test any species in Studio with
 `ServerStorage.BattleDebug:Invoke(player, "<Species>", level)`.
 
