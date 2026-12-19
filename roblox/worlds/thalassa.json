@@ -1,0 +1,2900 @@
+{
+ "legend": {
+  "P": "path / plaza / promenade",
+  "B": "building",
+  "G": "sea-grass (wild Alienmon live here)",
+  "W": "water (sea)",
+  "K": "pier / boardwalk / bridge",
+  "F": "farm plot",
+  "X": "solid edge (cliff, thicket, harbour wall)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)",
+  "H": "ship (solid hull; boarded only by its gangplank)"
+ },
+ "scenes": {
+  "B3": {
+   "buildings": [
+    {
+     "name": "Saltreach Recovery Bay",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "bay"
+    },
+    {
+     "name": "Saltreach Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Market Arcade:",
+     "required": false,
+     "fw": 14,
+     "fh": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Saltreach Chowder House:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "The Tide Inn:",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 5,
+     "r1": 5,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 4,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Compass Fountain",
+   "role": "the heart of Port Saltreach (game section 053, \"harbour market\"). Healing, shopping and the town's centerpiece. People here: the **fishmonger** (\"No, you can't catch it with a Stasis Pod. It's a fish. It's dead.\"), a **sailor** who says the lighthouse is east and the old Captain's Log is still up th",
+   "id": "B3",
+   "name": "Saltreach Market"
+  },
+  "B2": {
+   "buildings": [
+    {
+     "name": "Six harbour homes",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "Net Shed Row:",
+     "required": false,
+     "fw": 8,
+     "fh": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Bait Hut:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 5,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "S",
+     "P"
+    ],
+    [
+     "D",
+     "K",
+     "D",
+     "P",
+     "K",
+     "D"
+    ],
+    [
+     "W",
+     "K",
+     "W",
+     "P",
+     "K",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "stairs"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Compass Rose",
+   "role": "the harbour promenade (game section 052, \"fog-bound docks, net sheds, stilt houses\"). In main quest **M07 \"Harbor Under Siege\"**, Captain Delia Marsh asks you to clear the docks first, and a **Helix dock grunt** blocks the promenade. In **M17b \"Harbor Reclaimed\"**, Marsh waits here on the docks to l",
+   "id": "B2",
+   "name": "Port Saltreach Docks"
+  },
+  "B1": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 12,
+     "fh": 12,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Relay Gate",
+     "required": false,
+     "r0": 0,
+     "r1": 0,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Pavilion:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Customs Kiosk:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 3,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "W",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "S",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "K",
+     "K",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "bridge"
+    }
+   ],
+   "role": "where the player arrives on Thalassa (game section 803): \"Ships land right next to the boat docks.\" The **dock tech** and a **traveller** (\"I came by spaceship, but I'm leaving by boat. Adventure!\") stand here. Beside the pad stands the **Thalassa end of the Relay Gate**, the way through from Port E",
+   "id": "B1",
+   "name": "Thalassa Spaceport & Gate Quay (the arrival)"
+  },
+  "B4": {
+   "buildings": [
+    {
+     "name": "Eight family homes,",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "The Postal Lighthouse:",
+     "required": false,
+     "fw": 4,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "home"
+    },
+    {
+     "name": "Saltreach School House:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 5,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 13,
+     "b": 16,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Lamp Arch",
+   "role": "the residential street at the east end of town (game section 799): \"Saltreach Lane Homes face the sea. You can hear the waves all night.\" A **kid** found a crab in his shoe and named him Pinchy, and a **neighbour** points to the boardwalk.",
+   "id": "B4",
+   "name": "Saltreach Lane Homes"
+  },
+  "A3": {
+   "buildings": [
+    {
+     "name": "The Shell Shrine",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Shrine Keeper's House:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 2,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "B",
+     "D",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "G",
+     "D",
+     "B",
+     "P",
+     "D",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    }
+   ],
+   "role": "the upper terrace above the market where islanders leave shells at the **Shell Shrine** so that **Anchorath sleeps on** (the pilgrim at Coral Cove tells this custom). Quiet, sunny, with a view over the harbour. A lore keeper here tells the legend of the anchor-beast under the sea arch (side quest **",
+   "id": "A3",
+   "name": "Shell Shrine Terrace"
+  },
+  "A2": {
+   "buildings": [
+    {
+     "name": "Captain Marsh's House",
+     "required": false,
+     "fw": 9,
+     "fh": 7,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 2,
+     "kind": "home"
+    },
+    {
+     "name": "Seven captains' houses",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "The Sailmaker:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "D",
+     "B",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Great Anchor",
+   "role": "the upper street of sea captains' houses, including **Captain Delia Marsh's own house** (the Captain's Cabin interior, game section 793: \"Maps, compasses, and lots of seashells\"; her **ship's mate** keeps it tidy while she is out at sea). A monument to the town's sailors stands here.",
+   "id": "A2",
+   "name": "Captain's Row"
+  },
+  "A4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "B",
+     "B",
+     "X",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "W",
+     "K",
+     "B",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "W",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Old Cistern",
+   "role": "a peaceful old court of homes (game section 800): \"Saltreach Quiet Court is peaceful. Just gulls and waves.\" The **old resident** tells you there's a secret grove out back (\"Lovely palm trees!\"), and a **fisher** fishes off his porch every morning and mostly catches seaweed. The path east leads to t",
+   "id": "A4",
+   "name": "Saltreach Quiet Court"
+  },
+  "A1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "W",
+     "L",
+     "K",
+     "K",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "S",
+     "K",
+     "D",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Pearl Pool",
+   "role": "a quiet dead-end lagoon below the cliffs where the pearl divers work, with a reward (treasure chest on a rock islet) and fishing.",
+   "id": "A1",
+   "name": "Pearl Divers' Cove"
+  },
+  "C2": {
+   "buildings": [
+    {
+     "name": "Harbormaster's Office:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Customs Shed:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Helix Freighter",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 3,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "The Ghost Ship",
+     "required": false,
+     "r0": 3,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "The long pier",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 5,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "P",
+     "K",
+     "K"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "P",
+     "K",
+     "K"
+    ],
+    [
+     "H",
+     "H",
+     "W",
+     "K",
+     "H",
+     "H"
+    ],
+    [
+     "H",
+     "H",
+     "W",
+     "K",
+     "H",
+     "H"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "role": "the deep-water pier of Port Saltreach, where the big ships berth. It holds three story places:",
+   "id": "C2",
+   "name": "Harbormaster's Pier & Freighter Berth"
+  },
+  "C3": {
+   "buildings": [
+    {
+     "name": "Fish Market Hall:",
+     "required": false,
+     "fw": 10,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Ice House:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "The Fish Crane",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "The Smuggler's Freighter",
+     "required": false,
+     "r0": 4,
+     "r1": 5,
+     "c0": 2,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Fishing boats",
+     "required": false,
+     "r0": 3,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "K",
+     "K",
+     "L",
+     "P",
+     "K",
+     "K"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "K",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "K",
+     "W",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "K",
+     "H",
+     "H",
+     "H",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "H",
+     "H",
+     "H",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "bridge"
+    }
+   ],
+   "role": "the working fish pier below the market. The **Fish Market Stall** (game section 792: \"Fresh fish! Caught this morning! Well, most of it.\") sits on it, and at its end lies the **Smuggler's Freighter** (game section 169): a rusty smuggler's ship where **Admin Vex** hides, and where she is finally capt",
+   "id": "C3",
+   "name": "Fish Market Pier & Smuggler's Berth"
+  },
+  "C1": {
+   "buildings": [
+    {
+     "name": "The Slipway",
+     "required": false,
+     "r0": 1,
+     "r1": 2,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Shipwright's Workshop:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Two net sheds",
+     "required": false,
+     "fw": 7,
+     "fh": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Rope Walk:",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Stash spot",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 0,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "D",
+     "K"
+    ],
+    [
+     "W",
+     "S",
+     "K",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "role": "the boatbuilding corner of the harbour: a slipway with a boat being built, net sheds and the rope walk. A quiet place for fishing and a stash.",
+   "id": "C1",
+   "name": "Shipwright's Slip & Net Sheds"
+  },
+  "C4": {
+   "buildings": [
+    {
+     "name": "The Tide Steps",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 3,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Beach Huts:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Lifeguard Tower:",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Ice Drink Kiosk",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "r0": 1,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "K",
+     "D",
+     "D",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "P",
+     "L",
+     "P",
+     "S",
+     "D"
+    ],
+    [
+     "W",
+     "W",
+     "L",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 13,
+     "b": 16,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the town beach. A **beach kid** gives side quest **S41 \"Bubble Trouble\"** (\"I want a Bubbub for the tide pool! Pleeease?\"). Families picnic, swimmers splash, and the path east leads out to Shell Flats.",
+   "id": "C4",
+   "name": "Saltreach Beach & Tide Steps"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "G",
+     "T",
+     "G"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "K",
+     "K",
+     "K"
+    ],
+    [
+     "G",
+     "T",
+     "L",
+     "K",
+     "G",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "K",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "K",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "role": "the first wild route beyond Port Saltreach (game section 776): a raised boardwalk over dunes and sea-grass where the coast road splits east and south. Wild **Bubblorca** and **Clawfort** live here. Trainers: **Dockhand Kan** and **Sailor Flan**.",
+   "id": "B5",
+   "name": "Boardwalk Crossing"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "P",
+     "T",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "G",
+     "P",
+     "K",
+     "W"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    }
+   ],
+   "role": "a four-way fork beside a calm lagoon (game section 778). North climbs to the Sea Cave, south runs to the dunes and the farm, east goes on to the lighthouse. Trainers: **Swimmer Skios** and **Dockhand Kreimi**.",
+   "id": "B6",
+   "name": "Lagoon Fork"
+  },
+  "B7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "T",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C7",
+     "kind": "path"
+    }
+   ],
+   "role": "the big junction of the eastern coast (game section 777): north to the lighthouse and the Harbor Tower, east to the Boathouse, south to the tidal inlet. Trainers: **Sailor Greri** and **Swimmer Has**.",
+   "id": "B7",
+   "name": "Dune Junction"
+  },
+  "B8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "D",
+     "K",
+     "K",
+     "K",
+     "W"
+    ],
+    [
+     "X",
+     "G",
+     "K",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the big boathouse on the east shore (game section 786): \"We build and fix all the boats in the harbour.\" The **boat builder** has noticed \"the back door's been open a lot lately. Strange.\" That back door leads to the **Thalassa Helix Lab** (game section 787). A **dockhand** stands here too.",
+   "id": "B8",
+   "name": "Saltreach Boathouse (and the hidden Helix lab)"
+  },
+  "A5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "L",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "W",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "L",
+     "S",
+     "W",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "D",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z5",
+     "kind": "path"
+    }
+   ],
+   "role": "a hidden palm grove behind the Quiet Court (game section 790): \"Palm trees and sea breeze. Perfect!\" Rare Hydro-types nap in its shady pools. A **wanderer** and a **picnicker** (\"Best picnic spot ever!\") are here, and a hidden **treasure chest** (the grove reward). A rock cleft leads north down to S",
+   "id": "A5",
+   "name": "Saltreach Secret Grove"
+  },
+  "Z5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "H",
+     "H",
+     "H",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "H",
+     "L",
+     "K",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a wild cove where an old sailing ship lies wrecked on the rocks (game section 924). Trainers: **Sailor Stu** and **Swimmer Fluth**. Wild Bubblorca and Clawfort.",
+   "id": "Z5",
+   "name": "Shipwreck Cove"
+  },
+  "A6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "G",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "T",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "K",
+     "K",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z6",
+     "kind": "path"
+    }
+   ],
+   "role": "a long climb up the dunes toward the Sea Cave (game section 779). A **castaway** saw an old wreck off the south rocks, and a **sailor** says the Harbor Tower is past the sea arch and \"Captain Marsh doesn't go easy on anyone\". Trainers: **Dockhand Tio** and **Sailor Neina**.",
+   "id": "A6",
+   "name": "Dune Stairway"
+  },
+  "Z6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "W",
+     "D",
+     "P",
+     "T",
+     "G",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "P",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the mouth of the **Sea Cave**, an optional three-floor cave where \"the tide flows right in\" (game section 772). A **beachcomber** and an **explorer** (\"Bring a Volt-type. Hydro-types love those caves.\") stand here.",
+   "id": "Z6",
+   "name": "Sea Cave Entrance"
+  },
+  "A7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "S",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "G",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z7, a stone cliff stair",
+     "kind": "stairs"
+    }
+   ],
+   "role": "the great lighthouse on the bluff (game section 780): \"This light guided the fishing fleet for a hundred years. Helix ships ignore it.\" The **lamp tender** and the **keeper's aide** are here. A faded **Captain's Log page** lies here (side quest **S40**: \"The arch woke again tonight. The water glowed",
+   "id": "A7",
+   "name": "Lighthouse Bluff"
+  },
+  "Z7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "D",
+     "P",
+     "P",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "Thalassa's stadium on the sea (game section 768): \"Battles with the sea spray in your face!\" A **fan** points to the lobby \"through the dock doors\", a **sailor** says the Harbor Relay Tower is just next door, and a **snack trader** sells fish sticks. The causeway east leads to the tower.",
+   "id": "Z7",
+   "name": "Tidewater Arena"
+  },
+  "Z8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "L",
+     "L",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "D",
+     "L",
+     "L",
+     "D",
+     "W"
+    ],
+    [
+     "K",
+     "K",
+     "P",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "W",
+     "D",
+     "P",
+     "P",
+     "S",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the **Harbor Relay Tower**, Captain Marsh's tower and the third Keeper's trial (game section 795): \"It lights the way for ships at night.\" A **fan** and a **tower guard** (\"Hydro-types rule this tower. Bring Volt or Bio types if you've got 'em!\") stand here. Story: in **M07 \"Harbor Under Siege\"**, H",
+   "id": "Z8",
+   "name": "Harbor Relay Tower"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "G",
+     "G",
+     "D",
+     "K",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "K",
+     "G",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "W"
+    ],
+    [
+     "W",
+     "K",
+     "W",
+     "P",
+     "T",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "S",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "P",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D5, a coral sand bar",
+     "kind": "path"
+    }
+   ],
+   "role": "wide shell-strewn flats where coral bars connect at low tide (game section 785). A **beachcomber** (\"Hop the bridges and you'll stay dry\") and a **swimmer** are here. Trainers: **Dockhand Shok** and **Sailor Daimi**. Wild Cephalux and Pearlord.",
+   "id": "C5",
+   "name": "Shell Flats"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "P",
+     "S",
+     "G"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "S",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "P",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "D6",
+     "kind": "path"
+    }
+   ],
+   "role": "the most famous place on Thalassa (game section 781), signed **\"Sea Arch Cove. Quiet waters. Something very large sleeps beneath the arch. Please do not wake it.\"** Here: a **researcher** (\"Readings spike under the arch at night\"), a **pilgrim** (\"The islanders leave shells at the shrines so Anchora",
+   "id": "D5",
+   "name": "Coral Cove (the Sea Arch)"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "D",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "L",
+     "K",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "L",
+     "W"
+    ],
+    [
+     "S",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a dead end where sand bars run out to little islands in the open sea (game section 804). A **surfer** (\"The waves here are perfect for surfing\") and a **swimmer** are here, and a **treasure chest** waits on the far island (the Open Water Shore reward). Good for the Bubbub Ride later.",
+   "id": "E5",
+   "name": "Open Water Shore"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "P",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "D",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "G",
+     "D",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D6",
+     "kind": "path"
+    }
+   ],
+   "role": "a winding path through the dunes down to the Farmstead (game section 950). Trainers: **Dockhand Lix** and **Sailor Geimi**.",
+   "id": "C6",
+   "name": "Tidepath Dunes"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "B",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "F",
+     "D",
+     "D",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "L",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "F",
+     "F",
+     "D",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the farms of Saltreach (game section 801): \"Saltreach Farmstead grows sea grapes and kelp. Salty and delicious!\" A **farmer** and a **farm kid** who feeds the farm critters seaweed snacks.",
+   "id": "D6",
+   "name": "Saltreach Farmstead"
+  },
+  "C7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "T",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "K",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D7, over a plank bridge",
+     "kind": "bridge"
+    }
+   ],
+   "role": "a rocky inlet where the tide rushes in and out (game section 784). Trainers: **Swimmer Reven** and **Dockhand Geik**.",
+   "id": "C7",
+   "name": "Tidal Inlet"
+  },
+  "D7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "S"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    }
+   ],
+   "role": "a beach of huge bleached driftwood where \"the waves wash up all sorts of treasures\" (game section 783). A **beachcomber** and a **swimmer** who built a fort out of driftwood (\"Wanna see?\"). A **treasure chest** in a dead end (the Driftwood Hollows reward).",
+   "id": "D7",
+   "name": "Driftwood Hollows"
+  },
+  "E7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "D",
+     "P",
+     "P",
+     "T",
+     "W"
+    ],
+    [
+     "W",
+     "L",
+     "P",
+     "W",
+     "L",
+     "W"
+    ],
+    [
+     "W",
+     "P",
+     "P",
+     "P",
+     "P",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "T",
+     "W",
+     "D",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the far southern rock shelf of tide pools and coral (game section 923), a dead end rich in water Alienmon. Trainers: **Dockhand Grona** and **Sailor Krulan**.",
+   "id": "E7",
+   "name": "Coral Tide Pools"
+  }
+ },
+ "key": "thalassa",
+ "bounds": [
+  0,
+  -30,
+  240,
+  150
+ ]
+}

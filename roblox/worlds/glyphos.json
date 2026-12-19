@@ -1,0 +1,2395 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building or tent",
+  "G": "jungle grass (wild Alienmon live here)",
+  "W": "water (tide pools, lagoon, sea)",
+  "K": "plank walk / bridge / dock / scaffold deck",
+  "F": "field or dig pit (not walkable: date-palm rows, sand-bean beds, roped excavation)",
+  "X": "solid edge (ruin wall, jungle cliff, dense thicket)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens, finds)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "B2": {
+   "buildings": [
+    {
+     "name": "Dig Camp Recovery Tent",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Dig Camp Supply Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "shop"
+    },
+    {
+     "name": "Dig Camp HQ Tent",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Dig Camp Tent",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 5,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Camp Kitchen:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Two sleeping tents:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 2,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Humming Obelisk",
+   "role": "section 073, the heart of the archaeologists' camp of tents and scaffolding. Healing (the **Dig Camp Recovery Tent**, 074), shopping (the **Dig Camp Supply Shop**, 569: \"Sand gets in everything. Buy extra Potions just in case!\"), the **Dig Camp HQ Tent** (183), where the Dig Chief pins every glyph t",
+   "id": "B2",
+   "name": "Dig Camp"
+  },
+  "B1": {
+   "buildings": [
+    {
+     "name": "The Landing Platform",
+     "required": false,
+     "fw": 14,
+     "fh": 14,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Sunken Gate",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Landing Hut:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "A half-buried stone hand",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Plank jetty",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "S",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    }
+   ],
+   "role": "section 072, \"landing among sunken ruins\": the ship pad stands on a great half-sunken Ystran platform in a turquoise lagoon. The player's ship lands here from Dustara and the other worlds.",
+   "id": "B1",
+   "name": "Sunken Landing (the ship arrival)"
+  },
+  "B3": {
+   "buildings": [
+    {
+     "name": "Eight homes",
+     "required": false,
+     "kind": "home"
+    },
+    {
+     "name": "Camp Laundry:",
+     "required": false,
+     "fw": 6,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Tool Shed:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "P",
+     "T",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "X",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    }
+   ],
+   "landmark": "the Mural Wall Steps",
+   "role": "section 566, where the diggers live \"in tents and huts close to the dig\". A Resident and a Kid (\"I dug a hole so deep I found another hole!\") live here, and two camp trainers wait: **Archaeologist Yuki** and **Pilgrim Rhee**. The stairway north climbs to the **Glyphos Relay Tower** (886).",
+   "id": "B3",
+   "name": "Dig Camp Lane Homes"
+  },
+  "A2": {
+   "buildings": [
+    {
+     "name": "The Great Dig",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "The Scaffold Walk",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Finds Tent",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    },
+    {
+     "name": "A rope-and-pulley crane",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "F",
+     "F",
+     "F",
+     "F",
+     "X"
+    ],
+    [
+     "X",
+     "F",
+     "L",
+     "L",
+     "F",
+     "X"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "K",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "F",
+     "F",
+     "P",
+     "T",
+     "D"
+    ],
+    [
+     "B",
+     "D",
+     "F",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "**the Great Dig** itself: a huge stepped excavation where the archaeologists are uncovering a buried Ystran courtyard. It is where the Dig Camp's work happens, and it gives the camp a sense of purpose. Trainer: **Archaeologist Kai**. Folk: a mural copyist at an easel, a relic porter with crates, a r",
+   "id": "A2",
+   "name": "Dig Site Terraces (new)"
+  },
+  "A3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "S",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    }
+   ],
+   "role": "section 886, the base of **Glyphos's Relay Tower**, one of the eight ancient towers that together form the seal. A Tower aide says: \"The ruin tower opened again! Climb it, beat the trainers, and see what waits on top.\" Inside are the **Relay Tower Trial Floor** (887) and the **Summit** (888). It has",
+   "id": "A3",
+   "name": "Glyphos Relay Tower Grounds"
+  },
+  "B4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "P",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "X",
+     "F",
+     "G",
+     "D",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Old Cistern",
+   "role": "section 568, the camp's farm: \"We grow date palms and sand beans. Desert farming takes patience!\" The Farm Kid's job is \"to chase Swarm-types off the date palms. They're sneaky!\"",
+   "id": "B4",
+   "name": "Dig Camp Farmstead"
+  },
+  "A4": {
+   "buildings": [
+    {
+     "name": "Archivist's Study",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Shrine Chamber",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Chime Keeper's House",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 3,
+     "r1": 3,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 2,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "B",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "G",
+     "D",
+     "D",
+     "P",
+     "D",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Chime Tower",
+   "role": "the camp's quiet, sacred quarter. **S61 \"Song of the Chimes\"**: a **Pilgrim** stands in the court (\"The bell court's song fell silent. A Chimelet could bring it back.\"); when you catch a Chimelet, the bells ring again and the pilgrim weeps with joy. The **Archivist's Study** (562, \"rubbings of every",
+   "id": "A4",
+   "name": "Bell Court (new)"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Sun-Dial Crossing",
+   "role": "section 552, where the camp ends and the ruins begin. Four ways meet: the Quiet Court north, the Landing Causeway south to the spaceport, the farm west, and the road east to Glyph Junction and the temples. The first wild Alienmon: Chimelet, Echoshade, Fossilily, Glyphling, Monolet, Oracub, Shardpup,",
+   "id": "B5",
+   "name": "Ruin Crossroads"
+  },
+  "A5": {
+   "buildings": [
+    {
+     "name": "The Storyfire Ring",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Seven homes",
+     "required": false,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 1,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    }
+   ],
+   "role": "section 567, \"where retired diggers rest their backs\". An Old Resident and a **Storyteller** live here (\"Sit by the fire tonight and I'll tell you about the old glyph kings.\").",
+   "id": "A5",
+   "name": "Dig Camp Quiet Court"
+  },
+  "C2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "P",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "K",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "L",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Ferry Berth",
+   "role": "where the **Deep Sea Ferry** from the Molten Frontier's Long Dock docks. In **M10 \"Murals of Ystra\"** the player arrives here (\"Word comes from Glyphos: the old temple walls have started to glow. The Deep Sea Ferry sails there from the Long Dock.\"). A camp cook's stall and fishing huts make it livel",
+   "id": "C2",
+   "name": "Ferry Wharf (new)"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "T",
+     "D",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "role": "section 951, an ancient raised causeway across tidal flats that links the Ruin Crossroads to the Glyphos Spaceport. One trainer waits halfway (**Archaeologist Vela**). Shallow tide pools on both sides hold wild water Alienmon.",
+   "id": "C5",
+   "name": "Landing Causeway"
+  },
+  "C4": {
+   "buildings": [
+    {
+     "name": "Landing Pad",
+     "required": false,
+     "fw": 14,
+     "fh": 14,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Terminal Tent-Hall:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Weather Mast:",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Cargo Shelter:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "role": "section 570, the modern landing field at the edge of the ruins. The Dock Tech says \"Sand storms make landing an adventure\", and a Traveller \"brought a hat and three water bottles\". Ships to Dustara and the other worlds leave from here as well as from the Sunken Landing.",
+   "id": "C4",
+   "name": "Glyphos Spaceport"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "T",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 553, the great crossroads of the ruins. North climbs the Glyph Steps to the Drowned Grotto, east goes to the tide coast, south leads down the main story road toward the temples, west returns to camp. Wild: Ambroot, Chimeral, Croakoustic, Lacefin, Memoria, Obeliskor, Oraclaw, Prismwolf, Runeg",
+   "id": "B6",
+   "name": "Glyph Junction"
+  },
+  "A6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "K",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 555, a long climb of broad temple stairs up a jungle hill, every riser carved with glyphs. Chimelet (needed for S61 and S62) live in the grass here, with Echoshade, Fossilily, Glyphling, Monolet, Oracub, Shardpup, Tarbit and Vortiny.",
+   "id": "A6",
+   "name": "Glyph Steps"
+  },
+  "Z6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 548, the mouth of the **Drowned Grotto**, where \"half the ruins down there are underwater\". An Archaeologist advises bringing a Volt-type; a Rune Scholar points back down the steps.",
+   "id": "Z6",
+   "name": "Drowned Grotto Entrance"
+  },
+  "B7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "T",
+     "L",
+     "W",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    }
+   ],
+   "role": "section 554, where the ruins meet the sea: a fork of causeways across tide pools. North to the Tidepool Ruins, east along the coast to the Sunken Shallows.",
+   "id": "B7",
+   "name": "Tidepool Fork"
+  },
+  "A7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "L",
+     "L",
+     "W",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "G",
+     "P",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "P",
+     "S",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 557, a flooded colonnade where \"the tide covers these pillars twice a day\" and the waves wash supplies into the pools. An Archaeologist and a Beachcomber (\"I found a shell with a glyph on it! Or maybe it's just a scratch.\") are here. A **sunken stair** leads down to the **Sunken Temple Court",
+   "id": "A7",
+   "name": "Tidepool Ruins"
+  },
+  "B8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "L",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "W",
+     "D",
+     "G",
+     "W"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "K",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "T",
+     "W",
+     "W",
+     "S",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "D",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B9",
+     "kind": "path"
+    }
+   ],
+   "role": "section 571, a wide stretch of knee-deep turquoise shallows over a drowned plaza, crossed by a causeway. Ruined rooftops poke out of the water.",
+   "id": "B8",
+   "name": "Sunken Shallows"
+  },
+  "B9": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 240,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "L",
+     "W",
+     "G",
+     "W"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "K",
+     "P",
+     "K"
+    ],
+    [
+     "K",
+     "P",
+     "T",
+     "K",
+     "P",
+     "K"
+    ],
+    [
+     "W",
+     "D",
+     "G",
+     "W",
+     "S",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B10",
+     "kind": "path"
+    }
+   ],
+   "role": "section 572, a chain of small palm islands, each holding a piece of ruin, linked by plank and rope bridges.",
+   "id": "B9",
+   "name": "Island Chain"
+  },
+  "B10": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 270,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "S",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "W",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 561, \"coral growing on land\": a hidden grove where reef trees grow among ruins and rare Alienmon (Shardwolf, Prismwolf, Memoria) love the shade. A Wanderer and a Pilgrim (pinched by a crab while meditating) are here. A **vine ladder** climbs to the **Vine Bridge Canopy** (pocket 928).",
+   "id": "B10",
+   "name": "Coral Secret Grove"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 556, a high terrace where a vast **cliff mural** can be seen across a gorge: the first glimpse of the Ystran story, before the player reads it properly in the Mural Hall.",
+   "id": "C6",
+   "name": "Mural Overlook"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "P",
+     "X",
+     "P",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "X",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "P",
+     "X",
+     "G"
+    ],
+    [
+     "G",
+     "P",
+     "X",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 558, a sunken hollow full of standing and fallen pillars, a natural maze of stone. Shardwolf and Prismwolf prowl here.",
+   "id": "D6",
+   "name": "Pillar Hollows"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "L",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "L",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 560, the old public square of the ruin city: tiered stone benches, speaker's platforms and a dry fountain. Roads go east to the Temple of Trials and south down to the Sunken Channel.",
+   "id": "E6",
+   "name": "Forgotten Forum"
+  },
+  "F6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "K",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "P",
+     "D",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 559, \"a road once, now a river\". A Boater and a Swimmer (\"Hydro-types zip through the channel\") are here. A dead end with a reward.",
+   "id": "F6",
+   "name": "Sunken Channel"
+  },
+  "E7": {
+   "buildings": [],
+   "storySpots": 1,
+   "x": 180,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "L",
+     "L",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "P",
+     "L",
+     "L",
+     "P",
+     "D"
+    ],
+    [
+     "W",
+     "D",
+     "P",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "P",
+     "P",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E8",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F7",
+     "kind": "path"
+    }
+   ],
+   "role": "section 543, an ancient battle temple where \"battles have been held for ages and ages\" and are \"graded by the old glyphs\". Glyphos has no Keeper; this is its battle hall (Lobby 545, Arena 546). A Fan, a Pilgrim (\"The glyphs on the pillars cheer for every Linker who enters\") and an Archaeologist (\"Gl",
+   "id": "E7",
+   "name": "Temple of Trials"
+  },
+  "E8": {
+   "buildings": [],
+   "storySpots": 1,
+   "x": 210,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "L",
+     "L",
+     "S",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "S",
+     "L",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 077, a hollow of glowing glyph stones, the **Guardian Stones**, in front of the **Temple of Voices**. **S60 \"Mural Rubbings\"**: the **Researcher** stands at the temple entrance and asks for rubbings of **five carved stones** around the hollow (\"It IS a map, of the Relay Towers!\"). **M10 \"Mur",
+   "id": "E8",
+   "name": "Glyph Hollow"
+  },
+  "F7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "B",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "B",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "D",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 884, a Dig Camp outpost storehouse by the temple. A Dig hand says: \"That storehouse? Always locked at night. Funny, I never see anyone carry crates in.\" Under it is the **Glyphos Helix Hideout** (885), where a Helix scientist insists it is \"a dig-site weather station\".",
+   "id": "F7",
+   "name": "Dig Camp Storehouse"
+  }
+ },
+ "key": "glyphos",
+ "bounds": [
+  0,
+  -30,
+  300,
+  180
+ ]
+}

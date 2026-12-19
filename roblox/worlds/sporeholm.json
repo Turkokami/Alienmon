@@ -1,0 +1,2253 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building",
+  "G": "glowgrass (wild Alienmon live here)",
+  "W": "water",
+  "K": "boardwalk / bridge",
+  "F": "farm field / paddy",
+  "X": "solid edge (cliff, giant stalks, dense fungus)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot or treasure)"
+ },
+ "scenes": {
+  "B3": {
+   "buildings": [
+    {
+     "name": "Mirefen Recovery Bay",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "kind": "bay"
+    },
+    {
+     "name": "Mirefen Outfitters",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "shop"
+    },
+    {
+     "name": "Dr. Lysa Moor's Greenhouse Lab:",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Spore Council Hall:",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 4,
+     "r1": 5,
+     "c0": 4,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Glowcap Tea House:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 3,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "W",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Singing Spring",
+   "role": "the heart of Sporeholm. Healing, shopping, the Keeper's lab and the town's centerpiece. Quest givers stand here: Dr. Lysa Moor (Glow Samples), the Sporefolk Elder (Lost in the Mist), and the main-story start for \"The Glowing Swamp\".",
+   "id": "B3",
+   "name": "Mirefen Village Center"
+  },
+  "B2": {
+   "buildings": [
+    {
+     "name": "Six family homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "West Market",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Mossweaver Tailor:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Postal Stump:",
+     "required": false,
+     "fw": 4,
+     "fh": 4,
+     "r0": 5,
+     "r1": 5,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "X",
+     "P",
+     "D",
+     "B"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Seedpod Statue",
+   "role": "the busy residential street between the spaceport and the centre, with a small open-air market.",
+   "id": "B2",
+   "name": "Mirefen Lane Homes & West Market"
+  },
+  "B1": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 12,
+     "fh": 12,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Landing Dome",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Cargo Shed:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Old Landing Beacon:",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Pinging Seedpod:",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "W",
+     "W",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "S",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "K",
+     "K",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "bridge"
+    }
+   ],
+   "role": "where the player's ship lands. First impression of the planet. Side quest \"Zib's Signal Twin\": a strange seedpod pinging near the pad.",
+   "id": "B1",
+   "name": "Landing Bog Spaceport (the arrival)"
+  },
+  "B4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 13,
+     "b": 16,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Great Cap Ring",
+   "role": "where town ends and the wilds begin. The first wild glowgrass and the first trainers. Exits east to Bog Fork.",
+   "id": "B4",
+   "name": "Mushroom Crossroads"
+  },
+  "A2": {
+   "buildings": [
+    {
+     "name": "Choir Hill",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Choir Hall:",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 1,
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "G",
+     "D",
+     "B",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A1",
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    }
+   ],
+   "role": "a peaceful residential court and the home of the Spore Choir, whose song becomes important later in the story.",
+   "id": "A2",
+   "name": "Quiet Court & Choir Hill"
+  },
+  "A3": {
+   "buildings": [
+    {
+     "name": "Herbalist Hut:",
+     "required": false,
+     "fw": 7,
+     "fh": 6,
+     "r0": 3,
+     "r1": 3,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Seedbank Vault:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Gardener's Cottage:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 3,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "F",
+     "F",
+     "F",
+     "F",
+     "X"
+    ],
+    [
+     "F",
+     "F",
+     "B",
+     "B",
+     "F",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "B",
+     "F",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "F",
+     "F",
+     "F",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "X",
+     "D",
+     "F",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    }
+   ],
+   "role": "the garden district above the town centre, with stepped terraces of cultivated glowing mushrooms.",
+   "id": "A3",
+   "name": "Herbalist Terraces"
+  },
+  "A4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "G",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Overlook Deck",
+   "role": "a high viewpoint over the whole basin, and the road north to the Mushroom Maze.",
+   "id": "A4",
+   "name": "Sporecap Overlook"
+  },
+  "A1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "K",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "S",
+     "K",
+     "D",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "bridge"
+    }
+   ],
+   "landmark": "Sporelake",
+   "role": "a quiet dead-end lakeside with a reward (treasure chest), fishing, and a hermit's cottage.",
+   "id": "A1",
+   "name": "Sporelake Shore"
+  },
+  "C2": {
+   "buildings": [
+    {
+     "name": "The Stilt Lodge",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Lantern Maker's Workshop:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Bait & Tackle:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 3,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Boatwright's Shed:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Ferry Dock:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "D",
+     "B",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "K",
+     "D",
+     "L",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "K",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "Lantern Row",
+   "role": "the working waterfront: canal docks, a ferry, the inn, and the craftspeople who make the town's lanterns.",
+   "id": "C2",
+   "name": "Docks & Lantern Row"
+  },
+  "C3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "B",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "X",
+     "F",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "role": "the farms that feed the town: flooded paddies of glowing bog rice, swamp-bean rows, farmhouses and a mill.",
+   "id": "C3",
+   "name": "Bog Rice Terraces (Mirefen Farmstead)"
+  },
+  "C1": {
+   "buildings": [
+    {
+     "name": "The Spore Pools",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Helix siphon rig:",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Treasure island",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 0,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "K",
+     "K",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "W",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "K",
+     "L",
+     "L",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "K",
+     "L",
+     "L",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "K",
+     "K",
+     "K",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "bridge"
+    }
+   ],
+   "role": "a boardwalk maze over the bog, the glowing Spore Pools, and a **Helix siphon rig** where Helix grunts are draining the pools (story: \"Helix grunts siphon the spore pools\").",
+   "id": "C1",
+   "name": "Lantern Bog & Spore Pools"
+  },
+  "C4": {
+   "buildings": [
+    {
+     "name": "Seedmother Shrine",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Living-root Gate",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Orchard Keeper's Cottage",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 3,
+     "r1": 3,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Dead-end pocket",
+     "required": false,
+     "r0": 5,
+     "r1": 5,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "B",
+     "D",
+     "L",
+     "G",
+     "G"
+    ],
+    [
+     "D",
+     "D",
+     "D",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "S",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 13,
+     "b": 16,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the edge of the farms where an orchard meets the wild forest, and the gate to the Mirefen Secret Grove. A small shrine carries the Seedmother lore.",
+   "id": "C4",
+   "name": "Glowfruit Orchard & Grove Gate"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "T",
+     "G",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    }
+   ],
+   "role": "the first true wild route out of town. Three ways split here: north to Glowcap Meadow, east toward the Maze, and back west to town. Wild Alienmon of the swamp live here (bog eels, lily-pad and puffball types).",
+   "id": "B5",
+   "name": "Bog Fork"
+  },
+  "A5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "G",
+     "D",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    }
+   ],
+   "role": "a wide open meadow where **every mushroom glows a different colour**, the prettiest place on Sporeholm. A botanist and a picnicker hang out here. A giant mushroom stalk has a **spiral stair up to the Canopy Walkways**.",
+   "id": "A5",
+   "name": "Glowcap Meadow"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "S",
+     "D",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "K",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "W",
+     "K",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "bridge"
+    }
+   ],
+   "role": "the paths meet among giant roots. East leads to the Maze, south down to the marsh. A **hollow log** in the north hides the trail to Mossy Hollow, where the Helix hideout is.",
+   "id": "B6",
+   "name": "Root Junction"
+  },
+  "B7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "P",
+     "X",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "X",
+     "P",
+     "P",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "X",
+     "X",
+     "X",
+     "P"
+    ],
+    [
+     "P",
+     "X",
+     "P",
+     "P",
+     "X",
+     "P"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "X",
+     "T",
+     "P"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "P",
+     "P"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    }
+   ],
+   "role": "a natural maze of giant mushroom stalks. Paths twist between them, with dead ends, a few hidden items and trainers waiting around corners. It leads north to Capstep Rise.",
+   "id": "B7",
+   "name": "Mushroom Maze"
+  },
+  "A7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "L",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "K",
+     "K",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z7, a grand moss stairway",
+     "kind": "stairs"
+    }
+   ],
+   "role": "a hillside of huge shelf-fungus \"steps\" climbing to the stadium. **Story:** a Helix grunt blocks the way here, and **Sola, your rival, battles you** at the top clearing (main quest \"The Glowing Swamp\").",
+   "id": "A7",
+   "name": "Capstep Rise"
+  },
+  "Z7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "D",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "Sporeholm's stadium plaza. The arena is **grown inside a colossal mushroom cap**. Fans gather on match nights. The path continues east over a root bridge to the Relay Tower.",
+   "id": "Z7",
+   "name": "Mycelium Bowl"
+  },
+  "Z8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "K",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "S",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the base of the **Sporeholm Relay Tower**, the second Keeper's trial. The mushrooms here glow brighter every day because the tower pulses with the crater signal (Dr. Moor's discovery that the seal is straining).",
+   "id": "Z8",
+   "name": "Relay Tower Grounds"
+  },
+  "Z4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the entrance to the **Maze Cave**, an optional 3-floor cave under the fungal forest, with rare Alienmon and treasure at the bottom.",
+   "id": "Z4",
+   "name": "Maze Cave Mouth"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a hidden, peaceful grove past the orchard's root gate. Rare Alienmon live here. A glowing archway leads to the **Spore Choir Amphitheatre**, where the Sporefolk sing to lost sporelings (the \"Spore Choir\" story).",
+   "id": "C5",
+   "name": "Mirefen Secret Grove"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "D",
+     "K",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "K",
+     "L",
+     "X"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "K",
+     "S",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "D",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D6, stepping stones",
+     "kind": "path"
+    }
+   ],
+   "role": "a misty marsh where Sporefolk float lanterns at night. **Side quest \"Lost in the Mist\":** a lost sporeling hides beside **the Giant Mushroom**.",
+   "id": "C6",
+   "name": "Lantern Marsh Shore"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "W",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "D",
+     "K",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "W",
+     "D"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "P",
+     "P",
+     "T",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "P",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "path"
+    }
+   ],
+   "role": "a causeway of huge mossy stepping stones across open marsh water, lit by lantern posts.",
+   "id": "D6",
+   "name": "Lantern Stepping Stones"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "G",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "G",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "G",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "D",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a dead end at the far edge of the marsh with a **treasure chest** and a **Marsh Cottage** hermit, a classic reward for exploring.",
+   "id": "E6",
+   "name": "Bogwater Bend"
+  }
+ },
+ "key": "sporeholm",
+ "bounds": [
+  0,
+  -30,
+  240,
+  150
+ ]
+}

@@ -105,3 +105,51 @@ Sola in the corral, and the Recovery Bay night. Data is generated from the Alien
 - **Supply stall** beside the Recovery Bay, staffed by the clerk from the 3D game. Items, prices and shelf tiers match the web game (`src/progression.js`): the shelves fill as the player earns Star Shards. Ether Gel is left out because the Roblox battles have no PP.
 - Data: `src/shared/Data/Items.luau`. Server: `src/server/LinkerService.luau`. Client: `src/client/LinkerMenu.client.luau`. Saves made before the Bag existed get the web game's starting items.
 - Studio test hook: `ServerStorage.LinkerDebug:Invoke(player, "team")` (or `"shards"`) sets up a test save during a Studio playtest. It only exists in Studio.
+
+## The 14 worlds (WorldKit)
+
+Every world from the World Build Packs is built in Studio and can be walked:
+
+- each world has its towns, a Recovery Bay, a Supply shop and wild zones
+- the ship pad opens a STAR CHART where you fly between worlds
+
+**How the worlds are made**
+
+1. `python3 tools/parse_build_packs.py <packs folder> worlds` reads the Build Pack markdown files and writes `worlds/<key>.json`. Each file lists the world's scenes, zone grids, crossings and buildings.
+2. `python3 tools/pack_worlds.py` packs those files into:
+   - `src/shared/Worlds/<Key>.luau`
+   - `src/shared/Data/EncounterAreas.luau`, the web game's wild tables for each section
+3. In Studio, `require(ServerStorage.WorldKit).buildWorld("<key>")` builds the world under `workspace.Worlds.<key>`. It takes about 0.6 seconds per world. The source is in `tools/studio/WorldKit.luau`.
+   - It writes the terrain: cliffs, water or ice, lava and chasms.
+   - It adds paths, bridges, fences and buildings, each with a dark doorway and a glowing ring.
+   - It adds landmarks, grass with an `EncounterZone`, lamps and the ship pad.
+   - Recovery Bay and Supply doors get `Service=heal|shop`.
+
+**Where the worlds are and how they run**
+
+- Worlds sit far apart in one place; StreamingEnabled loads only the area around you.
+- `WorldService` (server) handles:
+  - which world you are in
+  - flying between worlds
+  - heal and shop doors
+  - a safety net that brings you back if you fall below the map
+- `WorldClient` (client) handles:
+  - each world's lighting
+  - the star chart UI
+  - hiding Dustara's story bar while you're on another world
+
+**Wild Alienmon**
+
+- A scene with its own web-game table uses that table.
+- A scene without one borrows the nearest scene's table in the same world.
+- If there is none, the planet pool is used.
+
+**Playtest switch:** `UNLOCK_ALL = true` in `WorldService` opens every world.
+
+**Still to do**
+
+- Keepers and Star Shards for each world
+- Story quests for each world
+- Townsfolk NPCs
+- Trainer battles at `TrainerSpot`s
+- Surf encounters

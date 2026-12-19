@@ -1,0 +1,2152 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building or tent",
+  "G": "stargrass (wild Alienmon live here)",
+  "W": "water",
+  "K": "bridge / causeway / boardwalk",
+  "F": "field or garden bed (not walkable)",
+  "X": "solid edge (mesa, boulders, crystal thicket, cordon fence)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, pods, gear)",
+  "S": "special (story spot, treasure or hidden entrance)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)",
+  "C": "crater drop or chasm (solid)"
+ },
+ "scenes": {
+  "E1": {
+   "buildings": [
+    {
+     "name": "Rim Camp Recovery Bay",
+     "required": true,
+     "fw": 12,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "bay"
+    },
+    {
+     "name": "Mess Tent:",
+     "required": false,
+     "fw": 10,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Helix Field Office:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Signal Tent:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Quartermaster's Depot:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Two bunk tents:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 4,
+   "x": 0,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "B",
+     "D",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E2, through the inner cordon gate",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Shuttle Pad",
+   "role": "the arrival and the heart of the basin. Helix built this camp as the cordon around the crater; now scientists, rift seekers and the remaining Helix staff share it. **Strand lands his stolen shuttle on the pad here** at the start of M18 (\"Fly with Strand past the cordon\"). The Recovery Bay is here. T",
+   "id": "E1",
+   "name": "Rim Camp"
+  },
+  "E2": {
+   "buildings": [
+    {
+     "name": "Eight homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Starfall Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Supply Row",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "shop"
+    },
+    {
+     "name": "Meteor Prospector's shack:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "D",
+     "B",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "B",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "B",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "E1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Star-Glass Sundial",
+   "role": "the settlers' street between the camp and the crossroads, where the first families who came to study the pods built their huts, and where the **Starfall Shop** stands. The starchart kid draws star maps in the sand here.",
+   "id": "E2",
+   "name": "Starfall Lane Homes & Supply Row"
+  },
+  "E3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "E2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "D3",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the First Pod Monument",
+   "role": "the four-way hub of the basin: west to the camp, north to the Quiet Court, south to the farm and the arena, east into the Seedpod Fields toward the crater. The first stargrass and wild Alienmon: Cometlet, Meteorb, Novaling, Podsentinel, Quasarling, Starbloom, Starsprout.",
+   "id": "E3",
+   "name": "Crater Crossroads"
+  },
+  "D3": {
+   "buildings": [
+    {
+     "name": "The Observation Post",
+     "required": false,
+     "fw": 6,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Signal Mast:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 1,
+   "x": 60,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "D",
+     "B",
+     "X"
+    ],
+    [
+     "G",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "D2",
+     "kind": "path"
+    }
+   ],
+   "role": "the quiet residential court of the long-stay researchers, around the **Observation Post**, the tall tower where star watchers track the crater signal. A path west through a crystal ridge leads to the hidden Secret Grove.",
+   "id": "D3",
+   "name": "Starfall Quiet Court & Observation Post"
+  },
+  "D2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "L",
+     "L",
+     "D",
+     "P"
+    ],
+    [
+     "X",
+     "S",
+     "G",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a hidden grove behind the crystal ridge, where star crystals have grown into **tree-like shapes** and young pods sprout from the ground: rare wild Alienmon (Novaling, Starsprout, Quasarling) live here. A crystal arch in the north leads on to the Meteor Fields and the Seedpod Nursery.",
+   "id": "D2",
+   "name": "Starfall Secret Grove"
+  },
+  "E4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "G",
+     "G",
+     "D",
+     "X"
+    ],
+    [
+     "D",
+     "G",
+     "G",
+     "P",
+     "G",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "G",
+     "S",
+     "T",
+     "G",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "G",
+     "G",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a wide valley of cracked seedpod shells, the first of the great pod fields, where the Alienmon's ancestors landed after leaving Ystra. **Story (\"Zib's pod\"):** *\"In a valley of cracked seedpods, Zib stops at one small shell. It sits inside for a long, quiet minute. This was Zib's pod.\"* The main roa",
+   "id": "E4",
+   "name": "Seedpod Fields"
+  },
+  "F3": {
+   "buildings": [
+    {
+     "name": "The Seedpod Greenhouse:",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 3,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "home"
+    },
+    {
+     "name": "Two farmhouses:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Pump house and water tower",
+     "required": false,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Tool shed:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "F",
+     "B",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "P",
+     "D",
+     "L",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "F",
+     "G",
+     "G",
+     "F",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "F2",
+     "kind": "path"
+    }
+   ],
+   "role": "the farm that feeds Rim Camp: drip-watered beds of desert crops under shade cloth, and the **Seedpod Greenhouse**, where researchers grow plants in soil taken from inside the pods.",
+   "id": "F3",
+   "name": "Starfall Farmstead Edge"
+  },
+  "F2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "B",
+     "B",
+     "B",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "F3",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "F1",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "Starfall's battle arena, built by Helix around a small impact crater as a test ground for its gravity machines and now used by the camp's Linkers. Arena apprentices **Hale** and **Zora** train here. Interiors: the **Rift Crater Arena Lobby** and **Floor**. The current render (`736_rift_crater_arena.",
+   "id": "F2",
+   "name": "Rift Crater Arena"
+  },
+  "F1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "S",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "B",
+     "D",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a Helix research station at the far west of the basin, where Helix catalogued every pod they dug up. A guarded hatch leads down to the **Starfall Helix Hideout**, the last Helix cell on the planet. *\"Helix left half its drills running when they ran\"*: some of those drills are here.",
+   "id": "F1",
+   "name": "Crater Field Station"
+  },
+  "G2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "D",
+     "W",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "W",
+     "W",
+     "W",
+     "K"
+    ],
+    [
+     "P",
+     "W",
+     "W",
+     "L",
+     "W",
+     "K"
+    ],
+    [
+     "G",
+     "D",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "W",
+     "W",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "a deep, still lake filling an old impact crater, its water glowing deep blue with a slow **violet nebula swirl** at its centre (as in the current render, `903_crater_lake.png`). Water Alienmon (Bubblorca, Clawfort, Goozilla) live here, with Cometlet, Eclipsit, Foldling, Horizar, Prismora and Solarsw",
+   "id": "G2",
+   "name": "Crater Lake"
+  },
+  "G3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "W",
+     "G",
+     "W",
+     "S",
+     "W",
+     "W"
+    ],
+    [
+     "K",
+     "K",
+     "L",
+     "L",
+     "K",
+     "K"
+    ],
+    [
+     "K",
+     "K",
+     "L",
+     "L",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "a chain of red rock islands across the eastern lake, linked by causeways and a rock bridge, where pods that fell into the lake washed up. A rare pod shell and a chest wait on the islands. Wild Alienmon: Bubblorca, Clawfort, Goozilla, Cometrix, Podlet, Podsentinel, Podspawn, Prismite, Starbloom, Sunb",
+   "id": "G3",
+   "name": "Crater Lake Islands"
+  },
+  "G4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "D",
+     "G",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "G",
+     "T",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "D",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "sunken hollows in the red earth where pods buried themselves on landing; some of them have **hatched young pods** that still glow. A back way east to the Rift Fork. Wild Alienmon: Cometrix, Podlet, Podsentinel, Podspawn, Prismite, Starbloom, Sunbug, Supernovyx.",
+   "id": "G4",
+   "name": "Seedpod Hollows"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F5",
+     "kind": "path"
+    }
+   ],
+   "role": "the four-way junction of the crater wilds: east to Teo's Old Camp and the Crater Rim (the story way), north up to the Pod Fields and the Starstone Hollow, south down the Starstream Bend to the Rift Fork and the spaceport. Wild Alienmon: Cometrix, Podlet, Podsentinel, Podspawn, Prismite, Starbloom, S",
+   "id": "E5",
+   "name": "Seedpod Junction"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "B",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "S",
+     "L",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "T",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "G",
+     "G",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    }
+   ],
+   "role": "the camp where **Teo Reyes**, Sola's father, lived six years ago before he walked into the crater's light. Sand has drifted against everything. In M18 the hero and Sola stop here on the way to the rim; after M19 Sola gives **S98 \"Teo's Journal\"**: the journal lies here (*\"Day one: the light is beaut",
+   "id": "E6",
+   "name": "Teo's Old Camp"
+  },
+  "E7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "C",
+     "C",
+     "C"
+    ],
+    [
+     "G",
+     "D",
+     "T",
+     "L",
+     "C",
+     "C"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "C",
+     "C"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "S",
+     "K",
+     "C"
+    ],
+    [
+     "G",
+     "D",
+     "T",
+     "D",
+     "C",
+     "C"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "D",
+     "C",
+     "C"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the edge of the great Starfall crater. **M18:** the eight Shards rise and sing, and **Novaryx**, a great signal-winged bird, answers the call here. **Pell** throws his net gun over the rim. **S95 \"Wind Wanderer\":** Novalings are common here by day. The **Crater Descent** stair leads down. Sola waits",
+   "id": "E7",
+   "name": "Crater Rim"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "S",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "G",
+     "P",
+     "P",
+     "S",
+     "D"
+    ],
+    [
+     "G",
+     "S",
+     "P",
+     "P",
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "S"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "role": "the densest field of crashed seedpods on the planet, north of the junction. **S97 \"Seedpod Shells\":** after M19, Teo asks you to gather **five shells** here (*\"Each shell holds a memory of Ystra.\"* *\"Lumivex can hear them singing.\"*). Wild Alienmon: Cometrix, Podlet, Podsentinel, Podspawn, Prismite,",
+   "id": "D5",
+   "name": "Pod Fields"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "C",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "C",
+     "L",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "C",
+     "L",
+     "P",
+     "T",
+     "W",
+     "W"
+    ],
+    [
+     "C",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    }
+   ],
+   "role": "a high mesa-top viewpoint where the whole nebula seems close enough to touch; star watchers come here to read the sky. A great still pool on the mesa reflects the nebula. Wild Alienmon: Cometlet, Eclipsit, Foldling, Horizar, Prismora, Solarswarm.",
+   "id": "C5",
+   "name": "Nebula Overlook"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "G",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "K",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "K",
+     "K",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "K",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "G",
+     "K",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    }
+   ],
+   "role": "a hillside of broken red-rock terraces, thrown up by an old impact, climbing to the Starstone Hollow. Each terrace is a one-way ledge. Wild Alienmon: Cometlet, Eclipsit, Foldling, Horizar, Prismora, Solarswarm.",
+   "id": "B5",
+   "name": "Craterstep Slope"
+  },
+  "A5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the mouth of **the Starstone Hollow**, an optional three-floor cave inside a mesa made of meteoric rock, home of rare Alienmon (Stompadon, Novacat, Meteorox) with treasure at the bottom. Wild Alienmon outside: Cometlet, Eclipsit, Foldling, Horizar, Prismora, Solarswarm.",
+   "id": "A5",
+   "name": "Starstone Hollow Entrance"
+  },
+  "F5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "W",
+     "K",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "W",
+     "W",
+     "P",
+     "T",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "W",
+     "P",
+     "P",
+     "W"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "G5",
+     "kind": "path"
+    }
+   ],
+   "role": "the road south follows **the Starstream**, a narrow river of glowing liquid starlight running in a red-rock channel, and crosses it at a bend. Wild Alienmon: Cometlet, Eclipsit, Foldling, Horizar, Prismora, Solarswarm.",
+   "id": "F5",
+   "name": "Starstream Bend"
+  },
+  "G5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "C",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "P",
+     "P",
+     "C",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "G6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "H5",
+     "kind": "path"
+    }
+   ],
+   "role": "the southern fork: east to the Starfall Spaceport, south to the Rift Edge, west back through the Seedpod Hollows to the lake. A long crack in the ground runs here, leaking faint violet light: a small echo of the Rift. Wild Alienmon: Cometlet, Eclipsit, Foldling, Horizar, Prismora, Solarswarm.",
+   "id": "G5",
+   "name": "Rift Fork"
+  },
+  "G6": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 14,
+     "fh": 12,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Module:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Fuel and cargo shed:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Beacon mast:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 150,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "S",
+     "D",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "G5",
+     "kind": "path"
+    }
+   ],
+   "role": "where the player's own ship lands on Starfall Rift (once the planet opens after M17). A small civilian pad that the cordon now lets through.",
+   "id": "G6",
+   "name": "Starfall Spaceport"
+  },
+  "H5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 210,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "D",
+     "P",
+     "P",
+     "L",
+     "P",
+     "D"
+    ],
+    [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    [
+     "X",
+     "S",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a dead-end lookout at the brink of the **Rift Edge**, a long chasm where the ground has split open and violet-black light leaks up from deep below. Rift seekers come here to listen: *\"The crater hums like a heartbeat.\"* A chest rewards the explorer. Wild Alienmon: Cometlet, Eclipsit, Foldling, Horiz",
+   "id": "H5",
+   "name": "Rift Edge"
+  },
+  "C2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "L",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "D",
+     "L",
+     "G"
+    ],
+    [
+     "D",
+     "L",
+     "P",
+     "P",
+     "T",
+     "D"
+    ],
+    [
+     "G",
+     "B",
+     "P",
+     "P",
+     "G",
+     "L"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    }
+   ],
+   "role": "a plain pocked with small impact craters and dark iron meteorites, where meteor prospectors stake their claims. Wild Alienmon: Cometlet, Meteorb, Novaling, Podsentinel, Quasarling, Starbloom, Starsprout.",
+   "id": "C2",
+   "name": "Meteor Fields"
+  },
+  "B2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "S",
+     "S",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "F",
+     "P",
+     "P",
+     "F",
+     "X"
+    ],
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "G",
+     "F",
+     "L",
+     "P",
+     "F",
+     "G"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a sheltered valley where **young pods** still grow from the ground, half-closed and gently glowing, tended by the seedpod collectors who guard them. At its heart, a gap between great roots of crystal leads to **the Mother Pod**, Starfall's local legend. Wild Alienmon: Cometlet, Meteorb, Novaling, Po",
+   "id": "B2",
+   "name": "Seedpod Nursery"
+  }
+ },
+ "key": "starfall",
+ "bounds": [
+  0,
+  0,
+  210,
+  240
+ ]
+}

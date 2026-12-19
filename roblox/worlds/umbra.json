@@ -1,0 +1,2556 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building",
+  "G": "shadegrass (wild Alienmon live here)",
+  "W": "water",
+  "K": "bridge / pier / causeway",
+  "F": "field or garden bed (not walkable)",
+  "X": "solid edge (cliff, chasm, dead-tree thicket, crystal wall)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot, treasure or hidden entrance)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "E3": {
+   "buildings": [
+    {
+     "name": "Gravewell Recovery Bay",
+     "required": true,
+     "fw": 12,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "bay"
+    },
+    {
+     "name": "Gravewell Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Lantern Maker's Shop:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Kade's Study Tower:",
+     "required": false,
+     "fw": 5,
+     "fh": 7,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Lantern Keepers' Hall:",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 4,
+     "r1": 5,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Moth-Wing Tea Room:",
+     "required": false,
+     "fw": 7,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 5,
+   "x": 60,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "E2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E4, under an iron lantern arch",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "inlaid diamond and crescent-moon tiles",
+   "role": "the heart of Umbra's lantern city. Healing, shopping, the Lantern Maker, and **Keeper Mortimer Kade's study tower**. Kade gives the side quests **\"Lantern Lighting\" (S92)** and **\"Kade's Notes\" (S93)** after M17 begins, and tells you to come to his lab before you win the eighth Shard. Townsfolk line",
+   "id": "E3",
+   "name": "Gravewell"
+  },
+  "E2": {
+   "buildings": [
+    {
+     "name": "Eight family homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "The Night Market",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Velvet & Wax",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Bell Post:",
+     "required": false,
+     "fw": 4,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "E1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Moth Statue",
+   "role": "the busy residential lane between the old court and the square, with Umbra's famous **Night Market**. A ghost-story kid tells you about the well that whispers here. The lakeside gate in the north leads to the Mirror Lake (the old game linked Lane Homes to Mirror Lake the same way).",
+   "id": "E2",
+   "name": "Gravewell Lane Homes & Night Market"
+  },
+  "E1": {
+   "buildings": [
+    {
+     "name": "The Memory Mirror",
+     "required": false,
+     "r0": 2,
+     "r1": 2,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Old Observatory:",
+     "required": false,
+     "fw": 8,
+     "fh": 7,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 1,
+   "x": 0,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "L",
+     "B"
+    ],
+    [
+     "X",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "B",
+     "D",
+     "B",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E2",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the oldest, quietest corner of the city. A veiled mourner hangs small lanterns on the Memory Mirror for those lost when the city tipped. A void researcher works in the Old Observatory, studying the black-hole sky (a hint of Kade's subject, the void). The cemetery gate leads north.",
+   "id": "E1",
+   "name": "Gravewell Quiet Court & Old Observatory"
+  },
+  "E4": {
+   "buildings": [
+    {
+     "name": "The Shadow Inn:",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 2,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Waystation shed:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Toll Lodge",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Coach Stable",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "G",
+     "S",
+     "P",
+     "P",
+     "S",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "S",
+     "P",
+     "P",
+     "S",
+     "G"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Waymoon Obelisk",
+   "role": "where the city meets the roads. Travellers from the Shadow Tunnel arrive here first. **Side quest \"Lantern Lighting\" (S92):** four old street lanterns here have gone dark; Kade asks you to light them because *\"the Wailshades fear warm light\"*; when all four are lit, *\"Gravewell glows amber again.\"* ",
+   "id": "E4",
+   "name": "Lantern Crossroads"
+  },
+  "F4": {
+   "buildings": [
+    {
+     "name": "The Shadow Tunnel Mouth",
+     "required": false,
+     "r0": 4,
+     "r1": 5,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Gate Stones:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Miners' lean-to:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "S",
+     "S",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "E4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "F3",
+     "kind": "path"
+    }
+   ],
+   "role": "the end of the **Shadow Tunnel**, the Ystran Relay Gate that links Dustara's Molten Frontier to Umbra. It opens for you at 7 Shards (the tunnel mouth is always open; the seal is deeper inside). This is where **M17 \"Voices in the Dark\"** begins on Umbra. Wild Alienmon of the abyss live in the rocky v",
+   "id": "F4",
+   "name": "Shadow Tunnel Exit"
+  },
+  "F3": {
+   "buildings": [
+    {
+     "name": "The Winding House:",
+     "required": false,
+     "fw": 6,
+     "fh": 8,
+     "r0": 1,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Mine Watchman's Hut:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Miners' Canteen:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Ore Sheds:",
+     "required": false,
+     "fw": 6,
+     "fh": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Old Drift entrance",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Collapsed shaft",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "S",
+     "D",
+     "B",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "F4",
+     "kind": "path"
+    }
+   ],
+   "role": "Gravewell's old mining district, from the days before the city tipped into the sinkhole. The **mine watchman** keeps the old shafts closed and tells you about the collapse. An open drift (tunnel) leads to the optional **Old Mine Gallery** pocket (section 11).",
+   "id": "F3",
+   "name": "Old Mine Quarter"
+  },
+  "D4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "L",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "a great lantern-lit stairway climbing north out of the city, from Lantern Crossroads to Shadow Junction, with landings where wild Alienmon gather and trainers wait. A stone bridge on the west landing leads to the Mirror Lake Islands. Wild Alienmon: Duskmite, Gravebloom, Hexcoil, Ruinmech, Wailshade,",
+   "id": "D4",
+   "name": "Lantern Steps"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Broken Arch",
+   "role": "the great crossroads of Umbra's wilds. West to the spaceport, south down the Lantern Steps to the city, north to the Abyss Rim and the Lantern Pit stadium, east to the Abyss Fork and on to the Relay Tower. The first real wild route: Duskmite, Gravebloom, Hexcoil, Ruinmech, Wailshade, Wellspawn.",
+   "id": "C4",
+   "name": "Shadow Junction"
+  },
+  "C3": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 14,
+     "fh": 12,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Hall:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Cargo Shed:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Old Moon Beacon:",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Ship's chandler's stall",
+     "required": false,
+     "r0": 0,
+     "r1": 0,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "D"
+    ],
+    [
+     "G",
+     "L",
+     "L",
+     "L",
+     "L",
+     "P"
+    ],
+    [
+     "G",
+     "L",
+     "L",
+     "L",
+     "L",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "S",
+     "B",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "role": "where the player's ship lands once Umbra opens (7 Shards). First impression of the planet when arriving by ship. The pad faces Dustara: ships come and go from here.",
+   "id": "C3",
+   "name": "Umbra Spaceport"
+  },
+  "D2": {
+   "buildings": [
+    {
+     "name": "The Mirror Lake:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "The Boathouse:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "The Long Pier:",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "The Causeway:",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "W",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "K",
+     "W",
+     "K",
+     "K"
+    ],
+    [
+     "P",
+     "D",
+     "K",
+     "W",
+     "K",
+     "K"
+    ],
+    [
+     "G",
+     "B",
+     "P",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "west",
+     "a": 13,
+     "b": 16,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a vast, perfectly still indigo lake that mirrors the black-hole sky: the most beautiful place near the city. Fishers and boaters use it; water Alienmon live in it (Bubblorca, Clawfort, Goozilla) and Duskmite, Hexcoil and Rotroot on the shore. A path loops on to the islands. The current render (`906_",
+   "id": "D2",
+   "name": "Mirror Lake"
+  },
+  "D3": {
+   "buildings": [
+    {
+     "name": "The Moon Pavilion",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Treasure islet",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The bridges:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "G",
+     "W",
+     "S",
+     "W",
+     "W"
+    ],
+    [
+     "K",
+     "K",
+     "L",
+     "L",
+     "K",
+     "K"
+    ],
+    [
+     "K",
+     "K",
+     "L",
+     "L",
+     "K",
+     "K"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "a chain of small islands across the eastern lake, linked by stone bridges and stepping-stone causeways, ending at the Lantern Steps. The **Moon Pavilion** (the gazebo from the current render) stands on the central island. A treasure chest waits on a hidden islet. Same wild Alienmon as the lake.",
+   "id": "D3",
+   "name": "Mirror Lake Islands"
+  },
+  "D1": {
+   "buildings": [
+    {
+     "name": "The Moon Chapel",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The remembrance rows",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Gravekeeper's Cottage:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "The Old Mausoleum",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 5,
+     "r1": 5,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Lantern Yew:",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 0,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "D",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 13,
+     "b": 16,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "Gravewell's peaceful old cemetery and remembrance garden, with the **Moon Chapel**. The **gravekeeper** tends it and tells how the lantern keepers began: lighting the way home for the people who fell with the old city. Gentle and calm, never scary. Gravebloom and Wailshade drift here at night. A che",
+   "id": "D1",
+   "name": "Moonstone Rest"
+  },
+  "B4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "C"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "L",
+     "C"
+    ],
+    [
+     "P",
+     "T",
+     "P",
+     "P",
+     "D",
+     "C"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "C"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "C"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    }
+   ],
+   "role": "a path along the very edge of Umbra's great chasm, with broken rocks floating above the drop. North to the Lantern Pit, west to the Moonlit Garden. Wild Alienmon: Duskmite, Hexcoil, Rotroot, Ruinbot, Ruinmech, Sulklet. The current render (`821_abyss_rim.png`) shows the look: glowing violet chasm on ",
+   "id": "B4",
+   "name": "Abyss Rim"
+  },
+  "A4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "D"
+    ],
+    [
+     "D",
+     "P",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    }
+   ],
+   "role": "Umbra's battle stadium, sunk into an old quarry pit and ringed by thousands of lanterns. Linkers come here for exhibition battles; fans gather on match nights. Interiors: the **Lantern Pit Lobby** and **Lantern Pit Arena**. The current render (`807_lantern_pit.png`) shows the curved facade, purple m",
+   "id": "A4",
+   "name": "Lantern Pit"
+  },
+  "B3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "F",
+     "F",
+     "D",
+     "X"
+    ],
+    [
+     "D",
+     "W",
+     "P",
+     "P",
+     "W",
+     "D"
+    ],
+    [
+     "F",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "W",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "S",
+     "D",
+     "F",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a walled night garden of pale ghost flowers, silver pools and moon dials, kept by the lantern keepers: a quiet dead end with a treasure and the rarest flowers on Umbra. Wild Alienmon: Duskmite, Hexcoil, Rotroot, Ruinbot, Ruinmech, Sulklet.",
+   "id": "B3",
+   "name": "Moonlit Garden"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "C",
+     "T",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "C",
+     "C",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    }
+   ],
+   "role": "the great fork of Umbra's wilds: north to the Shade Hollows and the Wailing Cave, east to Gloomshade Grove and the Festival Street, south to the Sinkhole Overlook and on to the Relay Tower (the main story way). Wild Alienmon: Duskmite, Hexcoil, Rotroot, Ruinbot, Ruinmech, Sulklet.",
+   "id": "C5",
+   "name": "Abyss Fork"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "C",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "C",
+     "D",
+     "P",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "C",
+     "P",
+     "P",
+     "D",
+     "T",
+     "X"
+    ],
+    [
+     "C",
+     "G",
+     "P",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "C",
+     "G",
+     "D",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "C",
+     "X",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    }
+   ],
+   "role": "a chain of mist-filled hollows among black rock pillars and dead trees, the darkest stretch of road on Umbra, on the way to the Wailing Cave. A shadow mapper charts the hollows here. Wild Alienmon: Duskmite, Gravebloom, Hexcoil, Ruinmech, Wailshade, Wellspawn.",
+   "id": "B5",
+   "name": "Shade Hollows"
+  },
+  "A5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the mouth of the **Wailing Cave**, an optional three-floor cave whose winds moan through its passages like voices, with rare Alienmon (Banshriek, Gloomhaunt, Dusklord) and treasure at the bottom. Wild Alienmon outside: Duskmite, Hexcoil, Rotroot, Ruinbot, Ruinmech, Sulklet.",
+   "id": "A5",
+   "name": "Wailing Cave Entrance"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "D",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a forest of tall crooked trees with dark purple leaves, where the lantern light barely reaches; through the **Lantern Gate** at its north end lies Lantern Festival Street. Wild Alienmon: Duskmite, Gravebloom, Hexcoil, Ruinmech, Wailshade, Wellspawn.",
+   "id": "C6",
+   "name": "Gloomshade Grove"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "P",
+     "P",
+     "P",
+     "P",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "G",
+     "B",
+     "P",
+     "P",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a festival street that never closes, beyond the Lantern Gate: paper lanterns everywhere, stalls and games, and a pier where Umbrans release floating sky-lanterns into the dark. The happiest place on Umbra, where the children come out to play once the lanterns are lit. Wild Alienmon on the verges: Du",
+   "id": "B6",
+   "name": "Lantern Festival Street"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "C",
+     "C",
+     "L",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "C",
+     "C",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "C",
+     "C",
+     "D",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a cliff-top viewpoint over **the Great Sinkhole**, the colossal pit into which half of old Gravewell tipped long ago. From the railing you see the tops of broken towers and leaning roofs far below in the violet gloom. The whispers of \"the well that whispers\" are said to rise from here. Wild Alienmon",
+   "id": "D5",
+   "name": "Sinkhole Overlook"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "P",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "F",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "X",
+     "F",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "path"
+    }
+   ],
+   "role": "the night farms that feed Gravewell: fields of blue night-tubers and pale moonmelons grown under rows of lantern poles. Farm families live here; their fields end at a grey Helix fence to the east, and they are worried about it.",
+   "id": "E5",
+   "name": "Umbra Farmstead Edge"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "B",
+     "B",
+     "S",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "T",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "D",
+     "D",
+     "B",
+     "D",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    }
+   ],
+   "role": "a Helix compound dug into an old mine yard between the farms and the Relay Tower. Helix guards block the road; inside, the **Umbra Helix Lab** holds Helix's files on Kade and their void-energy experiments, proof that Thorne knew the Devourer was real. The road runs through the compound's yard.",
+   "id": "E6",
+   "name": "Helix Hideout"
+  },
+  "E7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "S",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F7",
+     "kind": "path"
+    }
+   ],
+   "role": "the base of **the Gravewell Relay Tower**, the eighth Keeper's trial. **Keeper Mortimer Kade** waits at the top with the **eighth Signal Shard**. Kade built Thorne's Rift engine and fled; he warns that Thorne will use the eighth tower's resonance as a key, but without the Shard the seal fails anyway",
+   "id": "E7",
+   "name": "Gravewell Relay Tower"
+  },
+  "F7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "G",
+     "L",
+     "L",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "L",
+     "L",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "T",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "G7",
+     "kind": "path"
+    }
+   ],
+   "role": "an old common heath south of the tower where Gravewell folk once met under the open dark; now a wild heath of ghost flowers and standing stones on the road down toward the Sinkhole. Wild Alienmon: Duskmite, Gravebloom, Hexcoil, Ruinmech, Wailshade, Wellspawn.",
+   "id": "F7",
+   "name": "Gloom Commons"
+  },
+  "G7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "D",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "D",
+     "P",
+     "P",
+     "T"
+    ],
+    [
+     "C",
+     "C",
+     "C",
+     "D",
+     "P",
+     "G"
+    ],
+    [
+     "C",
+     "C",
+     "D",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "H7",
+     "kind": "path"
+    }
+   ],
+   "role": "the road bends around **the Mistfall**, where a river of silver mist pours over a cliff edge into the chasm like a waterfall. The last stretch of road before the descent into the Sinkhole. Wild Alienmon: Duskmite, Hexcoil, Rotroot, Ruinbot, Ruinmech, Sulklet.",
+   "id": "G7",
+   "name": "Mistfall Bend"
+  },
+  "H7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 210,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "C",
+     "D",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "C",
+     "K",
+     "K",
+     "K",
+     "K",
+     "X"
+    ],
+    [
+     "C",
+     "C",
+     "C",
+     "D",
+     "K",
+     "X"
+    ],
+    [
+     "C",
+     "K",
+     "K",
+     "K",
+     "K",
+     "X"
+    ],
+    [
+     "C",
+     "S",
+     "D",
+     "C",
+     "C",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the road ends at the rim of the Sinkhole's eastern wall, where an old miners' stair switchbacks down the cliff to the **Sinkhole** entrance: the way down to **Kade's ruined lab** (M17). Wild Alienmon: Duskmite, Hexcoil, Rotroot, Ruinbot, Ruinmech, Sulklet.",
+   "id": "H7",
+   "name": "Abyss Rim Descent"
+  }
+ },
+ "key": "umbra",
+ "bounds": [
+  0,
+  0,
+  210,
+  240
+ ]
+}

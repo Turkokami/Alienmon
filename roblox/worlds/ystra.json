@@ -1,0 +1,2473 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building",
+  "G": "tall glasswood grass (wild Alienmon live here)",
+  "W": "water",
+  "K": "bridge / causeway",
+  "F": "farm terrace / seed beds",
+  "X": "solid edge (void drop, void rock, crystal wall, glasswood thicket)",
+  "V": "open void (sky drop inside the scene, never walkable)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "A5": {
+   "buildings": [
+    {
+     "name": "Fragment Recovery Bay",
+     "required": true,
+     "fw": 11,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "bay"
+    },
+    {
+     "name": "Fragment Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Memory Hall",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Four dwellings:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Elders' Pavilion:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "D",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Heartlight Crystal",
+   "role": "the heart of Fragment Town. Healing at the **Fragment Recovery Bay** (interior 862), shopping at the **Fragment Shop** (interior 866), and the **Memory Hall** (interior 861), where the echoes keep what is left of Ystra's songs. An Ystran Elder echo greets returning children here: \"...welcome home, c",
+   "id": "A5",
+   "name": "Fragment Quiet Court"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "K"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "K"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6, a short stone bridge over a void gap",
+     "kind": "bridge"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Seed Ring",
+   "role": "the main crossroads of Fragment Town: north to the court, south to the Glasswood Junction, east over the void gap to the floating continents, west back to the lanes and the Arrival Fragment.",
+   "id": "B5",
+   "name": "Crystal Crossroads"
+  },
+  "B4": {
+   "buildings": [
+    {
+     "name": "Ystra Crystal Lodge",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Ancient Dwelling",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 0,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Six more dwellings:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Lane well:",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "stairs"
+    }
+   ],
+   "landmark": "the Floating Fountain",
+   "role": "the residential lane between the arrival and the crossroads. The **Ystra Crystal Lodge** (interior 189), where travellers stay, and an **Ancient Dwelling** (interior 860) kept as it was left. Crystal stairs climb north to the Relay Tower.",
+   "id": "B4",
+   "name": "Fragment Lane Homes"
+  },
+  "B3": {
+   "buildings": [
+    {
+     "name": "The Vortex Ring",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrival Research Dome",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Arrival Crystal",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Shard-Lift",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 2,
+     "r1": 3,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "B",
+     "B",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "B",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "S",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "S",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "role": "where you step out of the Vortex at the end of **P01 \"Through the Vortex\"**, with Kit, Sola, Teo, Tamsin and your partners: \"a huge, tired red sun... grey crystal, nothing growing.\" **Liss** meets you here and points to the faint glow of the Heartroot far off. The **Arrival Research Dome** (interior",
+   "id": "B3",
+   "name": "Arrival Fragment (the arrival)"
+  },
+  "A4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "L",
+     "L",
+     "W",
+     "X"
+    ],
+    [
+     "D",
+     "W",
+     "L",
+     "L",
+     "W",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "W",
+     "D",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "G",
+     "W",
+     "D",
+     "P",
+     "T",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    }
+   ],
+   "role": "**the first Relay Tower**, the original of every tower on the Kessler worlds, built by the Ystrans who made the Alienmon. Inside: the **Trial Floor** (interior 911) and the **Summit** (interior 912), where the Ystran elders' echo tests the Unifier. Waterfalls of crystal-clear water spill from its te",
+   "id": "A4",
+   "name": "Ystra Relay Tower"
+  },
+  "A3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "F",
+     "F",
+     "B",
+     "F",
+     "X"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "L",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "B",
+     "F",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "D",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Seedfall Stone",
+   "role": "the old seed farms of the Ystrans, where seeds of crystal and glass were grown. A Seedkeeper echo tends the last beds. The **Seed Vault** (interior 859) is dug into the bank. A ring-gate arch at the west edge leads out to the Void Fork.",
+   "id": "A3",
+   "name": "Seedfall Farmstead"
+  },
+  "A6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "X",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "G",
+     "D",
+     "T",
+     "P",
+     "L",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a quiet hollow of white glasswood trees just outside town, where wild Alienmon live and an old Ystran glasswood treehouse stands. A dead end with a reward.",
+   "id": "A6",
+   "name": "Glasswood Hollows"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "G",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    }
+   ],
+   "role": "a junction among glasswood south of the crossroads: west to the Ancient Crystal Ring, east to the spaceport.",
+   "id": "C5",
+   "name": "Glasswood Junction"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "L",
+     "L",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "T",
+     "L",
+     "L",
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D",
+     "D",
+     "D",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "role": "Ystra's ancient battle ring, a great circle of standing crystals where Ystrans once tested their bonds with the Alienmon. Inside: the **Crystal Ring Lobby** (interior 843) and the **Crystal Ring Arena** (interior 844). Ring Wardens challenge you here.",
+   "id": "C4",
+   "name": "Ancient Crystal Ring"
+  },
+  "C3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "K",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D3",
+     "kind": "bridge"
+    }
+   ],
+   "role": "a clear teal lake on the western rim of town, full of drowned crystal, where water Alienmon live. A causeway leads south to the Crystal Lake Islands.",
+   "id": "C3",
+   "name": "Crystal Lake"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "D",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "S",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a landing ledge the travellers set up so ships can fly between Ystra and the Kessler worlds. The game lets your ship land on Ystra once the `champ` flag is set; this is where it comes down, and its launch takes you back toward Dustara.",
+   "id": "C6",
+   "name": "Ystra Spaceport"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "V",
+     "G",
+     "G",
+     "V",
+     "V"
+    ],
+    [
+     "V",
+     "G",
+     "G",
+     "L",
+     "D",
+     "V"
+    ],
+    [
+     "P",
+     "P",
+     "K",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "V",
+     "D",
+     "K",
+     "T",
+     "G",
+     "K"
+    ],
+    [
+     "V",
+     "G",
+     "G",
+     "S",
+     "V",
+     "V"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the first of the floating continents: islands of land drifting in the sky, once held up by **Terravox**. The road of the Three Pillars starts here. Returning echo 2 appears after a bloom (\"The floating islands are putting down roots again.\"). Gravity Alienmon love it here.",
+   "id": "B6",
+   "name": "Floating Continents A"
+  },
+  "B7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "V",
+     "G",
+     "L",
+     "L",
+     "V"
+    ],
+    [
+     "V",
+     "G",
+     "G",
+     "L",
+     "L",
+     "V"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "S",
+     "P"
+    ],
+    [
+     "V",
+     "D",
+     "K",
+     "T",
+     "G",
+     "P"
+    ],
+    [
+     "V",
+     "V",
+     "K",
+     "G",
+     "G",
+     "V"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    }
+   ],
+   "role": "the great floating continent where **Terravox** walks. **Story (Book 5 / P01 onward):** a sky-bridge is broken here, and **Kit** rebuilds it with Gearhound and Gleamgrub so the team can cross. **Terravox tests strength**: it asks Spinelord to hold up a falling island. Seeker: \"I came for answers. I ",
+   "id": "B7",
+   "name": "Floating Continents B"
+  },
+  "B8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "L",
+     "W",
+     "W",
+     "L",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "K",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "L",
+     "P",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "S",
+     "W",
+     "T",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B9",
+     "kind": "path"
+    }
+   ],
+   "role": "a sunken Ystran city under clear glowing water, where **Aquelion** keeps the dreams of the sleeping. **Aquelion tests memory**: Sola keeps her saddest memory. Returning echo 3 after a bloom: \"Coral is growing in the Drowned Seas.\" Rift walker: \"Stick to the sand paths.\"",
+   "id": "B8",
+   "name": "Drowned Seas"
+  },
+  "B9": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 240,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "B",
+     "B",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "S",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the furnace at the top of the world where **Ignarch** feeds the dying sun. **Ignarch tests courage**: Rook steps into the Forge's light alone and hears Nana Wren's voice singing the Signal. Seeker: \"The heat here is old heat. It doesn't burn you. It remembers you.\" Ystran echo: \"...go north, into th",
+   "id": "B9",
+   "name": "Sun Forge"
+  },
+  "B10": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 270,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "S",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "T",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "S",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B11",
+     "kind": "path"
+    }
+   ],
+   "role": "where the Devourer fed first. Glasswood turns to grey glass, then to dust. **S111 \"Blight Cleansing\"**: Liss asks you to calm five Blightlings (\"They are not attacking you. They are begging.\"). **Kit and Fungaroth stay behind here** to cleanse the forest tree by tree (\"Go on. We've got this. Nobody ",
+   "id": "B10",
+   "name": "Blighted Forest Part A"
+  },
+  "B11": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 300,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "L",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "D",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "T",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "G",
+     "S",
+     "G",
+     "G",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B12",
+     "kind": "path"
+    }
+   ],
+   "role": "deeper blight. The trees \"remember being green\". Ystran echo: \"Past the void lies the Heartroot's crater. First, you must look into the hungry one.\" Book beat: **the Vortex flickers**: Vashti's message says she can hold the road only nine more days, and Sola overrules her father.",
+   "id": "B11",
+   "name": "Blighted Forest Part B"
+  },
+  "B12": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 330,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ],
+    [
+     "X",
+     "V",
+     "V",
+     "V",
+     "V",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "K"
+    ],
+    [
+     "P",
+     "P",
+     "S",
+     "S",
+     "P",
+     "K"
+    ],
+    [
+     "X",
+     "D",
+     "X",
+     "X",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "V",
+     "V",
+     "V",
+     "V",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B13",
+     "kind": "bridge"
+    }
+   ],
+   "role": "**P02 \"The Devourer\".** \"The ground simply stops. Beyond it is a darkness so complete it has no shape. Something enormous is breathing inside it.\" **Oblivane** rises here. It cannot be beaten: the player chooses LISTEN, the Choir sings, and Oblivane lets go. Rift walker: \"Whatever waits on that alta",
+   "id": "B12",
+   "name": "Edge of the Void"
+  },
+  "B13": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 360,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "D",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "S",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "**P03 \"The Reunion\".** At the bottom of the empty crater, the **Heartroot** glows very faintly: the last piece of the Seedmother on Ystra. The call goes home through the Shard relay; the **Warp Gate** wakes above the crater; every Keeper, trainer and wild Alienmon comes through and sings one note; a",
+   "id": "B13",
+   "name": "Seedmother's Grove"
+  },
+  "A2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "V",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "V",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "V",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "V",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A1",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z2",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    }
+   ],
+   "role": "the great fork of the western wilds: north to the Void Crack Bend, south down the Void Fork Descent, west to the Secret Grove, east back to the farms. Void and Plasma Alienmon (Eclipsit, Firstlight) live here.",
+   "id": "A2",
+   "name": "Void Fork"
+  },
+  "A1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "W",
+     "P",
+     "S",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a hidden grove of white crystal trees that the blight never touched. Rare wild Alienmon live here. A **memory arch** leads to the **Memory Crystal Grove** (pocket).",
+   "id": "A1",
+   "name": "Ystra Secret Grove"
+  },
+  "Z2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "V",
+     "V"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "V",
+     "V"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "V",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "G",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "Z1",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Y2",
+     "kind": "path"
+    }
+   ],
+   "role": "the path bends around a wide crack of open void. West leads to the Abandoned Dwelling; north climbs to the Shardheart Cave.",
+   "id": "Z2",
+   "name": "Void Crack Bend"
+  },
+  "Z1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "B",
+     "B",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "B",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a lonely Ystran house standing on its own fragment, half collapsed. **Story:** Helix holdouts, stranded on Ystra when the Rift was sealed (M19), have dug the **Ystra Helix Hideout** (interior 909) under it and strip crystal to survive.",
+   "id": "Z1",
+   "name": "Abandoned Dwelling"
+  },
+  "Y2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": -60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the mouth of the **Shardheart Cave**, an optional three-floor crystal cave with rare Alienmon (Pulsarion, Firstlight, Fractalith) and treasure at the bottom.",
+   "id": "Y2",
+   "name": "Shardheart Cave Entrance"
+  },
+  "B2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "V"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "G",
+     "G",
+     "V"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "V"
+    ],
+    [
+     "X",
+     "T",
+     "D",
+     "P",
+     "G",
+     "V"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "role": "a long descent from the Void Fork down a crumbling slope toward the southern flats. One-way ledges speed the trip down.",
+   "id": "B2",
+   "name": "Void Fork Descent"
+  },
+  "C2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "L",
+     "G",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "L",
+     "G"
+    ],
+    [
+     "G",
+     "T",
+     "G",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "S",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D2",
+     "kind": "path"
+    }
+   ],
+   "role": "wide grey flats where the Seedmother's great roots once ran just under the ground; their shapes still show as raised ridges. Bio and Gravity Alienmon wander here; Blightlings at the edges.",
+   "id": "C2",
+   "name": "Seedmother Flats"
+  },
+  "D2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "L",
+     "W",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "D",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "S",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E2",
+     "kind": "path"
+    }
+   ],
+   "role": "a perfectly still pool that reflects the red sun like a mirror. Seekers come to sit and think here.",
+   "id": "D2",
+   "name": "Still Crystal Pool"
+  },
+  "E2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "V",
+     "L",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "V",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "D",
+     "G",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "S",
+     "G",
+     "D",
+     "T",
+     "G"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "path"
+    }
+   ],
+   "role": "the best view of the huge, tired red sun, low over the void. A broken Ystran observatory stands at the edge.",
+   "id": "E2",
+   "name": "Red Sun Overlook"
+  },
+  "E3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "S",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "V",
+     "V",
+     "V",
+     "V",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "D3",
+     "kind": "stairs"
+    }
+   ],
+   "role": "a slope covered in fallen crystal shards, crunching underfoot, climbing up to the Crystal Lake Islands.",
+   "id": "E3",
+   "name": "Shard Slope"
+  },
+  "D3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "D",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "L",
+     "K",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "W",
+     "L",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "K",
+     "K",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "W",
+     "K",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "K",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "stairs"
+    }
+   ],
+   "role": "small islands in the south of Crystal Lake, joined by stone causeways; water Alienmon and a sunken shrine.",
+   "id": "D3",
+   "name": "Crystal Lake Islands"
+  }
+ },
+ "key": "ystra",
+ "bounds": [
+  0,
+  -60,
+  390,
+  150
+ ]
+}

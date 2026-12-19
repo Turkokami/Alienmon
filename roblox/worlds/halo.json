@@ -1,0 +1,2173 @@
+{
+ "legend": {
+  "P": "marble path / plaza",
+  "B": "building",
+  "G": "tall cloud grass (wild Alienmon live here)",
+  "W": "water (pool, lagoon, stream; not walkable)",
+  "K": "bridge",
+  "F": "farm field or flower bed (not walkable)",
+  "X": "solid edge (cliff into clouds, balustrade over a drop, dense blossom)",
+  "C": "open cloud gap between islands (not walkable)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "B3": {
+   "buildings": [
+    {
+     "name": "Skyreach Recovery Bay",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "bay"
+    },
+    {
+     "name": "Skyreach Supply",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "shop"
+    },
+    {
+     "name": "The Grand Stairs and Twin Spire",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Four sky cottages",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Market row:",
+     "required": false,
+     "r0": 4,
+     "r1": 5,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 6,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "L",
+     "L",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "L",
+     "L",
+     "D",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "S",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "role": "the heart of Halo. Healing, shopping, and the famous **holo-globe fountain**, where \"fourteen worlds turn in its light\" and one of them is slowly dimming. Quest givers here:",
+   "id": "B3",
+   "name": "Skyreach Plaza"
+  },
+  "B2": {
+   "buildings": [
+    {
+     "name": "Landing Pad",
+     "required": false,
+     "fw": 10,
+     "fh": 10,
+     "r0": 3,
+     "r1": 4,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Cloud Dock Hall",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "The Skyliner Halo-1",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Wish Crystal Shrine",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Ticket Kiosk:",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Glider rack and kite shop stall",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "D",
+     "L",
+     "L"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "L",
+     "L"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "K",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "D",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "C",
+     "C",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    }
+   ],
+   "role": "the arrival, where your ship lands and where airships moor (\"Airships leave when the winds allow\"). The **Cloud Dock Hall** (interior) and the moored **Skyliner Halo-1** with its **Airship Cabin** (interior: \"She's docked for repairs, but the view's still free\"). The small **Wish Crystal Shrine**: \"",
+   "id": "B2",
+   "name": "Cloud Dock (the arrival)"
+  },
+  "B1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "C",
+     "G",
+     "S",
+     "C",
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "K",
+     "P",
+     "K",
+     "P",
+     "C"
+    ],
+    [
+     "C",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "C",
+     "K",
+     "G",
+     "C",
+     "K",
+     "G"
+    ],
+    [
+     "C",
+     "C",
+     "S",
+     "C",
+     "C",
+     "C"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "a quiet garden made of small floating isles joined by bridges, west of the dock. A dead end with a reward: two stashes (Full Gel and Ether in the current game). Wild meadow Alienmon live in its grass (Haloette, Humlet, Puffloon, Stormquill).",
+   "id": "B1",
+   "name": "Floating Isle Gardens"
+  },
+  "B4": {
+   "buildings": [
+    {
+     "name": "The Compass Rose",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "First Wind Shrine",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "A Signpost",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "S",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "T",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "role": "the four-way island where the town ends and the Wind Bridges begin. The **first wind shrine** of the **\"Echoes of Liss\"** arc is here, where the Ystran echo Liss first appears faintly in the wind. Wild Alienmon hide in the pink blossom grass. A bridge walker (\"The ropes creak, but they've held for t",
+   "id": "B4",
+   "name": "Sky Crossroads"
+  },
+  "A4": {
+   "buildings": [
+    {
+     "name": "Oracle Library",
+     "required": false,
+     "fw": 12,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "The Bell Tower",
+     "required": false,
+     "fw": 3,
+     "fh": 3,
+     "r0": 0,
+     "r1": 1,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Eight older sky cottages",
+     "required": false,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "P",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "L",
+     "G"
+    ],
+    [
+     "G",
+     "B",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "role": "a peaceful old neighbourhood (\"Just clouds and birdsong\"), with the **Oracle Library** (\"books about all fourteen worlds\") and a bell tower. An old resident and a cloud watcher (\"That cloud looks like an Alienmon! Oh, now it looks like a sandwich.\").",
+   "id": "A4",
+   "name": "Skyreach Quiet Court"
+  },
+  "B5": {
+   "buildings": [
+    {
+     "name": "Eight homes on little islands:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Feather Weaver's Workshop:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Sky Post:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "C",
+     "K",
+     "K",
+     "C",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "S",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "C",
+     "B",
+     "B",
+     "C",
+     "B"
+    ],
+    [
+     "X",
+     "C",
+     "D",
+     "D",
+     "C",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the busy residential lane where \"homes float on their own little islands\" joined by bridges. A kid who \"jumped from one island to the other\". The **Feather Weaver's** workshop and the **Sky Post**. A rope bridge north leads to the Cloud Chapel. A Max Revive stash.",
+   "id": "B5",
+   "name": "Skyreach Lane Homes"
+  },
+  "A5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "L",
+     "L",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "D",
+     "L",
+     "L",
+     "D",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "S"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "C",
+     "P",
+     "P",
+     "C",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "a lovely chapel on its own island, framed by waterfalls, that nobody remembers being built (\"A chapel this far out on the clouds? I don't remember it being built.\"). Its door leads into the hidden **Halo Helix Hideout** (\"This lab is... a cloud weather station. Yes. Please leave.\"): the Helix coats ",
+   "id": "A5",
+   "name": "Cloud Chapel"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "D",
+     "D",
+     "B",
+     "X"
+    ],
+    [
+     "S",
+     "D",
+     "L",
+     "L",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "C",
+     "C",
+     "C",
+     "C",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B5, through a gold gate arch",
+     "kind": "path"
+    }
+   ],
+   "role": "the public spaceport (\"We dock ships right on the clouds! Safer than it sounds.\"), with the warp to Dustara. A dock tech and a first-time traveller (\"Don't look down. Okay, maybe once.\"). An Ether stash.",
+   "id": "B6",
+   "name": "Halo Spaceport"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "L",
+     "G",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "L",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "L"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "G",
+     "L"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D4",
+     "kind": "path"
+    }
+   ],
+   "role": "a long terrace looking south toward the distant Sky Temple, the start of the Wind Bridges. The **second wind shrine** (Echoes of Liss). Tall-grass patches with Psi and Crystal Alienmon. Trainers: Pilgrim Yuki, Skywatcher Vela.",
+   "id": "C4",
+   "name": "Sky Temple Overlook"
+  },
+  "D4": {
+   "buildings": [
+    {
+     "name": "The Prophecy Shrine",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 1,
+     "r1": 2,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Cloud Garden Room",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Terraced flower beds",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Psi nests:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "F",
+     "P",
+     "P",
+     "F",
+     "B"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "G",
+     "D"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "S",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "F",
+     "G",
+     "P",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "terraced sky gardens where blossoms \"only grow above the clouds\" and Psi-types nest. The **third wind shrine**, the **Prophecy Shrine**: in main quest **\"Twin Visions\"** the wind falls silent here and **Liss** tells the truth: the Seedmother broke herself apart into the seedpods, and \"Whoever reunit",
+   "id": "D4",
+   "name": "Floating Gardens"
+  },
+  "E4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "C"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "L",
+     "C"
+    ],
+    [
+     "G",
+     "T",
+     "P",
+     "P",
+     "P",
+     "C"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "C"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F4, down marble steps",
+     "kind": "path"
+    }
+   ],
+   "role": "the cliff edge where the clouds break open and you can see far down; little islands drift by, \"some of them glitter with Signal Shard dust\". A mystic says \"The wind sings louder near the temple. The twins say it is singing your name.\" Wild: Dreamwisp, Hummingmind, Levitaur. Trainer: Pilgrim Taro.",
+   "id": "E4",
+   "name": "Cloudbreak Edge"
+  },
+  "F4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "B",
+     "G"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "K",
+     "P",
+     "T",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "F5",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "G4",
+     "kind": "path"
+    }
+   ],
+   "role": "a four-way terrace in front of the Sky Temple's island (\"Temple Junction is just down the steps if you need a breather\"). East is the temple, west the bridge to Cloud Fork, south the way to the farms. Trainers: Mystic Ida, Skywatcher Lio.",
+   "id": "F4",
+   "name": "Temple Junction"
+  },
+  "F5": {
+   "buildings": [
+    {
+     "name": "The Sky Temple",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The temple lawns",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "The Bell Terrace",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "D",
+     "L",
+     "L",
+     "D",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "L",
+     "L",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "S",
+     "K"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "D",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "C",
+     "C",
+     "C",
+     "C",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "Halo's Keeper tower. \"Its trial floor tests Linkers with heart and patience.\" The temple bells ring after every match at the Colosseum next door. Inside: the **Trial Floor** and the **Crystal Hall**, where **Echo & Iris** wait. A temple guard, a pilgrim, a skywatcher. A Harmonic stash.",
+   "id": "F5",
+   "name": "Sky Temple"
+  },
+  "F6": {
+   "buildings": [
+    {
+     "name": "The Sky Colosseum",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Fan Plaza",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Ticket Pavilion",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 3,
+     "r1": 3,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 150,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "G",
+     "B",
+     "B",
+     "B",
+     "B",
+     "G"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "K",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    }
+   ],
+   "role": "\"The Sky Colosseum floats on the clouds! Best battles in the sky.\" Fliers and Gravity types love battling here. The lobby is \"right through the golden arch\". Fans, a skywatcher, a pilgrim. South, a stair goes down to the Cloud Lagoon.",
+   "id": "F6",
+   "name": "Sky Colosseum"
+  },
+  "G6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "P",
+     "P",
+     "P",
+     "K",
+     "L"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "W",
+     "K",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "\"The lagoon looks like sky, but it's water. Soft, warm water!\" A clear lagoon cupped in the island, with sand paths and little islands. Water Alienmon (Bubblorca, Goozilla) and Psi types. A cloud sailor.",
+   "id": "G6",
+   "name": "Cloud Lagoon"
+  },
+  "H6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 210,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "K",
+     "K",
+     "G"
+    ],
+    [
+     "W",
+     "P",
+     "P",
+     "W",
+     "W",
+     "G"
+    ],
+    [
+     "W",
+     "G",
+     "W",
+     "W",
+     "K",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "P",
+     "S"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the far end of the lagoon, a dead end of grassy islands, with rare water and Crystal Alienmon and a treasure chest on the farthest island.",
+   "id": "H6",
+   "name": "Lagoon Islands"
+  },
+  "F3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "C",
+     "C"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "C",
+     "C"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "T",
+     "P",
+     "K"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "F2, through a blossom arch",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "G3",
+     "kind": "path"
+    }
+   ],
+   "role": "a four-way island west of the temple. North to Crystal Hollow, south to the Shrine Hollows, west to the Hidden Blossom Grove. Trainer: Mystic Bo; Pilgrim Juno.",
+   "id": "F3",
+   "name": "Cloud Fork"
+  },
+  "F2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "G",
+     "G",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "G",
+     "L",
+     "G",
+     "G"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "S",
+     "G",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "X",
+     "X",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "\"The petals here float upward instead of down.\" A secret grove found by \"the best wrong turn ever\", where rare Alienmon nap under the blossoms (Mirrix, Bardlet, Astrowl). A gardener and a pilgrim.",
+   "id": "F2",
+   "name": "Hidden Blossom Grove"
+  },
+  "E3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "R",
+     "R",
+     "L",
+     "L",
+     "R",
+     "R"
+    ],
+    [
+     "R",
+     "G",
+     "P",
+     "P",
+     "G",
+     "R"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "C",
+     "P",
+     "P",
+     "C",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the mouth of **Crystal Hollow**, an optional three-floor crystal cave (\"The walls sparkle like stars!\"). An explorer and a mystic (\"The crystals inside hum softly.\"). Wild: Haloette, Humlet, Thornvoid, Void types.",
+   "id": "E3",
+   "name": "Crystal Hollow Entrance"
+  },
+  "G3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "L",
+     "G",
+     "P",
+     "P",
+     "L",
+     "G"
+    ],
+    [
+     "L",
+     "P",
+     "P",
+     "P",
+     "P",
+     "L"
+    ],
+    [
+     "X",
+     "P",
+     "G",
+     "P",
+     "T",
+     "L"
+    ],
+    [
+     "L",
+     "P",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "L",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    }
+   ],
+   "role": "\"Little shrines are tucked into every cloud nook.\" A bell ringer rings the tiny bells every morning (\"They sound like rain.\"). A winding path between nooks leads down to the Wind Temple Steps. Trainer: Skywatcher Wren.",
+   "id": "G3",
+   "name": "Shrine Hollows"
+  },
+  "H3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 210,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "P",
+     "S"
+    ],
+    [
+     "L",
+     "P",
+     "P",
+     "T",
+     "P",
+     "G"
+    ],
+    [
+     "W",
+     "P",
+     "L",
+     "L",
+     "P",
+     "G"
+    ],
+    [
+     "W",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    }
+   ],
+   "role": "the ruined stairs of an older **Wind Temple**, a dead end of terraces, falls and prayer flags. Rare Alienmon, a Pilgrim trainer (Griven) and two stashes (Stardust and Ether in the current game).",
+   "id": "H3",
+   "name": "Wind Temple Steps"
+  },
+  "G4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "W",
+     "G"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "G",
+     "W",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "H4",
+     "kind": "path"
+    }
+   ],
+   "role": "a river of clear water that bends across the island and pours off its edge into the clouds. Wild Psi and Crystal Alienmon in the grass along the bank.",
+   "id": "G4",
+   "name": "Cloud River Bend"
+  },
+  "H4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 210,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "D",
+     "J",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "J",
+     "G"
+    ],
+    [
+     "X",
+     "J",
+     "P",
+     "T",
+     "P",
+     "D"
+    ],
+    [
+     "G",
+     "J",
+     "P",
+     "P",
+     "J",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "I4",
+     "kind": "path"
+    }
+   ],
+   "role": "a windy slope of marble steps down toward the skyfarms. The steps are **one-way ledges**: you can hop down toward the farms but must walk round to come back up. Trainer: Mystic Tamsin.",
+   "id": "H4",
+   "name": "Windstep Rise"
+  },
+  "I4": {
+   "buildings": [
+    {
+     "name": "Skyfarm Chapel",
+     "required": false,
+     "fw": 8,
+     "fh": 7,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Two farmhouses",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "The Windmill",
+     "required": false,
+     "fw": 4,
+     "fh": 4,
+     "r0": 3,
+     "r1": 3,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    },
+    {
+     "name": "The Big Barn",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "kind": "hall"
+    },
+    {
+     "name": "The Flock Pen",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 240,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "F",
+     "B",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "P",
+     "F"
+    ],
+    [
+     "L",
+     "P",
+     "P",
+     "L",
+     "P",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "X",
+     "F",
+     "D",
+     "P",
+     "S",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the farms at the far south edge: \"cloud carrots and sky melons. Very light and fluffy!\" A farm kid ties the \"fluffy flock\" to the fence when it's windy. The **Skyfarm Chapel**, which \"blesses each harvest\", is here. A dead end.",
+   "id": "I4",
+   "name": "Skyfarm Edge"
+  }
+ },
+ "key": "halo",
+ "bounds": [
+  0,
+  0,
+  180,
+  270
+ ]
+}

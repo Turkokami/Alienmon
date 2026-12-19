@@ -1,0 +1,2873 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building",
+  "G": "drift grass (wild Alienmon live here)",
+  "W": "water",
+  "K": "bridge / boardwalk / planks",
+  "F": "farm field / garden beds",
+  "X": "solid edge (cliff, canyon drop, hoodoos, cactus thicket, lava)",
+  "C": "canyon (open drop, not walkable)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "B2": {
+   "buildings": [
+    {
+     "name": "Your House:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "Dustmere Recovery Bay",
+     "required": true,
+     "fw": 11,
+     "fh": 8,
+     "kind": "bay"
+    },
+    {
+     "name": "Dustmere Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Reyes House:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Abernathy's Bakery:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "Courier Relay Hut:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Two family dome homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 1,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "S",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "S",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3, the bridge approach",
+     "kind": "bridge"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C2, the south road",
+     "kind": "path"
+    }
+   ],
+   "landmark": "turquoise-glass compass star",
+   "role": "the hero's home and the heart of Dustmere. Healing, shopping, the hero's house and the Reyes house. Story here:",
+   "id": "B2",
+   "name": "Dustmere Plaza"
+  },
+  "B1": {
+   "buildings": [
+    {
+     "name": "Crater Observatory",
+     "required": true,
+     "fw": 14,
+     "fh": 10,
+     "r0": 1,
+     "r1": 2,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Observatory Annex:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Seedpod Garden",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Two scholars' homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Star Bench:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A1",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "path"
+    }
+   ],
+   "role": "home of **Dr. Imogen Vashti's Crater Observatory**, where the story begins. **M01:** you choose your first partner (Sporix, Plazmo or Gloopa) in the lab. The giant telescope points at the **Starfall crater**, which glows purple on the horizon. The **lab aide** tracks the hundreds of seedpods still u",
+   "id": "B1",
+   "name": "Observatory Hill"
+  },
+  "B3": {
+   "buildings": [
+    {
+     "name": "The Dustmere Bridge:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "The Rune Inlay:",
+     "required": false,
+     "fw": 4,
+     "fh": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The canyon:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "West and east landings:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "D",
+     "C",
+     "C",
+     "C",
+     "C",
+     "D"
+    ],
+    [
+     "P",
+     "C",
+     "C",
+     "C",
+     "C",
+     "D"
+    ],
+    [
+     "P",
+     "K",
+     "K",
+     "L",
+     "K",
+     "P"
+    ],
+    [
+     "P",
+     "K",
+     "K",
+     "L",
+     "K",
+     "P"
+    ],
+    [
+     "D",
+     "C",
+     "C",
+     "C",
+     "C",
+     "S"
+    ],
+    [
+     "X",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "role": "the humming canyon bridge. **M02 Zib's Signal:** at night the bridge hums, and **Zib**, the Seedmother's little saucer scout, appears at the **bridge centre**, scans the hero and chooses them. The **bridge keeper** (\"built by Ferrox steelworkers, not a rivet has slipped in forty years\") and a nervou",
+   "id": "B3",
+   "name": "Dustmere Bridge"
+  },
+  "B4": {
+   "buildings": [
+    {
+     "name": "The Trading Post",
+     "required": false,
+     "fw": 12,
+     "fh": 7,
+     "kind": "hall"
+    },
+    {
+     "name": "Trading Post Recovery Bay:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "bay"
+    },
+    {
+     "name": "Wayfarers' Inn:",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "kind": "hall"
+    },
+    {
+     "name": "Market stalls row",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "The Lemonade Stand:",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Two traders' dome homes",
+     "required": false,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 8,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "L",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "L",
+     "L",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "S",
+     "D",
+     "B"
+    ],
+    [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4, up a sandy ramp",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Corral Ring",
+   "role": "the busy outpost on the east rim. **M03 First Rival:** **Sola Reyes** waits in the **corral ring** and battles you with the starter strong against yours; afterwards she tells you her father walked into the crater light six years ago, and leaves. **Old Dusty** stands in the trading-post doorway with ",
+   "id": "B4",
+   "name": "Trading Post"
+  },
+  "A2": {
+   "buildings": [
+    {
+     "name": "The Starfall Stone",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "home"
+    },
+    {
+     "name": "The Watchtower",
+     "required": false,
+     "fw": 6,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 1,
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "F",
+     "D",
+     "P",
+     "F",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "S",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    }
+   ],
+   "role": "the upper town above the plaza, a green park with the town's **Watchtower** and the **Starfall Stone**, a huge crater-glass meteor fragment that fell in the Starfall twenty years ago. **Old Dusty's homestead** is here: in **Chapter 1** he tells the legend of the **Crater Four** at his porch fire lik",
+   "id": "A2",
+   "name": "Starfall Green & Watchtower"
+  },
+  "A1": {
+   "buildings": [
+    {
+     "name": "Rune Workshop:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Cliff dwellings:",
+     "required": false,
+     "kind": "home"
+    },
+    {
+     "name": "Four quiet dome homes",
+     "required": false,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 1,
+   "x": 0,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "X",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "D",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Old Well",
+   "role": "the oldest, quietest corner of Dustmere (\"for folks who like a good nap\"). The **Rune Workshop**, where the **Rune Carver** and his **apprentice** carve glyphs into canyon stone, sits here, and the **Old Well** is the town's first water. The **Old Resident** and the **Gardener** (\"cactus gardens are",
+   "id": "A1",
+   "name": "Quiet Court & Rune Row"
+  },
+  "A3": {
+   "buildings": [
+    {
+     "name": "The Lava Falls",
+     "required": false,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Falls Footbridge",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "The Singing Seat",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "D",
+     "C",
+     "C",
+     "C",
+     "C",
+     "D"
+    ],
+    [
+     "P",
+     "K",
+     "K",
+     "K",
+     "K",
+     "P"
+    ],
+    [
+     "P",
+     "K",
+     "K",
+     "K",
+     "K",
+     "P"
+    ],
+    [
+     "S",
+     "C",
+     "C",
+     "C",
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "C",
+     "C",
+     "C",
+     "C",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "where the great canyon begins: the old **lava falls** pour over a cliff into the depths, now cooled to a glowing amber-and-turquoise cascade. A viewing terrace on the west rim, and a **rope-and-steel footbridge** across the narrow canyon head to Sola's side. The hiker on the bridge talks about these",
+   "id": "A3",
+   "name": "Lava Falls Overlook"
+  },
+  "A4": {
+   "buildings": [
+    {
+     "name": "The Training Yard",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 3,
+     "r1": 4,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "The Starfall Lookout",
+     "required": false,
+     "r0": 1,
+     "r1": 2,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "D",
+     "X",
+     "X"
+    ],
+    [
+     "D",
+     "G",
+     "D",
+     "D",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "L",
+     "L",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "role": "\"Sola trains out back every morning.\" A rough training yard on the mesa behind the Trading Post, where Sola practises with her partner, and the **Starfall Lookout**, the best view in Dustara of the **Starfall crater glowing purple** on the eastern horizon, the crater Sola's father **Teo** walked int",
+   "id": "A4",
+   "name": "Sola's Yard & Starfall Lookout"
+  },
+  "C2": {
+   "buildings": [
+    {
+     "name": "Linker Arena:",
+     "required": false,
+     "fw": 12,
+     "fh": 9,
+     "r0": 3,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Farmhouse:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Farmhouse:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Farm Store:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Seedpod Drying Shed:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 3,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "B",
+     "P",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "F",
+     "D",
+     "P",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "F",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Windpump Tower",
+   "role": "the farms that feed Dustmere: desert melons (\"sweet as honey and twice as sticky\"), pepper rows and seedpod drying racks. The **Farmer** and the **Farm Kid** (who chases Swarm-types out of the melon patch) live here. The farm's old grain barn has been turned into the **Linker Arena**, Dustara's hall",
+   "id": "C2",
+   "name": "Dustmere Farmstead"
+  },
+  "C1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "F",
+     "X"
+    ],
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "S",
+     "W",
+     "K",
+     "B",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "D",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Great Cistern",
+   "role": "the quiet west end of town where Dustmere stores its water: the **Great Cistern**, a sunken stone reservoir, and terraces of fig and date palms watered from it. A good dead-end with a **treasure chest** on the cistern's island and a fishing-style **Water Keeper's** hut. Optional.",
+   "id": "C1",
+   "name": "Cistern Terraces"
+  },
+  "C3": {
+   "buildings": [
+    {
+     "name": "Cactus Tea House:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Rock Collector's Den:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "home"
+    },
+    {
+     "name": "Eight lane homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 2,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "D",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    [
+     "B",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "B",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "D",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 0,
+     "b": 8,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the busy residential lane on the canyon's south rim (\"quiet in the day and busy at sundown; everyone hides from the heat\"). The **Cactus Tea House** (the **Tea Master's** famous prickly pear tea) and the **Rock Collector's Den** (every rock has a name; \"that one's Gerald\") are here. A **Resident** a",
+   "id": "C3",
+   "name": "Dustmere Lane Homes"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    [
+     "D",
+     "G",
+     "T",
+     "D",
+     "G",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 0,
+     "b": 8,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Fork Stone",
+   "role": "where Dustmere ends and the southern wilds begin: the first big drift-grass patches and the first trainers on this side of town (**Linker Cheimi** and **Canyon Scout Baina**). The road forks: **east** to the Canyon Coliseum, **south** down the Sunstep Slope toward the Oasis.",
+   "id": "C4",
+   "name": "Oasis Fork"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "G",
+     "G",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "H",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "T",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "G",
+     "P",
+     "P",
+     "T",
+     "D"
+    ],
+    [
+     "G",
+     "G",
+     "H",
+     "S",
+     "G",
+     "G"
+    ],
+    [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 25,
+     "b": 29,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "Canyon Route 1, the first real route of the game, hugging the canyon's north rim. Wild Alienmon: Pebblet, Dunetrot, Skitterbit, Spindyn, Tiktrill, Liftant, Hivemaw. Trainers **Linker Trialan** and **Canyon Scout Shein**. A **hiker** (\"great view, terrible place to trip\") and a **birdwatcher** who wa",
+   "id": "B5",
+   "name": "Rimwalk Trail West"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "B",
+     "D",
+     "T",
+     "G",
+     "G"
+    ],
+    [
+     "G",
+     "T",
+     "G",
+     "H",
+     "G",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    }
+   ],
+   "role": "the trail climbs onto a higher shelf as it leaves the canyon behind. Wild Alienmon: Fizzlord, Skitterdrone and the Rimwalk pool. Trainers **Canyon Scout Flilan** and **Mechanic Tras**. A **researcher** (\"different grass patches hold different Alienmon\") and a **camper** (\"pride is not a healing item",
+   "id": "B6",
+   "name": "Rimwalk Trail East"
+  },
+  "B7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "X",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "X",
+     "P",
+     "X",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "G",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "X",
+     "T",
+     "P"
+    ],
+    [
+     "S",
+     "P",
+     "P",
+     "G",
+     "P",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "T",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B8, through a cactus arch",
+     "kind": "path"
+    }
+   ],
+   "role": "a maze of tall cacti and flowering succulents, full of wild Alienmon and hidden items. Story:",
+   "id": "B7",
+   "name": "Cactus Gardens"
+  },
+  "B8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "G",
+     "G",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "G",
+     "D",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "L"
+    ],
+    [
+     "P",
+     "T",
+     "D",
+     "P",
+     "P",
+     "L"
+    ],
+    [
+     "G",
+     "G",
+     "T",
+     "D",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "G",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the end of the east road: the mouth of the **Sunset Tunnel**, which runs under the canyon and the sea to the Molten Frontier. \"Every Linker's road starts there\" (Dusty, M04). It opens after **M03**. The **lantern keeper** (\"keep your lantern lit and your partner close\") guards it. Trainers **Canyon ",
+   "id": "B8",
+   "name": "Sunset Tunnel Mouth"
+  },
+  "C5": {
+   "buildings": [
+    {
+     "name": "The Canyon Coliseum",
+     "required": false,
+     "r0": 1,
+     "r1": 2,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Forecourt:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "B",
+     "B",
+     "B",
+     "D"
+    ],
+    [
+     "P",
+     "B",
+     "B",
+     "B",
+     "B",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 0,
+     "b": 8,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "\"the loudest place in Dustara; you can hear it from the Oasis.\" A grand sandstone stadium for exhibition battles. A **fan**, a **canyon scout** (\"Coliseum champs train out on the canyon trails\") and a **snack trader** (cactus chips) gather in the forecourt.",
+   "id": "C5",
+   "name": "Canyon Coliseum"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "T",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "D6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E5",
+     "kind": "path"
+    }
+   ],
+   "role": "where three canyon roads meet below the Coliseum: north to the Coliseum, east to Mesa Junction, south across the Mirage Flats to the Relay Tower (whose distant crystal can be seen glinting from here). Trainers **Canyon Scout Dru** and **Mechanic Mol**. Two stash slabs.",
+   "id": "D5",
+   "name": "Canyon Crossroads"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "L",
+     "D"
+    ],
+    [
+     "D",
+     "P",
+     "P",
+     "T",
+     "D",
+     "G"
+    ],
+    [
+     "S",
+     "D",
+     "P",
+     "P",
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D",
+     "T",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "P",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F5",
+     "kind": "path"
+    }
+   ],
+   "role": "a vast cracked salt-and-clay flat where the heat makes mirages: shimmering false pools. A line of **old waystones** guides travellers south to the Relay Tower. A **treasure chest** (Harmonic Pod) sits on a lone rock island in the flats. Trainers **Mechanic Bra** and **Linker Nix**.",
+   "id": "E5",
+   "name": "Mirage Flats"
+  },
+  "F5": {
+   "buildings": [
+    {
+     "name": "The Relay Tower",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Tower Village:",
+     "required": false,
+     "kind": "shop"
+    },
+    {
+     "name": "The Climbers' Board",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "L",
+     "L",
+     "D"
+    ],
+    [
+     "B",
+     "L",
+     "L",
+     "L",
+     "L",
+     "B"
+    ],
+    [
+     "D",
+     "P",
+     "P",
+     "P",
+     "S",
+     "D"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "D",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the base of the **Dustmere Relay Tower**, an ancient Ystran relay that \"isn't on any Keeper's circuit; just trainers who like a climb, and a prize at the top\" (the **tower aide**). The canyon folk have built a small settlement around it: annexes, terraces, stairs, stalls. A stash slab holds a Revive",
+   "id": "F5",
+   "name": "Relay Tower Grounds"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "K"
+    ],
+    [
+     "P",
+     "T",
+     "L",
+     "L",
+     "P",
+     "K"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "path"
+    }
+   ],
+   "role": "a crossroads of four ways among tall mesas: west back to the Crossroads, north to the Red Rock Caves, east over a plank bridge to the Oasis Islands, south down into Hoodoo Hollows. Trainers **Mechanic Viox** and **Linker Fedra**.",
+   "id": "D6",
+   "name": "Mesa Junction"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a sheltered red-rock bowl at the foot of a high mesa wall, with the dark mouth of the **Red Rock Caves**. A **prospector** (\"the rocks glow red when the sun hits 'em\") and a **hiker** turning back (\"those caves are too twisty for me\").",
+   "id": "C6",
+   "name": "Red Rock Caves Entrance"
+  },
+  "D7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "G",
+     "W",
+     "G",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "K",
+     "W",
+     "G",
+     "G"
+    ],
+    [
+     "K",
+     "K",
+     "L",
+     "K",
+     "K",
+     "G"
+    ],
+    [
+     "K",
+     "G",
+     "K",
+     "W",
+     "T",
+     "W"
+    ],
+    [
+     "W",
+     "T",
+     "K",
+     "W",
+     "G",
+     "S"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "a bright turquoise lake in the desert, scattered with sandy palm islands joined by plank bridges and stone causeways: the best place in Dustara for Hydro-types (Bogeel, Drippit, Goozilla, Fizzle). Trainers **Linker Fle** and **Canyon Scout Fliar**. Match the owner's re-render in `refs/879_oasis_isla",
+   "id": "D7",
+   "name": "Oasis Islands"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "X",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "P",
+     "T",
+     "P",
+     "P"
+    ],
+    [
+     "S",
+     "P",
+     "X",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    }
+   ],
+   "role": "a forest of towering hoodoo pillars with a winding path between them, echoing with wind; a **chest** (Revive Spark) hides in a hollow. Trainers **Canyon Scout Broven** and **Mechanic Bran**. East it opens onto the Seedpod Dig Site.",
+   "id": "E6",
+   "name": "Hoodoo Hollows"
+  },
+  "E7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "L",
+     "L",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "L",
+     "D",
+     "T",
+     "L",
+     "F"
+    ],
+    [
+     "F",
+     "L",
+     "P",
+     "P",
+     "L",
+     "S"
+    ],
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "an explorers' dig where giant **Starfall seedpod shells** lie half buried in sand pits: dig grids, scaffolds, ladders and tents. Vashti's lab sends teams here to find the hundreds of seedpods still unaccounted for. Trainers **Mechanic Giara** and **Linker Fara**. Match `refs/917_seedpod_dig_site.png",
+   "id": "E7",
+   "name": "Seedpod Dig Site"
+  },
+  "D4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "H",
+     "H",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "P",
+     "H",
+     "G"
+    ],
+    [
+     "X",
+     "H",
+     "P",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E4",
+     "kind": "path"
+    }
+   ],
+   "role": "a long sunny slope of terraced red rock steps falling south toward the Oasis. One-way ledges make a fast way down and a winding way back up. Trainers **Linker Noly** and **Canyon Scout Dir**. Two stash slabs.",
+   "id": "D4",
+   "name": "Sunstep Slope"
+  },
+  "E4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "W",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "W",
+     "G"
+    ],
+    [
+     "G",
+     "T",
+     "P",
+     "W",
+     "W",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "W",
+     "G"
+    ],
+    [
+     "G",
+     "D",
+     "T",
+     "P",
+     "W",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F4",
+     "kind": "path"
+    }
+   ],
+   "role": "the descent into the Oasis: carved stone stairs beside a chain of small waterfalls and pools; palms begin. Trainers **Linker Nelo** and **Canyon Scout Meidra**.",
+   "id": "E4",
+   "name": "Oasis Steps"
+  },
+  "F4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "K",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "T",
+     "W",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "D",
+     "K",
+     "W"
+    ],
+    [
+     "G",
+     "T",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "X",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "F3",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "G4",
+     "kind": "path"
+    }
+   ],
+   "role": "the shore of the great oasis lake: palms, sand, plank jetties. West a palm-lined path leads to the Hidden Mesa Grove; south the road continues to Red River Bend. Trainers **Mechanic Mialo** and **Linker Grulan**. Two stash slabs.",
+   "id": "F4",
+   "name": "Oasis Shore"
+  },
+  "F3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "G",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "E3, a ruined stair",
+     "kind": "stairs"
+    }
+   ],
+   "role": "a secret palm grove tucked inside a ring of mesas, \"not many folks wander off the Oasis Shore this far.\" The **Oasis Hermit** (rare Bio-types nap in the palm shade) and a **drifter** who came for the quiet and the coconuts. A **chest** (Full Gel) and two stash slabs. North, a ruined stair climbs to ",
+   "id": "F3",
+   "name": "Hidden Mesa Grove"
+  },
+  "E3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "S",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "D",
+     "L",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the broken remains of Dustara's first observatory, abandoned long before Vashti's: a cracked dome, toppled columns, a rusted giant telescope lying on its side, star-map mosaics in the floor (pictures only). Trainers **Linker Brane** and **Canyon Scout Shine**. Two stash slabs. Match `refs/918_old_ob",
+   "id": "E3",
+   "name": "Old Observatory Ruins"
+  },
+  "G4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "W",
+     "W",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "T",
+     "D",
+     "W"
+    ],
+    [
+     "S",
+     "W",
+     "P",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a dead end where the oasis water leaves as a river stained red by iron-rich clay, curling around a sandbar. A **chest** (Max Revive), the best reward in the south. Trainers **Linker Nemi** and **Canyon Scout Thuly**. Two stash slabs.",
+   "id": "G4",
+   "name": "Red River Bend"
+  }
+ },
+ "key": "dustara",
+ "bounds": [
+  0,
+  0,
+  240,
+  210
+ ]
+}

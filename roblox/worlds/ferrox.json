@@ -1,0 +1,2595 @@
+{
+ "legend": {
+  "P": "road / plaza",
+  "B": "building",
+  "G": "rust-grass (wild Alienmon live here)",
+  "W": "coolant water",
+  "K": "catwalk / plate bridge / rails",
+  "F": "farm plot",
+  "X": "solid edge (scrap heap, junk cliff, iron wall)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, yards)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the road)"
+ },
+ "scenes": {
+  "B6": {
+   "buildings": [
+    {
+     "name": "Rustvale Recovery Bay",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "bay"
+    },
+    {
+     "name": "Rustvale Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Grub's Workshop:",
+     "required": false,
+     "fw": 9,
+     "fh": 7,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Rustvale Works Office:",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 4,
+     "r1": 5,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Scrap Stew Canteen:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 4,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Great Gear",
+   "role": "the heart of Rustvale (game section 030, \"shanty town of shacks and converted rail cars\"). Healing, shopping, Grub's Workshop and the town's centerpiece. People and beats here: the **Watchman** (\"Helix suits were sniffing around the crane yard last night\"), the **Old Welder** who points the way to H",
+   "id": "B6",
+   "name": "Rustvale Square"
+  },
+  "B7": {
+   "buildings": [
+    {
+     "name": "Eight family homes,",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Tinker Lane Post:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Water Reclaimer:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Robot Yard",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 1,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "X",
+     "P",
+     "D",
+     "B"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 13,
+     "b": 16,
+     "to": "C7",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Old Locomotive",
+   "role": "the busy residential street between the spaceport and the square (game section 505: \"Rustvale Lane Homes are built from old boilers. Warm in winter, toasty in summer!\"). A **kid** here is building a robot from spare parts (\"It doesn't move yet. Or ever.\"). The neighbour points west to the Recovery B",
+   "id": "B7",
+   "name": "Rustvale Lane Homes"
+  },
+  "B8": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 12,
+     "fh": 12,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Relay Gate",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Shed:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 3,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Weigh Station:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Signal box:",
+     "required": false,
+     "fw": 3,
+     "fh": 3,
+     "r0": 5,
+     "r1": 5,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 4,
+   "x": 210,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "K",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A8",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C8",
+     "kind": "path"
+    }
+   ],
+   "role": "where the player arrives on Ferrox (game section 029). The **gate guard** (\"Mind the rails, the ore carts don't stop for anyone\"), the **porter** (\"Everything that lands here gets weighed, stamped and argued over\") and a **traveller** pointing west to Rustvale stand here. Beside the pad stands the *",
+   "id": "B8",
+   "name": "Ferrox Spaceport & Gate Plaza (the arrival)"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Signal Mast",
+   "role": "where Rustvale ends and the Scrap Route begins (game section 485). The first rust-grass and the first trainers: **Rail Hand Bisa** and **Scrapper Jiora**. A **scavenger** (\"Alienmon love hiding in the scrap\") and a **hauler** whose ore cart has thrown a wheel for the third time this week.",
+   "id": "B5",
+   "name": "Scrapyard Crossing"
+  },
+  "A6": {
+   "buildings": [
+    {
+     "name": "The First Shell",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Fortune Teller's Caravan:",
+     "required": false,
+     "fw": 7,
+     "fh": 4,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 3,
+   "x": 150,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    }
+   ],
+   "role": "Rustvale's older, quieter quarter of tinkers and traders (game section 506). People here: a **junk dealer** (\"One Linker's trash is another Linker's treasure. Mostly it's just trash\"), a **shopper** who came for a bolt and left with a jetpack, an **ore trader** (\"Helix wants all of it\") and a **fort",
+   "id": "A6",
+   "name": "Rustvale Quiet Court"
+  },
+  "A7": {
+   "buildings": [
+    {
+     "name": "Salvage Shop:",
+     "required": false,
+     "fw": 10,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Engine Garage:",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 4,
+     "r1": 5,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Grub's Stall:",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Market stalls:",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Tool Smithy:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 180,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "D",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "P",
+     "D",
+     "D"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A8",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Magnet Crane",
+   "role": "Rustvale's noisy trading district, where salvage is bought, sold and fixed. Homes of the **Salvage Shop** (\"We don't sell this stuff. We just admire it. Mostly.\") and the **Engine Garage** (the mechanic says Volt-types are great at jump-starting engines; his apprentice is only allowed to hand over w",
+   "id": "A7",
+   "name": "Junk Market & Engine Row"
+  },
+  "A8": {
+   "buildings": [
+    {
+     "name": "Hank's Hangar",
+     "required": false,
+     "fw": 20,
+     "fh": 9,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Launch Rails",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Control Shack:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Fuel tanks:",
+     "required": false,
+     "r0": 2,
+     "r1": 2,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 210,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "S",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "D",
+     "K",
+     "K",
+     "P",
+     "K",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    }
+   ],
+   "role": "Keeper Hank Briggs's own yard. In his big hangar he has kept **Nana Wren's old starship** safe for years (small, round, cream, with pink engines and a bubble cockpit). After the player wins the first Signal Shard, Hank recognises the badge on their jacket (\"R.B. No. 1\"), gives them something of Nana",
+   "id": "A8",
+   "name": "Hank's Hangar & Launch Yard"
+  },
+  "A5": {
+   "buildings": [
+    {
+     "name": "The Giant Crane",
+     "required": false,
+     "r0": 1,
+     "r1": 2,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Overlook Deck:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Crane Operator's Bunk:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Jammed crane",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Helix scout spot",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 3,
+     "r1": 3,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "L",
+     "L",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "S",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "S",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "Hank's crane yard on the hill above the Crossing (game section 489). Two story beats happen here: in **M05 \"Sparks on Ferrox\"** the player sees **Helix scouts** in the crane yard (they flee), and in side quest **S21 \"Crane Yard Brawl\"** Hank asks you to beat **three junkers** who keep jamming his cr",
+   "id": "A5",
+   "name": "Crane Overlook (the Crane Yard)"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "L",
+     "L",
+     "S",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C7",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Great Shell",
+   "role": "the wide flat salvage field south of town where crews cut up crashed seedpod shells (game section 494). A **hiker** (\"Tall rust-grass is where the wild ones hide\") and a **drifter** stand here. Trainers: **Rail Hand Riath** and **Scrapper Rior**. A huge crashed seedpod being salvaged is the place wh",
+   "id": "C6",
+   "name": "Salvage Flats"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "L",
+     "W",
+     "K",
+     "D",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "S",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    }
+   ],
+   "landmark": "Coolant Pond",
+   "role": "a dead-end pond of glowing teal coolant below the Crossing (game section 490). Side quest **S22 \"Forgemaul Sighting\"**: a scrapper says a Forgemaul has been hammering down by Coolant Pond at night and nobody has caught one. Trainers: **Miner Sos** and **Rail Hand Pudra**. A treasure stash on a scrap",
+   "id": "C5",
+   "name": "Coolant Pond"
+  },
+  "C7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "B",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "F",
+     "D",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 13,
+     "b": 16,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C8",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Windpump",
+   "role": "the farms that feed Rustvale (game section 507). A **farmer** (\"Turnips grow tough in Ferrox soil. Tough enough to dent a wrench!\" and \"The Scrapyard Dome is right next door. Noisy neighbours!\") and a **farm kid** whose goats eat tin cans. Wild **Gleamgrub** live in the drift grass here (the one Gru",
+   "id": "C7",
+   "name": "Rustvale Farmstead"
+  },
+  "C8": {
+   "buildings": [],
+   "storySpots": 7,
+   "x": 210,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "K",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "P",
+     "K",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "S",
+     "S",
+     "D",
+     "P",
+     "S",
+     "S"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C7",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    }
+   ],
+   "role": "the oldest corner of Rustvale, a row of railcar homes on dead sidings, and the **Iron Orphans' yard**: in the ARC **\"The Iron Orphans\"**, junkyard Alienmon abandoned by Helix test crews are rehomed in Rustvale (four of them). The yard has four kennels built from oil drums and crates where they end u",
+   "id": "C8",
+   "name": "Railcar Row & Orphan Yard"
+  },
+  "B4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "G",
+     "D",
+     "X",
+     "X"
+    ],
+    [
+     "W",
+     "G",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "G",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "W",
+     "T",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3, a plate bridge over the coolant channel",
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "role": "the junction west of town where the main road to the Relay Tower meets the railyards (game section 487). Thick coolant pipes and a glowing channel run through it. Trainers: **Miner Skomi** and **Rail Hand Brura**.",
+   "id": "B4",
+   "name": "Coolant Fork"
+  },
+  "B3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "T",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the base of the **Ferrox Relay Tower**, the first Keeper's trial (game section 502). Old folk say Hank Briggs \"runs the tower at the end of Furnace Ridge\". A **furnace worker** (\"The heat up here peels paint off ships\") and a **guard** (\"Ferrox Tower is just ahead. Hank Briggs is the Keeper. Good lu",
+   "id": "B3",
+   "name": "Ferrox Relay Tower (Furnace Ridge)"
+  },
+  "A4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "G",
+     "T",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "T",
+     "L",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "D",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    }
+   ],
+   "role": "a narrow gully between scrap mountains below the crane yard (game section 947). Trainers: **Rail Hand Skorin** and **Scrapper Brais**.",
+   "id": "A4",
+   "name": "Crane Gully"
+  },
+  "A3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "L",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "G",
+     "G",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z3",
+     "kind": "path"
+    }
+   ],
+   "role": "a surprising green hollow where hardy trees grow right through old gears (game section 497). A **wanderer** (\"Trees growing right through old gears. Isn't it wonderful?\" and \"Swarm-types build nests in the hollow pipes\") and a **picnicker** (\"Crane Overlook is too windy for lunch. This spot is perfe",
+   "id": "A3",
+   "name": "Scrap Hollow Grove"
+  },
+  "Z3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the high point of the scrap wilds (game section 919): a colossal **throne welded from junk** on a mound, the seat of Ferrox's legend **\"The Iron Giant\"**, a Forgemaul that forges at midnight. Trainers: **Miner Flian** and **Rail Hand Don**. Rare Alloy-types.",
+   "id": "Z3",
+   "name": "Junkyard Throne"
+  },
+  "Z5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the entrance to **Deepcut Mine**, an optional three-floor mine with a rare reward at the bottom (game section 481). A **miner** (\"Grab a helmet if you've got one\") and a **rail hand** (\"The old cart rails go all the way down. Don't ride them. Trust me.\").",
+   "id": "Z5",
+   "name": "Deepcut Mine Entrance"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "K",
+     "K",
+     "P",
+     "K",
+     "X"
+    ],
+    [
+     "K",
+     "K",
+     "T",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "K",
+     "K",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "T",
+     "K",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "K",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D4",
+     "kind": "path"
+    }
+   ],
+   "role": "the hub of the old railyards (game section 486). Many tracks, wagons and points. Trainers: **Scrapper Laisa** and **Miner Cedo**.",
+   "id": "C4",
+   "name": "Railyard Junction"
+  },
+  "C3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "K",
+     "K",
+     "K"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "G",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "S",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "role": "a long dusty siding of abandoned wagons leading west to the Back Lot (game section 946). Trainers: **Miner Krone** and **Rail Hand Skaira**.",
+   "id": "C3",
+   "name": "Back Lot Siding"
+  },
+  "C2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "S",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the dead end where Rustvale's junk \"goes to sleep. Some of it snores.\" (game section 495). A **scrapper** notices \"that door over there used to be locked\", and a **mechanic** points back to the junction. The door is the way into the **Helix Secret Lab** (game section 496).",
+   "id": "C2",
+   "name": "Rustvale Back Lot (and the hidden Helix lab door)"
+  },
+  "D4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "K",
+     "K",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "K",
+     "K",
+     "K",
+     "K",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "G",
+     "G",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    }
+   ],
+   "role": "a long slope of compacted junk falling away south of the railyard (game section 488). One-way ledges make it quicker to go down than up. Trainers: **Rail Hand Ciolo** and **Scrapper Zulan**.",
+   "id": "D4",
+   "name": "Scrap Slope"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "G",
+     "T",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "T",
+     "G",
+     "D",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "P",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E5",
+     "kind": "path"
+    }
+   ],
+   "role": "a zig-zag road between scrap cliffs that drops into the Railcar Maze (game section 948). Trainers: **Scrapper Fak** and **Miner Thumi**.",
+   "id": "D5",
+   "name": "Junk Switchback"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "P",
+     "P",
+     "X",
+     "S"
+    ],
+    [
+     "X",
+     "P",
+     "X",
+     "X",
+     "X",
+     "P"
+    ],
+    [
+     "X",
+     "P",
+     "X",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "T",
+     "P",
+     "P",
+     "X",
+     "T"
+    ],
+    [
+     "X",
+     "S",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F5",
+     "kind": "path"
+    }
+   ],
+   "role": "a graveyard of railcars stacked two high into a natural maze (game section 491). Corridors twist between them, with dead ends, hidden items and trainers waiting round corners: **Rail Hand Driori** and **Scrapper Chiol**. A **treasure chest** waits in a dead end.",
+   "id": "E5",
+   "name": "Railcar Maze"
+  },
+  "F5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "D",
+     "L",
+     "L"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "T",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a dead-end ruin of a huge old foundry (game section 920), now home to tough wild Alloy-types. Trainers: **Rail Hand Zine** and **Scrapper Var**.",
+   "id": "F5",
+   "name": "Abandoned Foundry"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "G",
+     "K",
+     "G",
+     "W",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "K",
+     "P",
+     "K",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "K",
+     "G",
+     "T",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    }
+   ],
+   "role": "scrap islands in the glowing coolant reservoir, joined by plate bridges (game section 881). Trainers: **Rail Hand Butis** and **Scrapper Vias**.",
+   "id": "E6",
+   "name": "Reservoir Islands"
+  },
+  "E7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "B",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "K",
+     "K",
+     "K",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "L",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "D7",
+     "kind": "path"
+    }
+   ],
+   "role": "the big coolant reservoir that feeds Rustvale's pipes (game section 880). A **pipe fitter** says it's safe to skiff across, mostly, and not to drink it. Trainers: **Miner Nodo** and **Rail Hand Pair**. The road north climbs to the Scrapyard Dome.",
+   "id": "E7",
+   "name": "Coolant Reservoir"
+  },
+  "D7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    }
+   ],
+   "role": "Ferrox's stadium plaza (game section 476): \"The Scrapyard Dome is built from old train cars. Loudest arena in Rustvale!\" A **fan** points to the lobby through the iron gate, a **scrapper** says every bolt came from the junk heaps, even the seats, and a **snack trader** sells grilled corn on a stick.",
+   "id": "D7",
+   "name": "Scrapyard Dome"
+  }
+ },
+ "key": "ferrox",
+ "bounds": [
+  30,
+  -30,
+  240,
+  180
+ ]
+}

@@ -7,6 +7,7 @@ local CollectionService = game:GetService("CollectionService")
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local Species = require(Shared.Data.Species)
 local Encounters = require(Shared.Data.Encounters)
+local EncounterAreas = require(Shared.Data.EncounterAreas)
 local Growth = require(Shared.Growth)
 local Battle = require(Shared.BattleEngine)
 
@@ -15,6 +16,7 @@ local WorldBuilder = require(script.Parent.WorldBuilder)
 local StoryService = require(script.Parent.StoryService)
 local Townsfolk = require(script.Parent.Townsfolk)
 local LinkerService = require(script.Parent.LinkerService)
+local WorldService = require(script.Parent.WorldService)
 
 WorldBuilder.build()
 
@@ -55,7 +57,15 @@ local function startWild(player, area)
 	local alive = false
 	for _, m in ipairs(d.party) do if m.hp > 0 then alive = true end end
 	if not alive then return end
+	-- area: a planet key (its whole pool) or a web-game section id (that section's own walk table)
 	local a = Encounters[area]
+	if not a and EncounterAreas[area] then
+		local pool = {}
+		for _, r in ipairs(EncounterAreas[area].walk) do
+			if r[5] ~= "night" then table.insert(pool, {name = r[1], min = r[2], max = r[3], weight = r[4]}) end
+		end
+		a = {pool = pool}
+	end
 	if not a or #a.pool == 0 then return end
 	local e = weightedPick(a.pool, rng)
 	local foe = Growth.newMon(e.name, rng:NextInteger(e.min, e.max), rng)
@@ -101,6 +111,17 @@ local function endBattle(player, result, b)
 		DataService.healAll(player)
 		local char = player.Character
 		local bay = CollectionService:GetTagged("RecoveryBay")[1]
+		-- on another planet: the Recovery Bay door of the world you're in
+		local here = player:GetAttribute("World")
+		if here and here ~= "dustara" then
+			for _, door in ipairs(CollectionService:GetTagged("ServiceDoor")) do
+				if door:GetAttribute("Service") == "heal" and door:IsDescendantOf(workspace.Worlds[here]) then
+					bay = nil
+					if char then char:PivotTo(door.CFrame * CFrame.new(0, 0, 6) + Vector3.new(0, 1, 0)) end
+					break
+				end
+			end
+		end
 		if char and bay then char:PivotTo(bay.CFrame + Vector3.new(0, 4, 0)) end
 		Notice:FireClient(player, {"You rushed back to the Recovery Bay.", "Your Alienmon are healed."})
 	end
@@ -213,10 +234,17 @@ LinkerService.init({
 	notice = function(player, lines) Notice:FireClient(player, lines) end,
 	say = StoryService.say,
 })
+WorldService.init({
+	DataService = DataService,
+	isBusy = function(player) return battles[player] ~= nil end,
+	notice = function(player, lines) Notice:FireClient(player, lines) end,
+	healAll = function(player) DataService.healAll(player) end,
+	openShop = function(player) LinkerService.openShop(player) end,
+})
 
 local function onPlayer(player)
 	DataService.load(player)
-	local function ready() task.wait(1); StoryService.playerReady(player) end
+	local function ready() task.wait(1); StoryService.playerReady(player); WorldService.playerReady(player) end
 	if player.Character then task.spawn(ready) end
 	player.CharacterAdded:Connect(function() task.spawn(ready) end)
 end

@@ -1,0 +1,2272 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building",
+  "G": "tall alpine grass (wild Alienmon live here)",
+  "W": "water",
+  "K": "boardwalk / bridge",
+  "F": "farm field / greenhouse bed",
+  "X": "solid edge (cliff, pines, ice wall, cloud drop)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "B2": {
+   "buildings": [
+    {
+     "name": "Summit Recovery Bay",
+     "required": true,
+     "fw": 11,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "bay"
+    },
+    {
+     "name": "Summit Supply Shop",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "shop"
+    },
+    {
+     "name": "Linker Lounge",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Summit Family Home",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "Three more homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "Porter's Rest caf\u00e9:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "X",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Meltwater Fountain",
+   "role": "the heart of Summit Town. Healing, shopping, the Linker Lounge where Ace Linkers swap advice before the Quorum, and the busiest homes on the mountain. Townsfolk here say \"The Quorum waits in four halls\" until M21. One home (the **Summit Family Home**) has an interior.",
+   "id": "B2",
+   "name": "Summit Lane Homes & Recovery Square"
+  },
+  "B1": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 12,
+     "fh": 12,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Hall:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Cargo Lift & Hangar:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Summit Beacon:",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Gate post:",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "D",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "S",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    }
+   ],
+   "role": "where the player's ship lands once the `rift` flag is set (after M19 \"Seal the Rift\"). First impression of the summit. Orra Venn's invitation (\"Come to the Summit\") is why you are here. A Summit guard at the gate says only Linkers with all eight Signal Shards ride the lift.",
+   "id": "B1",
+   "name": "Apex Spaceport (the arrival)"
+  },
+  "B3": {
+   "buildings": [
+    {
+     "name": "Quorum Archive",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Summit Post & Relay Office:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Climbers' Guild:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Summit Inn:",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the League Founding Star",
+   "role": "the civic centre. The **Quorum Archive** stands here (interior 425), and the Grand Stair climbs north toward the Great Telescope. South, the Switchback drops down the mountain. The plaza holds the monument to the founding of the Linker League (Duke Harrow wrote the anthem played that day).",
+   "id": "B3",
+   "name": "Summit Crossroads"
+  },
+  "B4": {
+   "buildings": [
+    {
+     "name": "Instrument Workshop:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Technicians' Bunkhouse:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Two observatory houses:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 3,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "T",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "S",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Array Ring",
+   "role": "the busy four-way crossing where the observatory district begins: north to the Summit Lift, east to the Apex Relay Tower, south to the farms. **Marisol Fenn** of the Quorum waits here before M20 (\"The Quorum waits in four halls. Are you ready?\"). Relay engineers and telescope technicians work on the",
+   "id": "B4",
+   "name": "Observatory Junction"
+  },
+  "A4": {
+   "buildings": [
+    {
+     "name": "Summit Lift Station",
+     "required": false,
+     "fw": 12,
+     "fh": 12,
+     "r0": 0,
+     "r1": 2,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Apex Library",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 3,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Lift Keeper's Hut:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "B",
+     "B",
+     "S",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    }
+   ],
+   "role": "the way to the Quorum. The **Summit Lift station** takes you up the mountain to the **Observatory Halls** (interiors 147\u2013150). The **Apex Library** (interior 152) stands beside it; Dr. Vashti gives **S101 \"Star Chart\"** there after M21. **Sola** challenges you to the friendly rival match **R5** on t",
+   "id": "A4",
+   "name": "Summit Lift"
+  },
+  "A3": {
+   "buildings": [
+    {
+     "name": "The Telescope Gate",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Grand Stair:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Alignment node 1",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 2,
+     "r1": 2,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 1,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    }
+   ],
+   "role": "the final climb. Great flights of granite stairs rise to the **Telescope Gate**, the door of the **Great Telescope** (interior 151), where Prime Linker **Orra Venn** waits (M21). A Summit guard holds the gate until all four Quorum halls are won (\"Prime Linker Orra Venn bonded the very first Alienmon",
+   "id": "A3",
+   "name": "Summit Stairs"
+  },
+  "A2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "L",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Glacier Tongue",
+   "role": "a short wild stretch where the path bends around the tongue of a blue glacier, linking town to the quiet court and the stairs. Climbers train here; the first wild Alienmon of the summit live in the grass beside the ice.",
+   "id": "A2",
+   "name": "Glacier Bend"
+  },
+  "A1": {
+   "buildings": [
+    {
+     "name": "Stargazing Dome:",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Stargazer Cottage",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 3,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Seven homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "The Orrery Garden",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 0,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "G",
+     "D",
+     "B",
+     "D",
+     "B",
+     "S"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    }
+   ],
+   "role": "a quiet, older neighbourhood of astronomers and retired Linkers, with a public stargazing dome, the **Telescope Room** (interior 424), and the **Stargazer Cottage** (interior 871).",
+   "id": "A1",
+   "name": "Stargazer Quiet Court"
+  },
+  "C3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "T",
+     "D",
+     "G",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "T",
+     "P",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 13,
+     "b": 16,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "role": "a zig-zag road down the mountainside below the Crossroads, with one-way ledges you can hop down to take shortcuts. Route trainers wait on the bends.",
+   "id": "C3",
+   "name": "Summit Switchback"
+  },
+  "C2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "D",
+     "G"
+    ],
+    [
+     "K",
+     "K",
+     "P",
+     "W",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "K",
+     "P",
+     "W",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "bridge"
+    }
+   ],
+   "role": "a cold, clear mountain lake under the town cliffs. Ice fishing, a boathouse and a calm place between routes. Water Alienmon of the summit live on its edges.",
+   "id": "C2",
+   "name": "Meltwater Tarn"
+  },
+  "C1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "L",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "B",
+     "K"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "sheltered snowy hollows full of weather stations, instrument huts and listening dishes. A stair leads down to the Tarn Islands.",
+   "id": "C1",
+   "name": "Instrument Hollows"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "B",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "B",
+     "P",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 13,
+     "b": 16,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the farms that feed the summit: long frost-glazed greenhouses, terraced snow-crop beds, a seed store and farm chalets.",
+   "id": "C4",
+   "name": "Summit Farmstead"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "T",
+     "D",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "S",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    }
+   ],
+   "role": "the summit's Relay Tower, the oldest structure on the mountain. Inside is the **Relay Tower Trial Floor** (interior 428), guarded by the apprentices **Bram** and **Ines**, and at the top the **Relay Tower Summit Room** (interior 429), the League's broadcast room. After M21 this is where Orra Venn an",
+   "id": "B5",
+   "name": "Apex Relay Tower"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "L",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    }
+   ],
+   "role": "a hidden, still grove of ancient snow-pines and tall ice crystals behind the tower. Rare wild Alienmon live here. A hidden stair leads north to the Hall of Champions Plaza (open after M21).",
+   "id": "B6",
+   "name": "Summit Secret Grove"
+  },
+  "A6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "D",
+     "P",
+     "L",
+     "D"
+    ],
+    [
+     "D",
+     "G",
+     "P",
+     "P",
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "G",
+     "L",
+     "L",
+     "G",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the postgame shrine of the Linker League: an open-air hall of champion statues around a crystal fountain. After M21, the player's own name joins the champions here (the game handles the record; the image shows a blank plaque). Quorum rematch (**S100**, weekly) pilgrims gather here.",
+   "id": "A6",
+   "name": "Hall of Champions Plaza"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "X",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    }
+   ],
+   "role": "a wild crossroads beside a small tarn: east to the Grand Stadium, south to the Stargazer Overlook, west back to the farms. Route trainers and the first big wild zones of Part 2.",
+   "id": "C5",
+   "name": "Tarn Fork"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "B",
+     "B",
+     "B",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "P",
+     "L",
+     "L",
+     "P",
+     "D"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C7",
+     "kind": "path"
+    }
+   ],
+   "role": "the great stadium of the Linker League, where the League was founded and Duke Harrow's anthem was first played. Inside: the **Stadium Lobby** (interior 403) and the **Stadium Arena** (interior 404). The Stadium Host greets fans in the plaza.",
+   "id": "C6",
+   "name": "Summit Grand Stadium"
+  },
+  "C7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "D",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "D",
+     "L",
+     "D",
+     "B",
+     "B",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "D",
+     "T",
+     "D",
+     "P",
+     "D",
+     "L"
+    ],
+    [
+     "G",
+     "D",
+     "S",
+     "P",
+     "G",
+     "L"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the stadium's service yard: plough sheds, a relay dish and a snug maintenance hut. **Story:** after M19, Helix signatures are showing up in the wild. The hut's door does not lead into a hut at all: it drops into the **Apex Helix Hideout** (interior 869), where a Helix remnant crew is hiding out on t",
+   "id": "C7",
+   "name": "Summit Maintenance Hut"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "G",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "D6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E5",
+     "kind": "path"
+    }
+   ],
+   "role": "the best view on the mountain, over the cloud sea and down to Tarn Waters. Astronomers come here at dusk. A ridge trail leads east to Telescope Ridge; a stone stair drops south to the lower lake.",
+   "id": "D5",
+   "name": "Stargazer Overlook"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "D",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "S"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "G",
+     "L",
+     "D"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a narrow ridge lined with a row of old telescopes and small domes, a dead end with a reward. **S99 \"Telescope Alignment\":** alignment node 2 stands at the far end of the ridge.",
+   "id": "D6",
+   "name": "Telescope Ridge"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "W",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "W",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "K",
+     "K",
+     "K",
+     "B"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a wide, still lower lake under the overlook, crossed by causeways and stepping islands. Water Alienmon and a fisher's hut. A dead end with treasure.",
+   "id": "E5",
+   "name": "Tarn Waters"
+  },
+  "D1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "D",
+     "P",
+     "W",
+     "X"
+    ],
+    [
+     "W",
+     "L",
+     "K",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "L",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "K",
+     "K",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "W",
+     "W",
+     "G",
+     "W"
+    ],
+    [
+     "X",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "a lake of small snowy islands below the Instrument Hollows, joined by stepping stones and footbridges. Quiet, cold and pretty; a dead end with a hidden item.",
+   "id": "D1",
+   "name": "Tarn Islands"
+  },
+  "Z4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "T",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Y4",
+     "kind": "path"
+    }
+   ],
+   "role": "a long snowy stair climbing above the lift station toward the high observatories. Windy, steep and wild.",
+   "id": "Z4",
+   "name": "Terrace Stair"
+  },
+  "Y4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": -60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "G",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "B",
+     "P",
+     "P",
+     "P",
+     "P",
+     "S"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "X4",
+     "kind": "path"
+    }
+   ],
+   "role": "a high terrace of small research domes where astronomers once worked through the night; half of them are snowed in now. **S99:** alignment node 3 stands here.",
+   "id": "Y4",
+   "name": "Observatory Terrace"
+  },
+  "X4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": -90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the mouth of the **Icefall Cave**, an optional three-floor ice cave inside the summit, with rare Crystal and Gravity Alienmon and treasure at the bottom.",
+   "id": "X4",
+   "name": "Icefall Cave Entrance"
+  }
+ },
+ "key": "apex",
+ "bounds": [
+  0,
+  -90,
+  210,
+  150
+ ]
+}

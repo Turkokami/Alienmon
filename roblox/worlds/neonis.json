@@ -1,0 +1,2192 @@
+{
+ "legend": {
+  "P": "walkway / plaza",
+  "B": "building",
+  "G": "neon grass (wild Alienmon live here)",
+  "W": "canal water",
+  "K": "footbridge / skybridge / dock",
+  "F": "hydroponic beds or rooftop farm rows (not walkable)",
+  "X": "solid edge (tower wall, rail over a drop, glass barrier)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, planters, stalls)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the walkway)"
+ },
+ "scenes": {
+  "B3": {
+   "buildings": [
+    {
+     "name": "Neonis Recovery Bay",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "kind": "bay"
+    },
+    {
+     "name": "Volt Mart",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "shop"
+    },
+    {
+     "name": "Holo Billboard Tower:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    },
+    {
+     "name": "Charge & Go kiosk:",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "r0": 4,
+     "r1": 4,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Four city homes",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Record Shop \"spin\" front:",
+     "required": false,
+     "fw": 6,
+     "fh": 4,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 3,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Equalizer Fountain",
+   "role": "the heart of Neonis (section 063). Healing, shopping and the brightest street in the system. The Technician stands here and starts **S53 \"Glitchbug Outbreak\"** (a crashed Helix shuttle has burst open in the Arcade District). The Courtroom's square is up the grand stairs, and Noodle Row is down the s",
+   "id": "B3",
+   "name": "Neon Boulevard"
+  },
+  "B2": {
+   "buildings": [
+    {
+     "name": "The Starport Stage",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "r0": 1,
+     "r1": 2,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Terminal Lounge:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Info Kiosk:",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Skybridge:",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Observation rail:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 3,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "D",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "P",
+     "S",
+     "P",
+     "P",
+     "T",
+     "K"
+    ],
+    [
+     "X",
+     "D",
+     "T",
+     "S",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "section 062, the city's grand floating arrival deck, hanging over the city canyon with the **purple ringed gas giant** filling the sky beyond the rails. **Main quest M09 \"Static on the Line\"** starts here: **Dr. Imogen Vashti** stands on the deck (\"You made it to Neonis! Kit's up on the highest roof",
+   "id": "B2",
+   "name": "Neonis Starport (the floating deck)"
+  },
+  "B1": {
+   "buildings": [
+    {
+     "name": "The Landing Ring",
+     "required": false,
+     "fw": 14,
+     "fh": 14,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Customs & Arrivals hall:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Control Tower:",
+     "required": false,
+     "fw": 5,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Cargo lift:",
+     "required": false,
+     "r0": 1,
+     "r1": 2,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 3,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "B",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    }
+   ],
+   "role": "section 666, where the player's ship lands and leaves for Dustara and the other worlds. The Dock Tech (\"Ships land right on the neon pads\") and a Traveller (\"I came for the arcades...\") stand here.",
+   "id": "B1",
+   "name": "Neonis Spaceport (the arrival)"
+  },
+  "B4": {
+   "buildings": [
+    {
+     "name": "Eight apartment homes",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Corner Store:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Laundromat:",
+     "required": false,
+     "fw": 6,
+     "fh": 4,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Capsule Hotel:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "P",
+     "T",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Mural Wall Park",
+   "role": "section 662, the busy residential street of \"little apartments with big glowing signs\". Two street trainers wait here (**Coder Oz** and **Raver Corin**). A Kid says his window faces a giant sign: \"It's always daytime in my room!\"",
+   "id": "B4",
+   "name": "Neonis Lane Homes"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Holo Traffic Spire",
+   "role": "section 643, where the core ends and the grid begins. First neon grass and first proper trainers (**Courier Bo**, **Raver Suri**). Four ways meet: the Quiet Court north, the Farmstead Edge south, the Lane Homes west, and the road east to Signal Junction and the Voltspire.",
+   "id": "B5",
+   "name": "Neon Crossroads"
+  },
+  "A3": {
+   "buildings": [
+    {
+     "name": "Neonis Courtroom",
+     "required": false,
+     "fw": 16,
+     "fh": 9,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Vashti's Pulse Lab",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 2,
+     "r1": 3,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    },
+    {
+     "name": "Linker League Records Office:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Holo Archive kiosk:",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "r0": 3,
+     "r1": 3,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "D",
+     "P",
+     "P",
+     "P",
+     "P",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Signal Arch",
+   "role": "the city's civic square above Neon Boulevard. It holds the **Neonis Courtroom** (section 170, \"the Linker League courtroom on Neon Boulevard\"), where **M19b \"Homecoming\"** plays **Director Thorne's trial** (Strand testifies, Dr. Vashti confesses in public, Thorne pleads guilty). It also holds **Dr. ",
+   "id": "A3",
+   "name": "Linker League Square (new)"
+  },
+  "A4": {
+   "buildings": [
+    {
+     "name": "Four apartment towers",
+     "required": false,
+     "fw": 7,
+     "fh": 6,
+     "kind": "hall"
+    },
+    {
+     "name": "Night Market Laundry & Snack:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 1,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "X",
+     "X",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "L",
+     "L",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "L",
+     "L",
+     "P",
+     "G",
+     "B"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Hover Skate Bowl",
+   "role": "the high-rise neighbourhood: apartment towers (the **Neonis Apartment** interior 192, home of the Late-Night Coder who says every screen is tuned to DJ Static's channel), a skate park, and the Night DJ's flat (folk inside house 176: \"DJ Static lives three towers over.\"). A good place for townsfolk a",
+   "id": "A4",
+   "name": "Tower Flats (new)"
+  },
+  "A5": {
+   "buildings": [
+    {
+     "name": "The Glow Clock Garden",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Six older homes",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 1,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    }
+   ],
+   "role": "section 663, \"the only dark spot in the city\". Older, lower houses around a dim garden where you can actually see the stars. An Old Resident and a Cat Owner live here. It is a breathing space between the noise.",
+   "id": "A5",
+   "name": "Neonis Quiet Court"
+  },
+  "C3": {
+   "buildings": [
+    {
+     "name": "The Noodle Bar",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "The Recording Studio",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Six market stalls",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Two homes",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "L",
+     "L",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Lantern Steps",
+   "role": "the food and music street below Neon Boulevard. It holds the **Noodle Bar** (section 657, the Noodle Chef: \"Spicy, sweet, or extra glowing?\") and the **Recording Studio** (section 656, the Producer records Sonic-type songs). It is where DJ Static's fans hang out, and it is lively and steamy.",
+   "id": "C3",
+   "name": "Noodle Row Night Market (new)"
+  },
+  "C4": {
+   "buildings": [
+    {
+     "name": "The Neon Megadome",
+     "required": false,
+     "r0": 2,
+     "r1": 2,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Fan Plaza",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Skiff Dock",
+     "required": false,
+     "r0": 5,
+     "r1": 5,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Merch kiosk",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "P",
+     "L",
+     "L",
+     "L",
+     "L",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "D",
+     "D"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "role": "section 635, the city's battle stadium plaza. The Megadome holds tournaments (Lobby 636, Battle Floor 637). Fans, a Raver and the **Snack Trader** (\"Glow pops! Get your glow pops!\") stand outside. On its south canal, a skiff dock takes the player to the **Canal Basin** (Part 2).",
+   "id": "C4",
+   "name": "Neon Megadome"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "P",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "F",
+     "F",
+     "D",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Grow-Light Silo",
+   "role": "section 664, the city's food edge: hydroponic farms \"growing glowing lettuce under the city lights\", and the Farm Kid's **glow sheep** pens (the pens are drawn empty; the game adds any animals). A Farmer notes that the Megadome next door is very noisy at night.",
+   "id": "C5",
+   "name": "Neonis Farmstead Edge"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "T",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 644, the grid's main crossroads. Four ways split: north to the Skyline Overlook, east to the Voltspire, south down Bassline Ramp to the canals, west back to the core. The signal is strongest here: glitch crystals sprout from cracks, and a **Pirate Radio relay dish** (Chapter 7 arc: help Stat",
+   "id": "B6",
+   "name": "Signal Junction"
+  },
+  "B7": {
+   "buildings": [],
+   "storySpots": 3,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "F",
+     "L",
+     "L",
+     "F",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "F",
+     "S",
+     "P",
+     "F",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 659, the base of the **Voltspire**, Neonis's Relay Tower and DJ Static's Keeper trial. A Fan (\"The Relay Tower crackles with lightning\"), a Tower Guard (\"Bring a Gravity-type or something that grounds them!\") and a Raver dancing to the tower's pulse stand here. In Act 3, **S102 \"The Keepers'",
+   "id": "B7",
+   "name": "Voltspire Plaza"
+  },
+  "A6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "S"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 647, a high terrace with the best view of the city: the Voltspire to the east, the Megadome glowing to the south-west, and the ringed gas giant. **S52 \"Lost Signal\"**: the first of the three rooftop antennas to retune stands here. A **stairway down to the Arcade Underground** (pocket 926) op",
+   "id": "A6",
+   "name": "Skyline Overlook"
+  },
+  "Z6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 639, the old service yard where the city's abandoned transit tunnels begin. A Courier warns \"Dark and full of old wires!\" and a Coder is fixing the tunnel signs (\"They keep saying ERROR instead of EXIT\"; draw the signs blank). It leads down to the **Undercity Tunnels** (3 floors), an optiona",
+   "id": "Z6",
+   "name": "Undercity Tunnel Entrance"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "K",
+     "K",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "T",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 646, a long terraced ramp of street-speaker plazas stepping down from the grid to the canal district. Each terrace thumps with bass from speaker stacks. Ledges let you hop **down** fast but not back up.",
+   "id": "C6",
+   "name": "Bassline Ramp"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "W"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 645, where the city meets its canals and three ways split: west to the Glowgarden Hideaway, east over a footbridge to the Helix Front Office, south along the water to Canal Quay. Wild water and Volt Alienmon (Bubblorca, Clawfort, Goozilla, plus the grid's Volt types).",
+   "id": "D6",
+   "name": "Canal Fork"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "S",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "F",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "F",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 654, a secret garden courtyard tucked behind the canal: \"Plants that glow like neon signs! Rare Alienmon nap under the bright leaves.\" A Gardener and a Visitor (\"Shhh, keep it a secret!\") are here. A rusty **fire-escape ladder** climbs to the **Rooftop Billboards** (pocket 925), the highest ",
+   "id": "D5",
+   "name": "Glowgarden Hideaway"
+  },
+  "D7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "K",
+     "D",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "D",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "section 652, Helix's polite public face in Neonis: a grey corporate office across the footbridge. The Receptionist says \"Please take a number. The lab in the back is for staff only. Supposedly.\" A Visitor came to complain about the noise. Behind the office is the **Neonis Helix Lab** (653). Helix al",
+   "id": "D7",
+   "name": "Helix Front Office"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "K",
+     "W"
+    ],
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "T",
+     "K",
+     "W"
+    ],
+    [
+     "D",
+     "B",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "B",
+     "G",
+     "P",
+     "P",
+     "K",
+     "W"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "S",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F6",
+     "kind": "path"
+    }
+   ],
+   "role": "section 648, the working waterfront: canal-side lofts, a boat shop, a second **Pirate Radio relay dish** on a loft roof, and fishing spots.",
+   "id": "E6",
+   "name": "Canal Quay"
+  },
+  "F6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "S",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "F7",
+     "kind": "path"
+    }
+   ],
+   "role": "section 651, the media square where **DJ Static's show** broadcasts from. Static's station was the first to broadcast the crater pulse, and Helix tried to buy it. The third **Pirate Radio relay dish** is here (in the story arc, the last fixed dish plays Thorne's voice: \"Phase Three begins when the e",
+   "id": "F6",
+   "name": "Broadcast Plaza"
+  },
+  "F7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "X",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "G",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "G",
+     "S"
+    ],
+    [
+     "B",
+     "G",
+     "L",
+     "P",
+     "T",
+     "B"
+    ],
+    [
+     "B",
+     "G",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "G7",
+     "kind": "path"
+    }
+   ],
+   "role": "section 066, the Arcade District: narrow glowing alleys of game halls, claw machines and snack stands. **S51 \"Glitch Hunt\"**: catch Glitchbugs here for the Technician. **S53 \"Glitchbug Outbreak\"**: a **crashed Helix shuttle** lies in a yard with its cargo hold burst open, and loose Glitchbugs are sc",
+   "id": "F7",
+   "name": "Arcade Alleys"
+  },
+  "G7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 180,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "S",
+     "K",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "section 650, a long canal that \"fizzes with Volt energy\" (a Boater warns not to dip your toes). A Fisher \"mostly catches glowing boots\". A skiff dock takes you to the **Canal Islands** (pocket 896). Wild: Amplion, Bubblorca, Clawfort, Filamaw, Goozilla, Quartzle and the grid's Volt types.",
+   "id": "G7",
+   "name": "Static Canal"
+  }
+ },
+ "key": "neonis",
+ "bounds": [
+  0,
+  -30,
+  210,
+  210
+ ]
+}

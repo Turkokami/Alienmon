@@ -1,0 +1,2805 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building",
+  "G": "ember grass (wild Alienmon live here)",
+  "V": "lava (solid)",
+  "W": "warm spring or cooling water",
+  "K": "catwalk / trestle / iron bridge",
+  "F": "farm field (not walkable)",
+  "R": "rail line (solid, cross only at drawn crossings)",
+  "X": "solid edge (basalt cliff, slag, rock wall)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot, treasure, hidden entrance)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "B3": {
+   "buildings": [
+    {
+     "name": "Cinder Hollow Recovery Bay",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "bay"
+    },
+    {
+     "name": "Cinder Hollow Outfitters",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "shop"
+    },
+    {
+     "name": "Miners' Canteen",
+     "required": false,
+     "fw": 12,
+     "fh": 7,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Fire Warden Station:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 5,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Assay Office:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 4,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "V",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the First Lamp",
+   "sections": [
+    "082"
+   ],
+   "role": "the heart of Pyros. Healing, shopping, the canteen and the town's centerpiece. Quest givers and story: the **Miner** who later gives S71 Ember Rain passes through here; the **Ash walker** folk NPC tells of the crater's light (\"The crater's light still flickers after all these years.\"); the town boar",
+   "id": "B3",
+   "name": "Cinder Hollow Center"
+  },
+  "B2": {
+   "buildings": [
+    {
+     "name": "Eight family homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Ember Market",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Ember Lamp Workshop:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Parcel Lift Post:",
+     "required": false,
+     "fw": 5,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "X",
+     "P",
+     "D",
+     "B"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A2, up a basalt ramp",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C2, down basalt steps",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Miner's Memorial",
+   "sections": [
+    "696"
+   ],
+   "role": "the busy residential street between the spaceport and the centre, with an open-air market. Townsfolk: miners' families, a cinder kid, the lamplighter. A lore NPC by the memorial talks about the old collapse and how the town relit the First Lamp.",
+   "id": "B2",
+   "name": "Cinder Hollow Lane Homes & Ember Market"
+  },
+  "B1": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 12,
+     "fh": 12,
+     "r0": 1,
+     "r1": 3,
+     "c0": 1,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Relay Gate",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Hall:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Cargo Shed:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Heat Beacon:",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "V",
+     "V",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "V",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "L",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "S",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "V",
+     "D",
+     "P",
+     "V",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "700"
+   ],
+   "role": "where the player arrives. In the story (M11) the player first comes through the **Magma Mines Relay Gate** from Dustara, so the ancient **Relay Gate arch** stands here beside the landing pad; later trips use the ship on the pad. First impression of the planet: heat, sulfur, red sky.",
+   "id": "B1",
+   "name": "Pyros Spaceport & Relay Gate (the arrival)"
+  },
+  "B4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 13,
+     "b": 16,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Great Column Ring",
+   "sections": [
+    "677"
+   ],
+   "role": "where town ends and the fire wilds begin. The first wild ember grass (Ashpup, Kindlefly, Charsprout, Lavorb, Smoglet live here; Old Basalt tells the player to catch an Ashpup) and the first trainers: **Ash Walker Taro** and **Miner Juno**. Exits east to Lava Fork.",
+   "id": "B4",
+   "name": "Basalt Crossroads"
+  },
+  "A3": {
+   "buildings": [
+    {
+     "name": "The Great Lift",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Basalt's spot",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Lamp Wall",
+     "required": false,
+     "r0": 1,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Old Basalt's Quarters:",
+     "required": false,
+     "fw": 7,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Lift Winch House:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 3,
+     "r1": 3,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    },
+    {
+     "name": "Lift Crew Bunkhouse:",
+     "required": false,
+     "fw": 9,
+     "fh": 5,
+     "r0": 3,
+     "r1": 3,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "S",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "D",
+     "B",
+     "R",
+     "P",
+     "R",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "stairs"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    }
+   ],
+   "role": "the most important story place in town. **Old Basalt** waits at the **Cinder Hollow lift** (M11 talk spot): he refuses to battle until he sees who the player is, recognises Nana Wren's badge (\"R.B. No. 1. Wren's.\"), tells the story of Teo walking into the crater's light, and hands over **Teo's lante",
+   "id": "A3",
+   "name": "The Great Lift & Basalt's Yard"
+  },
+  "A2": {
+   "buildings": [
+    {
+     "name": "The Great Bellows",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Smelter House",
+     "required": false,
+     "fw": 10,
+     "fh": 8,
+     "kind": "home"
+    },
+    {
+     "name": "Tamsin's Smithy:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Drill Bit Works:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 3,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Obsidian Carver's Studio:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Two smiths' homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "T",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "D",
+     "B",
+     "D",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "B",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A1",
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    }
+   ],
+   "role": "the smiths' district, loud with hammers. **Smith Tamsin** (trainer) works here, and the **Smelter Room** (interior 690) is inside the Smelter House. A smith NPC says \"Magma-types forge their own armor down here.\"",
+   "id": "A2",
+   "name": "Forge Row"
+  },
+  "A1": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 0,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "V",
+     "V",
+     "L",
+     "V",
+     "X"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "K",
+     "K"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "K",
+     "K",
+     "P"
+    ],
+    [
+     "V",
+     "V",
+     "S",
+     "K",
+     "D",
+     "P"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "V",
+     "V",
+     "V",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A2",
+     "kind": "bridge"
+    }
+   ],
+   "landmark": "the Cinderfall",
+   "role": "a quiet dead end with a reward: a lavafall view, a treasure chest on a column islet and the old rail watchman's hut. **Miner Kai** (Ash Walker) waits here as a trainer.",
+   "id": "A1",
+   "name": "Cinderfall Lookout"
+  },
+  "A4": {
+   "buildings": [
+    {
+     "name": "The Ember Tree",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Hall of Lamps:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 4,
+     "r1": 5,
+     "c0": 1,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Ash Elder's House:",
+     "required": false,
+     "fw": 7,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Seven older homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "G",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "G",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "B",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "697"
+   ],
+   "role": "the old, peaceful corner of town where retired miners live, and the road north to Ember Hollow Grove. An **Ash Elder** tells town history here; **Miner Quill** is a trainer.",
+   "id": "A4",
+   "name": "Cinder Hollow Quiet Court"
+  },
+  "C2": {
+   "buildings": [
+    {
+     "name": "The Banked Fire",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Steam Bathhouse:",
+     "required": false,
+     "fw": 12,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Laundry Steam House:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 2,
+     "c1": 2,
+     "kind": "home"
+    },
+    {
+     "name": "Soot-Scrub Barber:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 3,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 30,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "D",
+     "B",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "L",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "W",
+     "W",
+     "D",
+     "P",
+     "D",
+     "W"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Cooling Ponds",
+   "role": "where miners wash off the soot: the public steam bathhouse, the cooling ponds and the town's inn. **Hot Spring Keeper** townsfolk work here.",
+   "id": "C2",
+   "name": "Bathhouse Row & Cooling Ponds"
+  },
+  "C1": {
+   "buildings": [
+    {
+     "name": "The Rail Turntable",
+     "required": false,
+     "r0": 1,
+     "r1": 2,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Lava Rail Station:",
+     "required": false,
+     "fw": 12,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Ore Depot:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 3,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    },
+    {
+     "name": "Engine Shed:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Water Tower:",
+     "required": false,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Rail Workers' Bunkhouse:",
+     "required": false,
+     "fw": 9,
+     "fh": 5,
+     "r0": 3,
+     "r1": 4,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 0,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "R",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "R",
+     "R",
+     "L",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "R",
+     "R",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "R",
+     "P",
+     "T",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "R",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "V",
+     "V",
+     "V",
+     "V",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    }
+   ],
+   "role": "the working heart of the mines: the **Lava Rail** station, ore depots and a turntable. Rail workers and drill operators. **Miner Pip** is a trainer here. The station suggests the Lava Rail running out to the wilds (the cars are scenery).",
+   "id": "C1",
+   "name": "Ore Depot & Rail Yard"
+  },
+  "C3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "B",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "D",
+     "F"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "F",
+     "F"
+    ],
+    [
+     "F",
+     "B",
+     "F",
+     "P",
+     "B",
+     "F"
+    ],
+    [
+     "X",
+     "F",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "698"
+   ],
+   "role": "the farms that feed the miners: heat-loving crops in ash soil, greenhouses with heat shields, and the road south to the Magma Pit Arena. Townsfolk: farmers, a cinder kid. A **Rock Hound** trainer waits by the south road.",
+   "id": "C3",
+   "name": "Cinder Hollow Farmstead"
+  },
+  "C4": {
+   "buildings": [
+    {
+     "name": "The Trestle Walk",
+     "required": false,
+     "r0": 2,
+     "r1": 5,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "The Lake Lookout",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Miner's bank spot",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 1,
+     "r1": 1,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "V",
+     "V"
+    ],
+    [
+     "G",
+     "G",
+     "S",
+     "P",
+     "V",
+     "V"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "K",
+     "V",
+     "V"
+    ],
+    [
+     "G",
+     "D",
+     "K",
+     "K",
+     "L",
+     "V"
+    ],
+    [
+     "X",
+     "V",
+     "K",
+     "T",
+     "V",
+     "V"
+    ],
+    [
+     "X",
+     "V",
+     "V",
+     "K",
+     "V",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 13,
+     "b": 16,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "682"
+   ],
+   "role": "the edge of a great lava lake, crossed by iron trestles. **Side quest S71 \"Ember Rain\":** a **Miner** at the lava river bank asks for two Kindleflies to light the tunnels (\"Kindleflies light the tunnels for us. Catch two for the night shift?\"). A folk miner warns: \"The lava's hot enough to melt a mi",
+   "id": "C4",
+   "name": "Lava Lake Shore"
+  },
+  "B5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "V",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "V",
+     "V",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "T",
+     "K"
+    ],
+    [
+     "G",
+     "D",
+     "G",
+     "P",
+     "V",
+     "V"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "V",
+     "V"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "bridge"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "679"
+   ],
+   "role": "the first true wild route out of town, where four ways split: north to the mines, east to the Volcano Relay Tower, south to Mine Junction, west back to town. Wild Alienmon: Ashpup, Kindlefly, Charsprout, Lavorb, Rumbler, Scorchscale, Smoglet. **Miner Ines** is a trainer here.",
+   "id": "B5",
+   "name": "Lava Fork"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "K",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "S",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "V",
+     "V",
+     "V",
+     "V",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "693"
+   ],
+   "role": "the base of the **Volcano Relay Tower**, Old Basalt's trial (M11 final step, Shard 5). After the Deep Mines, Basalt waits inside: \"Show me your fire.\"",
+   "id": "B6",
+   "name": "Volcano Relay Tower Grounds"
+  },
+  "A5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "V",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Z5",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "680"
+   ],
+   "role": "a steep climb of loose cinder and basalt ledges toward the mines. Wild: Basaltor, Drillit, Obsidimp, Phoenixia, Pyroclast, Rumbler, Rumblet.",
+   "id": "A5",
+   "name": "Cinder Slope"
+  },
+  "Z5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "X",
+     "X"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "G",
+     "D",
+     "X"
+    ],
+    [
+     "V",
+     "V",
+     "G",
+     "P",
+     "P",
+     "K"
+    ],
+    [
+     "V",
+     "D",
+     "P",
+     "P",
+     "T",
+     "K"
+    ],
+    [
+     "V",
+     "P",
+     "P",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "Z6",
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "684"
+   ],
+   "role": "the path follows a great bend of slow-moving magma (as in the current render, a broad river of lava sweeping diagonally). Trainers wait along the bank. Wild as Cinder Slope.",
+   "id": "Z5",
+   "name": "Magma Flow Bend"
+  },
+  "Z6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "B",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "R",
+     "R",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "K",
+     "D",
+     "S",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "G",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "Y6",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "683"
+   ],
+   "role": "an old surface-mining hollow full of abandoned shafts, timber headframes and rails: the approach to the Deep Mines. Two trainers (Furnace Worker and Rock Hound classes).",
+   "id": "Z6",
+   "name": "Mine Shaft Hollows"
+  },
+  "Y6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": -60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "S",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "673"
+   ],
+   "role": "the mouth of the **Deep Mines** (three floors; Teo's first cache is inside). **Side quest S72 \"Deep Drill\":** **Forge Miner Dax** camps here and challenges the player to beat the four-strong deep crew (\"The deep crew thinks they're the toughest Linkers on Pyros. Prove 'em wrong.\"). **Side quest S15 ",
+   "id": "Y6",
+   "name": "Deep Mines Entrance"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "V",
+     "G",
+     "R",
+     "P",
+     "R",
+     "R"
+    ],
+    [
+     "V",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "D",
+     "R",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "V",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "678"
+   ],
+   "role": "a rail junction of old mine lines on the lava plain, leading east to the Abandoned Smelter and south to Furnace Ridge. Wild: Blazewing, Cinderhound, Coremantle, Phoenixia, Rumbler, Scorchwyrm, Smogshade. A Helix grunt can stand guard by the east rail bed after M11 (optional).",
+   "id": "C5",
+   "name": "Mine Junction"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "V",
+     "V",
+     "V",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "686"
+   ],
+   "role": "a huge dark smelting works closed years ago. **Helix has secretly moved in**: the **Pyros Helix Lab** (interior 687) is inside. The player notices fresh grey cables and a new lock on an old door.",
+   "id": "C6",
+   "name": "Abandoned Smelter"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "L",
+     "L",
+     "D",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E5",
+     "kind": "stairs"
+    }
+   ],
+   "sections": [
+    "681"
+   ],
+   "role": "a high ridge lined with the ruins of the first furnaces, with a sweeping view over the lava sea to the south-west. An Ash walker here talks about the crater's light. Trainers: 2.",
+   "id": "D5",
+   "name": "Furnace Ridge Overlook"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "H",
+     "O",
+     "P",
+     "H",
+     "X"
+    ],
+    [
+     "H",
+     "O",
+     "O",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "O",
+     "P",
+     "O",
+     "X"
+    ],
+    [
+     "H",
+     "L",
+     "O",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "O",
+     "S",
+     "O",
+     "H",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "E4",
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "929"
+   ],
+   "role": "a plain where lava cooled into black glass: glossy ground that reflects the red sky, spikes of obsidian and red crystal clusters. Obsidian carvers come here to collect glass.",
+   "id": "E5",
+   "name": "Obsidian Glass Fields"
+  },
+  "Z4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "W",
+     "W",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "Z3",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "688"
+   ],
+   "role": "a sheltered hollow of charred ember trees around a rare **cool blue spring** and a small waterfall, the gentlest wild place on Pyros. Wild: Blazewing, Cinderhound, Coremantle, Phoenixia, Rumbler, Scorchwyrm, Smogshade.",
+   "id": "Z4",
+   "name": "Ember Hollow Grove"
+  },
+  "Z3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "S",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "W",
+     "W",
+     "P",
+     "W",
+     "G"
+    ],
+    [
+     "W",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "W",
+     "W",
+     "P",
+     "W",
+     "B"
+    ],
+    [
+     "X",
+     "X",
+     "W",
+     "W",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "930"
+   ],
+   "role": "stepped turquoise hot spring pools on the mountainside, with wooden bath shelters where miners soak. A **Hot Spring Keeper** looks after them. A steam curtain in the north hides the **Hot Spring Grotto** (pocket).",
+   "id": "Z3",
+   "name": "Hot Spring Terraces"
+  },
+  "D3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "P",
+     "B",
+     "B",
+     "B",
+     "B",
+     "P"
+    ],
+    [
+     "P",
+     "B",
+     "B",
+     "B",
+     "B",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "D4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E3",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "668"
+   ],
+   "role": "Pyros's battle arena, built inside a dormant crater cone. Fans gather on match nights. Lobby (670) and Battle Room (672) are inside.",
+   "id": "D3",
+   "name": "Magma Pit Arena"
+  },
+  "D4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "L",
+     "L",
+     "G",
+     "K",
+     "V",
+     "V"
+    ],
+    [
+     "L",
+     "D",
+     "G",
+     "P",
+     "G",
+     "V"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "G",
+     "V"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "T",
+     "V"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "D3",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "685"
+   ],
+   "role": "a grey plain where ash falls like snow, with the giant bones of an ancient creature half buried in it. Wild as Mine Junction.",
+   "id": "D4",
+   "name": "Ashfall Flats"
+  },
+  "E3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "V",
+     "P",
+     "P",
+     "V",
+     "V"
+    ],
+    [
+     "V",
+     "G",
+     "P",
+     "V",
+     "V",
+     "V"
+    ],
+    [
+     "V",
+     "P",
+     "P",
+     "K",
+     "K",
+     "K"
+    ],
+    [
+     "V",
+     "P",
+     "V",
+     "V",
+     "V",
+     "K"
+    ],
+    [
+     "V",
+     "S",
+     "V",
+     "G",
+     "P",
+     "K"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E4",
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "897"
+   ],
+   "role": "a sea of lava broken by black rock islands, crossed by basalt causeways and iron bridges (as in the current render: winding tan paths on rock islands joined by grey iron bridges). Wild: Blazewing, Cinderhound, Coremantle, Phoenixia, Rumbler, Scorchwyrm, Smogshade.",
+   "id": "E3",
+   "name": "Lava Sea"
+  },
+  "E4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ],
+    [
+     "V",
+     "G",
+     "D",
+     "V",
+     "G",
+     "V"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "K",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "L",
+     "G",
+     "V",
+     "P",
+     "V"
+    ],
+    [
+     "V",
+     "V",
+     "S",
+     "V",
+     "G",
+     "V"
+    ],
+    [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E5",
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "898"
+   ],
+   "role": "a chain of larger islands in the lava sea, greener with rare heat-loving moss (as in the current render, green patches), with a ruined lookout on the biggest island. Wild as Lava Sea.",
+   "id": "E4",
+   "name": "Lava Islands"
+  }
+ },
+ "key": "pyros",
+ "bounds": [
+  0,
+  -60,
+  180,
+  150
+ ]
+}

@@ -14,6 +14,7 @@ local LinkerService = {}
 
 local DataService, isBusy, notice, say
 local shopVisit = {} -- [player] = {singularity bought this visit}
+local shopRemote = nil
 
 -- Where the Supply counter stands (Dustara metres): the nearest open, flat patch to the Recovery Bay
 -- (found with a ray sweep; the bay's dome and ring fill the plaza right around the heal pad).
@@ -137,17 +138,21 @@ local function buildShop(remote)
 	prompt.ActionText = "Shop"; prompt.ObjectText = "Supply"; prompt.HoldDuration = 0
 	prompt.MaxActivationDistance = 12; prompt.RequiresLineOfSight = false
 	prompt.Parent = top
-	prompt.Triggered:Connect(function(player)
-		if isBusy(player) then return end
-		local d = DataService.get(player)
-		if not d or not d.starter then
-			say(player, "Clerk", "Come back once you have a partner, kid. Dr. Vashti's lab is up on the hill.")
-			return
-		end
-		shopVisit[player] = 0
-		remote:FireClient(player, {greet = "Gels, Revive Sparks, Stasis Pods. Everything a new Linker needs.",
-			shelf = Items.shelf(d.shards or 0), price = Items.PRICE, profile = LinkerService.profile(player)})
-	end)
+	shopRemote = remote
+	prompt.Triggered:Connect(function(player) LinkerService.openShop(player) end)
+end
+
+-- open the Supply shop for a player (the Dustara stall and every town's Supply door use this)
+function LinkerService.openShop(player)
+	if isBusy(player) or not shopRemote then return end
+	local d = DataService.get(player)
+	if not d or not d.starter then
+		say(player, "Clerk", "Come back once you have a partner, kid. Dr. Vashti's lab is up on the hill.")
+		return
+	end
+	shopVisit[player] = 0
+	shopRemote:FireClient(player, {greet = "Gels, Revive Sparks, Stasis Pods. Everything a new Linker needs.",
+		shelf = Items.shelf(d.shards or 0), price = Items.PRICE, profile = LinkerService.profile(player)})
 end
 
 -- encounter hook: true when the Jammer keeps this wild Alienmon away

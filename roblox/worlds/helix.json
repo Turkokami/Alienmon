@@ -1,0 +1,2151 @@
+{
+ "legend": {
+  "P": "walkway / plaza deck",
+  "B": "building or module",
+  "G": "hydroponic bed of tall plants (wild Alienmon live here)",
+  "W": "coolant or water pool (not walkable)",
+  "K": "catwalk or bridge over coolant or a trench",
+  "F": "crop beds (farmed, not walkable)",
+  "X": "solid edge (machinery bank, bulkhead, hull window)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (crates, planters, benches)",
+  "S": "special (story spot or treasure)",
+  "T": "trainer spot (2 \u00d7 2 clear deck with a 3\u20136 tile clear view along the walkway)"
+ },
+ "scenes": {
+  "B1": {
+   "buildings": [
+    {
+     "name": "Medical Dome",
+     "required": true,
+     "fw": 9,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Research Labs",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Barracks",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Observation Gangway Tower:",
+     "required": false,
+     "fw": 6,
+     "fh": 6,
+     "r0": 4,
+     "r1": 5,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Checkpoint:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Duty Office:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 4,
+   "x": 0,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "S",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "S",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "B",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 14,
+     "b": 15,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the arrival and the station's town heart. The Fortress Shuttle docks here at the start of main quest **\"Helix Station\"** (M14). Here are the healing **Medical Dome** (the game's healing bay on this world), the **Barracks**, the **Research Labs** and the glass **gangway to the Observation Deck**, whi",
+   "id": "B1",
+   "name": "Docking Ring"
+  },
+  "B2": {
+   "buildings": [
+    {
+     "name": "Eight crew homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Quartermaster's Depot",
+     "required": true,
+     "fw": 10,
+     "fh": 6,
+     "r0": 4,
+     "r1": 4,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Mess Hall:",
+     "required": false,
+     "fw": 10,
+     "fh": 6,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Laundry & Lockers:",
+     "required": false,
+     "fw": 6,
+     "fh": 4,
+     "r0": 5,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "X",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "D",
+     "B",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "B",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "X",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B1",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    }
+   ],
+   "role": "where the station crew live: little rooms, big windows and the best view of the stars. The Station Kid who \"learned to float in zero gravity, well, for two seconds\" plays here. The **Quartermaster's Depot** is the station's only shop. Every crew-home door opens on the shared **Crew Quarters** interi",
+   "id": "B2",
+   "name": "Habitation Row"
+  },
+  "B3": {
+   "buildings": [
+    {
+     "name": "Containment Blast Door",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Security Post:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Four hydroponic beds",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "kind": "hall"
+    },
+    {
+     "name": "Two stash spots:",
+     "required": false,
+     "fw": 1,
+     "fh": 1,
+     "r0": 5,
+     "r1": 5,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 1,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "B",
+     "B",
+     "G",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "T",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "S",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    }
+   ],
+   "role": "the station's main four-way junction and the door to the story dungeon. The **Containment Wing** blast door is here: Project Unity's cages, where side quest **\"Free the Captives\"** (S90, from Admin Bronn) has you open five cage consoles. The first wild hydroponic beds and the first Helix trainers (G",
+   "id": "B3",
+   "name": "Deck Crossroads"
+  },
+  "B4": {
+   "buildings": [
+    {
+     "name": "The Coolant Fountain",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Coolant Pool",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Pump House:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Coolant Control Booth:",
+     "required": false,
+     "fw": 4,
+     "fh": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "B",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C4",
+     "kind": "path"
+    }
+   ],
+   "role": "the busiest four-way of the Ring Decks: north to Officers Court, south down to the Coolant Basin, east to the Corridor Junction. A glowing coolant pool cools the decks here. Water and Toxin Alienmon live in the beds by the coolant (Bubblorca, Goozilla and Clawfort show up here).",
+   "id": "B4",
+   "name": "Station Coolant Fork"
+  },
+  "A4": {
+   "buildings": [
+    {
+     "name": "Command Bridge Entrance",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Six officer houses:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Officers' Lounge:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 2,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "L",
+     "L",
+     "D",
+     "B"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "L",
+     "G"
+    ],
+    [
+     "G",
+     "B",
+     "P",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    }
+   ],
+   "role": "the officers' quarter, quieter and neater, and the way into the **Command Bridge**, the room that steers the whole station (\"Don't touch the big red button. Or the small red one.\"). A retired officer says it used to be strict and is \"now mostly naps and card games\"; a neighbour shushes you.",
+   "id": "A4",
+   "name": "Officers Court"
+  },
+  "B5": {
+   "buildings": [
+    {
+     "name": "Transit Map Pillar",
+     "required": false,
+     "fw": 3,
+     "fh": 3,
+     "r0": 2,
+     "r1": 2,
+     "c0": 3,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Info Kiosk:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Maintenance Shed:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    },
+    {
+     "name": "Island planters:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "G",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "G",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "G",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    }
+   ],
+   "role": "the station's transit hub. Four ways: north to the Hangar Deck, south to Hydroponics Edge, east up the ramp to the Proving Grounds, west back to the Coolant Fork. Planters break the wide floor into islands. Trainers: Scientist Ida and Guard Bo.",
+   "id": "B5",
+   "name": "Corridor Junction"
+  },
+  "A5": {
+   "buildings": [
+    {
+     "name": "Launch Rails:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Hangar Control:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Fuel and parts:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Coolant spill pool:",
+     "required": false,
+     "fw": 5,
+     "fh": 4,
+     "r0": 3,
+     "r1": 3,
+     "c0": 0,
+     "c1": 0,
+     "kind": "hall"
+    },
+    {
+     "name": "Freight Ramp",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "L",
+     "L",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "L",
+     "G",
+     "P",
+     "P",
+     "G",
+     "L"
+    ],
+    [
+     "D",
+     "G",
+     "P",
+     "P",
+     "G",
+     "L"
+    ],
+    [
+     "W",
+     "P",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "L",
+     "D",
+     "P",
+     "P",
+     "B",
+     "L"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "where Helix keeps its shuttles and fighters, and the way up to the captured asteroid of the Rift Rock Mine. Gravity and Alloy Alienmon roam the hangar beds.",
+   "id": "A5",
+   "name": "Hangar Deck"
+  },
+  "C3": {
+   "buildings": [
+    {
+     "name": "Arrivals Ring",
+     "required": false,
+     "fw": 16,
+     "fh": 14,
+     "r0": 2,
+     "r1": 4,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Port Office:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Customs Gate:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Docking clamps",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Stash spot:",
+     "required": false,
+     "r0": 4,
+     "r1": 4,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "S"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    }
+   ],
+   "role": "the public spaceport where ordinary ships land (\"The docking clamps are a little loud. Sorry!\"). It warps to Dustara. The Dock Tech and a first-time Traveller (\"It's like a giant tin can!\") stand here.",
+   "id": "C3",
+   "name": "Helix Station Spaceport"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "D"
+    ],
+    [
+     "W",
+     "K",
+     "K",
+     "P",
+     "D",
+     "L"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "T",
+     "L"
+    ],
+    [
+     "G",
+     "W",
+     "P",
+     "P",
+     "G",
+     "D"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Basin",
+   "role": "the great coolant reservoir that keeps the decks cold, and the start of the long service route down to the lower decks. Water and Toxin Alienmon live in the beds around it; trainer spot for Helix Grunt Oz.",
+   "id": "C4",
+   "name": "Coolant Basin"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "F",
+     "F",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "D",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C6, through a gap in a wall of pipes",
+     "kind": "path"
+    }
+   ],
+   "role": "the farm deck that grows all the station's food (\"Even the space carrots!\"). Bio-types love the grow lamps. A gardener whispers about \"a hidden garden past the pipes\": the east wall has a gap that leads to C6.",
+   "id": "C5",
+   "name": "Hydroponics Edge"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "L",
+     "L",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "S",
+     "G"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D6, through the dome's glass airlock frame",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Pipe Grotto",
+   "role": "a garden that grew wild behind the pipes. Plants grow in the water pipes themselves; Hydro and Bio types get along here (rare Chimerax, Stalactrix and Wardenix). A botanist and a gardener hang out. South leads into the Arboretum Dome.",
+   "id": "C6",
+   "name": "Hidden Hydro Garden"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "W"
+    ],
+    [
+     "S",
+     "G",
+     "L",
+     "L",
+     "G",
+     "D"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Arbor Tree",
+   "role": "a huge glass dome of real trees and rock gardens, the greenest place on the station. A dead end with two stashes (Stardust and Ether in the current game).",
+   "id": "D6",
+   "name": "Arboretum Dome"
+  },
+  "B6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "G",
+     "G",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "T",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "G",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    }
+   ],
+   "role": "a broad ceremonial ramp climbing from the Corridor Junction to the Helix Proving Grounds. Helix trainers practise here (Scientist Fenn, Helix Grunt Pip).",
+   "id": "B6",
+   "name": "Proving Grounds Ramp"
+  },
+  "B7": {
+   "buildings": [
+    {
+     "name": "The Proving Grounds stadium",
+     "required": false,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "The Victory Plaza",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    },
+    {
+     "name": "Gardens:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Fan kiosks:",
+     "required": false,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "B",
+     "B",
+     "B",
+     "D"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "L",
+     "L",
+     "D",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "D",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    }
+   ],
+   "role": "Helix's battle stadium, a monument to their power. In the current townsfolk lines it has been reopened to visitors (\"The Helix Proving Grounds used to be off-limits. Now anyone can come watch!\"; \"We repainted everything. It's way less scary in yellow.\"). A tour guide points to the Comms Spire next d",
+   "id": "B7",
+   "name": "Helix Proving Grounds"
+  },
+  "B8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "S"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the tall spire that used to send Helix's secret messages (\"Now it plays music!\"). Inside is a trial tower: the **Comms Spire Trial Floor** and the **Uplink Room** at the top, where a guard says \"Linkers only past this point. The Keeper is waiting upstairs.\" A Full Gel stash sits on the plaza.",
+   "id": "B8",
+   "name": "Helix Comms Spire"
+  },
+  "C7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "K",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "G",
+     "K",
+     "P",
+     "G",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "P",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "stairs"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the old station cooling tank, now full of fresh water and water Alienmon (\"This hydro tank used to cool the whole station.\"). Sand-coloured walkways run along the tank walls between glowing blue basins. A tank tech stands by the stair.",
+   "id": "C7",
+   "name": "Hydro Tank"
+  },
+  "C8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "G",
+     "G",
+     "W",
+     "L",
+     "W"
+    ],
+    [
+     "W",
+     "K",
+     "W",
+     "W",
+     "P",
+     "W"
+    ],
+    [
+     "K",
+     "K",
+     "P",
+     "P",
+     "P",
+     "W"
+    ],
+    [
+     "K",
+     "K",
+     "P",
+     "G",
+     "K",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "G",
+     "W",
+     "K",
+     "S"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "role": "the deepest part of the tank, where grassy islands grew inside the water. Rare water Alienmon (Bubblorca, Goozilla, Clawfort) and Cryo types live on the islands. The **glass lift** to the Viewport Overlook (F5) stands here.",
+   "id": "C8",
+   "name": "Hydro Tank Islands"
+  },
+  "Z5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": -30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "R",
+     "R",
+     "L",
+     "L",
+     "R",
+     "R"
+    ],
+    [
+     "R",
+     "G",
+     "P",
+     "P",
+     "G",
+     "R"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "where the station is bolted onto a captured asteroid of **Rift Rock**, whose stones hum and float a little. A miner fixes the blinking lights (\"Half of them blink. The other half wink.\"). The mine below is optional, with Gravity Alienmon and treasure at the bottom.",
+   "id": "Z5",
+   "name": "Rift Rock Mine Entrance"
+  },
+  "D4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "D",
+     "G",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "G",
+     "T",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "D5",
+     "kind": "path"
+    }
+   ],
+   "role": "a long service ramp sloping down from the Coolant Basin to the lower decks, past old freight docking bays. Trainer: Helix Grunt Pip.",
+   "id": "D4",
+   "name": "Docking Ramp"
+  },
+  "D5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "W",
+     "W",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "G",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "W",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E5",
+     "kind": "path"
+    }
+   ],
+   "role": "a channel of glowing coolant running beside the reactor housings; the deck is warm and orange-lit on one side, cold and cyan on the other. Cryo and Volt Alienmon, Nulltron and Stalactrix show up. Trainer: Scientist Rhee.",
+   "id": "D5",
+   "name": "Reactor Channel"
+  },
+  "E5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "D",
+     "G",
+     "P",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "T",
+     "P",
+     "P",
+     "L",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "E4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F5",
+     "kind": "path"
+    }
+   ],
+   "role": "Helix's overflow specimen store, where the tanks that didn't fit in the Labs are kept, and the door to the **Containment Lab** (\"Everything is contained. Very contained. Please go.\"). West through a cargo door is the Cargo Bay. Trainers: Guard Suri, Scientist Pip.",
+   "id": "E5",
+   "name": "Specimen Annex"
+  },
+  "E4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "D",
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "S",
+     "P",
+     "P",
+     "D",
+     "P",
+     "P"
+    ],
+    [
+     "D",
+     "G",
+     "P",
+     "P",
+     "S",
+     "D"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "D",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the station's freight bay, a dead end full of containers, with a parked cargo shuttle and two stashes (Stardust and Full Gel in the current game).",
+   "id": "E4",
+   "name": "Cargo Bay"
+  },
+  "F5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "P",
+     "L",
+     "G"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "P",
+     "D"
+    ],
+    [
+     "D",
+     "P",
+     "T",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "role": "the station's biggest window: \"You can see whole planets drift by out there.\" A stargazer and a visitor who pressed her face to the glass. The **glass lift** up to the Hydro Tank Islands (C8) is here. Trainer: Helix Grunt Oz.",
+   "id": "F5",
+   "name": "Viewport Overlook"
+  }
+ },
+ "key": "helix",
+ "bounds": [
+  0,
+  -30,
+  240,
+  180
+ ]
+}

@@ -1,0 +1,2769 @@
+{
+ "legend": {
+  "P": "path / plaza",
+  "B": "building",
+  "G": "frost grass (wild Alienmon live here)",
+  "W": "icy water or frozen pond (solid)",
+  "K": "bridge / plank walk / boardwalk",
+  "F": "farm field or greenhouse bed (not walkable)",
+  "X": "solid edge (glacier cliff, pine thicket, crevasse)",
+  "L": "landmark / centerpiece",
+  "D": "decoration cluster (props, gardens)",
+  "S": "special (story spot, treasure, hidden entrance)",
+  "T": "trainer spot (2 \u00d7 2 clear ground with a 3\u20136 tile clear view along the path)"
+ },
+ "scenes": {
+  "B6": {
+   "buildings": [
+    {
+     "name": "Frostmark Recovery Bay",
+     "required": true,
+     "fw": 10,
+     "fh": 7,
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "kind": "bay"
+    },
+    {
+     "name": "Frostmark Outfitters",
+     "required": true,
+     "fw": 9,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 4,
+     "kind": "shop"
+    },
+    {
+     "name": "Hearth Hall",
+     "required": false,
+     "fw": 12,
+     "fh": 8,
+     "r0": 4,
+     "r1": 5,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Survey Office:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 4,
+     "r1": 5,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Aurora Post:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 5,
+     "c1": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 0,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 3,
+   "x": 150,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Compass Star",
+   "sections": [
+    "093"
+   ],
+   "role": "the heart of Glacia. Healing, shopping, the town hall and the town's centerpiece. Townsfolk lines: a **Researcher** (\"Something huge is frozen inside the glacier wall.\") and a **Radio tech** (\"Our antennas pick up signals from the Starfall Rift.\"). The town board points the player north to Ingrid Va",
+   "id": "B6",
+   "name": "Frostmark Center"
+  },
+  "B7": {
+   "buildings": [
+    {
+     "name": "Eight family homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "Winter Market",
+     "required": false,
+     "fw": 3,
+     "fh": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Frostmark Bakery:",
+     "required": false,
+     "fw": 8,
+     "fh": 6,
+     "r0": 0,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Fur-trim Trader:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Sled Courier Depot:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 5,
+     "r1": 5,
+     "c0": 5,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 180,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "P",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "P",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "B",
+     "X",
+     "P",
+     "D",
+     "B"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C7",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Ice Sculpture Garden",
+   "sections": [
+    "537"
+   ],
+   "role": "the cosy residential street between the spaceport and the centre, with a winter market. Townsfolk: ice fishers, a snowball kid, the Frostmark baker, a fur-trim trader. A **Skier** trainer waits by the sculpture garden.",
+   "id": "B7",
+   "name": "Frostmark Lane Homes & Winter Market"
+  },
+  "B8": {
+   "buildings": [
+    {
+     "name": "Landing pad:",
+     "required": false,
+     "fw": 14,
+     "fh": 14,
+     "r0": 1,
+     "r1": 3,
+     "c0": 3,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Arrivals Lodge:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Hangar Shed:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Ski and Sled Hire:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "The Arrival Beacon:",
+     "required": false,
+     "r0": 5,
+     "r1": 5,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 210,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "B",
+     "P",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "L",
+     "L",
+     "L"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A8",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "C8",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "541"
+   ],
+   "role": "where the player's ship lands (Glacia opens after 5 Shards). First impression: cold, bright, aurora overhead.",
+   "id": "B8",
+   "name": "Glacia Spaceport (the arrival)"
+  },
+  "A6": {
+   "buildings": [
+    {
+     "name": "The Glacier Wall",
+     "required": false,
+     "r0": 0,
+     "r1": 0,
+     "c0": 1,
+     "c1": 4,
+     "kind": "hall"
+    },
+    {
+     "name": "Ingrid Vale's Research Lab:",
+     "required": false,
+     "fw": 11,
+     "fh": 8,
+     "r0": 1,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Ingrid's spot",
+     "required": false,
+     "fw": 2,
+     "fh": 2,
+     "r0": 1,
+     "r1": 1,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Fossil Vault:",
+     "required": false,
+     "fw": 9,
+     "fh": 6,
+     "r0": 1,
+     "r1": 1,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "Weather Station:",
+     "required": false,
+     "r0": 3,
+     "r1": 3,
+     "c0": 1,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Ice Core Store:",
+     "required": false,
+     "fw": 8,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "kind": "hall"
+    },
+    {
+     "name": "Radio Antenna Hut:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 150,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "S",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "T",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    }
+   ],
+   "role": "the science quarter and the most important story place in town. **Ingrid Vale** (M12 giver) stands outside her **Research Lab** (interior 530), which stays **locked** until the player has examined the three fossils at the Fossil Dig Flats. She also gives **S80 Aurora Watch** and **S82 The Glaciryx H",
+   "id": "A6",
+   "name": "Research Row"
+  },
+  "C6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "T",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Frost Ring",
+   "sections": [
+    "518"
+   ],
+   "role": "where town ends and the snowfields begin. The first wild frost grass (Auroralet, Cryoblaze, Floepup, Glaciryx, Rimeshard, Shatterling) and the first trainers: **Radio Tech Ash** and **Climber Sol**. Exits west along the Aurora Route and south to the Aurora Overlook.",
+   "id": "C6",
+   "name": "Frost Crossroads"
+  },
+  "C5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "S",
+     "X",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "D",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "P",
+     "T",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "S",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "096"
+   ],
+   "role": "the snowfield route west toward Floe Fork. **Story beats:** a blizzard drives the team into the **Blizzard Shelter Cave** (pocket scene, entrance in the north cliff); beside the path, a small hollow where an **Iceburr** is stuck with a frozen leg (Kit frees it). Wild: Auroralet, Cryoblaze, Floepup, ",
+   "id": "C5",
+   "name": "Aurora Route (Part A)"
+  },
+  "B5": {
+   "buildings": [
+    {
+     "name": "Eight igloo homes:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "kind": "home"
+    },
+    {
+     "name": "The Ice Garden",
+     "required": false,
+     "fw": 10,
+     "fh": 10,
+     "r0": 2,
+     "r1": 3,
+     "c0": 1,
+     "c1": 2,
+     "kind": "home"
+    },
+    {
+     "name": "Ice Sculptor's Workshop:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 4,
+     "c1": 5,
+     "kind": "hall"
+    },
+    {
+     "name": "The Climbing Wall:",
+     "required": false,
+     "kind": "hall"
+    },
+    {
+     "name": "Snowball Field:",
+     "required": false,
+     "r0": 4,
+     "r1": 5,
+     "c0": 2,
+     "c1": 3,
+     "kind": "hall"
+    }
+   ],
+   "storySpots": 0,
+   "x": 120,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "D",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "D",
+     "B"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "D",
+     "B",
+     "B"
+    ],
+    [
+     "X",
+     "B",
+     "D",
+     "D",
+     "B",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "B6",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A5",
+     "kind": "path"
+    }
+   ],
+   "role": "the old western quarter of round ice-block igloo homes, with the town's glasshouse Ice Garden and a kids' snowball field. Townsfolk: snowball kids, an ice climber, an ice sculptor.",
+   "id": "B5",
+   "name": "Igloo Quarter & Ice Gardens"
+  },
+  "A5": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 120,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "X",
+     "B",
+     "G",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B5",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Aurora Watchtower",
+   "role": "a hilltop with the town's aurora watchtower: **lookout 1 of 3 for S80 Aurora Watch**. A chest and a quiet stargazers' hut. **Climber Corin** is a trainer.",
+   "id": "A5",
+   "name": "Aurora Watch Hill"
+  },
+  "A7": {
+   "buildings": [
+    {
+     "name": "Hot Cocoa Lodge:",
+     "required": false,
+     "fw": 14,
+     "fh": 8,
+     "kind": "hall"
+    },
+    {
+     "name": "Three Ice Lodges:",
+     "required": false,
+     "fw": 7,
+     "fh": 6,
+     "kind": "home"
+    },
+    {
+     "name": "Sauna House:",
+     "required": false,
+     "fw": 7,
+     "fh": 5,
+     "r0": 0,
+     "r1": 0,
+     "c0": 4,
+     "c1": 4,
+     "kind": "home"
+    },
+    {
+     "name": "Knitting Cottage:",
+     "required": false,
+     "fw": 6,
+     "fh": 5,
+     "r0": 4,
+     "r1": 4,
+     "c0": 1,
+     "c1": 1,
+     "kind": "home"
+    },
+    {
+     "name": "Two homes:",
+     "required": false,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 180,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "B",
+     "B",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "B",
+     "D",
+     "D",
+     "B"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "L",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "B",
+     "L",
+     "L",
+     "B",
+     "P"
+    ],
+    [
+     "D",
+     "B",
+     "D",
+     "P",
+     "B",
+     "D"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "P",
+     "D",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "A8",
+     "kind": "path"
+    }
+   ],
+   "landmark": "the Great Fire Ring",
+   "role": "the warm social heart of Frostmark: the **Hot Cocoa Lodge** (interior 531), the **Ice Lodges** (interior 193) and the Great Fire Ring where everyone gathers. Townsfolk: lodge host, aurora watchers, knitters.",
+   "id": "A7",
+   "name": "Cocoa Lodge Square"
+  },
+  "A8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "B",
+     "B",
+     "D",
+     "X",
+     "X"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "W",
+     "W",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "K",
+     "W",
+     "X"
+    ],
+    [
+     "P",
+     "T",
+     "P",
+     "K",
+     "S",
+     "X"
+    ],
+    [
+     "D",
+     "B",
+     "P",
+     "P",
+     "W",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "A7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    }
+   ],
+   "role": "the sled couriers' yard and a big frozen pond where kids skate and fishers cut holes. A chest on a snowy islet. **Radio Tech Mara** is a trainer here.",
+   "id": "A8",
+   "name": "Sled Yard & Skating Pond"
+  },
+  "C7": {
+   "buildings": [
+    {
+     "name": "The Frozen Fountain",
+     "required": false,
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 2,
+     "kind": "hall"
+    },
+    {
+     "name": "Frostmark Archive:",
+     "required": false,
+     "fw": 10,
+     "fh": 7,
+     "kind": "hall"
+    },
+    {
+     "name": "Seven older homes:",
+     "required": false,
+     "kind": "home"
+    }
+   ],
+   "storySpots": 0,
+   "x": 180,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "B",
+     "B",
+     "D",
+     "P",
+     "B",
+     "B"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "B",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "B",
+     "D",
+     "D",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "X",
+     "D",
+     "D",
+     "K",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B7",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C6",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "C8",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "538"
+   ],
+   "role": "the old quiet corner where retired researchers live, with the town **Archive**. A big frost grass meadow fills the east side (as in the current render). **Researcher Ash** is a trainer; the road south leads to Crevasse Hollows.",
+   "id": "C7",
+   "name": "Frostmark Quiet Court"
+  },
+  "C8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "F",
+     "F",
+     "B",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "F",
+     "X"
+    ],
+    [
+     "P",
+     "F",
+     "L",
+     "P",
+     "F",
+     "X"
+    ],
+    [
+     "F",
+     "B",
+     "T",
+     "P",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "F",
+     "G",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B8",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C7",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "539"
+   ],
+   "role": "how a town grows food on ice: glasshouses warmed by a geothermal steam barn, snow-covered root beds, a smokehouse for ice fish. The road south leads to the Glacier Rink Arena. A **Fossil Digger** trainer waits by the south road.",
+   "id": "C8",
+   "name": "Frostmark Farmstead"
+  },
+  "C4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "P",
+     "P",
+     "L",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "T",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "G",
+     "P",
+     "G",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "C3",
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "B4",
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "D4",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "520"
+   ],
+   "role": "the great fork of the west: north to Ice Junction and the caverns, south to the fossil country, west to the Aurora Relay Tower, east back to Frostmark. A frozen pond holds a huge fossil fish under the ice (a hint of what is coming). Wild: Auroralet, Cryoblaze, Floelord, Floepup, Glaciryx, Goozilla, ",
+   "id": "C4",
+   "name": "Floe Fork"
+  },
+  "C3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 60,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "D",
+     "S",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "534"
+   ],
+   "role": "the base of the **Aurora Relay Tower**, Ingrid Vale's trial (M12 final step, Shard 6). The aurora bends toward the tower's crystal.",
+   "id": "C3",
+   "name": "Aurora Relay Tower Grounds"
+  },
+  "B4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "I",
+     "G",
+     "X"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "I",
+     "T",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "A4",
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B3",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "519"
+   ],
+   "role": "a junction of open ice and snow below the caverns, with a side way west into the hidden groves. Wild: Auroralet, Cryoblaze, Floepup, Frostflare, Frostmite, Glaciryx, Snoblet. **Climber Fenn** (route) is a trainer. Folk climber: \"Ice paths are slick. Jump the cracks, don't walk them.\"",
+   "id": "B4",
+   "name": "Ice Junction"
+  },
+  "A4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "C",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "C",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "P",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "514"
+   ],
+   "role": "the mouth of the **Crystal Caverns** (three floors of mirror ice). **Side quest S81 \"Frozen Cargo\":** a **stranded researcher** has an **ice cave camp** here; their Alienmon fainted in the cold and they need a Revive Spark.",
+   "id": "A4",
+   "name": "Crystal Caverns Entrance"
+  },
+  "B3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "C",
+     "G",
+     "L",
+     "C",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "L",
+     "G",
+     "C"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "G",
+     "S",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "C",
+     "G",
+     "G",
+     "D",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "C",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "B2",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "529"
+   ],
+   "role": "a secret grove of crystal-ice trees reached through a narrow gap in the cliffs. Rare wild Alienmon.",
+   "id": "B3",
+   "name": "Hidden Ice Grove"
+  },
+  "B2": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 30,
+   "y": 30,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "X",
+     "L",
+     "L",
+     "B",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "W",
+     "P",
+     "P"
+    ],
+    [
+     "G",
+     "D",
+     "P",
+     "W",
+     "P",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "932"
+   ],
+   "role": "a wide open snowfield under the strongest aurora on Glacia, with a small observatory cabin: **lookout 3 of 3 for S80 Aurora Watch**. A dead end with a reward.",
+   "id": "B2",
+   "name": "Aurora Snowfield"
+  },
+  "D4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "P",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "S",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E4",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "521"
+   ],
+   "role": "a long snowy slope of one-way ledges and pines, dropping toward the falls and the fossil country. Wild: Floelord, Glaciarch, Hailbringer, Lichenoth, Lichling, Whiteout. **Climber Zora** and a Fossil Digger trainer.",
+   "id": "D4",
+   "name": "Frostfall Slope"
+  },
+  "E4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "G",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "D",
+     "P",
+     "T",
+     "P",
+     "P",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "K",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "F4",
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "525"
+   ],
+   "role": "a river of ice and floes below a curtain of frozen falls. Wild: Auroralet, Floelord, Floepup, Glaciryx, **Iceburr**, Icicub, **Shatterhorn** (Ingrid's partner species).",
+   "id": "E4",
+   "name": "Frozen Falls"
+  },
+  "F4": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 90,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "S",
+     "D",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "B",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "G",
+     "D",
+     "S",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": "F3",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "526"
+   ],
+   "role": "**the M12 story site.** A wide dig in the ice where Frostmark's scientists excavate ancient bones. The player must **examine three frozen fossils**, each a great bone of a Ystran creature **bitten through by a mouth the size of a moon**: the proof that the Devourer is real. Fossil Digger trainers wo",
+   "id": "F4",
+   "name": "Fossil Dig Flats"
+  },
+  "F3": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 60,
+   "y": 150,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "L",
+     "L",
+     "L",
+     "L",
+     "X"
+    ],
+    [
+     "G",
+     "L",
+     "S",
+     "L",
+     "D",
+     "G"
+    ],
+    [
+     "W",
+     "K",
+     "P",
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "W",
+     "P",
+     "P",
+     "G",
+     "P"
+    ],
+    [
+     "G",
+     "W",
+     "D",
+     "T",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "931"
+   ],
+   "role": "a colossal frozen waterfall, the tallest on Glacia. **Side quest S82 \"The Glaciryx Hunt\":** \"A Glaciryx nests behind the frozen waterfall. Only the bravest try.\" A narrow dark gap behind the ice leads to the **Glaciryx Nest** (pocket).",
+   "id": "F3",
+   "name": "Frozen Waterfall"
+  },
+  "D6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "T",
+     "X"
+    ],
+    [
+     "L",
+     "S",
+     "P",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "L",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E6",
+     "kind": "stairs"
+    }
+   ],
+   "sections": [
+    "522"
+   ],
+   "role": "a high snowy shelf with a railed lookout over the fjords: **lookout 2 of 3 for S80 Aurora Watch**. Wild: Auroralet, Cryoblaze, Floepup, Glaciryx, Rimeshard, Shatterling. **Radio Tech Corin** (route) is a trainer.",
+   "id": "D6",
+   "name": "Aurora Overlook"
+  },
+  "E6": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 150,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "D",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "G",
+     "P",
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    [
+     "D",
+     "B",
+     "P",
+     "T",
+     "K",
+     "K"
+    ],
+    [
+     "G",
+     "D",
+     "G",
+     "W",
+     "W",
+     "W"
+    ],
+    [
+     "X",
+     "X",
+     "W",
+     "W",
+     "W",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "523"
+   ],
+   "role": "a shore of drifting floes where ice fishers work; a skeleton lies under the clear water near the shore (as in the current render). Wild: Floelord, Floepup, Glaciarch, Goozilla, Hailbringer, Lichenoth, Lichling, Whiteout.",
+   "id": "E6",
+   "name": "Floe Shore"
+  },
+  "D7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "X",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "P",
+     "K",
+     "P",
+     "X",
+     "X"
+    ],
+    [
+     "L",
+     "L",
+     "X",
+     "P",
+     "P",
+     "X"
+    ],
+    [
+     "L",
+     "S",
+     "K",
+     "K",
+     "P",
+     "G"
+    ],
+    [
+     "X",
+     "G",
+     "X",
+     "T",
+     "P",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "P",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E7",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "524"
+   ],
+   "role": "a maze of crevasses and log bridges, and **where Helix's ice-cutters are drilling the glacier** (the book's \"Helix ice-cutters are drilling the glacier\"). A Helix grunt guards the rig. Wild as Floe Shore.",
+   "id": "D7",
+   "name": "Crevasse Hollows"
+  },
+  "E7": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 180,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "W",
+     "W",
+     "G",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "W",
+     "W"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "K",
+     "P",
+     "K"
+    ],
+    [
+     "K",
+     "P",
+     "W",
+     "K",
+     "P",
+     "K"
+    ],
+    [
+     "W",
+     "S",
+     "W",
+     "W",
+     "T",
+     "W"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "E8",
+     "kind": "bridge"
+    }
+   ],
+   "sections": [
+    "883"
+   ],
+   "role": "snowy islands in a deep blue fjord, joined by plank bridges (as in the current render). Wild as Floe Shore. **Researcher Milo** stands on one island as a trainer.",
+   "id": "E7",
+   "name": "Fjord Islands"
+  },
+  "E8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 120,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "G",
+     "P",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "G",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "P",
+     "W",
+     "G",
+     "X"
+    ],
+    [
+     "K",
+     "P",
+     "W",
+     "W",
+     "G",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "S",
+     "X"
+    ],
+    [
+     "W",
+     "W",
+     "W",
+     "W",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "bridge"
+    },
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": "D8",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "882"
+   ],
+   "role": "a winding shore path along the fjord, climbing north to the Glacier Rink Arena. Wild: Auroralet, Cryoblaze, Floelord, Floepup, Frostflare, Frostmite, Glaciryx, Goozilla, Snoblet.",
+   "id": "E8",
+   "name": "Icy Fjord"
+  },
+  "D8": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 210,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "P",
+     "B",
+     "B",
+     "B",
+     "B",
+     "P"
+    ],
+    [
+     "P",
+     "B",
+     "B",
+     "B",
+     "B",
+     "P"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "D",
+     "P"
+    ],
+    [
+     "X",
+     "G",
+     "P",
+     "P",
+     "G",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "north",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    },
+    {
+     "edge": "south",
+     "a": 12,
+     "b": 17,
+     "to": "E8",
+     "kind": "path"
+    },
+    {
+     "edge": "east",
+     "a": 12,
+     "b": 17,
+     "to": "D9",
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "511"
+   ],
+   "role": "Glacia's battle arena: an ice palace. Lobby (512) and Battle Room (513) inside.",
+   "id": "D8",
+   "name": "Glacier Rink Arena"
+  },
+  "D9": {
+   "buildings": [],
+   "storySpots": 0,
+   "x": 240,
+   "y": 90,
+   "w": 30,
+   "h": 30,
+   "zones": [
+    [
+     "X",
+     "G",
+     "L",
+     "L",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "D",
+     "L",
+     "L",
+     "D",
+     "X"
+    ],
+    [
+     "P",
+     "P",
+     "P",
+     "P",
+     "S",
+     "X"
+    ],
+    [
+     "P",
+     "D",
+     "P",
+     "P",
+     "D",
+     "X"
+    ],
+    [
+     "X",
+     "G",
+     "D",
+     "G",
+     "G",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "crossings": [
+    {
+     "edge": "west",
+     "a": 12,
+     "b": 17,
+     "to": null,
+     "kind": "path"
+    }
+   ],
+   "sections": [
+    "527"
+   ],
+   "role": "a silver research station that looks official but is a **Helix front**. The **Glacia Helix Lab** (interior 528) is inside; the ice-cutter sleds come and go from here.",
+   "id": "D9",
+   "name": "Frozen Research Annex"
+  }
+ },
+ "key": "glacia",
+ "bounds": [
+  30,
+  0,
+  270,
+  180
+ ]
+}
