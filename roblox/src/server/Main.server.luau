@@ -299,6 +299,12 @@ WorldLife.init({
 	notice = function(player, lines) Notice:FireClient(player, lines) end,
 })
 
+-- Studio-only test hook: ServerStorage.BattleDebug:Invoke(player, "Gearhound", 20) starts a wild battle with that species.
+if game:GetService("RunService"):IsStudio() then
+	local bf = Instance.new("BindableFunction"); bf.Name = "BattleDebug"; bf.Parent = game:GetService("ServerStorage")
+	bf.OnInvoke = function(player, species, level) startFixed(player, {species = species, level = level or 20}) return "ok" end
+end
+
 local function onPlayer(player)
 	DataService.load(player)
 	local function ready() task.wait(1); StoryService.playerReady(player); WorldService.playerReady(player); WorldLife.refresh(player) end

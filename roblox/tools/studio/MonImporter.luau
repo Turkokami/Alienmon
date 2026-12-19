@@ -7,7 +7,7 @@ local M = {}
 -- PivotTo(cf) makes the creature face cf.LookVector, and clones keep that.
 -- (A WorldPivot set on a model whose PrimaryPart sits in a nested node is lost on Clone.)
 -- M.FACING holds per-species extra turns (degrees) for any model that breaks the rule.
-M.FACING = {}
+M.FACING = {Gearhound = 180, Coilet = 90, Magnub = 45, Coilossus = 60, Plazmet = 70, Cogglet = -90, Gleamgrub = -60}
 function M.orient(m, species)
 	local pp = m:FindFirstChildWhichIsA("BasePart", true)
 	for _, d in ipairs(m:GetDescendants()) do if d:IsA("BasePart") then d.Parent = m end end

@@ -70,8 +70,11 @@ Roblox players normally play as their own avatar. Options: the player is **their
 ## 3D battles (Dec 2026)
 Battles are staged in the world, not on a flat screen. `src/client/BattleStage.luau` turns Rook toward the most
 open direction, places his partner beside him and the wild Alienmon ~20 studs ahead, and finds a camera spot with a
-clear view of both. Models live in `ReplicatedStorage.MonModels.<Species>` (12 Dustara-area species so far, IDs in
-`mons/assets.json`); anything without a model gets a glowing type-coloured stand-in.
+clear view of both. Models live in `ReplicatedStorage.MonModels.<Species>` (55 species: the 12 Dustara-area ones plus 43
+added Dec 18, IDs in `mons/assets.json`); anything without a model gets a glowing type-coloured stand-in.
+Those 55 are every Alienmon with a 3D model in Sporeholm_3D_Game; the other species need models made first.
+Some models face the wrong way after import: `MonImporter.FACING` holds their extra turns. Test any species in Studio with
+`ServerStorage.BattleDebug:Invoke(player, "<Species>", level)`.
 
 - Models: Sporeholm_3D_Game GLBs cut to <=8k tris / 512 px by `tools/mon_opt.mjs`, uploaded at about one a minute,
   inserted with `tools/studio/MonImporter.luau` (lives in ServerStorage). Raw models face +X, so the importer turns
