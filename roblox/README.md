@@ -208,6 +208,19 @@ Each objective is given the Build Pack scene it happens in. The script works thi
 **Studio test hooks**
 - `ServerStorage.LinkerDebug:Invoke(player, "strong")` gives a level 80 team and skips the intro.
 
+**Character models**
+- 22 new rigged models were uploaded on Dec 18, 2026, at about one a minute. The asset ids are in `npcs/world_npc_assets.json`.
+- Named cast with their own model: Hank Briggs, Dr. Lysa Moor, Captain Marsh, DJ Static, Old Basalt, Ingrid Vale, Echo and Iris, Mortimer Kade, Strand, Pell, Teo Reyes and Orra Venn. One Helix grunt model is used for every Helix person.
+- Nine townsfolk models add variety: spice vendor, sand ranger, mesa mechanic, mirage surveyor, windmill tender, deep-well diver, and Sporeholm's technician, coach and sampler.
+- `castFor` in WorldLife picks the model at runtime:
+  - named story people get their own model
+  - everyone else is cast by role from the shared pool
+- Pipeline:
+  1. `tools/npc_opt2.mjs` cuts each model to 9k / 6k tris with 512 px textures.
+  2. Upload as a Model asset (Open Cloud).
+  3. `tools/studio/NpcStager.luau` stages it and turns it to face -Z.
+  4. Studio avatar auto-setup (Development) rigs it.
+  5. `NpcStager.finish` preps the rig and files it.
+
 **Limits**
-- Every NPC reuses one of the 25 Dustara character rigs, picked by role. No new character models were uploaded.
 - Interiors are not built. Quest steps that happen inside a building take place outside it.

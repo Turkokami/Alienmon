@@ -123,6 +123,50 @@ local function sceneAt(key, pos)
 end
 
 -- ---------- characters ----------
+-- Named story people get their own model (uploaded Dec 2026, roblox/npcs2_assets.json); everyone else is
+-- cast by role from the shared pool, with the newer townsfolk models mixed in for variety.
+local CAST = {
+	{"hank", "w_hank_briggs"}, {"moor", "w_lysa_moor"}, {"strand", "w_strand"}, {"grunt pell", "w_pell"},
+	{"helix", "w_helix_grunt"}, {"admin", "w_helix_grunt"}, {"director", "w_helix_grunt"}, {"thorne", "w_helix_grunt"},
+	{"bronn", "w_helix_grunt"}, {"vex", "w_helix_grunt"}, {"teo", "w_teo_reyes"}, {"marsh", "w_captain_marsh"},
+	{"basalt", "w_old_basalt"}, {"orra", "w_orra_venn"}, {"static", "w_dj_static"}, {"ingrid", "w_ingrid_vale"},
+	{"echo & iris", "w_echo_iris"}, {"echo and iris", "w_echo_iris"}, {"iris", "w_echo_iris"}, {"kade", "w_mortimer_kade"},
+	{"kit", "n2_story_kit"}, {"fenna", "n2_story_fenna"}, {"sola", "d002_sola_reyes"}, {"vashti", "d004_dr_imogen_vashti"},
+}
+local ROLE_NEW = {
+	{{"sailor", "swimmer", "dock", "diver", "squid"}, {"d050_deep_well_diver"}},
+	{{"tech", "coder", "engineer", "mechanic", "radio", "courier"}, {"s_technician", "d021_mesa_mechanic"}},
+	{{"research", "scientist", "archae", "astronomer", "scholar", "botanist", "watcher"}, {"d034_mirage_surveyor", "s_sampler"}},
+	{{"vendor", "trader", "merchant", "cook", "grub"}, {"d018_spice_vendor"}},
+	{{"farmer", "forager", "garden", "bog", "spore", "pilgrim", "tender"}, {"d044_windmill_tender", "s_sampler"}},
+	{{"ace", "coach", "summit", "climber", "walker", "drifter", "seeker", "ranger", "scavenger", "dancer", "raver"}, {"s_coach", "d019_sand_ranger"}},
+}
+local function hashOf(str)
+	local h = 0
+	for i = 1, #str do h = (h * 33 + str:byte(i)) % 2147483647 end
+	return h
+end
+local function castFor(name, fallback)
+	local n = " " .. (name or ""):lower() .. " "
+	if n == " pell " then return "w_pell" end -- the Pell, not a trainer who shares the name
+	for _, c in ipairs(CAST) do
+		if n:find("%f[%w]" .. c[1]:gsub("([%&%-%.])", "%%%1") .. "%f[%W]") then return c[2] end
+	end
+	if type(fallback) == "number" then fallback = MODELS[fallback] end
+	if fallback == "d016_crater_stargazer" then -- the generic pick for scholars and growers: spread them out
+		local spread = {"d016_crater_stargazer", "d034_mirage_surveyor", "s_sampler", "d044_windmill_tender", "s_technician", "d018_spice_vendor"}
+		return spread[hashOf(n .. "*") % #spread + 1]
+	end
+	if hashOf(n) % 2 == 0 then
+		for _, r in ipairs(ROLE_NEW) do
+			for _, word in ipairs(r[1]) do
+				if n:find(word, 1, true) then return r[2][hashOf(n .. "#") % #r[2] + 1] end
+			end
+		end
+	end
+	return fallback
+end
+
 local function placeModel(modelName, at, look, parent, scale)
 	if type(modelName) == "number" then modelName = MODELS[modelName] or "d017_dune_farmer" end
 	local rigs = ReplicatedStorage:FindFirstChild("NpcRigs")
@@ -517,7 +561,7 @@ local function makeMarker(q, oi, o, sub, model, name, color)
 	if not at then return end
 	local m
 	if model then
-		m = placeModel(model, at, centre, markerFolder)
+		m = placeModel(castFor(name, model), at, centre, markerFolder)
 		if m then tag(m, name, q.type == "main" and "STORY" or "QUEST", Color3.fromRGB(255, 214, 90)) end
 	end
 	if not m then m = beacon(markerFolder, at, Color3.fromRGB(255, 214, 90), id) end
@@ -668,7 +712,7 @@ local function buildKeeper(key, folder)
 	local at, centre = spotIn(key, k.scene, "keeper")
 	if not at then return end
 	KEEPER_POS[key] = at
-	local m = placeModel(k.model, at, centre, folder, 1.08)
+	local m = placeModel(castFor(k.name, k.model), at, centre, folder, 1.08)
 	if not m then return end
 	m.Name = "Keeper " .. k.name
 	tag(m, k.name, k.shard and "STAR SHARD KEEPER" or "HELIX", k.shard and Color3.fromRGB(120, 230, 255) or Color3.fromRGB(255, 110, 110))
@@ -752,7 +796,7 @@ local function buildTrainers(key, folder)
 		local hitg = groundAt(s.Position)
 		local at = Vector3.new(s.Position.X, hitg and hitg.Position.Y or s.Position.Y, s.Position.Z)
 		local ang = (i * 1.7) % (math.pi * 2)
-		local m = placeModel(tr.model, at, at + Vector3.new(math.cos(ang), 0, math.sin(ang)), folder)
+		local m = placeModel(castFor(tr.name, tr.model), at, at + Vector3.new(math.cos(ang), 0, math.sin(ang)), folder)
 		if m then
 			m.Name = tr.name
 			tag(m, tr.name, "TRAINER", Color3.fromRGB(255, 170, 90))
@@ -781,7 +825,7 @@ local function buildFolk(key, folder)
 	for i, f in ipairs(p.folk) do
 		local at, centre = spotIn(key, towns[(i - 1) % #towns + 1], "folk" .. i)
 		if at then
-			local m = placeModel(f.model, at, centre, folder)
+			local m = placeModel(castFor(f.name, f.model), at, centre, folder)
 			if m then
 				m.Name = f.name
 				prompt(m, "Talk", f.name, function(player) notice(player, {f.name .. ": " .. f.line}) end)
@@ -797,7 +841,7 @@ local function buildGivers(key, folder)
 		if q.world == key and q.giver and q.type == "side" and not isKeeper then
 			local at, centre = spotIn(key, q.giver.scene, "giver" .. q.id)
 			if at then
-				local m = placeModel(q.giver.model, at, centre, folder)
+				local m = placeModel(castFor(q.giver.name, q.giver.model), at, centre, folder)
 				if m then
 					m.Name = "Giver " .. q.id
 					m:SetAttribute("GiverId", q.id)
