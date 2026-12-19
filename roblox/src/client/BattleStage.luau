@@ -18,6 +18,7 @@ local slots = {} -- player / foe -> {model, base CFrame, species}
 local bobConn = nil
 local savedCamType = nil
 local anchor = nil -- CFrame the stage is built around
+local faded = {} -- parts made see-through because they stood between the camera and the battle
 
 -- fetch every creature mesh and texture up front so a wild Alienmon never pops in blank
 task.spawn(function()
@@ -141,20 +142,58 @@ function Stage.start(view)
 	camRp.FilterType = Enum.RaycastFilterType.Exclude
 	camRp.FilterDescendantsInstances = {char, folder}
 	camRp.IgnoreWater = true
+	local roomOp = OverlapParams.new()
+	roomOp.FilterType = Enum.RaycastFilterType.Exclude
+	roomOp.FilterDescendantsInstances = {char, folder}
 	local function clearFrom(pos)
+		-- a ray that starts inside a roof never hits it, so first make sure the spot itself is open air
+		if #workspace:GetPartBoundsInRadius(pos, 2.5, roomOp) > 0 then return false end
 		for _, target in ipairs({focus, (anchor * CFrame.new(-4.5, 2, -5)).Position, root.Position + Vector3.new(0, 1.5, 0)}) do
 			local d = target - pos
-			if workspace:Raycast(pos, d * 0.95, camRp) then return false end
+			if workspace:Raycast(pos, d * 0.95, camRp) or workspace:Raycast(target, -d * 0.95, camRp) then return false end
 		end
 		return true
 	end
 	local camPos
-	for _, off in ipairs({Vector3.new(7, 7.5, 9), Vector3.new(-9, 7.5, 7), Vector3.new(2, 10, 11), Vector3.new(4, 13, 5), Vector3.new(0, 16, 2)}) do
+	for _, off in ipairs({Vector3.new(7, 7.5, 9), Vector3.new(-9, 7.5, 7), Vector3.new(2, 10, 11), Vector3.new(5, 6, 4), Vector3.new(-6, 6, 3),
+		Vector3.new(4, 13, 5), Vector3.new(0, 16, 2)}) do
 		local c = (anchor * CFrame.new(off)).Position
 		if clearFrom(c) then camPos = c break end
 	end
 	camPos = camPos or (anchor * CFrame.new(0, 16, 2)).Position -- straight overhead always sees the line
 	TweenService:Create(camera, TweenInfo.new(0.6, Enum.EasingStyle.Quad), {CFrame = CFrame.lookAt(camPos, focus)}):Play()
+	-- whatever still stands between the camera and the battle (a roof edge, a lamp post) fades out
+	-- for this player only until the battle ends; checked again every half second in case more of
+	-- the town streams in after the battle starts
+	local targets = {foeCF.Position + Vector3.new(0, 1.5, 0), foeCF.Position + Vector3.new(0, 4, 0),
+		myCF.Position + Vector3.new(0, 2, 0), myCF.Position + Vector3.new(0, 4.5, 0), root.Position + Vector3.new(0, 1, 0), focus}
+	local myFolder = folder
+	local function refade()
+		local fadeRp = RaycastParams.new()
+		fadeRp.FilterType = Enum.RaycastFilterType.Exclude
+		fadeRp.IgnoreWater = true
+		local from = camera.CFrame.Position
+		for _, target in ipairs(targets) do
+			local skip = {char, myFolder}
+			for _ = 1, 8 do
+				fadeRp.FilterDescendantsInstances = skip
+				-- cast from the creature back to the camera: that also finds a roof the camera sits inside
+				local hit = workspace:Raycast(target, from - target, fadeRp)
+				if not hit or hit.Instance:IsA("Terrain") or not hit.Instance:IsA("BasePart") then break end
+				local part = hit.Instance
+				if faded[part] == nil then faded[part] = part.LocalTransparencyModifier end
+				part.LocalTransparencyModifier = 0.85
+				table.insert(skip, part)
+			end
+		end
+	end
+	task.spawn(function()
+		task.wait(0.65) -- once the camera has swung into place
+		while folder == myFolder and myFolder.Parent do
+			refade()
+			task.wait(0.5)
+		end
+	end)
 	-- idle: gentle bob and breathe
 	bobConn = RunService.RenderStepped:Connect(function()
 		for _, s in pairs(slots) do
@@ -258,6 +297,8 @@ function Stage.stop()
 	if bobConn then bobConn:Disconnect(); bobConn = nil end
 	if folder then folder:Destroy(); folder = nil end
 	slots = {}
+	for part, v in pairs(faded) do if part.Parent then part.LocalTransparencyModifier = v end end
+	faded = {}
 	local char = player.Character
 	local hum0 = char and char:FindFirstChildOfClass("Humanoid")
 	if hum0 and savedWalk then hum0.WalkSpeed = savedWalk; hum0.JumpPower = 50; savedWalk = nil end

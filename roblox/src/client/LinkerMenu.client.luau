@@ -585,6 +585,14 @@ dim.Activated:Connect(function()
 	if shopPanel.Visible then closeShop() elseif hub.Visible and not battleCtx then _G.AlienmonCloseLinker() end
 end)
 
+-- the shop counter is inside the Supply room: walking out, or a battle starting, closes it
+player:GetAttributeChangedSignal("Indoors"):Connect(function()
+	if shopPanel.Visible and player:GetAttribute("Indoors") ~= "shop" then closeShop() end
+end)
+battleFrame:GetPropertyChangedSignal("Visible"):Connect(function()
+	if battleFrame.Visible and shopPanel.Visible then closeShop() end
+end)
+
 -- the story's letterbox hides the Linker button by its text; keep the hub closed during scenes too
 linkerBtn:GetPropertyChangedSignal("Visible"):Connect(function()
 	if not linkerBtn.Visible and hub.Visible and not battleCtx then _G.AlienmonCloseLinker() end

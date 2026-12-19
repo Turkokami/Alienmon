@@ -188,6 +188,7 @@ function LinkerService.init(deps)
 		bf.OnInvoke = function(player, preset)
 			local d = DataService.get(player)
 			if not d then return "no save" end
+			player:SetAttribute("SkipScenes", true) -- scenes tap through on their own in test runs
 			if preset == "team" then
 				d.starter = d.starter or "Plazmo"
 				d.party = {Growth.newMon("Plazmo", 9), Growth.newMon("Chirpod", 6), Growth.newMon("Pebblet", 7)}

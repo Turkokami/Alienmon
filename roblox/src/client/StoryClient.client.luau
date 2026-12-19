@@ -60,6 +60,8 @@ local markerGui = new("BillboardGui", {Size = UDim2.fromOffset(60, 60), AlwaysOn
 RunService.RenderStepped:Connect(function(dt)
 	local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
 	if not state.target or not root or not gui.Enabled then marker.Parent = nil; return end
+	-- inside a Recovery Bay or Supply room the distance and arrow mean nothing until you step out
+	if player:GetAttribute("Indoors") then objDist.Text = ""; arrow.Rotation = 0; marker.Parent = nil; return end
 	local to = (state.target - root.Position) * Vector3.new(1, 0, 1)
 	objDist.Text = math.floor(to.Magnitude / World.SCALE) .. " m"
 	local look = camera.CFrame.LookVector * Vector3.new(1, 0, 1)
@@ -204,6 +206,15 @@ end
 
 local tapped = Instance.new("BindableEvent")
 box.Activated:Connect(function() tapped:Fire() end)
+-- Studio playtests only: a test preset sets SkipScenes on the player and scenes tap through on their own
+if RunService:IsStudio() then
+	task.spawn(function()
+		while true do
+			task.wait(0.4)
+			if player:GetAttribute("SkipScenes") then tapped:Fire() end
+		end
+	end)
+end
 
 local function waitTap(minTime)
 	local t0 = os.clock()
