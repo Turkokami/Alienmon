@@ -153,3 +153,61 @@ Every world from the World Build Packs is built in Studio and can be walked:
 - Townsfolk NPCs
 - Trainer battles at `TrainerSpot`s
 - Surf encounters
+
+## People and quests on the 13 worlds (WorldLife)
+
+`python3 tools/pack_people.py` turns the game data into two data modules:
+
+- `Shared.Data.WorldPeople`, from `planets.json`, `town_people.json` and `progression.json`:
+  - Keepers and their teams
+  - 163 trainers
+  - townsfolk lines
+  - Ystra's three legends
+- `Shared.Data.WorldQuests`, from `quests.json` and `story.json`. The story text is copied unchanged:
+  - 59 quests: the main story from M05 to P03, plus every side quest on these worlds
+  - 14 book-sync scenes
+
+Each objective is given the Build Pack scene it happens in. The script works this out from the web game's section numbers, from scene roles that mention the quest id, and from the spot names.
+
+`src/server/WorldLife.luau` places everyone and runs the quests.
+
+**Keepers**
+- The 8 Shard Keepers stand in their scene with a glowing ring.
+- Beating one gives that world's Star Shard, which also opens the next shop shelves.
+- Their own side quests start from talking to them, with a "!" over their head.
+
+**Trainers**
+- Trainers stand on the Build Packs' trainer spots.
+- Each one can be beaten once, for Stardust.
+
+**Quests**
+- Main quests start on their own once the one before is done. Their opening lines play when you reach their world.
+- Side quests come from givers marked with "!".
+- Objectives that happen on the Molten Frontier or in Dustara are told as lines, not played.
+- Objectives on these worlds get markers that only show for players who are on that step:
+  - NPCs for talks and battles
+  - gold beacons for things to examine or collect
+
+**Supported objective types**
+- visit, talk, show, deliver
+- examine, collect
+- catch, catch_type, xenodex
+- battle_trainer, defeat_boss, battle_rival (Sola's team is the starter that beats yours), defeat_keeper
+- legendary_encounter
+- cutscene / spot_event
+- choice (shown as a card with big buttons)
+- win_battle
+
+**Tracker bar**
+- A gold bar at the top shows the story or quest step, with an arrow and the distance.
+- It is hidden on Dustara, which has its own story bar, and during battles.
+
+**Surfing**
+- Swimming in a world's water meets the nearest area's surf table.
+
+**Studio test hooks**
+- `ServerStorage.LinkerDebug:Invoke(player, "strong")` gives a level 80 team and skips the intro.
+
+**Limits**
+- Every NPC reuses one of the 25 Dustara character rigs, picked by role. No new character models were uploaded.
+- Interiors are not built. Quest steps that happen inside a building take place outside it.

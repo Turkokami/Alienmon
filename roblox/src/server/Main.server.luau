@@ -17,6 +17,7 @@ local StoryService = require(script.Parent.StoryService)
 local Townsfolk = require(script.Parent.Townsfolk)
 local LinkerService = require(script.Parent.LinkerService)
 local WorldService = require(script.Parent.WorldService)
+local WorldLife = require(script.Parent.WorldLife)
 
 WorldBuilder.build()
 
@@ -52,16 +53,20 @@ end
 
 local rng = Random.new()
 
-local function startWild(player, area)
+local function startWild(player, area, surf)
 	local d = DataService.get(player)
 	local alive = false
 	for _, m in ipairs(d.party) do if m.hp > 0 then alive = true end end
 	if not alive then return end
 	-- area: a planet key (its whole pool) or a web-game section id (that section's own walk table)
 	local a = Encounters[area]
+	if surf then
+		a = nil
+		if not (EncounterAreas[area] and EncounterAreas[area].surf and #EncounterAreas[area].surf > 0) then return end
+	end
 	if not a and EncounterAreas[area] then
 		local pool = {}
-		for _, r in ipairs(EncounterAreas[area].walk) do
+		for _, r in ipairs(surf and EncounterAreas[area].surf or EncounterAreas[area].walk) do
 			if r[5] ~= "night" then table.insert(pool, {name = r[1], min = r[2], max = r[3], weight = r[4]}) end
 		end
 		a = {pool = pool}
@@ -75,6 +80,21 @@ local function startWild(player, area)
 	battles[player] = b
 	setFrozen(player, true)
 	BattleStart:FireClient(player, b:view(), {"A wild " .. e.name .. " appeared!", "Go, " .. (b:P().nick or b:P().species) .. "!"})
+end
+
+-- a set wild battle (quest legendaries, Ystra's legends): capture allowed; opts = {species, level, onEnd = fn(result, raw)}
+local function startFixed(player, opts)
+	local d = DataService.get(player)
+	local alive = false
+	for _, m in ipairs(d.party) do if m.hp > 0 then alive = true end end
+	if not alive then Notice:FireClient(player, {"Your team needs a rest at the Recovery Bay first."}) return end
+	local foe = Growth.newMon(opts.species, opts.level, rng)
+	d.seen[opts.species] = true
+	local b = Battle.new(d.party, {foe}, {rng = rng})
+	battles[player] = b
+	battleOpts[player] = {onEnd = opts.onEnd}
+	setFrozen(player, true)
+	BattleStart:FireClient(player, b:view(), {opts.species .. " appeared!", "Go, " .. (b:P().nick or b:P().species) .. "!"})
 end
 
 -- story and Linker battles: opts = {name, team = {{species, level}}, canLose, intro = {lines}, onEnd = fn(result)}
@@ -107,6 +127,9 @@ local function endBattle(player, result, b)
 		local caught = b:E()
 		local where = DataService.addMon(player, caught)
 		Notice:FireClient(player, {where == "party" and (caught.species .. " joined your party!") or (caught.species .. " was sent to your ship's storage.")})
+		task.defer(WorldLife.onCatch, player, caught)
+	elseif result == "win" and b and not b.trainer and not opts then
+		task.defer(WorldLife.onWildWin, player)
 	elseif result == "lose" then
 		DataService.healAll(player)
 		local char = player.Character
@@ -126,7 +149,7 @@ local function endBattle(player, result, b)
 		Notice:FireClient(player, {"You rushed back to the Recovery Bay.", "Your Alienmon are healed."})
 	end
 	if d then d.dust = d.dust + (result == "win" and 15 or 0) end
-	if opts and opts.onEnd then task.defer(opts.onEnd, result == "win" and "win" or "lose") end
+	if opts and opts.onEnd then task.defer(opts.onEnd, result == "win" and "win" or "lose", result) end
 end
 
 BattleAction.OnServerInvoke = function(player, action)
@@ -202,6 +225,28 @@ local function zoneAt(pos)
 	return nil
 end
 
+local function inWater(pos)
+	local cell = Vector3.new(math.floor(pos.X / 4) * 4, math.floor(pos.Y / 4) * 4, math.floor(pos.Z / 4) * 4)
+	local ok, mats = pcall(function()
+		return workspace.Terrain:ReadVoxels(Region3.new(cell, cell + Vector3.new(4, 4, 4)), 4)
+	end)
+	return ok and mats[1][1][1] == Enum.Material.Water
+end
+
+-- the nearest wild area (same world) that has a surf table
+local function surfArea(player, pos)
+	local world = player:GetAttribute("World")
+	local best, bd = nil, 260
+	for _, z in ipairs(zones) do
+		local a = z:GetAttribute("Area")
+		if z:GetAttribute("World") == world and EncounterAreas[a] and EncounterAreas[a].surf and #EncounterAreas[a].surf > 0 then
+			local dist = (z.Position - pos).Magnitude
+			if dist < bd then best, bd = a, dist end
+		end
+	end
+	return best
+end
+
 local lastPos = {}
 task.spawn(function()
 	while true do
@@ -215,6 +260,11 @@ task.spawn(function()
 				if moved > 1.5 and moved < 40 then LinkerService.walked(player, moved) end
 				local z = moved > 1.5 and zoneAt(root.Position)
 				if z and rng:NextNumber() < 0.12 then startWild(player, z:GetAttribute("Area")) end
+				-- surfing: swimming in a world's water meets that area's surf table
+				if not z and moved > 1.5 and inWater(root.Position) and rng:NextNumber() < 0.1 then
+					local area = surfArea(player, root.Position)
+					if area then startWild(player, area, true) end
+				end
 			end
 		end
 	end
@@ -241,10 +291,17 @@ WorldService.init({
 	healAll = function(player) DataService.healAll(player) end,
 	openShop = function(player) LinkerService.openShop(player) end,
 })
+WorldLife.init({
+	DataService = DataService,
+	startTrainer = startTrainer,
+	startFixed = startFixed,
+	isBusy = function(player) return battles[player] ~= nil end,
+	notice = function(player, lines) Notice:FireClient(player, lines) end,
+})
 
 local function onPlayer(player)
 	DataService.load(player)
-	local function ready() task.wait(1); StoryService.playerReady(player); WorldService.playerReady(player) end
+	local function ready() task.wait(1); StoryService.playerReady(player); WorldService.playerReady(player); WorldLife.refresh(player) end
 	if player.Character then task.spawn(ready) end
 	player.CharacterAdded:Connect(function() task.spawn(ready) end)
 end

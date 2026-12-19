@@ -127,3 +127,134 @@ Remotes:WaitForChild("ShipOpen").OnClientEvent:Connect(function(data)
 	dim.Visible = true
 	panel.Visible = true
 end)
+
+-- ---------- quests on the ship worlds: tracker bar, markers, quest givers, choices ----------
+local RunService = game:GetService("RunService")
+local CollectionService = game:GetService("CollectionService")
+local camera = workspace.CurrentCamera
+local LIME = C(150, 255, 170)
+local qgui = new("ScreenGui", {Name = "QuestUI", ResetOnSpawn = false, IgnoreGuiInset = true, DisplayOrder = 6, Parent = player:WaitForChild("PlayerGui")})
+local bar = new("Frame", {Name = "Tracker", AnchorPoint = Vector2.new(0.5, 0), Position = UDim2.new(0.5, 0, 0, 14), Size = UDim2.fromOffset(640, 62),
+	BackgroundColor3 = C(10, 20, 30), BackgroundTransparency = 0.25, Visible = false, Parent = qgui},
+	{new("UICorner", {CornerRadius = UDim.new(0, 16)}), new("UIStroke", {Color = GOLD, Transparency = 0.35, Thickness = 2})})
+local barScale = new("UIScale", {Parent = bar})
+local qArrow = new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.fromOffset(40, 40), Position = UDim2.fromOffset(10, 11), Text = "▲", Font = FONT,
+	TextScaled = true, TextColor3 = GOLD, Parent = bar})
+local qTitle = new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.new(1, -140, 0, 20), Position = UDim2.fromOffset(58, 5), Font = FONT, TextScaled = true,
+	TextColor3 = GOLD, TextXAlignment = Enum.TextXAlignment.Left, Parent = bar})
+local qText = new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.new(1, -140, 0, 30), Position = UDim2.fromOffset(58, 26), Font = FONT, TextScaled = true,
+	TextColor3 = C(234, 255, 244), TextXAlignment = Enum.TextXAlignment.Left, TextWrapped = true, Parent = bar}, {new("UITextSizeConstraint", {MaxTextSize = 20})})
+local qDist = new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.fromOffset(66, 40), Position = UDim2.new(1, -74, 0, 11), Font = FONT, TextScaled = true,
+	TextColor3 = C(200, 200, 190), Parent = bar}, {new("UITextSizeConstraint", {MaxTextSize = 20})})
+local qMarker = new("Part", {Name = "QuestPointer", Anchored = true, CanCollide = false, CanQuery = false, CanTouch = false, Transparency = 1, Size = Vector3.new(1, 1, 1)})
+new("BillboardGui", {Size = UDim2.fromOffset(56, 56), AlwaysOnTop = true, LightInfluence = 0, MaxDistance = 1200, Parent = qMarker},
+	{new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.fromScale(1, 1), Text = "▼", Font = FONT, TextScaled = true, TextColor3 = GOLD, TextStrokeTransparency = 0.3})})
+
+local qs = {markers = {}, givers = {}, track = nil}
+local stuckFor = 0
+local function setVisible(m, on)
+	for _, d in ipairs(m:GetDescendants()) do
+		if d:IsA("BasePart") then d.LocalTransparencyModifier = on and 0 or 1
+		elseif d:IsA("ProximityPrompt") then d.Enabled = on
+		elseif d:IsA("BillboardGui") or d:IsA("PointLight") or d:IsA("Sparkles") then d.Enabled = on end
+	end
+end
+local function applyMarker(m)
+	local id = m:GetAttribute("MarkerId")
+	setVisible(m, id ~= nil and table.find(qs.markers, id) ~= nil)
+end
+local function applyGiver(m)
+	local ids = string.split(m:GetAttribute("GiverIds") or m:GetAttribute("GiverId") or "", ",")
+	local ready = false
+	for _, id in ipairs(ids) do if id ~= "" and table.find(qs.givers, id) then ready = true end end
+	local tagGui = m:FindFirstChild("GiverTag")
+	local lbl = tagGui and tagGui:FindFirstChildOfClass("TextLabel")
+	if lbl then lbl.Text = ready and "!" or "" end
+end
+local function applyTrainer(m)
+	local beat = qs.beat and qs.beat[m:GetAttribute("TrainerId")]
+	local tagGui = m:FindFirstChild("Tag")
+	local lbl = tagGui and tagGui:FindFirstChildOfClass("TextLabel")
+	if lbl then lbl.Text = beat and "BEATEN" or "TRAINER"; lbl.TextColor3 = beat and C(170, 170, 170) or C(255, 170, 90) end
+end
+local function applyAll()
+	for _, m in ipairs(CollectionService:GetTagged("QuestMarker")) do applyMarker(m) end
+	for _, m in ipairs(CollectionService:GetTagged("QuestGiver")) do applyGiver(m) end
+	for _, m in ipairs(CollectionService:GetTagged("WorldTrainer")) do applyTrainer(m) end
+end
+CollectionService:GetInstanceAddedSignal("QuestMarker"):Connect(function(m) task.defer(applyMarker, m) end)
+CollectionService:GetInstanceAddedSignal("QuestGiver"):Connect(function(m) task.defer(applyGiver, m) end)
+CollectionService:GetInstanceAddedSignal("WorldTrainer"):Connect(function(m) task.defer(applyTrainer, m) end)
+-- streamed-in parts of a marker start visible: hide them again
+workspace.DescendantAdded:Connect(function(d)
+	if d:IsA("BasePart") or d:IsA("ProximityPrompt") then
+		local m = d:FindFirstAncestorWhichIsA("Model")
+		if m and m:GetAttribute("MarkerId") then task.defer(applyMarker, m) end
+	end
+end)
+
+Remotes:WaitForChild("QuestState").OnClientEvent:Connect(function(s)
+	qs = s
+	qs.markers = qs.markers or {}
+	qs.givers = qs.givers or {}
+	local t = s.track
+	qTitle.Text = t and ((t.main and "STORY  " or "QUEST  ") .. t.title) or ""
+	qText.Text = t and t.text or ""
+	applyAll()
+end)
+
+RunService.RenderStepped:Connect(function()
+	local here = player:GetAttribute("World")
+	local t = qs.track
+	local hud = player.PlayerGui:FindFirstChild("AlienmonUI")
+	local inBattle = hud and hud:FindFirstChild("Battle") and hud.Battle.Visible
+	local show = t ~= nil and here ~= nil and here ~= "dustara" and not panel.Visible and not inBattle
+	bar.Visible = show
+	-- safety: off Dustara (no cutscenes there) the camera always comes back to the player after a battle
+	if here and here ~= "dustara" and not inBattle and camera.CameraType == Enum.CameraType.Scriptable and not flying then
+		stuckFor = stuckFor + 1
+		if stuckFor > 60 then
+			camera.CameraType = Enum.CameraType.Custom
+			local hum = player.Character and player.Character:FindFirstChildOfClass("Humanoid")
+			if hum then camera.CameraSubject = hum end
+			stuckFor = 0
+		end
+	else
+		stuckFor = 0
+	end
+	barScale.Scale = math.clamp(camera.ViewportSize.X / 1100, 0.62, 1)
+	local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+	if not show or not t.pos or not root then qMarker.Parent = nil; qDist.Text = ""; qArrow.Text = "★"; return end
+	qArrow.Text = "▲"
+	local to = (t.pos - root.Position) * Vector3.new(1, 0, 1)
+	qDist.Text = math.floor(to.Magnitude / 4) .. " m"
+	local look = camera.CFrame.LookVector * Vector3.new(1, 0, 1)
+	if to.Magnitude > 0.1 and look.Magnitude > 0.01 then
+		qArrow.Rotation = math.deg(math.atan2(to.Unit:Cross(look.Unit).Y, to.Unit:Dot(look.Unit)))
+	end
+	qMarker.Position = t.pos + Vector3.new(0, 12 + math.sin(os.clock() * 3) * 0.8, 0)
+	qMarker.Parent = workspace
+end)
+
+-- a choice in the story: a card with big buttons
+local choiceDim = new("Frame", {BackgroundColor3 = C(0, 0, 0), BackgroundTransparency = 0.45, Size = UDim2.fromScale(1, 1), Visible = false, ZIndex = 30, Parent = qgui})
+local choiceCard = new("Frame", {BackgroundColor3 = PAPER, AnchorPoint = Vector2.new(0.5, 0.5), Position = UDim2.fromScale(0.5, 0.5), Size = UDim2.fromOffset(620, 360),
+	ZIndex = 31, Parent = choiceDim}, {new("UICorner", {CornerRadius = UDim.new(0, 22)})})
+new("UIScale", {Parent = choiceCard, Scale = 1})
+local choiceQ = new("TextLabel", {BackgroundTransparency = 1, Size = UDim2.new(1, -40, 0, 90), Position = UDim2.fromOffset(20, 16), Font = FONT, TextScaled = true,
+	TextWrapped = true, TextColor3 = INK, ZIndex = 32, Parent = choiceCard}, {new("UITextSizeConstraint", {MaxTextSize = 30})})
+local choiceList = new("Frame", {BackgroundTransparency = 1, Size = UDim2.new(1, -40, 1, -130), Position = UDim2.fromOffset(20, 116), ZIndex = 32, Parent = choiceCard},
+	{new("UIListLayout", {Padding = UDim.new(0, 12)})})
+Remotes:WaitForChild("QuestChoice").OnClientEvent:Connect(function(id, question, options)
+	for _, c in ipairs(choiceList:GetChildren()) do if c:IsA("TextButton") then c:Destroy() end end
+	choiceQ.Text = question
+	for i, opt in ipairs(options) do
+		local b = new("TextButton", {Text = opt, Font = FONT, TextScaled = true, TextColor3 = INK, BackgroundColor3 = i == 1 and ACCENT or GOLD,
+			Size = UDim2.new(1, 0, 0, 72), ZIndex = 33, Parent = choiceList}, {new("UICorner", {CornerRadius = UDim.new(0, 16)}), new("UITextSizeConstraint", {MaxTextSize = 28})})
+		b.Activated:Connect(function()
+			choiceDim.Visible = false
+			Remotes.QuestChoice:FireServer(id, i)
+		end)
+	end
+	choiceDim.Visible = true
+end)

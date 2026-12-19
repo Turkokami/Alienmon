@@ -59,7 +59,7 @@ local markerGui = new("BillboardGui", {Size = UDim2.fromOffset(60, 60), AlwaysOn
 
 RunService.RenderStepped:Connect(function(dt)
 	local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
-	if not state.target or not root then marker.Parent = nil; return end
+	if not state.target or not root or not gui.Enabled then marker.Parent = nil; return end
 	local to = (state.target - root.Position) * Vector3.new(1, 0, 1)
 	objDist.Text = math.floor(to.Magnitude / World.SCALE) .. " m"
 	local look = camera.CFrame.LookVector * Vector3.new(1, 0, 1)

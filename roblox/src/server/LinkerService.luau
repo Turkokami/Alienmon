@@ -197,6 +197,10 @@ function LinkerService.init(deps)
 				d.dust = 500
 			elseif preset == "shards" then
 				d.shards = 8
+			elseif preset == "strong" then -- quick wins when testing Keepers and bosses
+				d.starter = d.starter or "Plazmo"
+				d.party = {Growth.newMon("Solarach", 80), Growth.newMon("Fungaroth", 80), Growth.newMon("Pyroclast", 80)}
+				d.story = {step = "garden", flags = {}}
 			end
 			return "ok"
 		end
