@@ -152,7 +152,7 @@ local function endBattle(player, result, b)
 	if opts and opts.onEnd then task.defer(opts.onEnd, result == "win" and "win" or "lose", result) end
 end
 
-BattleAction.OnServerInvoke = function(player, action)
+local function battleAction(player, action)
 	local b = battles[player]
 	if not b or type(action) ~= "table" then return false end
 	if action.kind == "move" then action = {kind = "move", slot = tonumber(action.slot)}
@@ -184,6 +184,7 @@ BattleAction.OnServerInvoke = function(player, action)
 	if res.result and res.result ~= "need_swap" then endBattle(player, res.result, b) end
 	return true
 end
+BattleAction.OnServerInvoke = battleAction
 
 SyncStart.OnServerInvoke = function(player, podKey)
 	local b = battles[player]
@@ -303,6 +304,23 @@ WorldLife.init({
 if game:GetService("RunService"):IsStudio() then
 	local bf = Instance.new("BindableFunction"); bf.Name = "BattleDebug"; bf.Parent = game:GetService("ServerStorage")
 	bf.OnInvoke = function(player, species, level) startFixed(player, {species = species, level = level or 20}) return "ok" end
+	-- BattleAuto:Invoke(player) plays the current battle out with the lead's first move (swapping in the
+	-- next Alienmon when one faints) so Keepers and quests can be tested without tapping
+	local auto = Instance.new("BindableFunction"); auto.Name = "BattleAuto"; auto.Parent = game:GetService("ServerStorage")
+	auto.OnInvoke = function(player)
+		for _ = 1, 60 do
+			local b = battles[player]
+			if not b then return "done" end
+			local lead = b:P()
+			if lead and lead.hp <= 0 then
+				for i, m in ipairs(b.party) do if m.hp > 0 then battleAction(player, {kind = "swap", index = i}) break end end
+			else
+				battleAction(player, {kind = "move", slot = 1})
+			end
+			task.wait(0.4)
+		end
+		return battles[player] and "still going" or "done"
+	end
 end
 
 local function onPlayer(player)
