@@ -76,6 +76,10 @@ built at runtime far above the worlds, 76 x 60 studs with 26-stud ceilings so th
 - While indoors the player still counts as being in the world outside; the client drops the outdoor haze and swings
   the camera behind Rook on the way in and out.
 - Studio test hook: `ServerStorage.InteriorDebug:Invoke(player, "heal"|"shop", door)` or `(player, "leave")`.
+- Battle test hooks (Studio only): `ServerStorage.BattleDebug:Invoke(player, species, level)` starts a wild battle;
+  `ServerStorage.BattleAuto:Invoke(player)` plays whatever battle is running to the end with the lead's first move.
+  Dec 19 check with the strong preset: Hank Briggs, Dr. Lysa Moor, Captain Marsh and DJ Static all battle and hand
+  over their shards (4 of 8), and a Glyphos trainer battle marks them BEATEN.
 
 ## 3D battles (Dec 2026)
 Battles are staged in the world, not on a flat screen. `src/client/BattleStage.luau` turns Rook toward the most
