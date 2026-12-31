@@ -1,0 +1,635 @@
+[
+ {
+  "name": "Crossroads NW bed",
+  "x": 583.5,
+  "y": 293.5,
+  "r": 8.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Bulbit",
+   "Ampup",
+   "Neonewt",
+   "Pixbot"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Crossroads NE bed",
+  "x": 623.5,
+  "y": 287.5,
+  "r": 7.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Bulbit",
+   "Ampup",
+   "Neonewt",
+   "Pixbot"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Crossroads SW bed",
+  "x": 583.5,
+  "y": 363.5,
+  "r": 8.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Bulbit",
+   "Ampup",
+   "Neonewt",
+   "Pixbot"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   23
+  ]
+ },
+ {
+  "name": "Crossroads SE bed",
+  "x": 651.5,
+  "y": 363.5,
+  "r": 8.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Bulbit",
+   "Ampup",
+   "Neonewt",
+   "Pixbot"
+  ],
+  "grass": true,
+  "levels": [
+   21,
+   23
+  ]
+ },
+ {
+  "name": "Tower Flats courtyard",
+  "x": 532.5,
+  "y": 222.5,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Bulbit",
+   "Ampup",
+   "Neonewt",
+   "Pixbot"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Quiet Court lot",
+  "x": 657.5,
+  "y": 220.5,
+  "r": 7.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Bulbit",
+   "Ampup",
+   "Neonewt",
+   "Pixbot",
+   "Holopup"
+  ],
+  "grass": true,
+  "levels": [
+   21,
+   23
+  ]
+ },
+ {
+  "name": "Farmstead overgrowth",
+  "x": 657.5,
+  "y": 486.0,
+  "r": 8.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Bulbit",
+   "Ampup",
+   "Neonewt",
+   "Pixbot"
+  ],
+  "grass": true,
+  "levels": [
+   21,
+   23
+  ]
+ },
+ {
+  "name": "Junction NW lot",
+  "x": 696.5,
+  "y": 293.5,
+  "r": 9.0,
+  "kind": "neon",
+  "species": [
+   "Amplion",
+   "Arclume",
+   "Datadron",
+   "Glitchmoth",
+   "Holofox",
+   "Piezorn",
+   "Transmitron",
+   "Turbinox"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Junction NE lot",
+  "x": 766.5,
+  "y": 291.5,
+  "r": 8.0,
+  "kind": "neon",
+  "species": [
+   "Amplion",
+   "Arclume",
+   "Datadron",
+   "Glitchmoth",
+   "Holofox",
+   "Piezorn",
+   "Transmitron",
+   "Turbinox"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   25
+  ]
+ },
+ {
+  "name": "Junction SW lot",
+  "x": 696.5,
+  "y": 363.5,
+  "r": 9.0,
+  "kind": "neon",
+  "species": [
+   "Amplion",
+   "Arclume",
+   "Datadron",
+   "Glitchmoth",
+   "Holofox",
+   "Piezorn",
+   "Transmitron",
+   "Turbinox"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Junction SE lot",
+  "x": 766.5,
+  "y": 363.5,
+  "r": 8.0,
+  "kind": "neon",
+  "species": [
+   "Amplion",
+   "Arclume",
+   "Datadron",
+   "Glitchmoth",
+   "Holofox",
+   "Piezorn",
+   "Transmitron",
+   "Turbinox"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Overlook west terrace",
+  "x": 696.5,
+  "y": 186.0,
+  "r": 10.0,
+  "kind": "neon",
+  "species": [
+   "Signalet",
+   "Holopup",
+   "Turbinit",
+   "Quartzle",
+   "Blackwatt"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Overlook strip",
+  "x": 732.5,
+  "y": 158.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Signalet",
+   "Holopup",
+   "Turbinit",
+   "Quartzle",
+   "Blackwatt"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   26
+  ]
+ },
+ {
+  "name": "Undercity Yard lots",
+  "x": 702.5,
+  "y": 112.0,
+  "r": 8.0,
+  "kind": "neon",
+  "species": [
+   "Signalet",
+   "Holopup",
+   "Turbinit",
+   "Quartzle",
+   "Blackwatt"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Undercity Yard east",
+  "x": 762.5,
+  "y": 112.0,
+  "r": 7.0,
+  "kind": "neon",
+  "species": [
+   "Signalet",
+   "Holopup",
+   "Turbinit",
+   "Quartzle",
+   "Blackwatt"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Bassline top bed",
+  "x": 704.0,
+  "y": 404.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Ampup",
+   "Squawkbox",
+   "Neonewt",
+   "Bulbit"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Bassline middle bed",
+  "x": 704.0,
+  "y": 446.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Ampup",
+   "Squawkbox",
+   "Neonewt",
+   "Bulbit"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Bassline low bed",
+  "x": 704.0,
+  "y": 486.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Ampup",
+   "Squawkbox",
+   "Neonewt",
+   "Bulbit"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Canal Fork beds",
+  "x": 762.5,
+  "y": 530.0,
+  "r": 7.0,
+  "kind": "neon",
+  "species": [
+   "Bubbub",
+   "Crabot",
+   "Drippit",
+   "Bubblorca",
+   "Clawfort",
+   "Goozilla",
+   "Glitchbug",
+   "Neonewt"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Fork south bed",
+  "x": 706.5,
+  "y": 604.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Bubbub",
+   "Crabot",
+   "Drippit",
+   "Bubblorca",
+   "Clawfort",
+   "Goozilla",
+   "Glitchbug",
+   "Neonewt"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Quay planter",
+  "x": 702.0,
+  "y": 734.0,
+  "r": 5.0,
+  "kind": "neon",
+  "species": [
+   "Bubbub",
+   "Crabot",
+   "Drippit",
+   "Bubblorca",
+   "Clawfort",
+   "Goozilla",
+   "Glitchbug",
+   "Neonewt"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Basin east bank",
+  "x": 427.5,
+  "y": 578.0,
+  "r": 7.0,
+  "kind": "neon",
+  "species": [
+   "Bubbub",
+   "Crabot",
+   "Drippit",
+   "Bubblorca",
+   "Clawfort",
+   "Goozilla",
+   "Glitchbug",
+   "Neonewt"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Islands reeds",
+  "x": 486.0,
+  "y": 554.0,
+  "r": 7.0,
+  "kind": "neon",
+  "species": [
+   "Bubbub",
+   "Crabot",
+   "Drippit",
+   "Bubblorca",
+   "Clawfort",
+   "Goozilla",
+   "Glitchbug",
+   "Neonewt"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   27
+  ]
+ },
+ {
+  "name": "Far island reeds",
+  "x": 528.0,
+  "y": 584.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Bubbub",
+   "Crabot",
+   "Drippit",
+   "Bubblorca",
+   "Clawfort",
+   "Goozilla",
+   "Glitchbug",
+   "Neonewt"
+  ],
+  "grass": true,
+  "levels": [
+   25,
+   27
+  ]
+ },
+ {
+  "name": "Glowgarden gold grass",
+  "x": 603.5,
+  "y": 578.0,
+  "r": 9.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Pixbot",
+   "Ampup",
+   "Neonewt",
+   "Holopup",
+   "Signalet",
+   "Bulbit"
+  ],
+  "grass": true,
+  "levels": [
+   25,
+   27
+  ]
+ },
+ {
+  "name": "Broadcast bed",
+  "x": 698.5,
+  "y": 801.5,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Pixbot",
+   "Ampup",
+   "Neonewt",
+   "Holopup",
+   "Signalet"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Glitch alley west",
+  "x": 813.5,
+  "y": 789.5,
+  "r": 5.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Pixbot",
+   "Ampup",
+   "Neonewt",
+   "Holopup",
+   "Signalet",
+   "Squawkbox",
+   "Bulbit",
+   "Turbinit",
+   "Blackwatt"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Glitch alley east",
+  "x": 867.5,
+  "y": 767.5,
+  "r": 5.0,
+  "kind": "neon",
+  "species": [
+   "Glitchbug",
+   "Pixbot",
+   "Ampup",
+   "Neonewt",
+   "Holopup",
+   "Signalet",
+   "Squawkbox",
+   "Bulbit",
+   "Turbinit",
+   "Blackwatt"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Static Canal west bank",
+  "x": 813.5,
+  "y": 852.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Amplion",
+   "Bubblorca",
+   "Clawfort",
+   "Filamaw",
+   "Goozilla",
+   "Quartzle"
+  ],
+  "grass": true,
+  "levels": [
+   25,
+   27
+  ]
+ },
+ {
+  "name": "Static Canal east bank",
+  "x": 881.5,
+  "y": 852.0,
+  "r": 6.0,
+  "kind": "neon",
+  "species": [
+   "Amplion",
+   "Bubblorca",
+   "Clawfort",
+   "Filamaw",
+   "Goozilla",
+   "Quartzle"
+  ],
+  "grass": true,
+  "levels": [
+   25,
+   27
+  ]
+ },
+ {
+  "name": "Rooftop grass",
+  "x": 615.5,
+  "y": 518,
+  "z": 60.0,
+  "r": 7,
+  "kind": "neon",
+  "species": [
+   "Ampup",
+   "Signalet",
+   "Squawkbox",
+   "Bassquake",
+   "Blackwatt"
+  ],
+  "grass": false,
+  "levels": [
+   26,
+   28
+  ]
+ }
+]

@@ -1,0 +1,885 @@
+[
+ {
+  "name": "Garden isle grass W",
+  "x": 205.83333333333334,
+  "y": 150.83333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Garden isle grass E",
+  "x": 268.1666666666667,
+  "y": 150.83333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Garden isle grass S",
+  "x": 237.0,
+  "y": 216.83333333333334,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Crossroads grass NW",
+  "x": 532.1666666666666,
+  "y": 147.16666666666669,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Crossroads grass NE",
+  "x": 601.8333333333334,
+  "y": 147.16666666666669,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Crossroads grass SW",
+  "x": 532.1666666666666,
+  "y": 216.83333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Crossroads grass SE",
+  "x": 601.8333333333334,
+  "y": 216.83333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Overlook grass W",
+  "x": 539.5,
+  "y": 264.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Overlook grass E",
+  "x": 594.5,
+  "y": 319.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Court lawn W",
+  "x": 539.5,
+  "y": 84.83333333333334,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Court lawn E",
+  "x": 594.5,
+  "y": 84.83333333333334,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Chapel grass W",
+  "x": 642.1666666666666,
+  "y": 81.16666666666667,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Chapel grass E",
+  "x": 711.8333333333334,
+  "y": 81.16666666666667,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Spaceport grass",
+  "x": 759.5,
+  "y": 216.83333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Crystal grass",
+  "x": 473.5,
+  "y": 539.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Lagoon shore W",
+  "x": 752.1666666666666,
+  "y": 766.8333333333334,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill",
+   "Thunderhead",
+   "Goozilla",
+   "Bubblorca"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Lagoon shore E",
+  "x": 821.8333333333334,
+  "y": 766.8333333333334,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill",
+   "Thunderhead",
+   "Goozilla",
+   "Bubblorca"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Lagoon isle grass",
+  "x": 814.5,
+  "y": 869.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Humlet",
+   "Levitot",
+   "Haloette",
+   "Zephyrling",
+   "Zephyrion",
+   "Nightmarra",
+   "Reflix",
+   "Puffloon",
+   "Stormquill",
+   "Thunderhead",
+   "Goozilla",
+   "Bubblorca"
+  ],
+  "grass": true,
+  "levels": [
+   33,
+   38
+  ]
+ },
+ {
+  "name": "Edge grass N",
+  "x": 539.5,
+  "y": 480.8333333333333,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Edge grass S",
+  "x": 539.5,
+  "y": 543.1666666666666,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Junction grass NW",
+  "x": 532.1666666666666,
+  "y": 587.1666666666666,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Junction grass SE",
+  "x": 601.8333333333334,
+  "y": 656.8333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Fork grass S",
+  "x": 447.8333333333333,
+  "y": 656.8333333333334,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Fork grass W",
+  "x": 418.5,
+  "y": 612.8333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Colosseum grass W",
+  "x": 748.5,
+  "y": 656.8333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Colosseum grass E",
+  "x": 825.5,
+  "y": 656.8333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Thornvoid",
+   "Cerebralux",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Zephyrion",
+   "Dreamwisp",
+   "Nightmarra",
+   "Reflix",
+   "Thunderhead",
+   "Puffloon",
+   "Stormquill"
+  ],
+  "grass": true,
+  "levels": [
+   35,
+   40
+  ]
+ },
+ {
+  "name": "Garden terrace grass",
+  "x": 598.1666666666666,
+  "y": 403.8333333333333,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "Blossom grove grass",
+  "x": 319.5,
+  "y": 631.1666666666666,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "Blossom grove grass E",
+  "x": 374.5,
+  "y": 656.8333333333334,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "Shrine pocket N",
+  "x": 488.1666666666667,
+  "y": 708.1666666666666,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "Shrine pocket S",
+  "x": 425.8333333333333,
+  "y": 759.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "River bank N",
+  "x": 539.5,
+  "y": 700.8333333333334,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "River bank S",
+  "x": 594.5,
+  "y": 770.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "Wind steps grass",
+  "x": 422.1666666666667,
+  "y": 840.1666666666666,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ },
+ {
+  "name": "Windstep grass",
+  "x": 601.8333333333334,
+  "y": 832.8333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Mindlet",
+   "Cerebrix",
+   "Hummingmind",
+   "Levitaur",
+   "Halocene",
+   "Astrochick",
+   "Astrowl",
+   "Mirrix",
+   "Bardlet",
+   "Puffloon"
+  ],
+  "grass": true,
+  "levels": [
+   37,
+   41
+  ]
+ }
+]

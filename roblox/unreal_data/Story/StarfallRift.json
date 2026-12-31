@@ -1,0 +1,1502 @@
+{
+ "world": "StarfallRift",
+ "maps": [
+  "L_StarfallRift"
+ ],
+ "firstStep": "sr_arrive",
+ "resetForeign": true,
+ "doneStep": "sr_done",
+ "mapEntry": {
+  "L_StarfallRift": "starfall.shuttle"
+ },
+ "doneBanner": "STARFALL RIFT - CHAPTER 16 COMPLETE",
+ "steps": [
+  "sr_arrive",
+  "sr_fields",
+  "sr_camp",
+  "sr_rim",
+  "sr_novaryx",
+  "sr_pell",
+  "sr_descent",
+  "sr_vexgo",
+  "sr_vex",
+  "sr_floor",
+  "sr_thorne",
+  "sr_seal",
+  "sr_teo",
+  "sr_done"
+ ],
+ "triggers": {
+  "sr_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_StarfallRift"
+  },
+  "sr_fields": {
+   "kind": "point",
+   "radius": 1300,
+   "scene": "zibPod",
+   "map": "L_StarfallRift",
+   "x": 41200.0,
+   "y": 51200.0,
+   "z": 10504.0
+  },
+  "sr_camp": {
+   "kind": "actor",
+   "actor": "Sola Reyes",
+   "radius": 800,
+   "scene": "camp",
+   "map": "L_StarfallRift"
+  },
+  "sr_rim": {
+   "kind": "point",
+   "radius": 900,
+   "scene": "rim",
+   "map": "L_StarfallRift",
+   "x": 74600.0,
+   "y": 49400.0,
+   "z": 12400.0
+  },
+  "sr_pell": {
+   "kind": "point",
+   "radius": 1500,
+   "scene": "pellRefuses",
+   "map": "L_StarfallRift",
+   "x": 74600.0,
+   "y": 49400.0,
+   "z": 12400.0
+  },
+  "sr_descent": {
+   "kind": "point",
+   "radius": 700,
+   "scene": "trap",
+   "map": "L_StarfallRift",
+   "x": 88262.0,
+   "y": 57978.0,
+   "z": 3400.0
+  },
+  "sr_vexgo": {
+   "kind": "actor",
+   "actor": "Admin Vex",
+   "radius": 560,
+   "scene": "vexGo",
+   "map": "L_StarfallRift"
+  },
+  "sr_floor": {
+   "kind": "actor",
+   "actor": "Director Thorne",
+   "radius": 560,
+   "scene": "thorne",
+   "map": "L_StarfallRift"
+  },
+  "sr_seal": {
+   "kind": "actor",
+   "actor": "Director Thorne",
+   "radius": 1200,
+   "scene": "seal",
+   "map": "L_StarfallRift"
+  },
+  "sr_teo": {
+   "kind": "actor",
+   "actor": "Teo Reyes",
+   "radius": 1500,
+   "scene": "teo",
+   "map": "L_StarfallRift"
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 15,
+     "title": "Eight Shards Sing"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Strand's stolen shuttle skims low over the General's cordon. Below, a crater glows like a lamp left on for twenty years."
+    },
+    {
+     "t": "cam",
+     "id": "strand"
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Strand: Field Division. Second Class. ...Resigning."
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "They've sealed the crater tight. But nobody stops a Helix shuttle. That was the last thing this badge was good for."
+    },
+    {
+     "t": "cam",
+     "id": "ostrander"
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "Halt. This crater has been under military guard for twenty years."
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "I don't care how many Shards you carry. No children go past this camp."
+    },
+    {
+     "t": "cam",
+     "id": "tamsin"
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "General! They're with me."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "I've mapped every inch of this crater, and I'll be at their side the whole way down. You have my word."
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "...Fine. But if anything happens, Tamsin, it's on you."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Told you I'd turn up. Come on. Stay close."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "She just argued down a whole general. I want to be her when I grow up."
+    }
+   ],
+   "next": {
+    "step": "sr_fields",
+    "objective": "Take the road east through the Crater Crossroads to the Seedpod Fields",
+    "flags": [
+     "starfall_in"
+    ]
+   }
+  },
+  "zibPod": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The valley is full of cracked, glowing seedpod shells. Zib zips straight past all of them..."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "...and stops at one small shell, half-buried in the rock."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib lands inside it and sits very still for a long, quiet minute. Its lights go soft and pink."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "It fits. Rook... it fits exactly."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "This was Zib's pod. The last one Liss launched."
+    },
+    {
+     "t": "flag",
+     "id": "zib_pod"
+    }
+   ],
+   "next": {
+    "step": "sr_camp",
+    "objective": "Follow the road east past the Junction to Teo's Old Camp",
+    "flags": []
+   }
+  },
+  "camp": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A patched tent. A cold fire ring with three cups round it, one never used. Sola is standing very still beside a dented kettle."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "I was eight. I thought if I dented it he'd have to stay home and fix it."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "He tied the tent flap with his careful knot. You don't tie that knot if you're not coming back."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Then let's go and get him."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "...Yeah. Yeah, okay. I'm coming with you. All the way down."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The Shards are humming, Rook. All of them. Same note. It's coming from the rim."
+    }
+   ],
+   "next": {
+    "step": "sr_rim",
+    "objective": "Carry the eight Shards to the Singing Point on the Crater Rim",
+    "flags": [
+     "sola_joins"
+    ]
+   }
+  },
+  "rim": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Eight sockets in a ring of pale stone. The Signal Shards lift out of your bag, one after another, and settle into the air above them."
+    },
+    {
+     "t": "music",
+     "id": "mus_signal_dive"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "They sing. Eight notes, then one. The crater answers, and the light in the sky folds open like a wing."
+    },
+    {
+     "t": "shake",
+     "n": 1.5
+    },
+    {
+     "t": "cam",
+     "id": "novaryx"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Something vast and quiet lands on the edge of the rim, and the ground doesn't even tremble."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Novaryx. I've waited my whole life to see it. Nobody make a sudden move."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "It came for the Shards. It came for *you*, Rook."
+    },
+    {
+     "t": "choice",
+     "text": "Novaryx answers the Shards. What do you do?",
+     "options": [
+      "Calm it and ask it to guide you",
+      "Try to capture it"
+     ],
+     "scenes": [
+      "calm",
+      "capture"
+     ],
+     "flag": "novaryx_way"
+    }
+   ]
+  },
+  "calm": {
+   "beats": [
+    {
+     "t": "line",
+     "who": "",
+     "text": "You don't reach for a pod. You just hold out your hand, the way Tamsin taught you: a capture isn't taking, it's asking."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Novaryx tilts its great signal wings and looks at you for a long time."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then it lowers its head until its glow touches Zib. Zib bips, very softly."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Novaryx will guide you down into the crater. Its light shows the way."
+    },
+    {
+     "t": "flag",
+     "id": "novaryx_guide"
+    }
+   ],
+   "next": {
+    "step": "sr_pell",
+    "objective": "Someone is coming up the rim path",
+    "flags": []
+   }
+  },
+  "capture": {
+   "beats": [
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "If you're going to ask it with a pod, then ask properly. It won't answer once. It'll make you mean it three times."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Novaryx unfolds its wings. The Shards ring like struck glass."
+    }
+   ],
+   "next": {
+    "step": "sr_novaryx",
+    "objective": "Battle Novaryx at the Singing Point (three Syncs in a row to capture it)",
+    "flags": []
+   }
+  },
+  "novaryxCaught": {
+   "beats": [
+    {
+     "t": "line",
+     "who": "",
+     "text": "Three Syncs, one after another, and the last one holds. The pod settles in your palm, warm as a held hand."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "It said yes. I'd have bet my boots against it. ...It'll light your way from in there. Trust me."
+    }
+   ],
+   "next": {
+    "step": "sr_pell",
+    "objective": "Someone is coming up the rim path",
+    "flags": []
+   }
+  },
+  "novaryxFree": {
+   "beats": [
+    {
+     "t": "line",
+     "who": "",
+     "text": "Novaryx folds its wings and studies you. It isn't hurt. It looks, if anything, satisfied."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then it lowers its head until its glow touches Zib. It will guide you down, on its own terms."
+    },
+    {
+     "t": "flag",
+     "id": "novaryx_guide"
+    }
+   ],
+   "next": {
+    "step": "sr_pell",
+    "objective": "Someone is coming up the rim path",
+    "flags": []
+   }
+  },
+  "pellRefuses": {
+   "beats": [
+    {
+     "t": "music",
+     "id": ""
+    },
+    {
+     "t": "cam",
+     "id": "vex"
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Pell! The little saucer. Net it. NOW."
+    },
+    {
+     "t": "cam",
+     "id": "pell"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Pell raises the net gun. His hands are shaking."
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Helix Directive... Field Division..."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He looks at Zib."
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "...No."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Pell throws the net gun over the rim. It tumbles down into the crater's light."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "You'll regret that!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She storms off down the stair, toward the engine."
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "I am going to regret that. Not yet, though. Right now it's brilliant."
+    },
+    {
+     "t": "rift",
+     "id": "active"
+    },
+    {
+     "t": "shake",
+     "n": 2
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Deep in the crater, something wakes. A beam of violet light climbs out of it and keeps on climbing."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "With Novaryx's light ahead of you, the way down into the crater is open."
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "sr_descent",
+    "objective": "Take the Rim Stair down into the crater",
+    "flags": [
+     "novaryx_met"
+    ]
+   }
+  },
+  "trap": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 16,
+     "title": "Seal the Rift"
+    },
+    {
+     "t": "pinned",
+     "on": true
+    },
+    {
+     "t": "shake",
+     "n": 1.5
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A Helix gravity trap snaps on. Everyone is pinned flat to the glowing rock."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Can't... lift... my arm..."
+    },
+    {
+     "t": "cam",
+     "id": "iceburr"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Iceburr, freeze the coils! Now!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Iceburr frosts the trap's coils until they crack. The pull lets go."
+    },
+    {
+     "t": "pinned",
+     "on": false
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Got it! Keep moving, everybody."
+    },
+    {
+     "t": "cam",
+     "id": "vex"
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Those coils took me four months."
+    }
+   ],
+   "next": {
+    "step": "sr_vexgo",
+    "objective": "Face Admin Vex on the Helix duel pad",
+    "flags": [
+     "trap_broken"
+    ]
+   }
+  },
+  "vexGo": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vex"
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "The Director opens the greatest power source ever found, and he sends me to mind the stairs."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "So let's make it interesting. Last time I was testing you. This time I'm just angry."
+    }
+   ],
+   "next": {
+    "step": "sr_vex",
+    "objective": "Battle Admin Vex on the duel pad",
+    "flags": []
+   }
+  },
+  "afterVex": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vex"
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "...He told me it was finished. The containment. He told me it was safe."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Forty-one percent. I read the console myself. Go on, then. Go and ask him."
+    },
+    {
+     "t": "give",
+     "item": "fullgel",
+     "n": 3
+    },
+    {
+     "t": "give",
+     "item": "maxrevive",
+     "n": 1
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 2940
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "The tunnel's behind her. It lets out on the crater floor. Everyone ready? ...No. Me neither. Come on."
+    }
+   ],
+   "next": {
+    "step": "sr_floor",
+    "objective": "Go through the glowing tunnel to the Rift Engine on the crater floor",
+    "flags": [
+     "vex_beaten"
+    ]
+   }
+  },
+  "thorne": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "thorne"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A man in a long grey coat stands with his back to the light. He doesn't turn round until you've stopped walking."
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "Do you know what infinite energy means? It means no accident is ever final."
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "My daughter's name was Elena. There was an accident. There will not have been."
+    },
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "My dad went down here with you. You came back up. He didn't."
+    },
+    {
+     "t": "cam",
+     "id": "thorne"
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "The Rift is power, child. Power the universe wasted on refugees."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Rook. Together."
+    }
+   ],
+   "next": {
+    "step": "sr_thorne",
+    "objective": "Battle Director Thorne at the Rift Engine, with Sola at your side",
+    "flags": []
+   }
+  },
+  "afterThorne": {
+   "beats": [
+    {
+     "t": "music",
+     "id": "mus_rift_breach"
+    },
+    {
+     "t": "rift",
+     "id": "torn"
+    },
+    {
+     "t": "sky",
+     "id": "oblivane"
+    },
+    {
+     "t": "shake",
+     "n": 3
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The ring screams. The light tears from edge to edge, and behind it an eye the size of the sky opens and looks down."
+    },
+    {
+     "t": "cam",
+     "id": "thorne"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Thorne stares through the Rift, looking for the power he was promised. He sees Ystra: grey, barren, empty. No Seedmother to command. Nothing to answer him."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Only Oblivane, starving and enormous. The power he wanted doesn't exist. He drops to his knees."
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "...Elena isn't in there. There's nothing in there but hunger."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Then help us shut it!"
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "Reroute the engine to the seal. I'll hold it. Go!"
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "sr_seal",
+    "objective": "Sing the Rift shut",
+    "flags": [
+     "thorne_beaten"
+    ]
+   }
+  },
+  "seal": {
+   "beats": [
+    {
+     "t": "rift",
+     "id": "sealing"
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib pours its light into the Shards. One by one, its lights start to go out."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Zib, no. Zib, that's too much, that's all of it!"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "You, Sola, Novaryx and Zib start to sing the Signal. It's the Spore Choir's song from Sporeholm. Hmm-mm-mmm."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Over Static's broadcast, every Keeper joins in: Hank, Dr. Moor, Captain Marsh, Static, Basalt, Ingrid, Echo and Iris, Kade."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On every world, every Alienmon sings with them."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Every Alienmon's song folds into one voice: a woman's, warm and huge. For a heartbeat the Seedmother is whole."
+    },
+    {
+     "t": "shake",
+     "n": 2
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Your partner blazes like a small star and pushes the Rift closed with light."
+    },
+    {
+     "t": "rift",
+     "id": "sealed"
+    },
+    {
+     "t": "sky",
+     "id": ""
+    },
+    {
+     "t": "music",
+     "id": ""
+    },
+    {
+     "t": "wait",
+     "n": 1.5
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Quiet. Real quiet, the first this crater has had in twenty years. One light is still walking toward you."
+    }
+   ],
+   "next": {
+    "step": "sr_teo",
+    "objective": "Someone is standing in the last of the light",
+    "flags": [
+     "rift"
+    ]
+   }
+  },
+  "teo": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "teo"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A tall man steps out of the last of it, blinking, with a crystal fox at his heel."
+    },
+    {
+     "t": "line",
+     "who": "Teo Reyes",
+     "text": "Sola? ...You're so tall."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "You absolute *idiot*."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She hits him in the chest once, hard, and then doesn't let go of his coat."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In Sola's pack a small voice chimes. The crystal fox lifts its head and chimes back, the same note, lower. Lumivex."
+    },
+    {
+     "t": "line",
+     "who": "Teo Reyes",
+     "text": "And Kael? Kael Thorne, holding the seal shut? We climbed down into that crater together, twenty years ago. Kael, Imogen, Orra and me."
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "You always did take the long way round, Teo. Go. The engine will hold as long as I do."
+    },
+    {
+     "t": "line",
+     "who": "Teo Reyes",
+     "text": "The seal can only be healed from Ystra's side. And there's something you need to know."
+    },
+    {
+     "t": "line",
+     "who": "Teo Reyes",
+     "text": "The Heartroot, the last piece of her on Ystra, is dying. If it dies, the legend can't come true."
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On the pale stone, one of Zib's lights flickers. Then another. It bips, crossly, as if someone had woken it too early."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "ZIB! Don't you EVER do that again!"
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 3000
+    },
+    {
+     "t": "banner",
+     "text": "STARFALL RIFT - CHAPTER 16 COMPLETE"
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "sr_done",
+    "objective": "",
+    "flags": [
+     "teo_home"
+    ]
+   }
+  }
+ },
+ "vortex": {
+  "x": 95000.0,
+  "y": 51000.0,
+  "z": 300.0,
+  "ring": 1000,
+  "beam": 60000,
+  "start": "dormant",
+  "steps": {
+   "sr_descent": "active",
+   "sr_seal": "torn",
+   "sr_teo": "sealed"
+  },
+  "flags": {
+   "rift": "sealed"
+  }
+ },
+ "skies": {
+  "oblivane": "/Game/Alienmon/Core/Sky/T_Sky_StarfallOblivane.T_Sky_StarfallOblivane"
+ },
+ "skySteps": {
+  "sr_seal": "oblivane",
+  "sr_teo": ""
+ },
+ "afterBattle": {
+  "Admin Vex": "afterVex",
+  "Director Thorne": "afterThorne"
+ },
+ "battleSteps": {
+  "sr_novaryx": {
+   "legendary": {
+    "species": "Novaryx",
+    "level": 50,
+    "syncs": 3
+   },
+   "arena": {
+    "x": 74600.0,
+    "y": 49400.0,
+    "z": 12400.0,
+    "yaw": 180.0
+   },
+   "after": "novaryxFree",
+   "afterCaught": "novaryxCaught",
+   "loseStep": "sr_rim",
+   "loseToast": "Novaryx waits on the rim. It isn't in any hurry.",
+   "objective": "Battle Novaryx at the Singing Point (three Syncs in a row to capture it)"
+  },
+  "sr_vex": {
+   "who": "Admin Vex",
+   "team": "Vialord:47|Chimerax:47|Hexcoil:48|Vexhydra:49",
+   "prize": 2940,
+   "arena": {
+    "x": 89463.3,
+    "y": 58347.4,
+    "z": 3400.0,
+    "yaw": -146.1
+   },
+   "after": "afterVex",
+   "loseStep": "sr_vexgo",
+   "loseToast": "Admin Vex: Up you go, then. Mind the stairs. I'll be here.",
+   "objective": "Battle Admin Vex on the duel pad"
+  },
+  "sr_thorne": {
+   "who": "Director Thorne",
+   "team": "Quasarus:50|Eclipsor:50|Meteorox:50|Foldarch:51|Thornvoid:52",
+   "prize": 3120,
+   "arena": {
+    "x": 95000.0,
+    "y": 54300.0,
+    "z": 150.0,
+    "yaw": 90.0
+   },
+   "after": "afterThorne",
+   "loseStep": "sr_floor",
+   "ally": {
+    "who": "Sola",
+    "species": "Abyssor",
+    "level": 52
+   },
+   "hooks": [
+    {
+     "species": "Thornvoid",
+     "rift": "torn",
+     "who": "Director Thorne",
+     "line": "Thornvoid. Open it. Open it all the way."
+    }
+   ],
+   "loseToast": "Director Thorne: Go home, child. Let me finish.",
+   "objective": "Battle Director Thorne at the Rift Engine, with Sola at your side"
+  }
+ },
+ "actors": [
+  {
+   "name": "Strand",
+   "model": "StrandStory",
+   "steps": [
+    "sr_arrive",
+    "sr_fields",
+    "sr_camp",
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell"
+   ],
+   "role": "talk",
+   "line": "I'll keep the engines warm. Field habit. Former field habit.",
+   "map": "L_StarfallRift",
+   "x": 4500.0,
+   "y": 50600.0,
+   "z": 9999.7
+  },
+  {
+   "name": "General Ostrander",
+   "model": "GeneralOstrander",
+   "steps": [
+    "sr_arrive",
+    "sr_fields",
+    "sr_camp",
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell",
+    "sr_descent",
+    "sr_vexgo",
+    "sr_vex",
+    "sr_floor",
+    "sr_thorne",
+    "sr_seal",
+    "sr_teo",
+    "sr_done"
+   ],
+   "role": "talk",
+   "line": "Twenty years I've kept people out of that crater. ...You bring them back up. All of them.",
+   "map": "L_StarfallRift",
+   "x": 6200.0,
+   "y": 50700.0,
+   "z": 9989.4
+  },
+  {
+   "name": "Tamsin",
+   "model": "SteamCoastNavigator",
+   "steps": [
+    "sr_arrive",
+    "sr_fields"
+   ],
+   "role": "talk",
+   "line": "I've walked this rim since before there was a fence on it. Follow the road east. I'll catch up.",
+   "map": "L_StarfallRift",
+   "x": 6600.0,
+   "y": 51700.0,
+   "z": 9998.6
+  },
+  {
+   "name": "Tamsin",
+   "model": "SteamCoastNavigator",
+   "steps": [
+    "sr_camp",
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell",
+    "sr_descent",
+    "sr_vexgo",
+    "sr_vex"
+   ],
+   "role": "talk",
+   "line": "Stay close, and keep to the inside of the stair.",
+   "map": "L_StarfallRift",
+   "x": 73600.0,
+   "y": 50100.0,
+   "z": 12399.9
+  },
+  {
+   "name": "Tamsin",
+   "model": "SteamCoastNavigator",
+   "steps": [
+    "sr_seal",
+    "sr_teo"
+   ],
+   "role": "talk",
+   "line": "Sing, all of you. It's listening.",
+   "map": "L_StarfallRift",
+   "x": 94150.0,
+   "y": 54900.0,
+   "z": 150.0
+  },
+  {
+   "name": "Tamsin",
+   "model": "SteamCoastNavigator",
+   "steps": [
+    "sr_done"
+   ],
+   "role": "talk",
+   "line": "He left three cups by that fire. I never could bring myself to move them.",
+   "map": "L_StarfallRift",
+   "x": 61200.0,
+   "y": 51200.0,
+   "z": 11590.9
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "sr_arrive",
+    "sr_fields",
+    "sr_camp"
+   ],
+   "role": "talk",
+   "line": "This is his kettle. It still has the dent I put in it.",
+   "map": "L_StarfallRift",
+   "x": 61200.0,
+   "y": 50700.0,
+   "z": 11599.7
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell"
+   ],
+   "role": "talk",
+   "line": "All eight of them. Listen.",
+   "map": "L_StarfallRift",
+   "x": 74000.0,
+   "y": 49000.0,
+   "z": 12399.9
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "sr_descent",
+    "sr_vexgo",
+    "sr_vex"
+   ],
+   "role": "talk",
+   "line": "He came down this way. I know he did.",
+   "map": "L_StarfallRift",
+   "x": 89100.0,
+   "y": 57300.0,
+   "z": 3400.0
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "sr_floor",
+    "sr_thorne",
+    "sr_seal",
+    "sr_teo"
+   ],
+   "role": "talk",
+   "line": "I'm right beside you, Rook. Whatever comes out of that thing.",
+   "map": "L_StarfallRift",
+   "x": 94400.0,
+   "y": 54600.0,
+   "z": 150.0
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "sr_done"
+   ],
+   "role": "talk",
+   "line": "He's home. I keep saying it out loud. He's home.",
+   "map": "L_StarfallRift",
+   "x": 60000.0,
+   "y": 50700.0,
+   "z": 11599.7
+  },
+  {
+   "name": "Pell",
+   "model": "PellStory",
+   "steps": [
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell"
+   ],
+   "role": "talk",
+   "line": "I've got orders. I've also got a really bad feeling about them.",
+   "map": "L_StarfallRift",
+   "x": 75200.0,
+   "y": 50300.0,
+   "z": 12399.9
+  },
+  {
+   "name": "Pell",
+   "model": "PellStory",
+   "steps": [
+    "sr_descent",
+    "sr_vexgo",
+    "sr_vex",
+    "sr_floor",
+    "sr_thorne",
+    "sr_seal",
+    "sr_teo",
+    "sr_done"
+   ],
+   "role": "talk",
+   "line": "I threw it over the edge. The whole net gun. It felt amazing. I'm so fired.",
+   "map": "L_StarfallRift",
+   "x": 73000.0,
+   "y": 50700.0,
+   "z": 12399.9
+  },
+  {
+   "name": "Admin Vex",
+   "model": "AdminVex",
+   "steps": [
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell"
+   ],
+   "role": "talk",
+   "line": "Do hurry up, children. History is waiting.",
+   "map": "L_StarfallRift",
+   "x": 75700.0,
+   "y": 50500.0,
+   "z": 12399.9
+  },
+  {
+   "name": "Admin Vex",
+   "model": "AdminVex",
+   "steps": [
+    "sr_descent",
+    "sr_vexgo",
+    "sr_vex"
+   ],
+   "role": "talk",
+   "line": "You again. Good. The last sample was inconclusive.",
+   "map": "L_StarfallRift",
+   "x": 89837.0,
+   "y": 58598.1,
+   "z": 3400.0,
+   "team": "Vialord:47|Chimerax:47|Hexcoil:48|Vexhydra:49",
+   "prize": 2940
+  },
+  {
+   "name": "Director Thorne",
+   "model": "DirectorThorne",
+   "steps": [
+    "sr_floor",
+    "sr_thorne",
+    "sr_seal",
+    "sr_teo"
+   ],
+   "role": "talk",
+   "line": "You've come a very long way to stand in front of a door.",
+   "map": "L_StarfallRift",
+   "x": 95000.0,
+   "y": 53600.0,
+   "z": 150.0,
+   "team": "Quasarus:50|Eclipsor:50|Meteorox:50|Foldarch:51|Thornvoid:52",
+   "prize": 3120
+  },
+  {
+   "name": "Teo Reyes",
+   "model": "TeoReyes",
+   "steps": [
+    "sr_teo"
+   ],
+   "role": "talk",
+   "line": "...Is that kettle still on?",
+   "map": "L_StarfallRift",
+   "x": 95500.0,
+   "y": 53700.0,
+   "z": 150.0
+  },
+  {
+   "name": "Teo Reyes",
+   "model": "TeoReyes",
+   "steps": [
+    "sr_done"
+   ],
+   "role": "talk",
+   "line": "Twenty years out of date and somebody's still selling the same bad noodles. It's wonderful.",
+   "map": "L_StarfallRift",
+   "x": 49150.0,
+   "y": 43200.0,
+   "z": 11536.3
+  }
+ ],
+ "creatures": [
+  {
+   "species": "Zib",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_arrive"
+   ],
+   "x": 5600.0,
+   "y": 51450.0,
+   "z": 9999.7
+  },
+  {
+   "species": "Zib",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_fields"
+   ],
+   "x": 41200.0,
+   "y": 51620.0,
+   "z": 10499.2
+  },
+  {
+   "species": "Zib",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_camp"
+   ],
+   "x": 61500.0,
+   "y": 50900.0,
+   "z": 11599.7
+  },
+  {
+   "species": "Zib",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell"
+   ],
+   "x": 74400.0,
+   "y": 49850.0,
+   "z": 12399.9
+  },
+  {
+   "species": "Zib",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_descent",
+    "sr_vexgo",
+    "sr_vex"
+   ],
+   "x": 88600.0,
+   "y": 57400.0,
+   "z": 3400.0
+  },
+  {
+   "species": "Zib",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_floor",
+    "sr_thorne",
+    "sr_seal",
+    "sr_teo"
+   ],
+   "x": 94650.0,
+   "y": 54850.0,
+   "z": 150.0
+  },
+  {
+   "species": "Zib",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_done"
+   ],
+   "x": 61600.0,
+   "y": 50900.0,
+   "z": 11599.7
+  },
+  {
+   "species": "Novaryx",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_rim",
+    "sr_novaryx",
+    "sr_pell",
+    "sr_done"
+   ],
+   "x": 75050.0,
+   "y": 49400.0,
+   "z": 12400.0
+  },
+  {
+   "species": "Novaryx",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_floor",
+    "sr_thorne",
+    "sr_seal",
+    "sr_teo"
+   ],
+   "x": 96200.0,
+   "y": 55200.0,
+   "z": 40.1
+  },
+  {
+   "species": "Iceburr",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_descent",
+    "sr_vexgo",
+    "sr_vex"
+   ],
+   "x": 89000.0,
+   "y": 58000.0,
+   "z": 3400.0
+  },
+  {
+   "species": "Thornvoid",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_floor"
+   ],
+   "x": 94550.0,
+   "y": 53500.0,
+   "z": 150.0
+  },
+  {
+   "species": "Lumivex",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_teo"
+   ],
+   "x": 95750.0,
+   "y": 53900.0,
+   "z": 150.0
+  },
+  {
+   "species": "Lumivex",
+   "map": "L_StarfallRift",
+   "steps": [
+    "sr_done"
+   ],
+   "x": 49250.0,
+   "y": 43400.0,
+   "z": 11518.7
+  }
+ ],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_StarfallRift"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "strand": "Strand",
+  "ostrander": "General Ostrander",
+  "tamsin": "Tamsin",
+  "sola": "Sola Reyes",
+  "kit": "Kit",
+  "zib": "Zib",
+  "novaryx": "Novaryx",
+  "vex": "Admin Vex",
+  "pell": "Pell",
+  "iceburr": "Iceburr",
+  "thorne": "Director Thorne",
+  "teo": "Teo Reyes"
+ },
+ "objectives": {
+  "sr_fields": "Take the road east through the Crater Crossroads to the Seedpod Fields",
+  "sr_camp": "Follow the road east past the Junction to Teo's Old Camp",
+  "sr_rim": "Carry the eight Shards to the Singing Point on the Crater Rim",
+  "sr_pell": "Someone is coming up the rim path",
+  "sr_novaryx": "Battle Novaryx at the Singing Point (three Syncs in a row to capture it)",
+  "sr_descent": "Take the Rim Stair down into the crater",
+  "sr_vexgo": "Face Admin Vex on the Helix duel pad",
+  "sr_vex": "Battle Admin Vex on the duel pad",
+  "sr_floor": "Go through the glowing tunnel to the Rift Engine on the crater floor",
+  "sr_thorne": "Battle Director Thorne at the Rift Engine, with Sola at your side",
+  "sr_seal": "Sing the Rift shut",
+  "sr_teo": "Someone is standing in the last of the light",
+  "sr_done": ""
+ },
+ "doneObjective": "The Rift is sealed. The crater lift runs again. Teo is at the Collectors' camp in the Pod Fields and Sola at his old tent; the Dandelion waits at the Starfall Spaceport to fly to the Apex Array"
+}

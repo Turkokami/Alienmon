@@ -1,0 +1,911 @@
+{
+ "world": "Glacia",
+ "maps": [
+  "L_Glacia"
+ ],
+ "firstStep": "gl_arrive",
+ "resetForeign": true,
+ "doneStep": "gl_done",
+ "outside": "door.gl.gltrial",
+ "doneBanner": "GLACIA - CHAPTER 28 COMPLETE",
+ "steps": [
+  "gl_arrive",
+  "gl_lab",
+  "gl_route",
+  "gl_iceburr",
+  "gl_fossil1",
+  "gl_fossil2",
+  "gl_fossil3",
+  "gl_caves",
+  "gl_cache",
+  "gl_return",
+  "gl_tower",
+  "gl_keeper",
+  "gl_ingrid",
+  "gl_done"
+ ],
+ "triggers": {
+  "gl_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_Glacia"
+  },
+  "gl_lab": {
+   "kind": "actor",
+   "actor": "Ingrid Vale",
+   "radius": 500,
+   "scene": "ingridTalk",
+   "map": "L_Glacia"
+  },
+  "gl_route": {
+   "kind": "point",
+   "radius": 900,
+   "scene": "blizzard",
+   "map": "L_Glacia",
+   "x": 46300.0,
+   "y": 35500.0,
+   "z": 1299.9
+  },
+  "gl_iceburr": {
+   "kind": "point",
+   "radius": 500,
+   "scene": "iceburr",
+   "map": "L_Glacia",
+   "x": 45416.7,
+   "y": 38250.0,
+   "z": 1312.7
+  },
+  "gl_fossil1": {
+   "kind": "point",
+   "radius": 350,
+   "scene": "fossil1",
+   "map": "L_Glacia",
+   "x": 30962.1,
+   "y": 65962.1,
+   "z": 679.2
+  },
+  "gl_fossil2": {
+   "kind": "point",
+   "radius": 350,
+   "scene": "fossil2",
+   "map": "L_Glacia",
+   "x": 36037.9,
+   "y": 65962.1,
+   "z": 672.5
+  },
+  "gl_fossil3": {
+   "kind": "point",
+   "radius": 350,
+   "scene": "fossil3",
+   "map": "L_Glacia",
+   "x": 32678.2,
+   "y": 70965.4,
+   "z": 688.9
+  },
+  "gl_caves": {
+   "kind": "place",
+   "place": "glcaves1",
+   "scene": "cavesB1",
+   "map": "L_Glacia"
+  },
+  "gl_cache": {
+   "kind": "point",
+   "radius": 300,
+   "scene": "cache",
+   "map": "L_Glacia",
+   "x": 88560.0,
+   "y": -110000.0,
+   "z": 0.0
+  },
+  "gl_return": {
+   "kind": "actor",
+   "actor": "Ingrid Vale",
+   "radius": 500,
+   "scene": "labOpen",
+   "map": "L_Glacia"
+  },
+  "gl_tower": {
+   "kind": "place",
+   "place": "gltrial",
+   "scene": "trial",
+   "map": "L_Glacia"
+  },
+  "gl_keeper": {
+   "kind": "actor",
+   "actor": "Ingrid Vale",
+   "radius": 700,
+   "scene": "cracking",
+   "need": [
+    "trainer.Story_ApprenticeBo_3",
+    "trainer.Story_ApprenticeMilo_4",
+    "trainer.Story_SkierAstrid_5"
+   ],
+   "map": "L_Glacia",
+   "place": "glkeeper"
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 28,
+     "title": "Teeth in the Ice"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Relay Gate's shimmer fades into a slow fall of snow. The air bites. Above you, green and pink auroras ripple across a twilight sky that never quite ends."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Beyond the landing pad, warm amber windows glow under roofs heavy with snow: Frostmark, the research town at the foot of the great glacier."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... brrrip."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Zib's shivering. So am I. Come on, Old Basalt said the Keeper here is a scientist. Ingrid Vale. Research Row is up past the town centre."
+    }
+   ],
+   "next": {
+    "step": "gl_lab",
+    "objective": "Find Ingrid Vale on Research Row (Frostmark Center, then north up the carved ice steps)",
+    "flags": []
+   }
+  },
+  "ingridTalk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "ingrid"
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "You're the Linker from the Relay Gate. Wren's grandchild. Basalt radioed ahead. He doesn't usually radio."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Behind her, the lab door is shut tight, a heavy plate locked across the frosted glass. Beyond Research Row, the Glacier Wall rises sheer and blue. Deep inside it, something vast and dark curves out of sight."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Don't stare at the wall. Everyone stares at the wall."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Helix ice-cutters are drilling the glacier out past the Quiet Court. They're hunting for something. I'd like to know what before they find it."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "The ice holds something you need to see. Fossils... with bite marks the size of moons."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Go south to the Fossil Dig Flats. Look at all three. Then come back, and maybe I'll open this door."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The Dig is past Floe Fork. West along the Aurora Route, then south down the Frostfall Slope."
+    }
+   ],
+   "next": {
+    "step": "gl_route",
+    "objective": "Head west along the Aurora Route toward Floe Fork",
+    "flags": [
+     "ingrid_met"
+    ]
+   }
+  },
+  "blizzard": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The wind turns. In a few breaths the aurora is gone and the world is white. Snow drives sideways so hard you can't see your own boots."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Rook! Over here, there's a cave in the cliff!"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside the Blizzard Shelter Cave the howl drops to a hum. Zib curls into your coat. Kit sits with his back to the ice, very quiet for a long time."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Can I tell you something stupid? Every world we land on, I think: this is where Rook finds what he's looking for, and goes on without me."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Sola's dad walked into a light. Your Nana's gone. Everybody goes. I'm scared I'm next to be left behind."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "You take the Signal Shards out of your bag, one by one, and put them in Kit's hands."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...You want me to carry them? All of them?"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Okay. Okay. Keeper of the Shards. I won't drop them. I won't."
+    },
+    {
+     "t": "flag",
+     "id": "kit_shard_keeper"
+    },
+    {
+     "t": "banner",
+     "text": "Kit is now the keeper of the Shards"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "By morning the blizzard has blown itself out. The aurora is back, softer than before."
+    }
+   ],
+   "next": {
+    "step": "gl_iceburr",
+    "objective": "Follow the Aurora Route west (something is whimpering beside the path)",
+    "flags": []
+   }
+  },
+  "iceburr": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In a snowy dip beside the path, a small spiky Iceburr is stuck fast, one leg frozen into a patch of ice under a broken branch."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Hey, hey, easy. I've got you. Rook, hold the branch."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit breathes on the ice, chips it away with the edge of a Shard case, and wraps the Iceburr's leg in his scarf. It stops struggling and leans against him."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "It's okay. Nobody's leaving you here. ...Do you want to come with us?"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Iceburr climbs into Kit's arms. Kit's Stasis Pod clicks shut with a soft blue glow."
+    },
+    {
+     "t": "flag",
+     "id": "kit_iceburr"
+    },
+    {
+     "t": "banner",
+     "text": "Kit caught an Iceburr"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "I'm calling it Burr. Floe Fork's just ahead. Then south to the Dig."
+    }
+   ],
+   "next": {
+    "step": "gl_fossil1",
+    "objective": "Examine the three frozen fossils at the Fossil Dig Flats (Floe Fork, south down the Frostfall Slope)",
+    "flags": []
+   }
+  },
+  "fossil1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In the first pit, a great pale bone lies half freed from clear ice. Something has bitten clean through it: a crescent-shaped gouge wider than you are tall."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "That's... a bite? From what?"
+    },
+    {
+     "t": "flag",
+     "id": "fossil_bite_1"
+    }
+   ],
+   "next": {
+    "step": "gl_fossil2",
+    "objective": "Examine the other two bitten fossils at the Fossil Dig Flats",
+    "flags": []
+   }
+  },
+  "fossil2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The second bone is a ribcage, curved like a frozen archway. The same crescent bite has taken half of it away in one clean sweep."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Same shape. Same size. Same... whatever."
+    },
+    {
+     "t": "flag",
+     "id": "fossil_bite_2"
+    }
+   ],
+   "next": {
+    "step": "gl_fossil3",
+    "objective": "Examine the last bitten fossil at the Fossil Dig Flats",
+    "flags": []
+   }
+  },
+  "fossil3": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The third is a skull with Ystran markings still faint on the bone. Bitten through, like the others. The dig chief's markers show the same curve, measured three times."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "...bip. Bip. BIP."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Zib's scared of it. Zib's never scared of anything."
+    },
+    {
+     "t": "flag",
+     "id": "fossil_bite_3"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Ingrid will want to know. But the Dig chief said the caverns go deeper than the fossils. North of Floe Fork, past Ice Junction. Teo came this way too, I'd bet on it."
+    }
+   ],
+   "next": {
+    "step": "gl_caves",
+    "objective": "Go to the Crystal Caverns (back to Floe Fork, north to Ice Junction, up the ice steps)",
+    "flags": []
+   }
+  },
+  "cavesB1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Blue ice tunnels lined with cyan crystal. Every step echoes back a little too long."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Teo's lantern is flickering again. It does that when he's been somewhere. Down, then. B2."
+    }
+   ],
+   "next": {
+    "step": "gl_cache",
+    "objective": "Find what Teo left in the mirror ice on Crystal Caverns B2",
+    "flags": []
+   }
+  },
+  "cache": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On B2 the walls are polished smooth as mirrors. In one of them, beside the frozen lake, the outline of a small metal box, frozen into the ice."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Frozen into the mirror ice is a second little cache. Inside: a map carved from crystal."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Scratched along its edge in Teo's handwriting: \"the floating gardens beyond the light.\""
+    },
+    {
+     "t": "flag",
+     "id": "teo_cache_2"
+    },
+    {
+     "t": "banner",
+     "text": "Found Teo's second cache: a crystal map"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Hello again, Rook. This dig site is Helix business."
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Helix doesn't lose things. We just collect them later."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Pell turns back to his dead floodlight. Strand steps close, eyes on the radio on Pell's belt."
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "(quietly) Keep walking. Pell's on the radio, and he notices everything."
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Helix is digging under the Fossil Dig, toward the old Ystran bones. You didn't see me, and I didn't see you."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Under the Dig. Ingrid needs to hear this. Now."
+    }
+   ],
+   "next": {
+    "step": "gl_return",
+    "objective": "Take the news back to Ingrid Vale on Research Row",
+    "flags": [
+     "strand_tip"
+    ]
+   }
+  },
+  "labOpen": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "ingrid"
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Three bites. A crystal map. And Helix digging under my fossils. ...Come inside."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The lock plate slides back. Inside the lab, the back wall is lined with ice blocks, and in each one an ancient bone is bitten through by the same huge crescent."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside the glacier, Ingrid holds up her lantern. The fossil in the ice has a bite mark bigger than a house."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "The Devourer isn't a legend. But look closer: Ystran creatures, Ystran trees... and no fossil of the Seedmother. Not one bone."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Because there was nothing left to bite. She'd already gone."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Gone where?"
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "\"The floating gardens beyond the light,\" if your Teo was right. He usually was. He sat in this lab for a week, six years ago, reading my ice cores."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Meet me at the Aurora Relay Tower, west of Floe Fork. If you want the sixth Shard, you'll earn it on thin ice."
+    },
+    {
+     "t": "flag",
+     "id": "devourer_real"
+    }
+   ],
+   "next": {
+    "step": "gl_tower",
+    "objective": "Go to the Aurora Relay Tower (Floe Fork, then west along the gritted ice road)",
+    "flags": []
+   }
+  },
+  "trial": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside the tower: pale crystal walls clasped by dark stone ribs, silver scaffolds furred with frost. The floor is one great sheet of slippery ice, broken only by ice blocks and glowing pillars."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Slide, stop, slide. The rough snow patches are where the apprentices wait. The crystal lift at the top goes to Ingrid."
+    }
+   ],
+   "next": {
+    "step": "gl_keeper",
+    "objective": "Beat Ingrid's three apprentices on the Trial Floor and ride the crystal lift to the top",
+    "flags": []
+   }
+  },
+  "cracking": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "ingrid"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "At the top, the great crystal hangs overhead in a ring of aurora light. The battle floor is thin ice; dark water glints beneath, and fine cracks web out from the centre."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Shatterhorn and I have trained on this floor for eleven winters. It cracks. It holds. Mostly it holds."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Show me you can keep your footing when the world splits under you."
+    }
+   ],
+   "next": {
+    "step": "gl_ingrid",
+    "objective": "Battle Keeper Ingrid Vale in the Aurora Tower Keeper Room",
+    "flags": []
+   }
+  },
+  "afterIngrid": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "ingrid"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The ice gives a long groan, and holds. Ingrid's Shatterhorn lowers its great crystal horns and steps back."
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Steady feet. Wren would be proud. I am, a little."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Above you the great crystal flares green, then gold. A sixth Signal Shard drifts down into Kit's open hands."
+    },
+    {
+     "t": "flag",
+     "id": "shard_glacia"
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 3
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 900
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "Take the sixth Shard. We'll need every tower standing."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... bip... BIIIP."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib's light flickers, then floods the chamber. A memory plays in the air: a vast shape of light drifting between stars, scattering seeds into the dark like snowfall. Something enormous follows behind it, mouth open."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The tower shudders. Far below, every relay on every world gives one hard, synchronised pulse."
+    },
+    {
+     "t": "flag",
+     "id": "zib_memory_4"
+    },
+    {
+     "t": "line",
+     "who": "Ingrid Vale",
+     "text": "...Every tower felt that. The seal is straining. Go, Linker. Whatever comes next, it's coming fast."
+    },
+    {
+     "t": "banner",
+     "text": "GLACIA - CHAPTER 28 COMPLETE"
+    }
+   ],
+   "next": {
+    "step": "gl_done",
+    "objective": "Glacia's story is complete. Explore: the Glacier Rink Arena, the Frozen Research Annex, the Hidden Ice Grove and the Aurora Snowfield; Ingrid has more work for you (Aurora Watch, the Glaciryx Hunt)",
+    "flags": []
+   }
+  }
+ },
+ "afterBattle": {
+  "Ingrid Vale": "afterIngrid"
+ },
+ "battleSteps": {
+  "gl_ingrid": {
+   "who": "Ingrid Vale",
+   "team": "Glaciryx:35|Whiteout:35|Rimecrown:36|Shatterhorn:37",
+   "prize": 2200,
+   "place": "glkeeper",
+   "loseStep": "gl_keeper",
+   "loseToast": "Ingrid Vale: The ice took your footing. Warm up at the Recovery Bay and come back.",
+   "objective": "Battle Keeper Ingrid Vale in the Aurora Tower Keeper Room"
+  }
+ },
+ "actors": [
+  {
+   "name": "Ingrid Vale",
+   "model": "IngridVale",
+   "steps": [
+    "gl_arrive",
+    "gl_lab",
+    "gl_route",
+    "gl_iceburr",
+    "gl_fossil1",
+    "gl_fossil2",
+    "gl_fossil3",
+    "gl_caves",
+    "gl_cache",
+    "gl_return"
+   ],
+   "role": "talk",
+   "line": "The ice remembers everything. Most people would rather it didn't.",
+   "map": "L_Glacia",
+   "x": 54600.0,
+   "y": 11483.0,
+   "z": 1765.9
+  },
+  {
+   "name": "Pell",
+   "model": "PellStory",
+   "steps": [
+    "gl_cache"
+   ],
+   "role": "talk",
+   "line": "Hello again, Rook. This dig site is Helix business.",
+   "map": "L_Glacia",
+   "x": 86000.0,
+   "y": -110540.0,
+   "z": 0.0
+  },
+  {
+   "name": "Strand",
+   "model": "StrandStory",
+   "steps": [
+    "gl_cache"
+   ],
+   "role": "talk",
+   "line": "(quietly) Keep walking. Pell's on the radio, and he notices everything.",
+   "map": "L_Glacia",
+   "x": 86200.0,
+   "y": -110540.0,
+   "z": 0.0
+  },
+  {
+   "name": "Apprentice Bo",
+   "model": "Pupil",
+   "steps": [
+    "gl_arrive",
+    "gl_lab",
+    "gl_route",
+    "gl_iceburr",
+    "gl_fossil1",
+    "gl_fossil2",
+    "gl_fossil3",
+    "gl_caves",
+    "gl_cache",
+    "gl_return",
+    "gl_tower",
+    "gl_keeper",
+    "gl_ingrid",
+    "gl_done"
+   ],
+   "role": "trainer",
+   "line": "Ingrid taught me to read the ice. Now read this battle!",
+   "map": "L_Glacia",
+   "x": 97150.0,
+   "y": -109700.0,
+   "z": 0.0,
+   "team": "Iceburr:33|Rimeshard:33",
+   "prize": 1980
+  },
+  {
+   "name": "Apprentice Milo",
+   "model": "Researcher",
+   "steps": [
+    "gl_arrive",
+    "gl_lab",
+    "gl_route",
+    "gl_iceburr",
+    "gl_fossil1",
+    "gl_fossil2",
+    "gl_fossil3",
+    "gl_caves",
+    "gl_cache",
+    "gl_return",
+    "gl_tower",
+    "gl_keeper",
+    "gl_ingrid",
+    "gl_done"
+   ],
+   "role": "trainer",
+   "line": "Slide wrong and you hit a wall. Battle wrong and you hit me.",
+   "map": "L_Glacia",
+   "x": 98050.0,
+   "y": -110550.0,
+   "z": 0.0,
+   "team": "Shatterling:33|Hailorb:34",
+   "prize": 2040
+  },
+  {
+   "name": "Skier Astrid",
+   "model": "Coach",
+   "steps": [
+    "gl_arrive",
+    "gl_lab",
+    "gl_route",
+    "gl_iceburr",
+    "gl_fossil1",
+    "gl_fossil2",
+    "gl_fossil3",
+    "gl_caves",
+    "gl_cache",
+    "gl_return",
+    "gl_tower",
+    "gl_keeper",
+    "gl_ingrid",
+    "gl_done"
+   ],
+   "role": "trainer",
+   "line": "Last stop before the Keeper. Mind the slide!",
+   "map": "L_Glacia",
+   "x": 97600.0,
+   "y": -110800.0,
+   "z": 0.0,
+   "team": "Frostflare:34|Glaciryx:34",
+   "prize": 2040
+  },
+  {
+   "name": "Ingrid Vale",
+   "model": "IngridVale",
+   "steps": [
+    "gl_tower",
+    "gl_keeper",
+    "gl_ingrid"
+   ],
+   "role": "talk",
+   "line": "The ice up here is thin. So is my patience.",
+   "map": "L_Glacia",
+   "x": 102800.0,
+   "y": -110700.0,
+   "z": 0.0
+  },
+  {
+   "name": "Keeper Ingrid",
+   "model": "IngridVale",
+   "steps": [
+    "gl_done"
+   ],
+   "role": "talk",
+   "line": "Glaciryx tracks, fresh ones. The ice is talking again.",
+   "map": "L_Glacia",
+   "x": 22540.0,
+   "y": 66740.0,
+   "z": 700.0
+  }
+ ],
+ "creatures": [],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_Glacia"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "ingrid": "Ingrid Vale",
+  "kit": "Kit",
+  "zib": ""
+ },
+ "objectives": {
+  "gl_lab": "Find Ingrid Vale on Research Row (Frostmark Center, then north up the carved ice steps)",
+  "gl_route": "Head west along the Aurora Route toward Floe Fork",
+  "gl_iceburr": "Follow the Aurora Route west (something is whimpering beside the path)",
+  "gl_fossil1": "Examine the three frozen fossils at the Fossil Dig Flats (Floe Fork, south down the Frostfall Slope)",
+  "gl_fossil2": "Examine the other two bitten fossils at the Fossil Dig Flats",
+  "gl_fossil3": "Examine the last bitten fossil at the Fossil Dig Flats",
+  "gl_caves": "Go to the Crystal Caverns (back to Floe Fork, north to Ice Junction, up the ice steps)",
+  "gl_cache": "Find what Teo left in the mirror ice on Crystal Caverns B2",
+  "gl_return": "Take the news back to Ingrid Vale on Research Row",
+  "gl_tower": "Go to the Aurora Relay Tower (Floe Fork, then west along the gritted ice road)",
+  "gl_keeper": "Beat Ingrid's three apprentices on the Trial Floor and ride the crystal lift to the top",
+  "gl_ingrid": "Battle Keeper Ingrid Vale in the Aurora Tower Keeper Room",
+  "gl_done": "Glacia's story is complete. Explore: the Glacier Rink Arena, the Frozen Research Annex, the Hidden Ice Grove and the Aurora Snowfield; Ingrid has more work for you (Aurora Watch, the Glaciryx Hunt)"
+ },
+ "doneObjective": "Glacia's story is complete. Explore: the Glacier Rink Arena, the Frozen Research Annex, the Hidden Ice Grove and the Aurora Snowfield; Ingrid has more work for you (Aurora Watch, the Glaciryx Hunt)"
+}

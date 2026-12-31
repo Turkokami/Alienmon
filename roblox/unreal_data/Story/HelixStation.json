@@ -1,0 +1,709 @@
+{
+ "world": "HelixStation",
+ "maps": [
+  "L_HelixStation"
+ ],
+ "firstStep": "hx_arrive",
+ "resetForeign": true,
+ "doneStep": "hx_done",
+ "outside": "door.hx.hxwing1",
+ "nextPortal": "halo.dock",
+ "doneBanner": "HELIX STATION - CHAPTER 29 COMPLETE",
+ "steps": [
+  "hx_arrive",
+  "hx_door",
+  "hx_wing1",
+  "hx_wing2",
+  "hx_eng",
+  "hx_bronn",
+  "hx_obs",
+  "hx_sola",
+  "hx_vexgo",
+  "hx_vex",
+  "hx_done"
+ ],
+ "triggers": {
+  "hx_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_HelixStation"
+  },
+  "hx_door": {
+   "kind": "point",
+   "radius": 700,
+   "scene": "blastDoor",
+   "map": "L_HelixStation",
+   "x": 61000.0,
+   "y": 51200.0,
+   "z": 2000.0
+  },
+  "hx_wing1": {
+   "kind": "place",
+   "place": "hxwing1",
+   "scene": "wing1",
+   "map": "L_HelixStation"
+  },
+  "hx_wing2": {
+   "kind": "place",
+   "place": "hxwing2",
+   "scene": "wing2",
+   "map": "L_HelixStation"
+  },
+  "hx_eng": {
+   "kind": "actor",
+   "actor": "Admin Bronn",
+   "radius": 900,
+   "scene": "bronnFight",
+   "map": "L_HelixStation",
+   "place": "hxeng"
+  },
+  "hx_obs": {
+   "kind": "place",
+   "place": "hxobs",
+   "scene": "solaMeet",
+   "map": "L_HelixStation"
+  },
+  "hx_vexgo": {
+   "kind": "place",
+   "place": "hxvex",
+   "scene": "vexMeet",
+   "map": "L_HelixStation"
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 29,
+     "title": "Helix Station"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Fortress Shuttle's clamps bite with a deep metal clang. The airlock cycles, hisses, and slides open onto light: a wide white deck under a lattice of steel, cyan strips glowing in every seam."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Above the girders there is no sky. Only stars, and the slow curve of the station's hull against the dark."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Helix Station. Grub's keycard got us in. Getting out again is Future Kit's problem."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... bip."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Grub said Admin Bronn runs the engine bay. Get past him and we can reach the Observation Deck. And the Containment Wing door is on the Deck Crossroads. East."
+    }
+   ],
+   "next": {
+    "step": "hx_door",
+    "objective": "Head east along the Ring Walk to the Deck Crossroads and the Containment Wing blast door",
+    "flags": []
+   }
+  },
+  "blastDoor": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The blast door looms out of the north bulkhead: armour plates, hazard stripes, two orange beacons turning slowly above a cage-shaped icon."
+    },
+    {
+     "t": "line",
+     "who": "Admin Bronn",
+     "text": "This wing's closed. Turn around, kid."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He doesn't move to stop you. He just watches as you hold Grub's keycard to the reader."
+    },
+    {
+     "t": "line",
+     "who": "Admin Bronn",
+     "text": "...Huh. Well. I didn't see that."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The blast door grinds open. Cold air rolls out, and a low sound, like a lot of small voices all at once."
+    }
+   ],
+   "next": {
+    "step": "hx_wing1",
+    "objective": "Go into the Containment Wing",
+    "flags": [
+     "blast_door"
+    ]
+   }
+  },
+  "wing1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Cages. Rows of barred glass cells, blue-lit, along every wall. Behind the glass, Alienmon from every world you've walked on, curled up and very still."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On a stand in the middle of the hall, a log screen loops a recording."
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "Project Unity. One of every species, in one vault, carried through the Rift. When the door opens, we will be ready for what is on the other side."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "He's not saving them. He's packing them. Like luggage."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Brrrip!"
+    }
+   ],
+   "next": {
+    "step": "hx_wing2",
+    "objective": "Find the stairs up to Containment Wing 2F",
+    "flags": [
+     "unity_log"
+    ]
+   }
+  },
+  "wing2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The second floor smells of chemicals. Lime-green toxin pools glow behind rails: DO NOT SWIM, in an icon of a sad swimmer. Tall containment tanks hum along both walls."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The engine bay's through there. That's where Bronn is. If he runs this place, he's the one standing between us and the deck."
+    }
+   ],
+   "next": {
+    "step": "hx_eng",
+    "objective": "Go through to Engineering and find Admin Bronn",
+    "flags": []
+   }
+  },
+  "bronnFight": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "bronn"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Engineering roars. The reactor core fills half the hall, glowing a deep molten orange behind its hazard ring. Admin Bronn stands at the core console, arms folded, his steel hand ticking."
+    },
+    {
+     "t": "line",
+     "who": "Admin Bronn",
+     "text": "340% of rated and climbing. Thorne wants this station ready to fly through the Rift. I want it not to explode. We'll see who gets his way."
+    },
+    {
+     "t": "line",
+     "who": "Admin Bronn",
+     "text": "But I've got a uniform on, kid. And cameras on me. So I have to stop you."
+    },
+    {
+     "t": "line",
+     "who": "Admin Bronn",
+     "text": "Make it look good."
+    }
+   ],
+   "next": {
+    "step": "hx_bronn",
+    "objective": "Battle Admin Bronn in Engineering",
+    "flags": []
+   }
+  },
+  "afterBronn": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "bronn"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Bronnix drops onto its haunches, panting steam. Bronn looks at it, then at you, then up at the nearest camera, and very deliberately turns his back on it."
+    },
+    {
+     "t": "line",
+     "who": "Admin Bronn",
+     "text": "...Go. The Observation Deck is that way. Back through the Docking Ring, up the gangway. I've unlocked it."
+    },
+    {
+     "t": "line",
+     "who": "Admin Bronn",
+     "text": "Stop him. And kid... the girl up there. She's not like the rest of us. Go easy on her."
+    },
+    {
+     "t": "flag",
+     "id": "bronn_beaten"
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 1200
+    }
+   ],
+   "next": {
+    "step": "hx_obs",
+    "objective": "Return to the Docking Ring and ride the gangway to the Observation Deck",
+    "flags": []
+   }
+  },
+  "solaMeet": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Observation Deck opens onto the whole sky: one huge curved window of stars, a giant dark screen hanging above it. In the middle of a faint cyan ring stands Sola."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She's wearing a Helix uniform. The orange ring-and-slash is stitched on her sleeve."
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "You shouldn't have come up here, Rook."
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "Thorne says he's close. The Rift. My dad. He says if I help, I'll be there when it opens. I'm not letting anyone take that from me. Not even you."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Sola, that's not..."
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "Battle me, Rook. If you win, you can say whatever you want."
+    }
+   ],
+   "next": {
+    "step": "hx_sola",
+    "objective": "Battle Sola on the Observation Deck",
+    "flags": []
+   }
+  },
+  "afterSola": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sola's last Alienmon falls back into its pod. She stares at the floor. Then, with a low hum, the giant screen above the window lights up on its own."
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "Log forty-one. The Reyes expedition was lost at the Rift threshold. Regrettable. Reyes was an acceptable loss."
+    },
+    {
+     "t": "line",
+     "who": "Director Thorne",
+     "text": "Log forty-two. Elena's accident will not be repeated. The reactor will be ready. Project Unity proceeds."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The big screen goes dark. Sola does not move. Her fists are shaking."
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "...An acceptable loss. That's what he called my dad."
+    },
+    {
+     "t": "flag",
+     "id": "thorne_logs"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "They lied to me. Thorne never wanted to find my dad. He wants to OPEN the thing that took him."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sola takes hold of the Helix patch on her sleeve, and tears it off."
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "He's not data. He's my dad."
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "I'm with you. Let's finish this, together. Vex has the only Singularity core aboard. Without it, the Rift engine is scrap."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Vex's arena is past Engineering. Bronn showed us the way."
+    },
+    {
+     "t": "flag",
+     "id": "sola_r4"
+    },
+    {
+     "t": "give",
+     "item": "singularity",
+     "n": 1
+    }
+   ],
+   "next": {
+    "step": "hx_vexgo",
+    "objective": "Go back through Engineering to Vex's Arena (Sola is with you)",
+    "flags": [
+     "sola_turns"
+    ]
+   }
+  },
+  "vexMeet": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vex"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A long hall of black deck lined with toxic-lime vents. At the far end, on a throne dais, sits Admin Vex, one boot up on the step. Her Vexhydra coils around the base, three heads swaying."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "A kid with a Linker? Thorne will love this."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "And the little Reyes girl, all grown up and disloyal. Two brats for the price of one? The Director will be thrilled."
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "Rook. Side by side. Don't hold back."
+    }
+   ],
+   "next": {
+    "step": "hx_vex",
+    "objective": "Battle Admin Vex in her arena, with Sola at your side",
+    "flags": []
+   }
+  },
+  "afterVex": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vex"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Vexhydra's three heads sink to the deck. Vex stares at it, then at you, and for the first time she isn't smiling."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Tch. Thorne won't care. He's already at the Rift."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She slams a fist on the throne. Behind it the escape-pod hatch spins open with a bang of air."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Go ahead, chase him. You'll never stop it."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The pod screams away into the stars. A small steel case clatters down from the throne: inside, nested in foam, a seventh Signal Shard."
+    },
+    {
+     "t": "flag",
+     "id": "shard_helix"
+    },
+    {
+     "t": "flag",
+     "id": "vex_defeated"
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 5
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 1500
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "We did it. Together."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Seven Shards. Keeper of the Shards, reporting for duty."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... BIIIP."
+    },
+    {
+     "t": "banner",
+     "text": "HELIX STATION - CHAPTER 29 COMPLETE"
+    }
+   ],
+   "next": {
+    "step": "hx_done",
+    "objective": "",
+    "flags": [
+     "sola_ally"
+    ]
+   }
+  }
+ },
+ "afterBattle": {
+  "Admin Bronn": "afterBronn",
+  "Sola Reyes": "afterSola",
+  "Admin Vex": "afterVex"
+ },
+ "battleSteps": {
+  "hx_bronn": {
+   "who": "Admin Bronn",
+   "team": "Cagebot:32|Wardenix:32|Bronnix:34",
+   "prize": 2040,
+   "place": "hxeng",
+   "loseStep": "hx_eng",
+   "loseToast": "Admin Bronn: Patch your team up at the Medical Dome, kid. I'm not going anywhere.",
+   "objective": "Battle Admin Bronn in Engineering"
+  },
+  "hx_sola": {
+   "who": "Sola Reyes",
+   "team": "Fizzlord:34|Splicor:34|Abyssor:36",
+   "prize": 2160,
+   "place": "hxobs",
+   "loseStep": "hx_obs",
+   "loseToast": "Sola: Go home, Rook. ...Please.",
+   "objective": "Battle Sola on the Observation Deck"
+  },
+  "hx_vex": {
+   "who": "Admin Vex",
+   "team": "Vialord:34|Chimerax:34|Hexcoil:35|Vexhydra:36",
+   "prize": 2600,
+   "place": "hxvex",
+   "loseStep": "hx_vexgo",
+   "loseToast": "Admin Vex: Run along. Come back when you're interesting.",
+   "objective": "Battle Admin Vex in her arena"
+  }
+ },
+ "actors": [
+  {
+   "name": "Admin Bronn",
+   "model": "AdminBronn",
+   "steps": [
+    "hx_arrive",
+    "hx_door",
+    "hx_wing1",
+    "hx_wing2"
+   ],
+   "role": "talk",
+   "line": "Move along. This wing's closed. ...For your own good.",
+   "map": "L_HelixStation",
+   "x": 61177.0,
+   "y": 51885.0,
+   "z": 2000.0
+  },
+  {
+   "name": "Admin Bronn",
+   "model": "AdminBronn",
+   "steps": [
+    "hx_eng",
+    "hx_bronn"
+   ],
+   "role": "talk",
+   "line": "The core's at 340% of rated. So am I.",
+   "map": "L_HelixStation",
+   "x": 58200.0,
+   "y": -110040.0,
+   "z": 0.0
+  },
+  {
+   "name": "Admin Bronn",
+   "model": "AdminBronn",
+   "steps": [
+    "hx_obs",
+    "hx_sola",
+    "hx_vexgo",
+    "hx_vex",
+    "hx_done"
+   ],
+   "role": "talk",
+   "line": "Thorne's collection is in that wing. Every cage you open is one he doesn't get back.",
+   "map": "L_HelixStation",
+   "x": 61177.0,
+   "y": 51885.0,
+   "z": 2000.0
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "hx_obs",
+    "hx_sola"
+   ],
+   "role": "talk",
+   "line": "You shouldn't have come up here, Rook.",
+   "map": "L_HelixStation",
+   "x": 39600.0,
+   "y": -110220.0,
+   "z": 0.0
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "hx_vexgo",
+    "hx_vex"
+   ],
+   "role": "talk",
+   "line": "Together. Like you said.",
+   "map": "L_HelixStation",
+   "x": 62740.0,
+   "y": -109300.0,
+   "z": 0.0
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "hx_done"
+   ],
+   "role": "talk",
+   "line": "I keep looking at the stars and wondering which one he's behind.",
+   "map": "L_HelixStation",
+   "x": 51688.0,
+   "y": 61872.0,
+   "z": 2000.0
+  },
+  {
+   "name": "Admin Vex",
+   "model": "AdminVex",
+   "steps": [
+    "hx_vexgo",
+    "hx_vex"
+   ],
+   "role": "talk",
+   "line": "Two brats for the price of one? The Director will be thrilled.",
+   "map": "L_HelixStation",
+   "x": 62600.0,
+   "y": -110960.0,
+   "z": 0.0
+  },
+  {
+   "name": "Strand",
+   "model": "StrandStory",
+   "steps": [
+    "hx_obs",
+    "hx_sola",
+    "hx_vexgo",
+    "hx_vex",
+    "hx_done"
+   ],
+   "role": "talk",
+   "line": "(quietly) I'm done pretending. The Nullbots guard Thorne's files. Help me?",
+   "map": "L_HelixStation",
+   "x": 36500.0,
+   "y": -109540.0,
+   "z": 0.0
+  }
+ ],
+ "creatures": [],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_HelixStation"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "bronn": "Admin Bronn",
+  "sola": "Sola Reyes",
+  "vex": "Admin Vex",
+  "kit": "Kit",
+  "zib": ""
+ },
+ "objectives": {
+  "hx_door": "Head east along the Ring Walk to the Deck Crossroads and the Containment Wing blast door",
+  "hx_wing1": "Go into the Containment Wing",
+  "hx_wing2": "Find the stairs up to Containment Wing 2F",
+  "hx_eng": "Go through to Engineering and find Admin Bronn",
+  "hx_bronn": "Battle Admin Bronn in Engineering",
+  "hx_obs": "Return to the Docking Ring and ride the gangway to the Observation Deck",
+  "hx_sola": "Battle Sola on the Observation Deck",
+  "hx_vexgo": "Go back through Engineering to Vex's Arena (Sola is with you)",
+  "hx_vex": "Battle Admin Vex in her arena, with Sola at your side",
+  "hx_done": ""
+ },
+ "doneObjective": "Helix Station's story is complete. Explore: the Proving Grounds, the Comms Spire, the Hydro Tank, the Rift Rock Mine and the lower decks; Admin Bronn and Strand have work for you (Free the Captives, Nullbot Override)"
+}

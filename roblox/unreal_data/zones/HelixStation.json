@@ -1,0 +1,1545 @@
+[
+ {
+  "name": "Crossroads bed NW",
+  "x": 599.2435912048684,
+  "y": 550.8433494137389,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Crossroads bed NE",
+  "x": 598.4109835105048,
+  "y": 471.3380776555356,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Crossroads bed SW",
+  "x": 650.7404043140693,
+  "y": 570.3210957610414,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Crossroads bed SE",
+  "x": 649.4885913752114,
+  "y": 450.786135217092,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Fork bed NE",
+  "x": 477.83404246113963,
+  "y": 430.72239880161385,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": true,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Fork bed SW",
+  "x": 568.2943856424731,
+  "y": 360.6289586970595,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": true,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Fork bed SE",
+  "x": 431.25000000000006,
+  "y": 372.13689728881315,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": true,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Officers bed W",
+  "x": 445.9166666666667,
+  "y": 397.54030913315665,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 34.0,
+  "level": 2
+ },
+ {
+  "name": "Officers bed E",
+  "x": 568.9166666666666,
+  "y": 413.4174415358714,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 34.0,
+  "level": 2
+ },
+ {
+  "name": "Junction bed NW",
+  "x": 539.2449983373912,
+  "y": 428.14851714664394,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Junction bed NE",
+  "x": 482.48887703719254,
+  "y": 421.1741026938128,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Junction bed SE",
+  "x": 463.22681772115413,
+  "y": 361.89157984474826,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Junction bed W",
+  "x": 552.8417460898889,
+  "y": 386.3020304296572,
+  "r": 4.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Hangar bed W",
+  "x": 415.000362927231,
+  "y": 532.6179093394278,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 34.0,
+  "level": 2
+ },
+ {
+  "name": "Hangar bed E",
+  "x": 368.3753272922528,
+  "y": 542.528366601741,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 34.0,
+  "level": 2
+ },
+ {
+  "name": "Spaceport bed",
+  "x": 429.2945739385861,
+  "y": 464.25,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "Basin bed NE",
+  "x": 476.4131519774819,
+  "y": 596.6577660875439,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": true,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Basin bed SE",
+  "x": 547.5868480225181,
+  "y": 596.6577660875439,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": true,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Basin bed SW",
+  "x": 587.2500000000001,
+  "y": 642.336823269558,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": true,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Hydro bed E",
+  "x": 587.2500000000001,
+  "y": 381.66317673044205,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Hydro bed SE",
+  "x": 547.860614031183,
+  "y": 431.4557421511774,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Garden bed N",
+  "x": 664.0191584595636,
+  "y": 469.55548831289053,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Garden bed E",
+  "x": 618.5211246654859,
+  "y": 573.5,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Garden bed SW",
+  "x": 594.6370287402017,
+  "y": 481.26756449446,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Garden bed NE",
+  "x": 661.6526909888721,
+  "y": 567.6553368890497,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Arbor bed NW",
+  "x": 474.9922614938241,
+  "y": 600.0379309767018,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Arbor bed NE",
+  "x": 540.3780606500993,
+  "y": 599.3386900797716,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Arbor bed SW",
+  "x": 467.7590669719867,
+  "y": 648.1595912495894,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Arbor bed SE",
+  "x": 555.1078707153051,
+  "y": 644.6723840231739,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Ramp bed N",
+  "x": 357.8333333333333,
+  "y": 512.0,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Ramp bed S",
+  "x": 423.5495709490817,
+  "y": 536.6958035265019,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Stadium bed W",
+  "x": 559.75,
+  "y": 594.7054260614138,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Stadium bed E",
+  "x": 464.24999999999994,
+  "y": 594.7054260614138,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Spire bed W",
+  "x": 602.8258973061871,
+  "y": 482.48887703719254,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 90.0,
+  "level": 6
+ },
+ {
+  "name": "Spire bed E",
+  "x": 602.8258973061871,
+  "y": 541.5111229628075,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 90.0,
+  "level": 6
+ },
+ {
+  "name": "Tank islet grass",
+  "x": 421.17410269381287,
+  "y": 541.5111229628075,
+  "r": 4.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Tank bed E",
+  "x": 421.1741026938128,
+  "y": 482.48887703719254,
+  "r": 4.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "Island grass",
+  "x": 634.8921081021596,
+  "y": 517.1507054086915,
+  "r": 9.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Island grass N",
+  "x": 677.1439199238908,
+  "y": 476.89757620026825,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Island grass S",
+  "x": 605.4130958700785,
+  "y": 492.1444335269039,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Rock bed W",
+  "x": 468.32559812834074,
+  "y": 377.5840123636183,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 90.0,
+  "level": 6
+ },
+ {
+  "name": "Rock bed E",
+  "x": 547.1764345263482,
+  "y": 403.738066561735,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 90.0,
+  "level": 6
+ },
+ {
+  "name": "Ramp grating bed",
+  "x": 496.2684662782182,
+  "y": 661.6755452529251,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 34.0,
+  "level": 2
+ },
+ {
+  "name": "Ramp bed E",
+  "x": 476.41315197748185,
+  "y": 596.6577660875439,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 34.0,
+  "level": 2
+ },
+ {
+  "name": "Channel bed",
+  "x": 610.9709839024703,
+  "y": 518.2267265199903,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": true,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Channel bed E",
+  "x": 644.6723840231739,
+  "y": 468.8921292846948,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": true,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Annex bed NW",
+  "x": 539.2449983373912,
+  "y": 428.148517146644,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Annex bed S",
+  "x": 564.1723692169703,
+  "y": 351.42995816550155,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Annex bed E",
+  "x": 465.49294234657043,
+  "y": 368.8659942975794,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Cargo bed",
+  "x": 421.17410269381287,
+  "y": 541.5111229628075,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": true,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Cargo bed S",
+  "x": 368.8659942975794,
+  "y": 465.49294234657043,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": true,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 6.0,
+  "level": 0
+ },
+ {
+  "name": "Overlook bed W",
+  "x": 421.3560077372288,
+  "y": 459.66666666666663,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Overlook bed E",
+  "x": 421.3560077372288,
+  "y": 564.3333333333334,
+  "r": 6.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Overlook bed N",
+  "x": 438.61013882589066,
+  "y": 488.1541886007332,
+  "r": 5.0,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 62.0,
+  "level": 4
+ },
+ {
+  "name": "Training Fields bed 1",
+  "x": 474.5393406584088,
+  "y": 419.28161454332127,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Training Fields bed 2",
+  "x": 549.4606593415912,
+  "y": 419.28161454332127,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Training Fields bed 3",
+  "x": 475.71171566004983,
+  "y": 366.4556410586005,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Training Fields bed 4",
+  "x": 548.2882843399501,
+  "y": 366.4556410586005,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Battle Dome Plaza bed 1",
+  "x": 604.7183854566788,
+  "y": 474.5393406584088,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Battle Dome Plaza bed 2",
+  "x": 604.7183854566788,
+  "y": 549.4606593415912,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Battle Dome Plaza bed 3",
+  "x": 657.5443589413994,
+  "y": 475.71171566004983,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "Battle Dome Plaza bed 4",
+  "x": 657.5443589413994,
+  "y": 548.2882843399501,
+  "r": 7.0,
+  "kind": "bed",
+  "species": [
+   "Bronnix",
+   "Cagebot",
+   "Chimerax",
+   "Nullbot",
+   "Splicor",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   32,
+   37
+  ],
+  "z": 76.0,
+  "level": 5
+ },
+ {
+  "name": "L1 concourse bed 1",
+  "x": 557.6083873865323,
+  "y": 557.6083873865323,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "L1 concourse bed 2",
+  "x": 466.3916126134677,
+  "y": 557.6083873865323,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "L1 concourse bed 3",
+  "x": 466.39161261346766,
+  "y": 466.3916126134677,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "L1 concourse bed 4",
+  "x": 557.6083873865323,
+  "y": 466.39161261346766,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Cagebot",
+   "Nullbot",
+   "Splicelet",
+   "Splicor",
+   "Vexhydra",
+   "Vialit"
+  ],
+  "grass": false,
+  "levels": [
+   30,
+   33
+  ],
+  "z": 20.0,
+  "level": 1
+ },
+ {
+  "name": "L3 concourse bed 1",
+  "x": 512.0,
+  "y": 576.5,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "L3 concourse bed 2",
+  "x": 447.5,
+  "y": 512.0,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "L3 concourse bed 3",
+  "x": 512.0,
+  "y": 447.5,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ },
+ {
+  "name": "L3 concourse bed 4",
+  "x": 576.5,
+  "y": 512.0,
+  "r": 3.8,
+  "kind": "bed",
+  "species": [
+   "Chimerax",
+   "Nulltron",
+   "Stalactrix",
+   "Vialord",
+   "Wardenix"
+  ],
+  "grass": false,
+  "levels": [
+   36,
+   38
+  ],
+  "z": 48.0,
+  "level": 3
+ }
+]

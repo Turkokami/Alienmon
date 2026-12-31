@@ -1,0 +1,63 @@
+---,Name,Type,Power,Accuracy,PP,Category,Status,Chance,SelfStages,FoeStages,Heal,Drain,HighCrit,Struggle
+Ram,Ram,None,40,100,35,Physical,,1,,,0,0,0,0
+EmberPulse,Ember Pulse,Plasma,40,100,35,Special,burn,0.1,,,0,0,0,0
+FlareLance,Flare Lance,Plasma,70,95,20,Special,,1,,,0,0,0,0
+SolarBurst,Solar Burst,Plasma,95,85,15,Special,burn,0.2,,,0,0,0,0
+CoronaCharge,Corona Charge,Plasma,0,100,20,Status,,1,spa+2,,0,0,0,0
+BubbleJet,Bubble Jet,Hydro,40,100,35,Special,,0.1,,spe-1,0,0,0,0
+TideLash,Tide Lash,Hydro,70,95,20,Special,,1,,,0,0,0,0
+AbyssSurge,Abyss Surge,Hydro,95,85,15,Special,,1,,,0,0,0,0
+HealingTide,Healing Tide,Hydro,0,100,20,Status,,1,,,0.5,0,0,0
+SporeShot,Spore Shot,Bio,40,100,35,Physical,poison,0.1,,,0,0,0,0
+RootDrain,Root Drain,Bio,65,100,20,Physical,,1,,,0,0.5,0,0
+BloomCannon,Bloom Cannon,Bio,95,85,15,Physical,,1,,,0,0,0,0
+Photosynth,Photosynth,Bio,0,100,20,Status,,1,,,0.5,0,0,0
+StaticZap,Static Zap,Volt,40,100,35,Special,shock,0.15,,,0,0,0,0
+ArcBolt,Arc Bolt,Volt,70,95,20,Special,shock,0.1,,,0,0,0,0
+ThunderCoil,Thunder Coil,Volt,95,85,15,Special,,1,,,0,0,0,0
+StaticField,Static Field,Volt,0,90,20,Status,shock,1,,,0,0,0,0
+FrostBite,Frost Bite,Cryo,40,100,35,Special,freeze,0.1,,,0,0,0,0
+IceShard,Ice Shard,Cryo,70,95,20,Special,,1,,,0,0,0,0
+GlacierCrush,Glacier Crush,Cryo,95,85,15,Special,freeze,0.1,,,0,0,0,0
+FrostArmor,Frost Armor,Cryo,0,100,20,Status,,1,def+2,,0,0,0,0
+CinderSpit,Cinder Spit,Magma,40,100,35,Physical,burn,0.15,,,0,0,0,0
+LavaFist,Lava Fist,Magma,70,95,20,Physical,,1,,,0,0,0,0
+EruptionWave,Eruption Wave,Magma,95,85,15,Physical,burn,0.2,,,0,0,0,0
+WildfireGlare,Wildfire Glare,Magma,0,85,20,Status,burn,1,,,0,0,0,0
+AcidDrip,Acid Drip,Toxin,40,100,35,Special,,0.2,,spd-1,0,0,0,0
+VenomFang,Venom Fang,Toxin,70,95,20,Special,poison,0.25,,,0,0,0,0
+MiasmaCloud,Miasma Cloud,Toxin,95,85,15,Special,poison,0.3,,,0,0,0,0
+ToxicMist,Toxic Mist,Toxin,0,90,20,Status,poison,1,,,0,0,0,0
+SkitterRush,Skitter Rush,Swarm,40,100,35,Physical,,1,,,0,0,0,0
+StingVolley,Sting Volley,Swarm,70,95,20,Physical,poison,0.15,,,0,0,0,0
+HiveStorm,Hive Storm,Swarm,95,85,15,Physical,,1,,,0,0,1,0
+SwarmDance,Swarm Dance,Swarm,0,100,20,Status,,1,atk+1|spe+1,,0,0,0,0
+BoltBash,Bolt Bash,Alloy,40,100,35,Physical,,1,,,0,0,0,0
+GearGrind,Gear Grind,Alloy,70,95,20,Physical,,0.2,,def-1,0,0,0,0
+IronAvalanche,Iron Avalanche,Alloy,95,85,15,Physical,,1,,,0,0,0,0
+PlateUp,Plate Up,Alloy,0,100,20,Status,,1,def+2,,0,0,0,0
+ShardFlick,Shard Flick,Crystal,40,100,35,Special,,1,,,0,0,1,0
+PrismBeam,Prism Beam,Crystal,70,95,20,Special,,0.2,,spd-1,0,0,0,0
+CrystalNova,Crystal Nova,Crystal,95,85,15,Special,,1,,,0,0,0,0
+PrismWard,Prism Ward,Crystal,0,100,20,Status,,1,spd+2,,0,0,0,0
+MindPoke,Mind Poke,Psi,40,100,35,Special,confuse,0.1,,,0,0,0,0
+PsiWave,Psi Wave,Psi,70,95,20,Special,confuse,0.1,,,0,0,0,0
+NeuralStorm,Neural Storm,Psi,95,85,15,Special,,0.2,,spd-1,0,0,0,0
+MindFog,Mind Fog,Psi,0,90,20,Status,confuse,1,,,0,0,0,0
+ChirpBlast,Chirp Blast,Sonic,40,100,35,Special,,1,,,0,0,0,0
+EchoPulse,Echo Pulse,Sonic,70,95,20,Special,confuse,0.1,,,0,0,0,0
+SonicBoom,Sonic Boom,Sonic,95,85,15,Special,,1,,,0,0,0,0
+Shriek,Shriek,Sonic,0,100,20,Status,,1,,def-2,0,0,0,0
+PebblePull,Pebble Pull,Gravity,40,100,35,Physical,,0.2,,spe-1,0,0,0,0
+MassSlam,Mass Slam,Gravity,75,90,20,Physical,,1,,,0,0,0,0
+GravityWell,Gravity Well,Gravity,95,85,15,Physical,,0.3,,spe-1,0,0,0,0
+HeavyField,Heavy Field,Gravity,0,100,20,Status,,1,,spe-2,0,0,0,0
+ShadeClaw,Shade Claw,Void,40,100,35,Physical,,1,,,0,0,1,0
+NullBite,Null Bite,Void,70,95,20,Physical,,0.2,,atk-1,0,0,0,0
+EventHorizon,Event Horizon,Void,95,85,15,Physical,,1,,,0,0,0,0
+ShadowVeil,Shadow Veil,Void,0,100,20,Status,,1,,acc-1,0,0,0,0
+SparkBurst,Spark Burst,Plasma,50,100,25,Special,burn,0.1,,,0,0,0,0
+CometDash,Comet Dash,Plasma,95,100,15,Special,,1,,,0,0,1,0
+BubbleWave,Bubble Wave,Hydro,60,100,25,Special,,0.2,,spe-1,0,0,0,0
+TidalWhip,Tidal Whip,Hydro,85,95,15,Special,,1,,,0,0,0,0
+Struggle,Struggle,None,50,100,25,Physical,,1,,,0,0,0,1

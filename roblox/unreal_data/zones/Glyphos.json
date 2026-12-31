@@ -1,0 +1,547 @@
+[
+ {
+  "name": "Crossroads grass NW",
+  "x": 436.0,
+  "y": 344.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Crossroads grass NE",
+  "x": 490.0,
+  "y": 394.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   23
+  ]
+ },
+ {
+  "name": "Crossroads grass SW",
+  "x": 436.0,
+  "y": 396.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Relay slope grass W",
+  "x": 232.0,
+  "y": 286.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   23
+  ]
+ },
+ {
+  "name": "Relay slope grass E",
+  "x": 292.0,
+  "y": 288.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   21,
+   23
+  ]
+ },
+ {
+  "name": "Bell Court grass",
+  "x": 334.0,
+  "y": 290.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Quiet Court grass",
+  "x": 494.0,
+  "y": 296.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   21,
+   23
+  ]
+ },
+ {
+  "name": "Farmstead grass",
+  "x": 340.0,
+  "y": 414.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Glyph Steps terrace W",
+  "x": 545.0,
+  "y": 276.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny"
+  ],
+  "grass": true,
+  "levels": [
+   21,
+   24
+  ]
+ },
+ {
+  "name": "Glyph Steps terrace E",
+  "x": 580.0,
+  "y": 246.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny",
+   "Croakle"
+  ],
+  "grass": true,
+  "levels": [
+   21,
+   24
+  ]
+ },
+ {
+  "name": "Grotto grass",
+  "x": 592.0,
+  "y": 192.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Chimelet",
+   "Echoshade",
+   "Fossilily",
+   "Glyphling",
+   "Monolet",
+   "Oracub",
+   "Shardpup",
+   "Tarbit",
+   "Vortiny",
+   "Croakle"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Junction grass NW",
+  "x": 536.0,
+  "y": 346.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Ambroot",
+   "Chimeral",
+   "Croakoustic",
+   "Lacefin",
+   "Memoria",
+   "Obeliskor",
+   "Oraclaw",
+   "Prismwolf",
+   "Runeguard",
+   "Tarpitan",
+   "Vortexus"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   25
+  ]
+ },
+ {
+  "name": "Junction grass SE",
+  "x": 590.0,
+  "y": 396.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Ambroot",
+   "Chimeral",
+   "Croakoustic",
+   "Lacefin",
+   "Memoria",
+   "Obeliskor",
+   "Oraclaw",
+   "Prismwolf",
+   "Runeguard",
+   "Tarpitan",
+   "Vortexus"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   25
+  ]
+ },
+ {
+  "name": "Overlook grass",
+  "x": 590.0,
+  "y": 456.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Ambroot",
+   "Chimeral",
+   "Croakoustic",
+   "Lacefin",
+   "Memoria",
+   "Obeliskor",
+   "Oraclaw",
+   "Prismwolf",
+   "Runeguard",
+   "Tarpitan",
+   "Vortexus"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   25
+  ]
+ },
+ {
+  "name": "Forum grass",
+  "x": 590.0,
+  "y": 650.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Ambroot",
+   "Chimeral",
+   "Croakoustic",
+   "Lacefin",
+   "Memoria",
+   "Obeliskor",
+   "Oraclaw",
+   "Prismwolf",
+   "Runeguard",
+   "Tarpitan",
+   "Vortexus"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Tidepool reeds",
+  "x": 640.0,
+  "y": 400.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Croakle",
+   "Croakoustic",
+   "Goozilla",
+   "Lacefin"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Ruins grass",
+  "x": 640.0,
+  "y": 292.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Croakle",
+   "Croakoustic",
+   "Goozilla",
+   "Lacefin",
+   "Chimelet"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Shallows reeds",
+  "x": 736.0,
+  "y": 392.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Croakle",
+   "Croakoustic",
+   "Goozilla",
+   "Lacefin"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   25
+  ]
+ },
+ {
+  "name": "Island reeds",
+  "x": 862.0,
+  "y": 352.0,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Croakle",
+   "Croakoustic",
+   "Goozilla",
+   "Lacefin"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Causeway reeds",
+  "x": 448.0,
+  "y": 500.0,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Croakle",
+   "Croakoustic",
+   "Goozilla",
+   "Lacefin"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Channel reeds",
+  "x": 590.0,
+  "y": 806.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Croakle",
+   "Croakoustic",
+   "Goozilla",
+   "Lacefin"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Pillar Hollows grass",
+  "x": 580.0,
+  "y": 546.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Shardwolf",
+   "Prismwolf",
+   "Runeguard",
+   "Obeliskor"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   26
+  ]
+ },
+ {
+  "name": "Glyph Hollow grass",
+  "x": 786.0,
+  "y": 656.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Obeliskor",
+   "Oraclaw",
+   "Runeguard",
+   "Vortexus",
+   "Shardwolf",
+   "Memoria",
+   "Chimeral"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Storehouse grass",
+  "x": 690.0,
+  "y": 752.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Ambroot",
+   "Chimeral",
+   "Croakoustic",
+   "Lacefin",
+   "Memoria",
+   "Obeliskor",
+   "Oraclaw",
+   "Prismwolf",
+   "Runeguard",
+   "Tarpitan",
+   "Vortexus"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   25
+  ]
+ },
+ {
+  "name": "Secret Grove grass",
+  "x": 982.0,
+  "y": 384.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Shardwolf",
+   "Prismwolf",
+   "Memoria"
+  ],
+  "grass": true,
+  "levels": [
+   25,
+   27
+  ]
+ }
+]

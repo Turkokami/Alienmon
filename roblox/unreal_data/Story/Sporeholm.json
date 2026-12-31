@@ -1,0 +1,1277 @@
+{
+ "world": "Sporeholm",
+ "maps": [
+  "L_SporeholmV2"
+ ],
+ "firstStep": "s_intro",
+ "resetForeign": true,
+ "doneStep": "s_done",
+ "outside": "door.sptrial",
+ "doneBanner": "SPOREHOLM - CHAPTERS 10 TO 15 COMPLETE",
+ "steps": [
+  "s_intro",
+  "s_fenna",
+  "s_willow",
+  "s_trail",
+  "s_return",
+  "s_choir",
+  "s_sola",
+  "s_solabattle",
+  "s_notice",
+  "s_maze",
+  "s_lost",
+  "s_lumi",
+  "s_tower",
+  "s_moorbattle",
+  "s_pulse",
+  "s_leave",
+  "s_done"
+ ],
+ "triggers": {
+  "s_intro": {
+   "kind": "start",
+   "scene": "intro",
+   "map": "L_SporeholmV2"
+  },
+  "s_fenna": {
+   "kind": "actor",
+   "actor": "Fenna",
+   "radius": 500,
+   "scene": "fennaTalk",
+   "map": "L_SporeholmV2"
+  },
+  "s_willow": {
+   "kind": "point",
+   "radius": 1000,
+   "scene": "willowScene",
+   "x": 13800.0,
+   "y": 61000.0,
+   "z": 372.7,
+   "map": "L_SporeholmV2"
+  },
+  "s_trail": {
+   "kind": "point",
+   "radius": 450,
+   "scene": "babyScene",
+   "x": 65900.0,
+   "y": 61000.0,
+   "z": 799.7,
+   "map": "L_SporeholmV2"
+  },
+  "s_return": {
+   "kind": "point",
+   "radius": 900,
+   "scene": "reunionScene",
+   "x": 13800.0,
+   "y": 61000.0,
+   "z": 372.7,
+   "map": "L_SporeholmV2"
+  },
+  "s_choir": {
+   "kind": "place",
+   "place": "spchoir",
+   "scene": "choirScene",
+   "map": "L_SporeholmV2"
+  },
+  "s_sola": {
+   "kind": "actor",
+   "actor": "Sola",
+   "radius": 700,
+   "scene": "solaScene",
+   "map": "L_SporeholmV2"
+  },
+  "s_notice": {
+   "kind": "point",
+   "radius": 350,
+   "scene": "noticeScene",
+   "x": 67850.0,
+   "y": 71750.0,
+   "z": 460.0,
+   "map": "L_SporeholmV2"
+  },
+  "s_maze": {
+   "kind": "actor",
+   "actor": "Pell",
+   "radius": 900,
+   "scene": "overhearScene",
+   "need": [
+    "trainer.Story_HelixGrunt_4",
+    "trainer.Story_HelixGrunt_5"
+   ],
+   "map": "L_SporeholmV2"
+  },
+  "s_lost": {
+   "kind": "point",
+   "radius": 450,
+   "scene": "lumiScene",
+   "x": 86400.0,
+   "y": 45700.0,
+   "z": 1799.4,
+   "map": "L_SporeholmV2"
+  },
+  "s_lumi": {
+   "kind": "point",
+   "radius": 350,
+   "scene": "lumiAsk",
+   "x": 87900.0,
+   "y": 45700.0,
+   "z": 1799.4,
+   "map": "L_SporeholmV2"
+  },
+  "s_tower": {
+   "kind": "actor",
+   "actor": "Dr. Lysa Moor",
+   "place": "spkeeper",
+   "radius": 800,
+   "scene": "moorScene",
+   "map": "L_SporeholmV2"
+  },
+  "s_pulse": {
+   "kind": "point",
+   "radius": 600,
+   "scene": "pulseScene",
+   "x": 91824.7,
+   "y": 12191.5,
+   "z": 4549.5,
+   "map": "L_SporeholmV2"
+  },
+  "s_leave": {
+   "kind": "point",
+   "radius": 1000,
+   "scene": "leaveScene",
+   "x": 12000.0,
+   "y": 44000.0,
+   "z": 449.9,
+   "map": "L_SporeholmV2"
+  }
+ },
+ "scenes": {
+  "intro": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 10,
+     "title": "Launch Clearance"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Twenty years ago, glowing seedpods fell on all fourteen worlds. The creatures that hatched from them are the Alienmon."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Dandelion, Nana Wren's old cream-colored ship, slips out of Pell's tractor beam and down through the mist."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "They had cages, Rook. A whole row of empty cages."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I know. That's why we keep going."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sporeholm smells like rain and moss and something sweet, like honey. Giant mushrooms glow soft green and violet.",
+     "panel": "E11_P01"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The village is up there, on the mushroom caps. Mirefen.",
+     "panel": "E11_P02"
+    }
+   ],
+   "next": {
+    "step": "s_fenna",
+    "objective": "Explore Mirefen and find someone who knows about the singing",
+    "flags": []
+   }
+  },
+  "fennaTalk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "fenna"
+    },
+    {
+     "t": "line",
+     "who": "Fenna",
+     "text": "You're not from here! Your little saucer friend is glowing, look!",
+     "panel": "E11_P06"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip!"
+    },
+    {
+     "t": "line",
+     "who": "Fenna",
+     "text": "Every evening we gather on the biggest mushroom to sing. We sing to the sporelings, the baby Alienmon.",
+     "panel": "E11_P10"
+    },
+    {
+     "t": "line",
+     "who": "Fenna",
+     "text": "If they get lost in the mist, our song helps them find their way home."
+    },
+    {
+     "t": "line",
+     "who": "Fenna",
+     "text": "But tonight one's missing. Mother Willow's only baby. She's down at the Lantern Bog, calling and calling.",
+     "panel": "E11_P08"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Then we'll find it."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Sporix can smell other sporelings. Can't you, buddy?",
+     "panel": "E11_P03"
+    }
+   ],
+   "next": {
+    "step": "s_willow",
+    "objective": "Meet Mother Willow at the Lantern Bog (C1)",
+    "flags": [],
+    "card": {
+     "n": 11,
+     "title": "The Spore Choir"
+    }
+   }
+  },
+  "willowScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "willow"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A huge old Mossback turtle wades through the marsh, a whole forest growing on her shell."
+    },
+    {
+     "t": "line",
+     "who": "Mother Willow",
+     "text": "Hoooom... Hoooom..."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "We'll find your baby. I promise."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Sporix's cap is wiggling. That means it smells a sporeling. East, through the mist!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Glowing mushrooms light up along the trail, one by one."
+    }
+   ],
+   "next": {
+    "step": "s_trail",
+    "objective": "Follow the glowing mushrooms east to the Secret Grove (C5)",
+    "flags": []
+   }
+  },
+  "babyScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "baby"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Under a fern, curled up and shivering, is a baby Mossback no bigger than a teacup."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Hey, little one. It's okay. Come on out."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It won't come out. Not for Rook."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Here, little guy..."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Not for Kit. Not even for Sporix."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then Zib does something he has never done before. He floats close, and begins to hum."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Hmm-mm-mmm... hmm-mm-mmm..."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It's the Spore Choir's song. The baby's eyes open. It wobbles out from under the fern, and hums along."
+    }
+   ],
+   "next": {
+    "step": "s_return",
+    "objective": "Bring the baby Mossback home to Mother Willow (C1)",
+    "flags": []
+   }
+  },
+  "reunionScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "willow"
+    },
+    {
+     "t": "line",
+     "who": "Mother Willow",
+     "text": "HOOOOOM!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The baby slides off Rook's hands and into the water, straight to its mother."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "All over Mirefen, lanterns swing and the Sporefolk cheer."
+    },
+    {
+     "t": "line",
+     "who": "Fenna",
+     "text": "You found it! Come to the Amphitheatre tonight. The whole Choir is singing, and you're the guests!"
+    }
+   ],
+   "next": {
+    "step": "s_choir",
+    "objective": "Join the Spore Choir in the Amphitheatre (the Choir Arch in C5)",
+    "flags": [
+     "babyHome"
+    ]
+   }
+  },
+  "choirScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "That night the Sporefolk gather and sing, and the spores in the air glow in time."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib floats right into the middle of the Choir, his lights glowing with the song."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Hmm-mm-mmm!"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "He's singing. Rook, he's actually singing."
+    },
+    {
+     "t": "line",
+     "who": "Fenna",
+     "text": "Out in the Lantern Marsh we float lanterns for the ones we miss. There's a girl out there tonight. Big green jacket, all by herself."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Sola."
+    }
+   ],
+   "next": {
+    "step": "s_sola",
+    "objective": "Head to the Lantern Marsh (C6, then D6)",
+    "flags": [],
+    "card": {
+     "n": 12,
+     "title": "Rival in the Lantern Marsh"
+    }
+   }
+  },
+  "solaScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Floating paper lanterns drift over the water like sleepy stars. Sola stands on the boardwalk, staring at a little screen. She shoves it into her pocket.",
+     "panel": "E12_P06"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Helix messaged me. They say they're close to finding my dad. Really close.",
+     "panel": "E12_P17"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "So I don't have time for you. But I'll battle you anyway, so you stop following me.",
+     "panel": "E12_P11"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I'm not following you!",
+     "panel": "E12_P20"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Gloopa, go!",
+     "panel": "E12_P23"
+    }
+   ],
+   "next": {
+    "step": "s_solabattle",
+    "flags": [
+     "solaFight"
+    ]
+   }
+  },
+  "noticeScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It's a Helix notice, with an orange ring and a slash.",
+     "panel": "E13_P01"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "SPORE HARVEST. MUSHROOM MAZE. PHASE TWO PRIORITY. BEGINS TONIGHT.",
+     "panel": "E13_P03"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Phase Two. Rook, they're going to do something to the maze.",
+     "panel": "E13_P04"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Then we get there first.",
+     "panel": "E13_P05"
+    }
+   ],
+   "next": {
+    "step": "s_maze",
+    "objective": "Get to the Mushroom Maze (B7) before tonight",
+    "flags": [],
+    "card": {
+     "n": 13,
+     "title": "Lost in the Mushroom Maze"
+    }
+   }
+  },
+  "overhearScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "pell"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Big white machines are sucking the glowing spores off the mushrooms, turning them gray.",
+     "panel": "E13_P11"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Pell stands under the floodlights with his visor up. He's younger than Rook expected, with a sharp, tired face.",
+     "panel": "E13_P12"
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Pell, nothing's growing back. The lab people say Phase Three is something to do with a door.",
+     "panel": "E13_P13"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Then it's above our clearance. If Admin Vex hears you've been listening at doors...",
+     "panel": "E13_P14"
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Don't say her name.",
+     "panel": "E13_P15"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "(whispering) We have to stop them.",
+     "panel": "E13_P21"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The mist rolls in, thick and white.",
+     "panel": "E13_P22"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Kit? KIT? Zib?",
+     "panel": "E13_P23"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "No answer. Rook is alone in the dark.",
+     "panel": "E13_P24"
+    }
+   ],
+   "next": {
+    "step": "s_lost",
+    "objective": "Lost in the mist. Find a way out",
+    "flags": []
+   }
+  },
+  "lumiScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "lumi"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Something soft bumps Rook's leg. A little Lumislug, glowing bright lime green under a dark, spotted mantle.",
+     "panel": "E13_P40"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It slides ahead, lighting up the path.",
+     "panel": "E13_P41"
+    }
+   ],
+   "next": {
+    "step": "s_lumi",
+    "objective": "Follow the Lumislug's glow",
+    "flags": []
+   }
+  },
+  "lumiAsk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "lumi"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Lumislug stops by a Helix cage and glows, waiting.",
+     "panel": "E13_P43"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "You led me out. Do you... want to come along?",
+     "panel": "E13_P44"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It glows even brighter.",
+     "panel": "E13_P45"
+    },
+    {
+     "t": "partner",
+     "species": "Lumislug",
+     "lv": 13
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Linked! Lumislug joined Rook's team!",
+     "panel": "E13_P46"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In the Helix cage sits a tiny captured sporeling. Strand is standing next to it.",
+     "panel": "E13_P47"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He looks left. He looks right. Then he quietly opens the cage."
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Go home. Quickly."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Strand sees Rook watching. His hand goes to his radio... and stays there. Then he puts a finger to his lips.",
+     "panel": "E13_P48"
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Shhh. You didn't see that. And I didn't see you.",
+     "panel": "E13_P49"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "ROOK! There you are!",
+     "panel": "E13_P50"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "I followed the cables to the big power box. And I flipped the switch.",
+     "panel": "E13_P32"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Every vacuum in the maze sputters and dies. All the stolen spores puff back out into the air."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Pell's calm voice drifts out of the mist: That's not a fault. That's a lever.",
+     "panel": "E13_P34"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Sporix puffed a spore cloud so their drone couldn't hear us. We crept away.",
+     "panel": "E13_P37"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Strand said Phase Three is something to do with a door.",
+     "panel": "E13_P52"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Doors, towers... the Relay Tower is in the Spore Pools. Let's go.",
+     "panel": "E13_P51"
+    }
+   ],
+   "next": {
+    "step": "s_tower",
+    "objective": "Go to the Relay Tower in the Spore Pools (Z8)",
+    "flags": [],
+    "card": {
+     "n": 14,
+     "title": "Plazmet Ignites"
+    }
+   }
+  },
+  "moorScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "moor"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside the tower waits the Keeper, a calm scientist in a lab coat covered in moss.",
+     "panel": "E14_P05"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "I'm Dr. Lysa Moor. I keep this tower, and the great green Shard inside it.",
+     "panel": "E14_P07"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "I study patience. Let's see if you have any.",
+     "panel": "E14_P09"
+    }
+   ],
+   "next": {
+    "step": "s_moorbattle",
+    "flags": []
+   }
+  },
+  "pulseScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "moor2"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Dr. Moor leads them to a pool where the spores are pulsing. On, and off. On, and off. Like a heartbeat.",
+     "panel": "E14_P48"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "They've been doing this for weeks. Pulsing in time with a signal from the Starfall crater, back on Dustara."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "It feels like something out there is straining. Like a door being pushed from the other side.",
+     "panel": "E14_P52"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "(thinking of Strand) Something to do with a door..."
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib floats up to the new Shard, and his eye begins to glow.",
+     "panel": "E14_P49"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The picture shows a giant, gentle face made of leaves and branches. A great tree that is also a mother.",
+     "panel": "E14_P50"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She is smiling, very sadly, and her eyes are closed."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The picture fades.",
+     "panel": "E14_P51"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It sounded like he missed her."
+    }
+   ],
+   "next": {
+    "step": "s_leave",
+    "objective": "Return to the Dandelion at the Landing Bog (B1). Or explore Sporeholm first: every path is open now",
+    "flags": [],
+    "card": {
+     "n": 15,
+     "title": "Port Ember"
+    }
+   }
+  },
+  "leaveScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Two Shards, Rook. The Squid Sailor at Port Ember said the harbor gate wakes for someone carrying two."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Then that's where we're going."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip!"
+    }
+   ],
+   "next": {
+    "step": "s_done",
+    "objective": "",
+    "flags": []
+   }
+  },
+  "afterSola": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sola's Gloopa wobbled. And then it began to glow!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The glow got brighter and brighter, until Rook had to shield his eyes..."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "...Fine. You got lucky.",
+     "panel": "E12_P15"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "That thing with the bubble. That was good.",
+     "panel": "E12_P09"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She turns away fast. Kit goes to find some water for Rook's team."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "(behind a big lantern, Sola sits alone with her knees pulled up, crying)",
+     "panel": "E12_P49"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Hey. Are you okay?",
+     "panel": "E12_P50"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Go away. Just leave me alone."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit goes. But Kit doesn't forget. Something white is lying on the boardwalk where she sat.",
+     "panel": "E12_P52"
+    }
+   ],
+   "next": {
+    "step": "s_notice",
+    "objective": "Pick up what Sola dropped on the Lantern Marsh boardwalk",
+    "flags": [
+     "solaFight"
+    ]
+   }
+  },
+  "afterMoor": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "moor"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo is poisoned and flickering, dim. Rook's hand goes to his Linker."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "But Plazmo gives one small, hard shake. No."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Think first. Then act.",
+     "panel": "E03_P51"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Plazmo. Watch her. Don't move until I say."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo floats still. The foe swings. Plazmo dodges!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It swings again. Plazmo dodges again!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then it gets tired, and slows down, just for a moment."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "NOW!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo blazes. Brighter than ever. Brighter than the Spore Pools. Brighter than anything!"
+    },
+    {
+     "t": "evolve",
+     "from": "Plazmo",
+     "to": "Plazmet"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo blazes brighter than the Spore Pools, until he isn't a little ember anymore..."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Plazmet! You EVOLVED!"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "Patience. You found it when it mattered."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Dr. Lysa Moor smiles. Behind her, the great green Shard glows inside the tower."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "Every Signal Shard is a splinter of this one. I give them only to Linkers I trust."
+    },
+    {
+     "t": "flag",
+     "id": "shard"
+    },
+    {
+     "t": "banner",
+     "text": "GREEN SIGNAL SHARD"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook received the Green Signal Shard!"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "Come outside. I want to show you something."
+    }
+   ],
+   "next": {
+    "step": "s_pulse",
+    "objective": "Follow Dr. Moor to the pulsing pool outside the Relay Tower"
+   }
+  }
+ },
+ "afterBattle": {
+  "Sola": "afterSola",
+  "Dr. Lysa Moor": "afterMoor"
+ },
+ "battleSteps": {
+  "s_solabattle": {
+   "who": "Sola",
+   "team": "Gloopa:15",
+   "prize": 600,
+   "objective": "Battle Sola on the Lantern Marsh shore"
+  },
+  "s_moorbattle": {
+   "who": "Dr. Lysa Moor",
+   "team": "Oozel:16|Gloomtoad:18",
+   "prize": 1500,
+   "place": "spkeeper",
+   "loseStep": "s_tower",
+   "loseToast": "Dr. Lysa Moor: Rest your team and come back. Patience.",
+   "objective": "Battle Keeper Dr. Lysa Moor (Keeper Room, top of the Relay Tower)"
+  }
+ },
+ "actors": [
+  {
+   "name": "Fenna",
+   "model": "FennaStory",
+   "x": 41950.0,
+   "y": 43850.0,
+   "z": 2200.0,
+   "steps": [],
+   "role": "talk",
+   "line": "The lanterns in the marsh carry the names of the missed. Be careful out there.",
+   "map": "L_SporeholmV2"
+  },
+  {
+   "name": "Sola",
+   "model": "SolaStory",
+   "steps": [
+    "s_sola",
+    "s_solabattle"
+   ],
+   "role": "talk",
+   "line": "I don't have time for you.",
+   "x": 68000.0,
+   "y": 71600.0,
+   "z": 460.0,
+   "map": "L_SporeholmV2"
+  },
+  {
+   "name": "Pell",
+   "model": "PellStory",
+   "steps": [
+    "s_maze"
+   ],
+   "role": "talk",
+   "line": "...",
+   "x": 87200.0,
+   "y": 44500.0,
+   "z": 1799.4,
+   "map": "L_SporeholmV2"
+  },
+  {
+   "name": "Strand",
+   "model": "StrandStory",
+   "steps": [
+    "s_maze",
+    "s_lost",
+    "s_lumi"
+   ],
+   "role": "talk",
+   "line": "Shhh.",
+   "x": 87400.0,
+   "y": 44600.0,
+   "z": 1799.4,
+   "map": "L_SporeholmV2"
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "s_maze"
+   ],
+   "role": "trainer",
+   "team": "Skitterdrone:13",
+   "prize": 360,
+   "line": "Helix Directive. Field Division. This area is closed.",
+   "x": 86100.0,
+   "y": 44800.0,
+   "z": 1799.4,
+   "map": "L_SporeholmV2"
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "s_maze"
+   ],
+   "role": "trainer",
+   "team": "Skitterdrone:14|Stingmire:13",
+   "prize": 420,
+   "line": "You're the kid with the saucer. Pell said you'd come.",
+   "x": 86600.0,
+   "y": 45300.0,
+   "z": 1799.4,
+   "map": "L_SporeholmV2"
+  },
+  {
+   "name": "Dr. Lysa Moor",
+   "model": "MoorStory",
+   "steps": [
+    "s_tower",
+    "s_moorbattle"
+   ],
+   "role": "talk",
+   "line": "Patience.",
+   "x": 113200,
+   "y": -208900.0,
+   "z": 10.0,
+   "map": "L_SporeholmV2"
+  },
+  {
+   "name": "Dr. Lysa Moor",
+   "model": "MoorStory",
+   "steps": [
+    "s_pulse"
+   ],
+   "role": "talk",
+   "line": "On, and off. Like a heartbeat.",
+   "x": 92064.7,
+   "y": 12391.5,
+   "z": 4549.5,
+   "map": "L_SporeholmV2"
+  }
+ ],
+ "creatures": [
+  {
+   "species": "Mossback",
+   "scale": 4.5,
+   "steps": [
+    "s_intro",
+    "s_fenna",
+    "s_willow",
+    "s_trail",
+    "s_return",
+    "s_choir",
+    "s_sola",
+    "s_solabattle",
+    "s_notice",
+    "s_maze",
+    "s_lost",
+    "s_lumi",
+    "s_tower",
+    "s_moorbattle",
+    "s_pulse",
+    "s_leave",
+    "s_done"
+   ],
+   "x": 13800.0,
+   "y": 61000.0,
+   "z": 372.7
+  },
+  {
+   "species": "Mossback",
+   "scale": 0.45,
+   "steps": [
+    "s_trail"
+   ],
+   "x": 65900.0,
+   "y": 61000.0,
+   "z": 799.7
+  },
+  {
+   "species": "Mossback",
+   "scale": 0.45,
+   "flag": "babyHome",
+   "x": 14150.0,
+   "y": 61200.0,
+   "z": 375.4
+  },
+  {
+   "species": "Puffspore",
+   "scale": 0.6,
+   "steps": [
+    "s_maze",
+    "s_lost",
+    "s_lumi"
+   ],
+   "x": 87900.0,
+   "y": 45700.0,
+   "z": 1799.4
+  },
+  {
+   "species": "Lumislug",
+   "steps": [
+    "s_lost"
+   ],
+   "x": 86400.0,
+   "y": 45700.0,
+   "z": 1799.4
+  },
+  {
+   "species": "Lumislug",
+   "steps": [
+    "s_lumi"
+   ],
+   "x": 87780.0,
+   "y": 45620.0,
+   "z": 1799.4
+  }
+ ],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_SporeholmV2"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "fenna": "Fenna",
+  "willow": "Mossback",
+  "baby": "Mossback",
+  "zib": "",
+  "sola": "Sola",
+  "pell": "Pell",
+  "strand": "Strand",
+  "lumi": "Lumislug",
+  "moor": "Dr. Lysa Moor",
+  "moor2": "Dr. Lysa Moor"
+ },
+ "objectives": {
+  "s_fenna": "Explore Mirefen and find someone who knows about the singing (Fenna, on the Choir Platform)",
+  "s_willow": "Meet Mother Willow at the Lantern Bog (south-west of Mirefen)",
+  "s_trail": "Follow the glowing mushrooms east to the Secret Grove",
+  "s_return": "Bring the baby Mossback home to Mother Willow (Lantern Bog)",
+  "s_choir": "Join the Spore Choir in the Amphitheatre (through the Choir Arch by the Secret Grove)",
+  "s_sola": "Head to the Lantern Marsh (south-east of the Secret Grove)",
+  "s_maze": "Get to the Mushroom Maze (east, past Root Junction) before tonight",
+  "s_tower": "Go to the Relay Tower in the Spore Pools (north-east, up Capstep Rise)",
+  "s_leave": "Return to the Dandelion at the Landing Bog. Or explore Sporeholm first: every path is open now",
+  "s_done": "Sporeholm's story is complete. Keep exploring: the south wilds, Lantern Lake and the Singing Ruins"
+ },
+ "doneObjective": "Sporeholm's story is complete. Keep exploring: the south wilds, Lantern Lake and the Singing Ruins"
+}

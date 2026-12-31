@@ -1,0 +1,1284 @@
+{
+ "world": "Ferrox",
+ "maps": [
+  "L_FerroxV2"
+ ],
+ "firstStep": "f_arrive",
+ "resetForeign": true,
+ "doneStep": "f_done",
+ "outside": "door.fhangar",
+ "doneBanner": "FERROX - CHAPTERS 8 TO 10 COMPLETE",
+ "steps": [
+  "f_arrive",
+  "f_route",
+  "f_orphans",
+  "f_homes",
+  "f_gleam",
+  "f_caboose",
+  "f_tower",
+  "f_keeper",
+  "f_hankB",
+  "f_hangar",
+  "f_done"
+ ],
+ "triggers": {
+  "f_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_FerroxV2"
+  },
+  "f_route": {
+   "kind": "point",
+   "radius": 700,
+   "scene": "orphans",
+   "x": 35660.0,
+   "y": 31460.0,
+   "z": 2999.9,
+   "map": "L_FerroxV2"
+  },
+  "f_homes": {
+   "kind": "talks",
+   "then": "f_gleam",
+   "parts": [
+    {
+     "actor": "Mr. Oduya",
+     "scene": "oduyaScene",
+     "flag": "cogO"
+    },
+    {
+     "actor": "Junk Market Kid",
+     "scene": "kidsScene",
+     "flag": "cogK"
+    },
+    {
+     "actor": "Water Tower Lady",
+     "scene": "ladyScene",
+     "flag": "cogW"
+    }
+   ],
+   "map": "L_FerroxV2"
+  },
+  "f_gleam": {
+   "kind": "point",
+   "radius": 500,
+   "scene": "gleamScene",
+   "x": 87600.0,
+   "y": 42540.0,
+   "z": 3999.6,
+   "map": "L_FerroxV2"
+  },
+  "f_caboose": {
+   "kind": "point",
+   "radius": 600,
+   "scene": "cabooseScene",
+   "x": 87000.0,
+   "y": 47000.0,
+   "z": 3996.2,
+   "map": "L_FerroxV2"
+  },
+  "f_tower": {
+   "kind": "actor",
+   "actor": "Hank Briggs",
+   "place": "fkeeper",
+   "radius": 800,
+   "scene": "keeperScene",
+   "map": "L_FerroxV2"
+  },
+  "f_hangar": {
+   "kind": "place",
+   "place": "fhangar",
+   "scene": "hangarScene",
+   "map": "L_FerroxV2"
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 8,
+     "title": "The Iron Orphans"
+    },
+    {
+     "t": "partner",
+     "species": "Plazmo",
+     "lv": 12,
+     "onlyEmpty": true
+    },
+    {
+     "t": "partner",
+     "species": "Cactling",
+     "lv": 11,
+     "onlyEmpty": true
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "flag",
+     "id": "zib"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Stepping through the gate feels like jumping into a cold swimming pool, except you don't get wet. A whoosh, a flash of blue, and Rook's boots hit solid ground with a clang.",
+     "panel": "E08_P02"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He sits down hard on a pile of bolts."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib came through upside down and is still spinning slowly, like a coin on a table."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Ferrox is a world made of metal. Old plates riveted together underfoot. Scrap heaps piled higher than mountains. Train tracks looping over each other like spaghetti, and cranes swinging crates through a furnace-orange sky.",
+     "panel": "E08_P04"
+    },
+    {
+     "t": "cam",
+     "id": "kitp"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit comes through last and lands neatly on his feet, the way someone does when they've done it a hundred times. Sporix clings to the front of his overalls like a baby koala.",
+     "panel": "E08_P01"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Home sweet home."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It is not the way most people say home sweet home.",
+     "panel": "E08_P08"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Twenty years ago, during the Starfall, more seeds fell on Ferrox than anywhere else. The shells were left behind. Harder than steel. So people started building with them.",
+     "panel": "E08_P05"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "And the Keeper here is Hank Briggs."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Wait. Briggs? Like you?",
+     "panel": "E08_P12"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "He's my dad."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Your DAD is a KEEPER? The Iron Wall! Kids in Dustmere fight over his card! They say he can lift a train car with one hand!",
+     "panel": "E08_P11"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Two hands. It was two hands. And it was a small train car.",
+     "panel": "E08_P10"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit kicks a loose bolt down the track. He doesn't look like it's awesome at all. Rook decides not to ask any more questions.",
+     "panel": "E08_P13"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Want a cactus-berry cookie? Oh. Wait. Sporix ate them all.",
+     "panel": "E08_P14"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit laughs. A small laugh, but a real one.",
+     "panel": "E08_P15"
+    }
+   ],
+   "next": {
+    "step": "f_route",
+    "objective": "Follow the main road west through Rustvale and out onto the Scrap Route (past the Scrapyard Crossing)",
+    "flags": []
+   }
+  },
+  "orphans": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Between the biggest scrap heaps, the road feels like the bottom of a metal canyon. Then a small sound. Mew. Mew. Meeew.",
+     "panel": "E08_P16"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip?"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Behind a tangle of old pipes, huddled in a hollow, is a whole family of Alienmon.",
+     "panel": "E08_P17"
+    },
+    {
+     "t": "cam",
+     "id": "cog0"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Four little round ones shaped like gears, with one big blinking eye each, their teeth interlocked as if they're holding hands. They should be shiny. They're brown and crusty with rust.",
+     "panel": "E08_P18"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Cogglets. Alloy-types. They're supposed to be bright silver. These guys have been out here for ages."
+    },
+    {
+     "t": "cam",
+     "id": "grubNest"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The fifth is a fat little slug wearing a rusty, riveted shell like a tiny dented tin can. It sits in front of the others, guarding them, and makes the bravest squeaky growl it can.",
+     "panel": "E08_P19"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "It's okay. We're not going to hurt you.",
+     "panel": "E08_P20"
+    },
+    {
+     "t": "cam",
+     "id": "crate"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit pulls a broken crate out of the scrap. Stamped on the side: an orange ring with a slash through it. HELIX DIRECTIVE. FIELD TRIAL. DISPOSE AFTER USE.",
+     "panel": "E08_P22"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Helix test crews. They said they were studying Alienmon. And when they were done, they just left them here. Like garbage.",
+     "panel": "E08_P23"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Well, they're not garbage. And they're not going to stay here.",
+     "panel": "E08_P25"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "We'll find them homes. Real homes. Every single one."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It takes a while to win their trust, and most of Nurse Coral's fruit. Kit oils every stiff tooth, talking the whole time in a low, calm voice. Easy, buddy. There we go."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then four Cogglets roll along behind them in a wobbly line, and the little rust slug rides on top of Cactling's head, which Cactling permits with enormous patience.",
+     "panel": "E08_P29"
+    }
+   ],
+   "next": {
+    "step": "f_homes",
+    "flags": [
+     "cogs"
+    ],
+    "objective": "Find homes for the Cogglets ({done} of 3 homes): the train driver at the railyard, the junk market kids, the water tower lady"
+   }
+  },
+  "oduyaScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "oduya"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A kind old train driver with a white mustache is eating his lunch on the steps of his engine, the Big Bertha.",
+     "panel": "E08_P30"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "When he sees the Cogglet, he puts down his sandwich and holds out his hand. It rolls right up into it."
+    },
+    {
+     "t": "line",
+     "who": "Mr. Oduya",
+     "text": "Well, now. I've been needing a fireman for years. Somebody to watch the gauges while I watch the track."
+    },
+    {
+     "t": "line",
+     "who": "Mr. Oduya",
+     "text": "What do you say, little gear? Want to ride the rails?"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Cogglet's eye lights up, and it spins so fast it whistles."
+    }
+   ],
+   "next": {
+    "flags": [
+     "cogO"
+    ]
+   }
+  },
+  "kidsScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kids1"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The junk market kids run a stall selling fixed-up toys. When they see the Cogglets, they shriek so loudly the whole market turns around.",
+     "panel": "E08_P31"
+    },
+    {
+     "t": "line",
+     "who": "Junk Market Kid",
+     "text": "THEY'RE SO CUTE! This one's Sprocket! And this one's Lady Twinkletooth!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Two Cogglets are hugged, named and given a job sorting screws by colour, which they turn out to be wonderful at.",
+     "panel": "E08_P32"
+    }
+   ],
+   "next": {
+    "flags": [
+     "cogK"
+    ]
+   }
+  },
+  "ladyScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "lady"
+    },
+    {
+     "t": "line",
+     "who": "Water Tower Lady",
+     "text": "That leak in my water tower has been there six years. I am very tired of it.",
+     "panel": "E08_P33"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The last Cogglet rolls right up the side of the tower, wedges itself into the leaking pipe, turns a quarter of the way round, and stops the leak dead."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The lady stares. Then she bursts out laughing.",
+     "panel": "E08_P34"
+    },
+    {
+     "t": "line",
+     "who": "Water Tower Lady",
+     "text": "You can live in my tower forever, little gear. I'll polish you every Sunday."
+    }
+   ],
+   "next": {
+    "flags": [
+     "cogW"
+    ]
+   }
+  },
+  "gleamScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "grubW"
+    },
+    {
+     "t": "night",
+     "on": true
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "By the time they're done, the orange sky has turned deep red, then purple. Little lights come on at the tops of the heaps, where people have built houses right into the scrap.",
+     "panel": "E08_P35"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "And one Alienmon is left. The little rust slug sits in the middle of the road, watching the last Cogglet go happily up into the water tower. Its eyestalks droop.",
+     "panel": "E08_P36"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It guarded them the whole time, Rook realizes. Being brave for them. And now they all have homes, and it's all alone."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "What kind is it?",
+     "panel": "E08_P37"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "A Gleamgrub. A rust slug. Toxin and Alloy. Their slime turns steel to rust, and then they eat the rust.",
+     "panel": "E08_P38"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "That's why the Cogglets weren't even rustier. It was eating the rust off them to keep them going. Weren't you?"
+    },
+    {
+     "t": "cam",
+     "id": "kitp"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Gleamgrub slides over to Kit's enormous, rusty old toolbelt, and gives the rustiest wrench the biggest hug a slug can manage. Crunch, munch. The rust just disappears.",
+     "panel": "E08_P40"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A blob of glowing lime slime goes into Kit's old adjustable wrench, the one rusted solid for as long as he can remember. Fizz. Creak. The little screw spins free.",
+     "panel": "E08_P42"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Gleamgrub burps, very politely. Then it starts on the other side.",
+     "panel": "E08_P41"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I think it likes you."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "It likes my tools."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Same thing. Kind of. Isn't it?"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Hey. Do you want to come with me? Sporix already picked me, and that's different. This is me asking. If you want.",
+     "panel": "E08_P44"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Gleamgrub climbs onto Kit's knee, tucks itself into its shell and closes its green eyes.",
+     "panel": "E08_P45"
+    },
+    {
+     "t": "flag",
+     "id": "kitGleam"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A wobbly cyan beam, a tinkle of wind chimes and one small clunk. GLEAMGRUB. PARTNER CONFIRMED.",
+     "panel": "E08_P47"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Gleamgrub is Kit's first catch. He doesn't say anything. But he's smiling so hard his goggles are crooked.",
+     "panel": "E08_P48"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "It's late. Dad'll be asleep. Or at the tower. He's always at the tower. I know a better place anyway.",
+     "panel": "E08_P49"
+    }
+   ],
+   "next": {
+    "step": "f_caboose",
+    "objective": "Kit knows a place: the old caboose on Railcar Row (the little red car with the lookout on top)",
+    "flags": []
+   }
+  },
+  "cabooseScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kitp"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A little red caboose, the very last car of a train that stopped running years ago. Inside: two bunks, an iron stove, and drawings pinned all over the walls. Engines and gears and gadgets, some drawn by a much smaller kid.",
+     "panel": "E08_P50"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "I used to hide here when I was little. When people came to see Dad battle and kept asking when I'd be a battler like him."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "I'm not a battler. I fix stuff. It's not the same."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "These drawings are really good."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit's ears go pink."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo floats by the stove, keeping it warm. Cactling sleeps in the doorway, guarding it. Sporix and Gleamgrub curl up together, one soft and one shelled, like a pillow and a rusty tin can.",
+     "panel": "E08_P51"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Through the cracked window, far across the scrap, stands the Ferrox Relay Tower, with a huge crystal blazing blue at its tip.",
+     "panel": "E09_P01"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Just as Rook's eyes close, the crystal flickers. Dark. Bright. Dim. Bright. Like a lightbulb about to go out."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In the other bunk, Kit sits bolt upright. No. No, no, no."
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "When Rook wakes in the middle of the night, Kit's bunk is empty. Far away, at the top of the tower, a tiny white light is flickering. Hot and bright and spitting sparks. Like someone up there, all alone in the dark, is welding.",
+     "panel": "E08_P52"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": false
+    },
+    {
+     "t": "card",
+     "n": 9,
+     "title": "Like Father, Like Kit"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Morning. Kit is asleep in his bunk as if he never left it, goggles still on, with a smudge of black soot across his cheek.",
+     "panel": "E09_P04"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Far away, the great crystal glows a steady, beautiful blue. Not a flicker.",
+     "panel": "E09_P05"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Kit. Did you go somewhere last night?",
+     "panel": "E09_P03"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Couldn't sleep. Went for a walk. Five more minutes."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook looks at the soot. He looks at the tower. He decides not to say anything. But he wonders."
+    }
+   ],
+   "next": {
+    "step": "f_tower",
+    "objective": "Go to the Ferrox Relay Tower at the end of Furnace Ridge (west, past the Coolant Fork). Hank Briggs is waiting",
+    "flags": []
+   }
+  },
+  "keeperScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "hankK"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Keeper is the biggest man Rook has ever seen. A huge red beard with brass beads braided in, arms like tree trunks covered in old burn scars and gear tattoos, a welding cap pushed back, and the biggest grin in the system.",
+     "panel": "E09_P14"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "WELL, NOW! YOU'RE THE KID WHO CAME IN WITH MY KIT?",
+     "panel": "E09_P15"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Yes, sir."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "HA! Sir! Hear that, Kit? He called me sir! HAW-HAW-HAWWWW!",
+     "panel": "E09_P17"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "His laugh sounds exactly like a train horn. Then his eyes go soft."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Hiya, kiddo. You came home.",
+     "panel": "E09_P16"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Hi, Dad."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A little pause. Two people with a hundred things to say, and neither knows which one to say first."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "RIGHT! Let's see what you've got!",
+     "panel": "E09_P18"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Girderon charges like a train. Get out of the way, or get flat!"
+    }
+   ],
+   "next": {
+    "step": "f_hankB",
+    "flags": [],
+    "battle": {
+     "name": "Hank Briggs",
+     "team": "Girderon:14|Anvilox:16",
+     "prize": 1500
+    }
+   }
+  },
+  "afterHank": {
+   "beats": [
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Iron Wall falls like a tower coming down. KER-RASHHH."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A tiny spark floats up out of the dust, and Rook dives and catches it in both hands. Plazmo gives one stubborn little pulse, like a heartbeat. Then he sneezes. Pfft."
+    },
+    {
+     "t": "cam",
+     "id": "hankK"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The whole tower explodes with cheering. Miners stamp, train drivers whistle, and somewhere the junk market kids are screaming.",
+     "panel": "E09_P40"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "We did it. We beat the IRON WALL."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "That was smart. And that was the bravest little fire I've ever seen. Nobody's ever done that to old Anvilox before. Where'd you learn that trick, son?",
+     "panel": "E09_P39"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook looks at Kit.",
+     "panel": "E09_P33"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "A friend told me."
+    },
+    {
+     "t": "flag",
+     "id": "shard"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Hank opens one huge hand. In his palm is a little crystal like an icicle, glowing blue from the inside, humming one pure note.",
+     "panel": "E09_P41"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Your first Signal Shard. A little piece of the heart of my tower. You earned it."
+    },
+    {
+     "t": "cam",
+     "id": "kitp"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "I went up to check on the core this morning. Yesterday it was cracked. Today it's perfect. Neatest weld I've ever seen. Neater than any I could do.",
+     "panel": "E09_P42"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "That was you. Wasn't it?",
+     "panel": "E09_P43"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...Yeah."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Hank pulls his kid into a hug so big that Kit's goggles fall off and clatter on the floor.",
+     "panel": "E09_P44"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "I'm proud of you, kiddo. I don't say it enough. I know I don't. But I'm so proud of you I could burst."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "HEY! EVERYBODY! THIS IS MY KID! KIT BRIGGS! FIXED MY TOWER ALL BY HIMSELF, IN THE MIDDLE OF THE NIGHT!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit buries his bright red face in his dad's apron and groans. But Rook sees him smiling into it.",
+     "panel": "E09_P45"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Dad. The crack was weird. It was too straight. Like somebody made it."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "That's what I thought. Somebody's been poking around my tower. And I've got a pretty good idea who.",
+     "panel": "E09_P46"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He doesn't say the name. But Rook thinks of a crate in the scrap, stamped with an orange ring and a slash."
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib floats down to the Signal Shard. The Shard hums louder, and Zib's eye begins to glow, brighter and brighter, until a beam of light shoots out of it, like a projector at the movies.",
+     "panel": "E09_P47"
+    },
+    {
+     "t": "flag",
+     "id": "vision"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In the air above them, made of light: a planet glowing a deep, smouldering red, like the last coals of a campfire. Its sun hangs beside it, huge and tired and red. Rook knows that sun. He saw it in a dream on the morning of his birthday.",
+     "panel": "E09_P48"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "From the planet, one by one, little lights are rising. Seeds. Gold and violet and green, lifting off and shooting away into the stars, like dandelion fluff blown off a stem."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Zib? Was that... your home?",
+     "panel": "E09_P49"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "...Bip."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It's the smallest bip Rook has ever heard."
+    },
+    {
+     "t": "cam",
+     "id": "hankK"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Rook. That brass badge on your strap. Where'd you get it?",
+     "panel": "E09_P50"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "My mom gave it to me. It was my Nana Wren's.",
+     "panel": "E09_P51"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Thought so. You've got her chin.",
+     "panel": "E09_P52"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Come by my hangar in the morning. First thing. There's something in there I've been keeping for a very long time."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "What is it?"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Your Nana's."
+    },
+    {
+     "t": "fade"
+    }
+   ],
+   "next": {
+    "step": "f_hangar",
+    "objective": "First thing in the morning: Hank's Hangar (north of the spaceport)",
+    "flags": []
+   }
+  },
+  "hangarScene": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 10,
+     "title": "Launch Clearance"
+    },
+    {
+     "t": "cam",
+     "id": "hankH"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Breakfast. Kit's favourite. Gear-buns.",
+     "panel": "E10_P01"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sticky cinnamon rolls shaped like gears, with sugar icing on every little tooth. Kit eats three without stopping to breathe. Cactling eats one very slowly, pretending not to enjoy it, then quietly steals another.",
+     "panel": "E10_P02"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Hank pulls a huge grey canvas sheet off something big and round in the middle of the floor, and a cloud of dust goes up, sparkling like glitter.",
+     "panel": "E10_P03"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Underneath is a starship. Small and round and sort of plump, the warm cream of fresh butter, with two rosy-pink engines shaped like seashells and a bubble of clear glass on top. It looks like a small, friendly cake that wants to go somewhere.",
+     "panel": "E10_P04"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On its side, painted by hand in curly letters: Dandelion. And under the name, a tiny bird with its wings spread out. Exactly like the one on the badge.",
+     "panel": "E10_P05"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "This was your Nana Wren's ship.",
+     "panel": "E10_P06"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "When Anvilox was just a pup, no bigger than a toolbox, he fell off a crane. Broke three of his legs. Every doctor on Ferrox shook their heads.",
+     "panel": "E10_P10"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Then this little cream-coloured ship came down out of the sky. Out climbs a little old lady with a medical bag twice as big as she was. She knelt in the mud next to me and said, Well, let's have a look at him, then.",
+     "panel": "E10_P11"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "She stayed three nights. Splinted his legs, sang to him. And on the fourth morning, he stood up.",
+     "panel": "E10_P12"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit is staring at his dad. He's never heard this story.",
+     "panel": "E10_P09"
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Years later she asked me to keep the Dandelion safe. She said, Someday my grandkid is going to need it. You'll know them when you see them, Hank. They'll have my chin.",
+     "panel": "E10_P13"
+    },
+    {
+     "t": "flag",
+     "id": "dandelion"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Hank holds out a small brass key on a ring. The tag has the bird on it too."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "You've got launch clearance. Go see the stars."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook takes the key. His hand is shaking."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside, the Dandelion smells faintly of peppermint. Lumpy knitted seat covers. A tin of peppermints. A cupboard of bandages. And under the controls, a little locked drawer with a keyhole shaped like a cross."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook looks at the badge on his strap. A cross, with a bird on it. He starts to unpin it.",
+     "panel": "E10_P08"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "ROOK! Dad says the launch window closes in five minutes! If we're going, we have to go NOW!",
+     "panel": "E10_P07"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Later, Rook thinks. It has waited this long. It can wait a little longer."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Kit? Are you coming?"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Well, somebody's got to. This ship is like fifty years old. Something's going to fall off. You'll need an engineer. A good one. Which is me. If that's okay."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "That's MORE than okay."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "Go see the stars, kiddo. Fix everything that breaks. And come home and tell me about it."
+    },
+    {
+     "t": "line",
+     "who": "Hank Briggs",
+     "text": "I'll keep the light on."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He means the tower. Kit knows it. Rook knows it."
+    }
+   ],
+   "next": {
+    "step": "f_done",
+    "objective": "",
+    "flags": [
+     "ferroxDone",
+     "endShown"
+    ]
+   }
+  }
+ },
+ "afterBattle": {
+  "Hank Briggs": "afterHank"
+ },
+ "battleSteps": {
+  "f_hankB": {
+   "who": "Hank Briggs",
+   "team": "Girderon:14|Anvilox:16",
+   "prize": 1500,
+   "place": "fkeeper",
+   "loseStep": "f_keeper",
+   "loseToast": "Hank Briggs: Hank's Alienmon drink every spread-out spark. Think first: focus it, like a welder.",
+   "objective": "Battle Keeper Hank Briggs (Keeper Room, top of the Relay Tower)"
+  },
+  "f_keeper": {
+   "who": "Hank Briggs",
+   "team": "Girderon:14|Anvilox:16",
+   "prize": 1500,
+   "place": "fkeeper",
+   "loseStep": "f_keeper",
+   "loseToast": "Hank Briggs: Hank's Alienmon drink every spread-out spark. Think first: focus it, like a welder.",
+   "objective": "Battle Keeper Hank Briggs again (Keeper Room, top of the Relay Tower)"
+  }
+ },
+ "actors": [
+  {
+   "name": "Hank Briggs",
+   "model": "HankBriggs",
+   "map": "L_FerroxV2",
+   "x": 49200.0,
+   "y": -208750.0,
+   "z": 10.0,
+   "steps": [
+    "f_tower",
+    "f_keeper",
+    "f_hankB"
+   ],
+   "role": "talk",
+   "line": "HA! Back again?"
+  },
+  {
+   "name": "Hank Briggs",
+   "model": "HankBriggs",
+   "map": "L_FerroxV2",
+   "x": 57500.0,
+   "y": -209250.0,
+   "z": 10.0,
+   "steps": [
+    "f_hangar",
+    "f_done"
+   ],
+   "role": "talk",
+   "line": "Go see the stars, kiddo. I'll keep the light on."
+  }
+ ],
+ "creatures": [
+  {
+   "species": "Cogglet",
+   "steps": [
+    "f_route",
+    "f_orphans"
+   ],
+   "x": 35516.0,
+   "y": 31508.0,
+   "z": 2999.9
+  },
+  {
+   "species": "Cogglet",
+   "steps": [
+    "f_route",
+    "f_orphans"
+   ],
+   "x": 35612.0,
+   "y": 31588.0,
+   "z": 2999.9
+  },
+  {
+   "species": "Cogglet",
+   "steps": [
+    "f_route",
+    "f_orphans"
+   ],
+   "x": 35724.0,
+   "y": 31556.0,
+   "z": 2999.9
+  },
+  {
+   "species": "Cogglet",
+   "steps": [
+    "f_route",
+    "f_orphans"
+   ],
+   "x": 35804.0,
+   "y": 31476.0,
+   "z": 2954.2
+  },
+  {
+   "species": "Gleamgrub",
+   "steps": [
+    "f_route",
+    "f_orphans"
+   ],
+   "x": 35660.0,
+   "y": 31350.0,
+   "z": 2982.4
+  },
+  {
+   "species": "Gleamgrub",
+   "steps": [
+    "f_gleam"
+   ],
+   "x": 87600.0,
+   "y": 42540.0,
+   "z": 3999.6
+  },
+  {
+   "species": "Cogglet",
+   "flag": "cogO",
+   "x": 33580.0,
+   "y": 56080.0,
+   "z": 2999.9
+  },
+  {
+   "species": "Cogglet",
+   "flag": "cogK",
+   "x": 71420.0,
+   "y": 19980.0,
+   "z": 3999.6
+  },
+  {
+   "species": "Cogglet",
+   "flag": "cogK",
+   "x": 71660.0,
+   "y": 19960.0,
+   "z": 3999.6
+  },
+  {
+   "species": "Cogglet",
+   "flag": "cogW",
+   "x": 87620.0,
+   "y": 42240.0,
+   "z": 3999.6
+  }
+ ],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_FerroxV2"
+  }
+ ],
+ "objectives": {
+  "f_gleam": "Every Cogglet has a home. But one little Alienmon is left (by the water tower lady, Railcar Row)",
+  "f_done": "Board the Dandelion at the spaceport and fly to Sporeholm (or explore Ferrox: Hank has jobs for a Linker)"
+ },
+ "nightSteps": [
+  "f_caboose"
+ ],
+ "daySteps": [
+  "f_tower",
+  "f_arrive"
+ ],
+ "camNames": {
+  "rook": "",
+  "kitp": "Kit",
+  "cog0": "Cogglet",
+  "grubNest": "Gleamgrub",
+  "crate": "",
+  "oduya": "Mr. Oduya",
+  "kids1": "Junk Market Kid",
+  "lady": "Water Tower Lady",
+  "grubW": "Gleamgrub",
+  "hankK": "Hank Briggs",
+  "hankH": "Hank Briggs",
+  "hankY": "Hank Briggs",
+  "zib": "",
+  "grub": "Grub"
+ },
+ "nextPortal": "sporeholm.in"
+}

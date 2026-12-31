@@ -1,5 +1,6 @@
 -- Items, pods and shop rules, copied from the web game (src/template.html ITEMS/PODS,
--- src/progression.js SHOP_PRICE/SHOP_TIERS). The Roblox battle engine has no PP, so Ether Gel is left out.
+-- src/progression.js SHOP_PRICE/SHOP_TIERS), checked against the Unreal game's Data/Items.csv (2026-12-31: prices and effects match;
+-- Ether Gel is back now that moves have PP).
 local Items = {}
 
 Items.list = {
@@ -12,6 +13,7 @@ Items.list = {
 	{k = "fullgel", n = "Full Gel", d = "Fully heals your whole team.", heal = 9999, use = "team"},
 	{k = "jammer", n = "Signal Jammer", d = "Weaker wild Alienmon keep away for 200 steps.", jam = 200, use = "field"},
 	{k = "maxrevive", n = "Max Revive", d = "Revives a fainted Alienmon with full HP.", revive = 1, use = "mon"},
+	{k = "ether", n = "Ether Gel", d = "Restores 10 PP to each of an Alienmon's moves.", pp = 10, use = "mon"},
 }
 Items.pods = {
 	{k = "stasis", n = "Stasis Pod", d = "Catches wild Alienmon. After you throw it, tune the Sync bar to lock on."},
@@ -24,34 +26,21 @@ for _, it in ipairs(Items.list) do Items.byKey[it.k] = it end
 for _, p in ipairs(Items.pods) do Items.byKey[p.k] = {k = p.k, n = p.n, d = p.d, pod = true} end
 
 Items.PRICE = {jammer = 35, stasis = 50, gel = 15, cure = 20, tether = 30, stun = 30, harmonic = 150, megagel = 45,
-	revive = 80, fullgel = 120, singularity = 400, maxrevive = 300}
+	revive = 80, fullgel = 120, singularity = 400, maxrevive = 300, ether = 60}
 
--- {Star Shards needed, keys}: the shop's shelves fill up as the player wins Keeper shards.
-Items.TIERS = {
-	{0, {"stasis", "gel", "cure", "revive"}},
-	{1, {"tether", "stun"}},
-	{2, {"harmonic", "megagel", "jammer"}},
-	{5, {"fullgel"}},
-	{6, {"singularity"}},
-	{8, {"maxrevive"}},
-}
+-- The Unreal shop (Data/Items.csv ShopOrder): one fixed shelf in this order, the same in every Supply.
+-- Full Gel, Max Revive and the Singularity Pod are not sold (found or given only).
+Items.SHELF = {"stasis", "gel", "cure", "revive", "tether", "stun", "harmonic", "megagel", "ether", "jammer"}
 
-Items.START = {gel = 5, megagel = 2, revive = 2, cure = 3, tether = 3, stun = 2}
+Items.START = {gel = 3, revive = 1, cure = 2}
 Items.SINGULARITY_PER_VISIT = 3
 
-function Items.shopOpen(k, shards)
-	for _, t in ipairs(Items.TIERS) do
-		if (shards or 0) >= t[1] and table.find(t[2], k) then return true end
-	end
-	return false
+function Items.shopOpen(k)
+	return table.find(Items.SHELF, k) ~= nil
 end
 
--- shelf order: pods first, then items, as in the web shop
-function Items.shelf(shards)
-	local out = {}
-	for _, p in ipairs(Items.pods) do if Items.shopOpen(p.k, shards) then table.insert(out, p.k) end end
-	for _, it in ipairs(Items.list) do if Items.shopOpen(it.k, shards) then table.insert(out, it.k) end end
-	return out
+function Items.shelf()
+	return table.clone(Items.SHELF)
 end
 
 return Items

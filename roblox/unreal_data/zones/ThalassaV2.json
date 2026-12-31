@@ -1,0 +1,464 @@
+[
+ {
+  "name": "Gull Rock grass",
+  "x": 330.0,
+  "y": 256.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Fizzle",
+   "Gloopa",
+   "Pebblet"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   16
+  ]
+ },
+ {
+  "name": "Storm Cove grass",
+  "x": 190.0,
+  "y": 280.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Fizzle",
+   "Gloopa"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   17
+  ]
+ },
+ {
+  "name": "Siren Stacks grass",
+  "x": 150.0,
+  "y": 122.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid",
+   "Mycora",
+   "Pebblet"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   19
+  ]
+ },
+ {
+  "name": "Tide Pools grass",
+  "x": 340.0,
+  "y": 96.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Lookout grass",
+  "x": 450.0,
+  "y": 140.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Mycora",
+   "Pebblet"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Point grass",
+  "x": 570.0,
+  "y": 250.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Mycora",
+   "Pebblet"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   17
+  ]
+ },
+ {
+  "name": "Fog Bank grass",
+  "x": 670.0,
+  "y": 260.0,
+  "r": 10.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Wreck Shoals grass",
+  "x": 690.0,
+  "y": 100.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Abyssor",
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid"
+  ],
+  "grass": true,
+  "levels": [
+   17,
+   20
+  ]
+ },
+ {
+  "name": "Kelp Flats grass",
+  "x": 834.0,
+  "y": 250.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   18
+  ]
+ },
+ {
+  "name": "Lantern Reef grass",
+  "x": 806.0,
+  "y": 104.0,
+  "r": 11.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid"
+  ],
+  "grass": true,
+  "levels": [
+   17,
+   19
+  ]
+ },
+ {
+  "name": "Whale Rock grass",
+  "x": 930.0,
+  "y": 108.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Abyssor",
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid"
+  ],
+  "grass": true,
+  "levels": [
+   18,
+   21
+  ]
+ },
+ {
+  "name": "Coral Grotto grass",
+  "x": 930.0,
+  "y": 270.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid",
+   "Chirpod"
+  ],
+  "grass": true,
+  "levels": [
+   17,
+   20
+  ]
+ },
+ {
+  "name": "Pearl grass",
+  "x": 340.0,
+  "y": 610.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   16
+  ]
+ },
+ {
+  "name": "Smugglers grass",
+  "x": 160.0,
+  "y": 452.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Mangrove grass",
+  "x": 168.0,
+  "y": 576.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Banyan grass",
+  "x": 320.0,
+  "y": 772.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix",
+   "Gloopa"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   19
+  ]
+ },
+ {
+  "name": "Turtle grass",
+  "x": 150.0,
+  "y": 740.0,
+  "r": 13.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix",
+   "Blinkit"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   19
+  ]
+ },
+ {
+  "name": "Ruins grass",
+  "x": 160.0,
+  "y": 912.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Fizzle",
+   "Gloopa",
+   "Tidaloid"
+  ],
+  "grass": true,
+  "levels": [
+   18,
+   21
+  ]
+ },
+ {
+  "name": "Palm Isles grass",
+  "x": 650.0,
+  "y": 590.0,
+  "r": 10.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Fizzle",
+   "Gloopa"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   16
+  ]
+ },
+ {
+  "name": "Lagoon grass",
+  "x": 640.0,
+  "y": 906.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Fizzle",
+   "Gloopa"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   19
+  ]
+ },
+ {
+  "name": "Verdant grass",
+  "x": 796.0,
+  "y": 748.0,
+  "r": 13.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix"
+  ],
+  "grass": true,
+  "levels": [
+   17,
+   20
+  ]
+ },
+ {
+  "name": "Heights grass",
+  "x": 846.0,
+  "y": 930.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix"
+  ],
+  "grass": true,
+  "levels": [
+   19,
+   22
+  ]
+ },
+ {
+  "name": "Heights base grass",
+  "x": 780.0,
+  "y": 870.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Dreamcap",
+   "Mycora",
+   "Sporix"
+  ],
+  "grass": true,
+  "levels": [
+   18,
+   21
+  ]
+ },
+ {
+  "name": "Hidden Cove grass",
+  "x": 916.0,
+  "y": 932.0,
+  "r": 10.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Fizzle",
+   "Gloopa"
+  ],
+  "grass": true,
+  "levels": [
+   19,
+   22
+  ]
+ },
+ {
+  "name": "Lantern Hill grass",
+  "x": 934.0,
+  "y": 396.0,
+  "r": 10.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Chirpod",
+   "Fizzle",
+   "Gloopa"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   17
+  ]
+ }
+]

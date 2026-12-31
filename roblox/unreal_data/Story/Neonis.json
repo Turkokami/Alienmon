@@ -1,0 +1,871 @@
+{
+ "world": "Neonis",
+ "maps": [
+  "L_Neonis"
+ ],
+ "firstStep": "n_arrive",
+ "resetForeign": true,
+ "doneStep": "n_done",
+ "outside": "door.ne.netrial",
+ "doneBanner": "NEONIS - CHAPTERS 20 TO 22 COMPLETE",
+ "steps": [
+  "n_arrive",
+  "n_vashti",
+  "n_kit",
+  "n_static",
+  "n_dish1",
+  "n_dish2",
+  "n_dish3",
+  "n_helix",
+  "n_tower",
+  "n_staticbattle",
+  "n_done"
+ ],
+ "triggers": {
+  "n_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_Neonis"
+  },
+  "n_vashti": {
+   "kind": "actor",
+   "actor": "Dr. Imogen Vashti",
+   "radius": 500,
+   "scene": "vashtiTalk",
+   "map": "L_Neonis"
+  },
+  "n_kit": {
+   "kind": "point",
+   "radius": 1500,
+   "scene": "kitScene",
+   "map": "L_Neonis",
+   "x": 61800.0,
+   "y": 52000.0,
+   "z": 6000.0
+  },
+  "n_static": {
+   "kind": "actor",
+   "actor": "DJ Static",
+   "radius": 600,
+   "scene": "staticScene",
+   "map": "L_Neonis"
+  },
+  "n_dish1": {
+   "kind": "point",
+   "radius": 500,
+   "scene": "dish1",
+   "map": "L_Neonis",
+   "x": 72650.0,
+   "y": 81200.0,
+   "z": 600.0
+  },
+  "n_dish2": {
+   "kind": "point",
+   "radius": 700,
+   "scene": "dish2",
+   "need": [
+    "trainer.Story_HelixGrunt_3"
+   ],
+   "map": "L_Neonis",
+   "x": 71200.0,
+   "y": 66000.0,
+   "z": 599.7
+  },
+  "n_dish3": {
+   "kind": "point",
+   "radius": 600,
+   "scene": "dish3",
+   "map": "L_Neonis",
+   "x": 74850.0,
+   "y": 35200.0,
+   "z": 2400.0
+  },
+  "n_helix": {
+   "kind": "point",
+   "radius": 600,
+   "scene": "helixScene",
+   "need": [
+    "trainer.Story_HelixGrunt_4",
+    "trainer.Story_HelixGrunt_5"
+   ],
+   "map": "L_Neonis",
+   "x": 84750.0,
+   "y": 55300.0,
+   "z": 597.8
+  },
+  "n_tower": {
+   "kind": "actor",
+   "actor": "DJ Static",
+   "radius": 700,
+   "scene": "towerScene",
+   "need": [
+    "trainer.Story_ApprenticeZora_7",
+    "trainer.Story_ApprenticeBo_8"
+   ],
+   "map": "L_Neonis",
+   "place": "nekeeper"
+  },
+  "n_done": {
+   "kind": "none",
+   "need": [
+    "story.murals_read"
+   ],
+   "map": "L_Neonis",
+   "pre": {
+    "actor": "Dr. Imogen Vashti",
+    "radius": 500,
+    "scene": "crater4",
+    "flag": "crater4"
+   }
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 20,
+     "title": "Static on the Line"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Dandelion drops through a violet sky streaked with rain and settles on the orange Landing Ring."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Neonis. A whole city of light: towers outlined in neon, screens of colour waves, and far to the east the Voltspire crackling blue."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip! Bip-bip!"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Every Relay Tower is still pulsing. Same beat as the crater."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit went ahead on the last shuttle. Dr. Vashti said she'd meet you on the Starport deck."
+    }
+   ],
+   "next": {
+    "step": "n_vashti",
+    "objective": "Find Dr. Vashti on the Starport deck (by the north rail, past the stage)",
+    "flags": []
+   }
+  },
+  "vashtiTalk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vashti"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "You made it to Neonis! Kit's up on the highest rooftop in the city, wiring an old broadcast dish into that pulse."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "If anyone can make that signal talk, it's Kit. Listen..."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "Every Relay Tower is broadcasting the same pulse... a signal from the Starfall crater. Win Neonis's Shard so we can tune in."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "And Sola? Anyone seen her?"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "She left Thalassa on a Helix shuttle. She thinks they know where her father is. Maybe they do."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "Kit's rooftop is the tall billboard tower over the Glowgarden. There's a fire escape up the side. Go on, I'll keep listening here."
+    }
+   ],
+   "next": {
+    "step": "n_kit",
+    "objective": "Climb to Kit on the Rooftop Billboards (fire escape up from the Glowgarden, down the Bassline Ramp then west)",
+    "flags": []
+   }
+  },
+  "kitScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kit"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Rook! Up here! Mind the cables, half of them are live."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On the highest rooftop in Neonis, Kit plugs the last wire into an old broadcast dish."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Through the static comes Sola's tired voice: Is my dad there?"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "That was her. That was Sola! She's on a Helix channel somewhere."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then the hiss swallows everything. Kit thumps the dish."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Not enough gain. This dish is older than my dad. We need the city's relay dishes, and every one of them has gone dark this week."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Funny thing: they all belong to one pirate station. DJ Static. Broadcast Plaza, down by the canals."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip?"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Yeah, that Static. The Keeper. Let's go ask nicely."
+    }
+   ],
+   "next": {
+    "step": "n_static",
+    "objective": "Find DJ Static at Broadcast Plaza (south along the canals, past the Canal Quay)",
+    "flags": []
+   }
+  },
+  "staticScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "static"
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "Static here, live from the last free station in Neonis. Well. Almost live."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "Helix bought my building's lease last week. The next morning, all three of my relay dishes went quiet."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "We need those dishes too. Somebody's talking on the crater pulse, and we want to hear who."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "Then we want the same thing. Realign my dishes and you can listen to anything you like."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "One's right here on the plaza. One's on the loft roofs at the Canal Quay. The big one's at Signal Junction, up the Bassline Ramp."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "And if Helix suits are standing next to them... well. Battle loud."
+    }
+   ],
+   "next": {
+    "step": "n_dish1",
+    "objective": "Realign relay dish 1 of 3: Broadcast Plaza (south side of the Giant Screen)",
+    "flags": []
+   }
+  },
+  "dish1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Someone has turned the dish to face the sea and jammed its motor with a Helix bolt."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "You pull the bolt and swing it back toward the crater pulse. The plaza screens flicker, then sing."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "(on the speakers) There it is! One down, Linker. Canal Quay next."
+    }
+   ],
+   "next": {
+    "step": "n_dish2",
+    "objective": "Realign relay dish 2 of 3: the loft roof on the Canal Quay (north of Broadcast Plaza)",
+    "flags": []
+   }
+  },
+  "dish2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "You climb the loft ladder. The dish's cable has been cut clean through, then taped up with a Helix label: PROPERTY OF THE DIRECTIVE."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "I've got it. Hold the light, Rook."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit splices the cable. The dish hums and turns on its own toward the crater pulse."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "(on the speakers) Two for two! The big one's at Signal Junction. That's the one that reaches the whole system."
+    }
+   ],
+   "next": {
+    "step": "n_dish3",
+    "objective": "Realign relay dish 3 of 3: Signal Junction (up the Bassline Ramp, beside the Junction Box)",
+    "flags": []
+   }
+  },
+  "dish3": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The great dish at Signal Junction swings round with a groan. Every screen in Neonis goes white for a heartbeat."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then a calm, quiet man speaks through all of them at once."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Phase Three begins when the eighth tower cracks."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...That's not Static's show."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "(on the speakers) That's not anybody's show! That's coming out of the Helix Front Office, across the Neon Footbridge."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "They're not just shutting me down. They're using my dishes to harvest the city's signal. Go look. I'll keep them busy on air."
+    }
+   ],
+   "next": {
+    "step": "n_helix",
+    "objective": "Investigate the Helix Front Office (east across the Neon Footbridge from Canal Fork)",
+    "flags": []
+   }
+  },
+  "helixScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "scientist"
+    },
+    {
+     "t": "line",
+     "who": "Helix Scientist",
+     "text": "Oh no, a visitor. Please don't touch the screens. They're very sensitive."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Through the glass behind the lobby, tall tanks glow blue. Inside them, glitch crystals pulse in time with the crater."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "They're growing crystals on the city's signal. Every dish, every sign in Neonis, all of it feeding into those tanks."
+    },
+    {
+     "t": "line",
+     "who": "Helix Scientist",
+     "text": "It's only a test! Director Thorne needs eight towers' worth of resonance, and Neonis has the loudest one..."
+    },
+    {
+     "t": "line",
+     "who": "Helix Scientist",
+     "text": "...I've said too much. Please go away."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "(on the speakers) Heard every word, Linker. Live, on every frequency."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "(on the speakers) Now come to the Voltspire. Get past my apprentices, take the crystal lift, and earn my Shard the loud way."
+    }
+   ],
+   "next": {
+    "step": "n_tower",
+    "objective": "Climb the Voltspire and battle DJ Static (beat Apprentices Zora and Bo on the Trial Floor first)",
+    "flags": []
+   }
+  },
+  "towerScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "static2"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The crystal lift opens on the top of the Voltspire. Speakers taller than houses, and the great blue crystal humming overhead."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "Neonis! Are you LISTENING? Tonight's guest just walked through Helix to get here!"
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "Volt types, Linker. Fast, loud and bright. Ground them if you can. If you can't, keep up!"
+    }
+   ],
+   "next": {
+    "step": "n_staticbattle",
+    "objective": "Battle Keeper DJ Static in the Voltspire Keeper Room",
+    "flags": []
+   }
+  },
+  "afterStatic": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "static2"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Under the strobe lights, DJ Static's giant speaker-beast pounds out the beat."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Your team finds the one gap in the rhythm and strikes. BWAAAMP!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The giant speaker sits down, and the whole crowd goes wild."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "That was a banger! Take the Shard. And hey, that signal? It's coming from the other side of something."
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 3
+    },
+    {
+     "t": "flag",
+     "id": "shard_neonis"
+    },
+    {
+     "t": "flag",
+     "id": "rift_signal"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Above the fourth Shard, Zib's eye glows brighter than ever before."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Eight towers on eight worlds light up, one by one, in a ring around the sun."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "They're not just towers. They're a seal. In the corner, Dr. Vashti goes quiet."
+    },
+    {
+     "t": "line",
+     "who": "DJ Static",
+     "text": "Whatever Helix wants with those towers, every Keeper's going to hear about it. My frequency's yours, Linker."
+    },
+    {
+     "t": "banner",
+     "text": "NEONIS - CHAPTERS 20 TO 22 COMPLETE"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "(on Kit's radio) Rook, Kit... word comes from Glyphos. The old temple walls there have started to glow."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "(on Kit's radio) The Deep Sea Ferry sails there from the Molten Frontier's Long Dock. Or take the Dandelion from the Landing Ring."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Glowing walls, right after the towers lit up. That's not a coincidence."
+    }
+   ],
+   "next": {
+    "step": "n_done",
+    "objective": "Word from Glyphos: its old temple walls have started to glow. Take the Deep Sea Ferry from the Molten Frontier's Long Dock, or the Dandelion from the Landing Ring. (Back from Glyphos? Show Dr. Vashti the murals.)",
+    "flags": []
+   }
+  },
+  "crater4": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vashti"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "You're back. Kit's message said you read the murals. Show me."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "You hold up the rubbings. Ystra, the Seedmother, the Devourer... and the last one: four small figures around a cracked seedpod."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Dr. Vashti looks at it for a long time."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "Years ago, four young researchers climbed down into the Starfall crater and found a seedpod split open in the glass."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "Teo Reyes. Orra. Thorne. And me. The papers called us the Crater Four."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Thorne? Director Thorne? You KNEW him?"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "We opened that pod together. What came out of it changed all four of us. Teo vanished. Orra stopped talking to any of us."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "And Thorne... Thorne decided the Alienmon were a door. I should have told you sooner. I'm sorry."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "...bip."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Imogen Vashti",
+     "text": "Whatever is behind that door, Rook, the murals say it ends worlds. We stop him before the eighth tower cracks."
+    }
+   ],
+   "next": {
+    "flags": [
+     "crater4"
+    ]
+   }
+  }
+ },
+ "afterBattle": {
+  "DJ Static": "afterStatic"
+ },
+ "battleSteps": {
+  "n_staticbattle": {
+   "who": "DJ Static",
+   "team": "Ampup:23|Squawkbox:23|Transmitron:23|Bassquake:25",
+   "prize": 1500,
+   "place": "nekeeper",
+   "loseStep": "n_tower",
+   "loseToast": "DJ Static: Rough set! Heal up at the Recovery Bay and come back louder.",
+   "objective": "Battle Keeper DJ Static in the Voltspire Keeper Room"
+  }
+ },
+ "actors": [
+  {
+   "name": "Dr. Imogen Vashti",
+   "model": "DrImogenVashti",
+   "steps": [
+    "n_arrive",
+    "n_vashti",
+    "n_kit",
+    "n_static",
+    "n_dish1",
+    "n_dish2",
+    "n_dish3",
+    "n_helix",
+    "n_tower",
+    "n_staticbattle",
+    "n_done"
+   ],
+   "role": "talk",
+   "line": "The signal is clearer here. Neonis hears everything in the system.",
+   "map": "L_Neonis",
+   "x": 24250.0,
+   "y": 30150.0,
+   "z": 2399.3
+  },
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "steps": [
+    "n_arrive",
+    "n_vashti",
+    "n_kit"
+   ],
+   "role": "talk",
+   "line": "Almost... one more wire.",
+   "map": "L_Neonis",
+   "x": 62100.0,
+   "y": 51800.0,
+   "z": 6000.0
+  },
+  {
+   "name": "DJ Static",
+   "model": "DJStatic",
+   "steps": [
+    "n_arrive",
+    "n_vashti",
+    "n_kit",
+    "n_static",
+    "n_dish1",
+    "n_dish2",
+    "n_dish3",
+    "n_helix"
+   ],
+   "role": "talk",
+   "line": "Static here. The station's still on the air. For now.",
+   "map": "L_Neonis",
+   "x": 72200.0,
+   "y": 77800.0,
+   "z": 599.7
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "n_static",
+    "n_dish1",
+    "n_dish2"
+   ],
+   "role": "trainer",
+   "line": "Helix Directive. This dish belongs to the Directive now.",
+   "map": "L_Neonis",
+   "x": 71459.0,
+   "y": 66351.0,
+   "z": 599.7,
+   "team": "Glitchmoth:23|Datadron:23",
+   "prize": 1380
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "n_dish3",
+    "n_helix"
+   ],
+   "role": "trainer",
+   "line": "No visitors past the lobby. Not today, not ever.",
+   "map": "L_Neonis",
+   "x": 84150.0,
+   "y": 55700.0,
+   "z": 599.7,
+   "team": "Turbinox:24|Glitchbug:23",
+   "prize": 1440
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "n_dish3",
+    "n_helix"
+   ],
+   "role": "trainer",
+   "line": "You're the kid with the saucer. The Directive said you'd come.",
+   "map": "L_Neonis",
+   "x": 85350.0,
+   "y": 55700.0,
+   "z": 599.7,
+   "team": "Nullgrid:24|Pixbot:24",
+   "prize": 1440
+  },
+  {
+   "name": "Helix Scientist",
+   "model": "Researcher",
+   "steps": [
+    "n_helix"
+   ],
+   "role": "talk",
+   "line": "I'm just running a test. Nothing to see. Okay, a little to see.",
+   "map": "L_Neonis",
+   "x": 84750.0,
+   "y": 56000.0,
+   "z": 599.7
+  },
+  {
+   "name": "Apprentice Zora",
+   "model": "Dancer",
+   "steps": [
+    "n_arrive",
+    "n_vashti",
+    "n_kit",
+    "n_static",
+    "n_dish1",
+    "n_dish2",
+    "n_dish3",
+    "n_helix",
+    "n_tower"
+   ],
+   "role": "trainer",
+   "line": "First floor's mine! Static's crowd wants a warm-up act.",
+   "map": "L_Neonis",
+   "x": 66200.0,
+   "y": -109800.0,
+   "z": 0.0,
+   "team": "Pixbot:22|Signalet:23",
+   "prize": 1380
+  },
+  {
+   "name": "Apprentice Bo",
+   "model": "Courier",
+   "steps": [
+    "n_arrive",
+    "n_vashti",
+    "n_kit",
+    "n_static",
+    "n_dish1",
+    "n_dish2",
+    "n_dish3",
+    "n_helix",
+    "n_tower"
+   ],
+   "role": "trainer",
+   "line": "You want Static? Get through me. Turn it up!",
+   "map": "L_Neonis",
+   "x": 66600.0,
+   "y": -110500.0,
+   "z": 0.0,
+   "team": "Ampup:22|Holopup:23",
+   "prize": 1380
+  },
+  {
+   "name": "DJ Static",
+   "model": "DJStatic",
+   "steps": [
+    "n_tower",
+    "n_staticbattle",
+    "n_done"
+   ],
+   "role": "talk",
+   "line": "That signal? It's coming from the other side of something.",
+   "map": "L_Neonis",
+   "x": 71200.0,
+   "y": -110100.0,
+   "z": 0.0
+  }
+ ],
+ "creatures": [
+  {
+   "species": "Glitchbug",
+   "scale": 0.8,
+   "steps": [
+    "n_helix"
+   ],
+   "x": 85050.0,
+   "y": 55900.0,
+   "z": 599.7
+  }
+ ],
+ "companions": [],
+ "camNames": {
+  "rook": "",
+  "vashti": "Dr. Imogen Vashti",
+  "kit": "Kit",
+  "static": "DJ Static",
+  "static2": "DJ Static",
+  "scientist": "Helix Scientist",
+  "zib": ""
+ },
+ "objectives": {
+  "n_vashti": "Find Dr. Vashti on the Starport deck (by the north rail, past the stage)",
+  "n_kit": "Climb to Kit on the Rooftop Billboards (fire escape up from the Glowgarden, down the Bassline Ramp then west)",
+  "n_static": "Find DJ Static at Broadcast Plaza (south along the canals, past the Canal Quay)",
+  "n_dish1": "Realign relay dish 1 of 3: Broadcast Plaza (south side of the Giant Screen)",
+  "n_dish2": "Realign relay dish 2 of 3: the loft roof on the Canal Quay (north of Broadcast Plaza)",
+  "n_dish3": "Realign relay dish 3 of 3: Signal Junction (up the Bassline Ramp, beside the Junction Box)",
+  "n_helix": "Investigate the Helix Front Office (east across the Neon Footbridge from Canal Fork)",
+  "n_tower": "Climb the Voltspire and battle DJ Static (beat Apprentices Zora and Bo on the Trial Floor first)",
+  "n_staticbattle": "Battle Keeper DJ Static in the Voltspire Keeper Room",
+  "n_done": "Word from Glyphos: its old temple walls have started to glow. Take the Deep Sea Ferry from the Molten Frontier's Long Dock, or the Dandelion from the Landing Ring. (Back from Glyphos? Show Dr. Vashti the murals.)"
+ },
+ "doneObjective": "Word from Glyphos: its old temple walls have started to glow. Take the Deep Sea Ferry from the Molten Frontier's Long Dock, or the Dandelion from the Landing Ring. (Back from Glyphos? Show Dr. Vashti the murals.)"
+}

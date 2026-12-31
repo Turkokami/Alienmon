@@ -1,0 +1,66 @@
+{
+ "door.shuttle.starfall": {
+  "done": "um_done",
+  "text": "Strand's shuttle isn't here yet (finish Umbra's story first)"
+ },
+ "door.ship.starfall": {
+  "done": "sr_done",
+  "text": "The Dandelion is grounded until the crater quiets down (finish the Starfall Rift's story first)"
+ },
+ "door.sr.lift.top": {
+  "done": "sr_done",
+  "text": "The crater lift is dead. No power is reaching the rim"
+ },
+ "door.sr.lift.bottom": {
+  "done": "sr_done",
+  "text": "The crater lift is dead. No power is reaching the rim"
+ },
+ "door.ap.aphall1": {
+  "done": "ap_h1",
+  "text": "Lift gate closed. Only Linkers with all eight Signal Shards ride the lift (find Orra Venn, then Sola)"
+ },
+ "door.aphall1.up": {
+  "done": "ap_h2",
+  "text": "The lift up waits for Marisol Fenn's hall to be won"
+ },
+ "door.aphall2.up": {
+  "done": "ap_h3",
+  "text": "The lift up waits for Duke Harrow's hall to be won"
+ },
+ "door.aphall3.up": {
+  "done": "ap_h4",
+  "text": "The lift up waits for Saga's hall to be won"
+ },
+ "door.ap.champ": {
+  "flag": "champ",
+  "text": "The champions' gate only opens for the Prime Linker"
+ },
+ "door.vortex.ystra": {
+  "done": "ap_done",
+  "text": "The lens isn't ready yet. The Great Telescope sleeps (finish the Apex Array's story first)"
+ },
+ "door.ship.ystra": {
+  "done": "ys_elder",
+  "text": "No ship flies to Ystra yet. The road goes through the Vortex"
+ },
+ "door.ship.ystra.dustara": {
+  "done": "ys_elder",
+  "text": "The Dandelion is still finding its way here"
+ },
+ "door.warpgate.ystra": {
+  "flag": "seedmother",
+  "text": "The great ring overhead is dark. Something has to wake it"
+ },
+ "door.warpgate.dustara": {
+  "flag": "seedmother",
+  "text": "An empty patch of sky"
+ },
+ "door.ys.lift.crater.foot": {
+  "flag": "seedmother",
+  "text": "The shard-lift is dull and cold. The crater has no song left to lift it"
+ },
+ "door.ys.lift.crater.head": {
+  "flag": "seedmother",
+  "text": "The shard-lift is dull and cold. The crater has no song left to lift it"
+ }
+}

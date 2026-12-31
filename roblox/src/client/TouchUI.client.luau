@@ -185,12 +185,16 @@ local function paint(v)
 		if mv then
 			b.Visible = true
 			local typeLabel = (mv.type == "None") and "Normal" or mv.type
-			b.Text = mv.name .. "\n" .. typeLabel .. (mv.power > 0 and ("  " .. mv.power) or "")
+			-- PP left of the move's full PP (Unreal rules: a move with no PP can't be picked; all out -> Struggle)
+			b.Text = mv.name .. "\n" .. typeLabel .. "  PP " .. (mv.pp or 0) .. "/" .. (mv.maxPP or 0)
 			b.BackgroundColor3 = TypeChart.color(mv.type, 2)
+			b.AutoButtonColor = (mv.pp or 1) > 0
+			b.TextTransparency = (mv.pp or 1) > 0 and 0 or 0.45
 		else b.Visible = false end
 	end
 	beamBtn.Visible = v.trainer == nil
 	runBtn.Visible = v.trainer == nil
+	runBtn.Text = v.listen and "Listen" or "Run" -- Oblivane: after a few turns Run becomes Listen
 end
 
 local function setControls(on)

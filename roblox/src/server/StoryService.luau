@@ -78,7 +78,7 @@ end
 local AFTER = {
 	starter = function(player, d)
 		-- the client chose through StoryChoose mid-scene; make sure there is a partner either way
-		if not d.starter then d.starter = "Plazmo"; deps.DataService.addMon(player, Growth.newMon("Plazmo", 5, Random.new())) end
+		if not d.starter then d.starter = "Plazmo"; deps.DataService.addMon(player, Growth.newMon("Plazmo", 6, Random.new())); deps.DataService.starterKit(player) end
 	end,
 	zibArrives = function(_, d) d.story.flags.zib = true end,
 	bayScene = function(player, d)
@@ -165,7 +165,8 @@ function StoryService.init(dependencies)
 		local p = pending[player]
 		if not d or not p or p.scene ~= "starter" or d.starter or not COUNTER[species] then return nil end
 		d.starter = species
-		deps.DataService.addMon(player, Growth.newMon(species, 5, Random.new()))
+		deps.DataService.addMon(player, Growth.newMon(species, 6, Random.new())) -- Unreal: the first partner starts at level 6
+		deps.DataService.starterKit(player)
 		return ctxFor(d)
 	end
 

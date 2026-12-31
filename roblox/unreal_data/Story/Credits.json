@@ -1,0 +1,80 @@
+{
+ "scenes": {},
+ "sections": [
+  {
+   "h": "ALIENMON",
+   "lines": []
+  },
+  {
+   "h": "Based on",
+   "lines": [
+    "The Alienmon Chronicles",
+    "by Kristofer Elling"
+   ]
+  },
+  {
+   "h": "Created by",
+   "lines": [
+    "Kristofer Elling"
+   ]
+  },
+  {
+   "h": "Story",
+   "lines": [
+    "The Kessler Signal",
+    "and the books that follow"
+   ]
+  },
+  {
+   "h": "Music",
+   "lines": [
+    "Save the Stars",
+    "Let's Go, Alienmon!",
+    "and the full soundtrack"
+   ]
+  },
+  {
+   "h": "Voices",
+   "lines": [
+    "The Alienmon voice cast"
+   ]
+  },
+  {
+   "h": "Made by",
+   "lines": [
+    "Created by Turkokami  -  Squatch Studio",
+    "Made with Unreal Engine 5",
+    "Creature, character and prop models: Squatch Studio (Tripo, Hunyuan3D, UniRig)",
+    "Rigging, retargeting and game code built with Claude (Anthropic)"
+   ]
+  },
+  {
+   "h": "Motion capture",
+   "lines": [
+    "Motion capture: CMU Graphics Lab Motion Capture Database",
+    "Motion capture: ACCAD Open Motion Project, The Ohio State University (CC BY 3.0)",
+    "Motion capture: Mocai (mocai.ai)",
+    "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+    "Motion capture data from the Open Motion Project by ACCAD / The Ohio State University (CC BY 3.0)."
+   ]
+  },
+  {
+   "h": "Thanks to",
+   "lines": [
+    "every Linker League tester",
+    "who played it first"
+   ]
+  },
+  {
+   "h": "",
+   "lines": [
+    "Every Alienmon is",
+    "a piece of her."
+   ]
+  },
+  {
+   "h": "Thank you for playing!",
+   "lines": []
+  }
+ ]
+}

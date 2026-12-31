@@ -1,0 +1,2120 @@
+{
+ "world": "Dustara",
+ "maps": [
+  "L_DustaraV2",
+  "L_FrontierV3"
+ ],
+ "firstStep": "intro",
+ "doneStep": "done",
+ "outside": "door.house1f",
+ "doneBanner": "DUSTARA - CHAPTERS 1 TO 7 COMPLETE",
+ "battleSteps": {
+  "rivalB": {
+   "who": "Sola",
+   "team": "Gloopa:6",
+   "prize": 200,
+   "arena": {
+    "x": 52800,
+    "y": 25800,
+    "yaw": 0
+   }
+  },
+  "ambushB": {
+   "who": "Pell",
+   "team": "Skitterbit:7|Skitterdrone:9",
+   "prize": 400
+  },
+  "dax": {
+   "who": "Forge Miner Dax",
+   "team": "Pebblet:10|Dunetrot:12",
+   "prize": 900,
+   "loseStep": "dax",
+   "loseToast": "Forge Miner Dax: Rest up at Palm Isle and come back. Rumbler's not going anywhere.",
+   "objective": "Battle Forge Miner Dax at the Forge Gate (Forge Mining Camp)"
+  }
+ },
+ "nightSteps": [
+  "bridge",
+  "home2",
+  "bonfire"
+ ],
+ "runeSteps": [
+  "bridge"
+ ],
+ "daySteps": [
+  "scan",
+  "tunnel",
+  "garden"
+ ],
+ "doneObjective": "Through the Forge Gate to Ferrox (beside Forge Miner Dax, Forge Mining Camp)",
+ "nextPortal": "ferrox.in",
+ "steps": [
+  "intro",
+  "lab",
+  "home1",
+  "bridge",
+  "home2",
+  "scan",
+  "mom",
+  "rival",
+  "rivalB",
+  "bay",
+  "garden",
+  "field",
+  "cactling",
+  "map",
+  "pack",
+  "bonfire",
+  "tunnel",
+  "ambush",
+  "ambushB",
+  "stowaway",
+  "coral",
+  "gate",
+  "dax",
+  "done"
+ ],
+ "triggers": {
+  "intro": {
+   "kind": "start",
+   "scene": "intro"
+  },
+  "lab": {
+   "kind": "place",
+   "place": "vashtiLab",
+   "scene": "starter"
+  },
+  "home1": {
+   "kind": "place",
+   "place": "house1f",
+   "scene": "nightFalls"
+  },
+  "bridge": {
+   "kind": "point",
+   "landmark": "East Street bridge",
+   "radius": 900,
+   "scene": "zibArrives",
+   "pre": {
+    "actor": "DX-4",
+    "radius": 650,
+    "scene": "dxNight",
+    "flag": "dxNight"
+   },
+   "x": 45200.0,
+   "y": 25700.0,
+   "z": 8000.0
+  },
+  "home2": {
+   "kind": "place",
+   "place": "house1f",
+   "scene": "morning2"
+  },
+  "scan": {
+   "kind": "place",
+   "place": "vashtiLab",
+   "scene": "scanScene"
+  },
+  "mom": {
+   "kind": "place",
+   "place": "house1f",
+   "scene": "momScene"
+  },
+  "rival": {
+   "kind": "actor",
+   "actor": "Sola",
+   "radius": 600,
+   "scene": "rivalScene"
+  },
+  "bay": {
+   "kind": "place",
+   "place": "recoveryBay",
+   "scene": "bayScene"
+  },
+  "garden": {
+   "kind": "actor",
+   "actor": "Tamsin",
+   "radius": 600,
+   "scene": "tamsinScene"
+  },
+  "field": {
+   "kind": "caught",
+   "scene": "fieldDone"
+  },
+  "cactling": {
+   "kind": "point",
+   "landmark": "Cactling's Bloom Bed",
+   "radius": 500,
+   "scene": "cactScene",
+   "x": 73800.0,
+   "y": 9600.0,
+   "z": 7871.0
+  },
+  "map": {
+   "kind": "place",
+   "place": "vashtiLab",
+   "scene": "mapScene"
+  },
+  "pack": {
+   "kind": "place",
+   "place": "house1f",
+   "scene": "packScene"
+  },
+  "bonfire": {
+   "kind": "point",
+   "landmark": "Dustmere Plaza",
+   "radius": 1400,
+   "scene": "bonfireScene",
+   "x": 30000.0,
+   "y": 27500.0,
+   "z": 8000
+  },
+  "tunnel": {
+   "kind": "actor",
+   "actor": "Pell",
+   "radius": 900,
+   "scene": "ambushScene"
+  },
+  "stowaway": {
+   "kind": "place",
+   "place": "sunset2",
+   "scene": "stowawayScene"
+  },
+  "coral": {
+   "kind": "actor",
+   "actor": "Nurse Coral",
+   "radius": 500,
+   "scene": "coralScene",
+   "map": "L_FrontierV3",
+   "enter": "frontierView"
+  },
+  "gate": {
+   "kind": "actor",
+   "actor": "Forge Miner Dax",
+   "radius": 800,
+   "scene": "gateScene",
+   "map": "L_FrontierV3"
+  }
+ },
+ "scenes": {
+  "intro": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 1,
+     "title": "The Night the Bridge Hummed"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook is standing in a forest made of glass. Crystal trees chime in the wind, and a huge tired red sun hangs low in the sky.",
+     "panel": "E01_P04"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The whole forest sings. It sounds like someone saying goodbye.",
+     "panel": "E01_P05"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A voice whispers, very close: Find the one who listens. Please.",
+     "panel": "E01_P06"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "...and his head goes BONK against the top bunk.",
+     "panel": "E01_P07"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Today is Rook's sixteenth birthday. In Dustmere, that's the day you climb the hundred and twelve steps to the Observatory and meet your very first Alienmon.",
+     "panel": "E01_P09"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He slept through all three alarms.",
+     "panel": "E01_P08"
+    },
+    {
+     "t": "cam",
+     "id": "mom0"
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "Happy birthday, sweetheart! I made your favorite. Cactus-berry pancakes with...",
+     "panel": "E01_P11"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "MOM I'M LATE!",
+     "panel": "E01_P12"
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "Make a wish!",
+     "panel": "E01_P13"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook closes his eyes. I wish, he thinks, that my partner likes me.",
+     "panel": "E01_P14"
+    }
+   ],
+   "next": {
+    "step": "lab",
+    "objective": "Run up to Dr. Vashti's Observatory on Observatory Hill (west of the plaza)",
+    "flags": []
+   }
+  },
+  "dxMorning": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "dx4"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "GOOD MORNING, ROOK. HAPPY BIRTHDAY. YOU ARE LATE.",
+     "panel": "E01_P18"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I KNOW!"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "STATISTICALLY, RUNNING DOES NOT MAKE YOU LESS LATE. IT ONLY MAKES YOU SWEATIER.",
+     "panel": "E01_P20"
+    }
+   ],
+   "next": {}
+  },
+  "starter": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "solaLab"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "You KNOW something about my dad! You always change the subject!",
+     "panel": "E01_P24"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Sola, dear. I've told you everything I can."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Everything you can. Not everything you know.",
+     "panel": "E01_P25"
+    },
+    {
+     "t": "cam",
+     "id": "vashti"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Ah! There he is! The birthday boy! Come in, come in. I think one of them was getting worried you weren't coming.",
+     "panel": "E01_P27"
+    },
+    {
+     "t": "cam",
+     "id": "solaLab"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Wow. Very impressive."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I overslept."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "I can tell."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Sola waited a whole week so she could choose on the same day as you, Rook. Wasn't that thoughtful?",
+     "panel": "E01_P30"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "It wasn't thoughtful. I wanted to see which one you picked, so I could pick the one that beats it.",
+     "panel": "E01_P31"
+    },
+    {
+     "t": "cam",
+     "id": "vashti"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Three glass capsules glow on velvet cushions. A swirl of living fire with one big eye. A wobbly blue jelly with a bubble for a heart. A shy puffball under a red, spotted mushroom cap.",
+     "panel": "E01_P32"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Plazmo. Gloopa. And Sporix. Plasma, Hydro and Bio. They each came to us from the Starfall.",
+     "panel": "E01_P34"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Don't choose with your head. Your head will tell you which one wins the most battles. Choose with your heart.",
+     "panel": "E01_P37"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The little fireball floats right up to the glass. Its flames shoot up, and its two sparks spin so fast they blur.",
+     "panel": "E01_P38"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Plazmo. Want to be my partner, buddy?",
+     "panel": "E01_P39"
+    },
+    {
+     "t": "partner",
+     "species": "Plazmo",
+     "lv": 5
+    },
+    {
+     "t": "give",
+     "item": "gel",
+     "n": 2
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo shoots out like a firework, loops three times round Rook's head, and settles in his hands, warm as a mug of cocoa.",
+     "panel": "E01_P41"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then its little body scrunches up. Ah... ah... AH-CHOOOOO!",
+     "panel": "E01_P43"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A shower of sparks lands right on Dr. Vashti's notes. Fwoomp."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "My notes!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook laughs. Dr. Vashti laughs too, covered in glowing purple sand.",
+     "panel": "E01_P44"
+    },
+    {
+     "t": "cam",
+     "id": "solaLab"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "I'll take this one. Gloopa. Water beats fire. It's the one that beats yours.",
+     "panel": "E01_P45"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sola tucks Gloopa inside her father's big jacket and walks out without saying goodbye.",
+     "panel": "E01_P46"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Nobody looks at the third capsule. Inside it, little Sporix pulls its cap down over its eyes... and quietly slips out the door.",
+     "panel": "E01_P47"
+    }
+   ],
+   "next": {
+    "step": "home1",
+    "objective": "It's been a big day. Head home (your house, by the plaza)",
+    "flags": []
+   }
+  },
+  "nightFalls": {
+   "beats": [
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": true
+    },
+    {
+     "t": "cam",
+     "id": "plazmo"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "That night Plazmo curls up on Rook's pillow like a night-light. Rook is almost asleep when he hears it.",
+     "panel": "E01_P48"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A hum. Low and deep, like a giant singing with its mouth closed. The window glass trembles.",
+     "panel": "E01_P49"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Far below, at the bottom of the canyon, the old stone bridge is glowing. Its carved marks light up one by one, bright electric blue.",
+     "panel": "E01_P51"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Plazmo. Are you thinking what I'm thinking?",
+     "panel": "E02_P01"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo's sparks go whirrrrr. That's definitely a yes."
+    }
+   ],
+   "next": {
+    "step": "bridge",
+    "objective": "Sneak down to the old stone bridge (Dustmere Bridge, east of the plaza)",
+    "flags": []
+   }
+  },
+  "dxNight": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "dx4n"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "One of the shadows on the path moves.",
+     "panel": "E02_P06"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "DX-4! You scared me half to death!",
+     "panel": "E02_P11"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "APOLOGIES. I AM UNABLE TO SCARE ANYONE HALF TO DEATH. I CAN ONLY SCARE THEM SOME OF THE WAY.",
+     "panel": "E02_P14"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "AT 9:42 P.M. MY SENSORS DETECTED AN UNKNOWN FREQUENCY. SOMETHING IS SENDING A SIGNAL.",
+     "panel": "E02_P12"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "FREQUENCY TYPE: FRIENDLY."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Friendly is good. Right?",
+     "panel": "E02_P13"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "...PROBABLY.",
+     "panel": "E05_P25"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "IF YOU DO NOT RETURN IN THIRTY MINUTES, I WILL WAKE YOUR MOTHER. I SUGGEST YOU RETURN IN TWENTY-NINE.",
+     "panel": "E02_P16"
+    }
+   ],
+   "next": {
+    "flags": [
+     "dxNight"
+    ]
+   }
+  },
+  "zibArrives": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The hum comes up through Rook's boots, into his chest, until his own heart is humming along. Then, all at once, it stops.",
+     "panel": "E02_P22"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Something is falling out of the sky, slow as a feather. A little round saucer with lights blinking round its rim. It wobbles, nearly hits the canyon wall, and squeaks.",
+     "panel": "E02_P26"
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It circles Rook's head once. Twice. Three times. Then it lands on his shoulder, gentle as a leaf.",
+     "panel": "E02_P29"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip!"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Um. Hi. I'm Rook.",
+     "panel": "E02_P31"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo leans in for a closer look... and scrunches up. Ah... AH-CHOOO!",
+     "panel": "E02_P33"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip-bip-bip-BIP!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The saucer dives inside Rook's collar. Rook laughs so hard he has to sit down on the bridge.",
+     "panel": "E02_P35"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "You need a name. How about... Zib?",
+     "panel": "E02_P38"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Every light on the little saucer flashes at once, red and blue and green and gold. Bip-bip-bip-BIIIIP!",
+     "panel": "E02_P40"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I'll take that as a yes."
+    }
+   ],
+   "next": {
+    "step": "home2",
+    "objective": "Get home before DX-4 wakes your mother!",
+    "flags": [
+     "zib"
+    ]
+   }
+  },
+  "morning2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook gets home with exactly one minute to spare.",
+     "panel": "E02_P41"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": false
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The next morning he doesn't oversleep. He's out the door the moment the sky turns pink, with Zib clinging to the brim of his cap."
+    }
+   ],
+   "next": {
+    "step": "scan",
+    "objective": "Show Zib to Dr. Vashti at the Observatory",
+    "flags": []
+   }
+  },
+  "scanScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vashti"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Dr. Vashti is asleep at her desk with a pencil stuck to her cheek. She sees Zib, and stops talking for a long, long time. Her hands are trembling.",
+     "panel": "E02_P45"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Just... surprised. Well! Let's have a look at our little visitor, shall we?",
+     "panel": "E02_P46"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She scans Zib with every gadget she owns. A brass tube that goes ping. Goggles with nine lenses. A machine that quacks like a duck.",
+     "panel": "E02_P49"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "NO MATCH FOUND.",
+     "panel": "E02_P50"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "It's not in any database. There are over three hundred known species of Alienmon, and it isn't any of them."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "So he's a mystery! The best mystery ever. Come on, Zib, let's show Mom!",
+     "panel": "E02_P51"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "After he's gone, Dr. Vashti points her telescope down at the old bridge. She takes out a faded photograph of four children in the desert, lit by a purple glow.",
+     "panel": "E02_P52"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "After twenty years... hello again, little one."
+    }
+   ],
+   "next": {
+    "step": "mom",
+    "objective": "Go home and show Mom",
+    "flags": []
+   }
+  },
+  "momScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "mom"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Mom screams when Zib flies in. Then she screams again, higher. Then she sits down and laughs until she cries.",
+     "panel": "E03_P02"
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "Oh, he's darling. Your Nana Wren would have loved him.",
+     "panel": "E03_P03"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Someone knocks at the door. It's little Bram from down the street, out of breath.",
+     "panel": "E03_P05"
+    },
+    {
+     "t": "cam",
+     "id": "bram"
+    },
+    {
+     "t": "line",
+     "who": "Bram",
+     "text": "Rook! Sola Reyes is at the Trading Post. She says she's waiting for you.",
+     "panel": "E03_P07"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Waiting for me? For what?",
+     "panel": "E03_P06"
+    },
+    {
+     "t": "line",
+     "who": "Bram",
+     "text": "For a battle."
+    }
+   ],
+   "next": {
+    "step": "rival",
+    "objective": "Meet Sola in the Trading Post corral (across the bridge, east)",
+    "card": {
+     "n": 3,
+     "title": "Canyon Rivals"
+    },
+    "flags": []
+   }
+  },
+  "rivalScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Half the town is here. Kids on the corral fence. A trader selling roasted cactus nuts: Battle snacks! Get your battle snacks!",
+     "panel": "E03_P09"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Heard you found some weird little robot last night.",
+     "panel": "E03_P10"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "He's not a robot. He's Zib.",
+     "panel": "E03_P12"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Whatever. You and me. Right now. Unless you're scared.",
+     "panel": "E03_P15"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "We're not scared.",
+     "panel": "E03_P16"
+    },
+    {
+     "t": "cam",
+     "id": "referee"
+    },
+    {
+     "t": "line",
+     "who": "Referee",
+     "text": "One-on-one! No hitting trainers, no fighting dirty, and no knocking over my lemonade stand AGAIN!",
+     "panel": "E03_P17"
+    },
+    {
+     "t": "line",
+     "who": "Referee",
+     "text": "BEGIN!",
+     "panel": "E03_P18"
+    }
+   ],
+   "next": {
+    "step": "rivalB",
+    "battle": {
+     "name": "Sola",
+     "team": "Gloopa:6",
+     "prize": 200
+    },
+    "flags": []
+   }
+  },
+  "bayScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A nurse with kind eyes lays Plazmo in a machine like a giant glass seashell. It hums and glows gold, and Plazmo shoots out good as new.",
+     "panel": "E03_P46"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "But something did happen today. Rook knows it, and Plazmo knows it too.",
+     "panel": "E03_P45"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": true
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "That night, behind the house, under the two moons of Dustara, one gold and one silver.",
+     "panel": "E03_P47"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I kept yelling the same thing. Spark Burst, Spark Burst, Spark Burst. That's not brave. That's just not thinking.",
+     "panel": "E03_P48"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Sola didn't shout. She watched, and waited, and then did the thing that would work. We have to be like that.",
+     "panel": "E03_P49"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "They practice for hours. Pebbles, pinecones, then wadded-up socks, which flop around in the air. Plazmo dodges every one. Look first. Then move.",
+     "panel": "E03_P50"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Think first. Then act.",
+     "panel": "E03_P51"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": false
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In the morning Dr. Vashti straps a Linker on Rook's wrist: brass and glass, with a little lens that glows cyan.",
+     "panel": ""
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "It lets you talk to your partners. It keeps them safe when they're tired. And if you meet a wild Alienmon who wants to come along with you, it lets you ask them."
+    },
+    {
+     "t": "give",
+     "item": "tether",
+     "n": 3
+    },
+    {
+     "t": "give",
+     "item": "stun",
+     "n": 2
+    },
+    {
+     "t": "banner",
+     "text": "LINKER SYNCED · 10 STASIS PODS"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "The Cactus Gardens are east along the Rimwalk Trail. There's an old explorer out there who might show you how it's done."
+    }
+   ],
+   "next": {
+    "step": "garden",
+    "objective": "Head east along the Rimwalk Trail to the Cactus Gardens",
+    "card": {
+     "n": 4,
+     "title": "The Cactus Garden Catch"
+    },
+    "flags": []
+   }
+  },
+  "tamsinScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "tamsin"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "An explorer sits on a flat rock eating an apple. Her vest is covered in patches: mountains, waves, a gear, a mushroom, and one big question mark."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "First catch? You're wearing it upside down."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook goes bright red and flips his Linker round."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Name's Tamsin. Forty years exploring the Kessler worlds. That patch? The world I never found. The one they all came from."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Rule one. A capture isn't taking. It's asking. The Linker isn't a net. It's a door."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Rule two. Tire them out a little first, so they slow down and actually look at you. Never hurt. Just tired."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Rule three. Aim, press, fire the Transfer Beam. If they want to come, they'll come. If they don't, you say thank you anyway."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Go on, then. The drift grass is waiting."
+    }
+   ],
+   "next": {
+    "step": "field",
+    "objective": "Field test: catch a wild Alienmon in the drift grass (Tether Pulse, Stun Spray, then your beam)",
+    "flags": [
+     "ftBase"
+    ]
+   }
+  },
+  "fieldDone": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "tamsin"
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Textbook! See? It said yes."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Keep these. And watch that big barrel cactus by the canyon wall. There's a grumpy little one living under it."
+    },
+    {
+     "t": "give",
+     "item": "tether",
+     "n": 2
+    },
+    {
+     "t": "give",
+     "item": "stun",
+     "n": 2
+    }
+   ],
+   "next": {
+    "step": "cactling",
+    "objective": "Say hello to the grumpy Cactling by the canyon wall (Cactus Gardens)",
+    "flags": []
+   }
+  },
+  "cactScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "cactling"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It's sitting in the shade of a big barrel cactus. One green eye at the heart of a creamy flower, and an expression that says, very clearly: Go away."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Hi there. I'm Rook. This is Plazmo. And that's Zib."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Cactling bristles and throws a handful of needles. Thunk-thunk-thunk. They're not needles. They're darts."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook feels the old words climbing up his throat. Again! Harder! He swallows them. He watches."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Every time it throws, it winds up first. Plazmo, dodge one more. Then a little spark. Gentle."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Pip. The Cactling sits down on its bottom, surprised."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then, high above, a loud CRACK. A rock as big as a watermelon breaks off the canyon wall, tumbling straight at Zib."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "ZIB! MOVE!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib freezes, his lights white with fear. And a small green blur shoots past Rook's feet."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Cactling leaps onto the rock, curls into a spiky ball in front of Zib, and takes the falling stone right on its back. THUNK."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "For a long moment it doesn't move. Then it uncurls, a bare scuffed patch on its back, one petal gone."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "...Bip."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "It's the gentlest bip Rook has ever heard. The Cactling limps over, sits in front of Rook's boots, folds its stubby arms. Well? Are you going to ask me or not?"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Thank you for protecting my friend. That was the bravest thing I've ever seen. We're going on a big adventure soon. I'd really like it if you came with us."
+    },
+    {
+     "t": "partner",
+     "species": "Cactling",
+     "lv": 6
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "CACTLING. PARTNER CONFIRMED."
+    },
+    {
+     "t": "cam",
+     "id": "tamsin"
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "No. It chose you. That's the best kind of catch there is."
+    },
+    {
+     "t": "line",
+     "who": "Tamsin",
+     "text": "Something tells me you're going to need all the friends you can get."
+    }
+   ],
+   "next": {
+    "step": "map",
+    "objective": "Dr. Vashti is calling on your Linker. Go back to the Observatory",
+    "flags": []
+   }
+  },
+  "mapScene": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 5,
+     "title": "Leaving Dustmere"
+    },
+    {
+     "t": "cam",
+     "id": "vashti"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A map of the Kessler system covers the whole table. The sun in the middle, and fourteen worlds round it. Dustara is the red one, third ring.",
+     "panel": "E05_P05"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Eight Relay Towers. Each has a Keeper and a crystal heart. Win, and the Keeper gives you a Signal Shard.",
+     "panel": "E05_P08"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She points her brass tube at Zib. Ping. Then at the eight tower lights on the map. Ping. Exactly the same note.",
+     "panel": "E05_P09"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Zib's frequency and the towers' frequency. They match, like two notes in the same song.",
+     "panel": "E05_P07"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "So if I want to find out where Zib came from... I should go to the towers.",
+     "panel": "E05_P10"
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "I'd rather you went with a map. And Rook... Sola left this morning, on the dawn freight wagon. I don't think it's Signal Shards she's looking for.",
+     "panel": "E05_P12"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Her dad."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Vashti",
+     "text": "Go home and pack. You'll want more socks than you think.",
+     "panel": "E05_P14"
+    }
+   ],
+   "next": {
+    "step": "pack",
+    "objective": "Go home: Mom has something for you",
+    "flags": []
+   }
+  },
+  "packScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "mom"
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "Fourteen pairs of socks. One for every world. Boys lose socks the way trees lose leaves.",
+     "panel": "E05_P16"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She kneels down and presses something into his hand: an old brass badge shaped like a cross, with a tiny bird in the middle and a stone that glows soft blue.",
+     "panel": "E05_P18"
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "This belonged to your Nana Wren. She was the very first nurse at the Recovery Bay. She healed Alienmon for forty years.",
+     "panel": "E05_P19"
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "She used to say it wasn't a badge at all. It was a promise."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "A promise to do what?",
+     "panel": "E05_P20"
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "Never give up on anybody.",
+     "panel": "E05_P21"
+    },
+    {
+     "t": "flag",
+     "id": "badge"
+    },
+    {
+     "t": "banner",
+     "text": "NANA WREN'S BADGE"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook pins it over his heart and hugs her for a very long time. Cactling leans its prickly side very gently against her ankle. Ow. That's lovely. Ow.",
+     "panel": "E05_P22"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": true
+    }
+   ],
+   "next": {
+    "step": "bonfire",
+    "objective": "The whole town is at the Bonfire Ring tonight (Dustmere Plaza)",
+    "flags": []
+   }
+  },
+  "bonfireScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "dxFire"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Somebody brought a guitar. Somebody brought a pot of spicy bean stew. Mr. Abernathy brought warm honey rolls.",
+     "panel": "E05_P23"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "I HAVE CALCULATED THAT THE PLAZA WILL BE EIGHTEEN PERCENT QUIETER WITHOUT YOU. I HAD EXPECTED TO FIND THIS RESTFUL. I DO NOT.",
+     "panel": "E05_P24"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I think it means you'll miss me."
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "...PROBABLY.",
+     "panel": "E05_P25"
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "A FREQUENCY COMPASS. I BUILT IT LAST NIGHT. IF ZIB BECOMES LOST, IT WILL HELP YOU FIND HIM.",
+     "panel": "E05_P27"
+    },
+    {
+     "t": "flag",
+     "id": "compass"
+    },
+    {
+     "t": "banner",
+     "text": "FREQUENCY COMPASS"
+    },
+    {
+     "t": "cam",
+     "id": "dustyFire"
+    },
+    {
+     "t": "line",
+     "who": "Old Dusty",
+     "text": "Twenty years ago, stars fell from the sky. And the next morning, four kids, not much older than you, walked all the way out to the Starfall Crater.",
+     "panel": "E05_P28"
+    },
+    {
+     "t": "line",
+     "who": "Old Dusty",
+     "text": "At the bottom, in the purple glow, they found the biggest star-seed of all. When they touched it, it cracked open like an egg.",
+     "panel": "E05_P29"
+    },
+    {
+     "t": "line",
+     "who": "Old Dusty",
+     "text": "Some folks say there was a flat stone inside. Smooth as glass, with writing nobody had ever seen."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Who were they? The four kids?",
+     "panel": "E05_P30"
+    },
+    {
+     "t": "line",
+     "who": "Old Dusty",
+     "text": "That... is a story for another night."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Everybody groans. At the edge of the firelight, someone with silver hair turns and walks quickly away into the dark."
+    },
+    {
+     "t": "flag",
+     "id": "vashtiGone"
+    }
+   ],
+   "next": {
+    "step": "tunnel",
+    "objective": "Head east through the canyon to the Sunset Tunnel (past the Cactus Gardens)",
+    "flags": []
+   }
+  },
+  "keeperTalk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "keeper"
+    },
+    {
+     "t": "line",
+     "who": "Lantern Keeper",
+     "text": "Keep your lantern lit and your partner close. Half a day from end to end, under the mountains and under the sea. People say it's haunted."
+    }
+   ],
+   "next": {}
+  },
+  "ambushScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "night",
+     "on": true
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Far ahead, the blue lanterns go out one by one. Fft. Fft. Fft. Then the ones behind them too.",
+     "panel": "E05_P34"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Click-click. A gold and olive flier with two dish-shaped wings floats into Plazmo's light. Its dishes swivel until both point straight at Zib.",
+     "panel": "E05_P35"
+    },
+    {
+     "t": "cam",
+     "id": "pell"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Easy. Nobody needs to move fast. Helix Directive, Field Division. Second Class. My name is Pell. That's Strand.",
+     "panel": "E05_P36"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Your friend there has been singing on a frequency we've been waiting a very long time to hear.",
+     "panel": "E05_P37"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Hand over the scout. Helix pays well for strays. You walk out the far end with your Plasma-type and your cactus, and nobody gets hurt.",
+     "panel": "E05_P38"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "He's not a stray. He's my friend.",
+     "panel": "E05_P39"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Everything's somebody's friend. That's never stopped anybody yet.",
+     "panel": "E05_P40"
+    },
+    {
+     "t": "cam",
+     "id": "strand"
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Pell. He's a kid.",
+     "panel": "E05_P41"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "And that is priority number one for Phase Two. Drone. Take it.",
+     "panel": "E05_P42"
+    }
+   ],
+   "next": {
+    "step": "ambushB",
+    "battle": {
+     "name": "Pell",
+     "team": "Skitterbit:7|Skitterdrone:9",
+     "prize": 400
+    },
+    "flags": []
+   }
+  },
+  "afterAmbush": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "pell"
+    },
+    {
+     "t": "night",
+     "on": false
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Pell looks at Plazmo, blazing. At Cactling with every needle pointed at him. At Strand, whose launcher still points a step to the left of Rook's boot.",
+     "panel": "E05_P45"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "Strand. Get the drone. We're done here.",
+     "panel": "E05_P47"
+    },
+    {
+     "t": "line",
+     "who": "Pell",
+     "text": "That was good, Rook. Remember it. Because it's the last time it's going to be this easy. Helix doesn't lose things. We just collect them later."
+    },
+    {
+     "t": "cam",
+     "id": "strand"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Strand scoops up the little drone in both hands, carefully, the way you'd hold a hurt bird.",
+     "panel": "E05_P48"
+    },
+    {
+     "t": "line",
+     "who": "Strand",
+     "text": "Go home, kid. Please.",
+     "panel": "E05_P49"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "One by one, the blue lanterns flicker back to life.",
+     "panel": "E05_P51"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "What was Phase Two? Who was the Director? And why, out of every Alienmon on fourteen worlds, did they want Zib?",
+     "panel": "E05_P52"
+    }
+   ],
+   "next": {
+    "step": "stowaway",
+    "objective": "Follow the tunnel to the far end (Sunset Tunnel B2)",
+    "flags": []
+   }
+  },
+  "stowawayScene": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 6,
+     "title": "The Stowaway"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook's satchel gives a little wiggle. Something inside it goes... squeak.",
+     "panel": "E06_P02"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Under the squashed sandwich, with crumbs down its front, are two round terrified eyes under a red, spotted cap.",
+     "panel": "E06_P03"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "...Sporix? You followed me? All the way from Dustmere?",
+     "panel": "E06_P05"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Its cap droops lower and lower until it covers its eyes. Nobody picked it. Nobody wanted it.",
+     "panel": "E06_P10"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Hey. It's okay. Nobody's mad. You can come with us, as long as you want. You're not left behind.",
+     "panel": "E06_P09"
+    },
+    {
+     "t": "flag",
+     "id": "sporix"
+    },
+    {
+     "t": "cam",
+     "id": "sporix"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo floats closer to say hello, and Sporix dives straight back into the bag. Fire beats plants.",
+     "panel": "E06_P11"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then Cactling takes the very last cookie from the tin, breaks it in half, and holds one half out. Take it before I change my mind.",
+     "panel": "E06_P14"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sporix takes it.",
+     "panel": "E06_P07"
+    }
+   ],
+   "next": {
+    "step": "coral",
+    "objective": "Out the far end of the tunnel and onto the Molten Frontier. Find help for Sporix!",
+    "flags": []
+   }
+  },
+  "frontierView": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rivers of lava pour down black mountains into a sea the brightest turquoise Rook has ever seen. Where they meet, white steam rolls over the water like cotton.",
+     "panel": "E06_P17"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo glows brighter and brighter, as if he's finally walked into a room full of cousins.",
+     "panel": "E06_P18"
+    },
+    {
+     "t": "cam",
+     "id": "sporix"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "But inside the satchel, Sporix has gone very quiet. Its cap has faded to a dusty pink. It's panting, fast and shallow.",
+     "panel": "E06_P19"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "It's the heat! You need water and shade...",
+     "panel": "E06_P20"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib shoots up high, then zooms back, flashing blue. On the nearest island, under the palms: a little round hut with a blue cross over the door.",
+     "panel": "E06_P21"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "The Palm Isle Recovery Hut. Hang on, Sporix!",
+     "panel": "E06_P23"
+    }
+   ],
+   "next": {
+    "flags": [
+     "frontier"
+    ]
+   }
+  },
+  "coralScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "coral"
+    },
+    {
+     "t": "line",
+     "who": "Nurse Coral",
+     "text": "Give him here, love. Quick now.",
+     "panel": "E06_P24"
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She lays Sporix in a seashell lined with damp moss and slides it into a green glass healing shell. Slowly, so slowly, the red comes back into its cap.",
+     "panel": "E06_P26"
+    },
+    {
+     "t": "line",
+     "who": "Nurse Coral",
+     "text": "There now. Bio-types and the Frontier don't mix. You did right, bringing him straight here.",
+     "panel": "E06_P27"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then she sees the brass badge on Rook's strap, and her hand goes to her mouth.",
+     "panel": "E06_P31"
+    },
+    {
+     "t": "line",
+     "who": "Nurse Coral",
+     "text": "That's Nana Wren's badge. I was her apprentice! Every bandage I ever wrapped, she taught me how.",
+     "panel": "E06_P30"
+    },
+    {
+     "t": "line",
+     "who": "Nurse Coral",
+     "text": "She healed the very first Alienmon that fell in the Starfall. Sat up with it three whole nights, and on the fourth morning its light came back on.",
+     "panel": "E06_P42"
+    },
+    {
+     "t": "line",
+     "who": "Nurse Coral",
+     "text": "She wrote it all down in a little blue notebook, and kept it on that funny old starship of hers. Cream and pink, like a cake.",
+     "panel": "E06_P47"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Nana Wren had a STARSHIP?",
+     "panel": "E06_P46"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": true
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "That night, on the porch, Sporix leans its soft little body against Rook's arm.",
+     "panel": "E06_P51"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "DX-4's compass hangs round Rook's neck. Its needle isn't pointing at Zib. It's pointing up, at the ridge, at a giant stone ring standing on its edge.",
+     "panel": "E06_P52"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "One mark on the ring flickers blue. Just once. Like something waking up.",
+     "panel": "E07_P01"
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "night",
+     "on": false
+    },
+    {
+     "t": "card",
+     "n": 7,
+     "title": "The Gate That Woke"
+    },
+    {
+     "t": "line",
+     "who": "Nurse Coral",
+     "text": "A mist bottle for the little one. One squirt whenever its cap goes pink. And mind that ridge. The gate's been humming, and nobody likes a gate that hums.",
+     "panel": "E07_P02"
+    }
+   ],
+   "next": {
+    "step": "gate",
+    "objective": "Climb the ridge path to the Forge Gate (Forge Mining Camp)",
+    "flags": []
+   }
+  },
+  "gateScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "dax"
+    },
+    {
+     "t": "line",
+     "who": "Forge Miner Dax",
+     "text": "Name's Forge Miner Dax. This is Rumbler, my Dunetrot. And nobody gets near the Forge Gate without beating me first.",
+     "panel": "E07_P08"
+    },
+    {
+     "t": "cam",
+     "id": "kit"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "It's a big old rock that doesn't do anything.",
+     "panel": "E07_P09"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A kid wriggles out from under a stone box at the base of the ring: oil on his nose, brass goggles, and the biggest toolbelt Rook has ever seen.",
+     "panel": "E07_P10"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Kit. Kit Briggs. I've been trying to fix this console for three weeks. It's dead. Totally, completely dead.",
+     "panel": "E07_P13"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Where are you from?",
+     "panel": "E07_P12"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...Nowhere. A scrap world. Doesn't matter.",
+     "panel": "E07_P17"
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib drifts toward the great stone ring, curious, and the nearest carved mark lights up blue. Then the next. And the next, racing all the way round.",
+     "panel": "E07_P18"
+    },
+    {
+     "t": "flag",
+     "id": "gateLit"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "From deep inside the dead console comes a sound like a hundred tiny bells.",
+     "panel": "E07_P19"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...Okay. It's not totally dead.",
+     "panel": "E07_P20"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "There's a picture in the crystals! A circle, with eight smaller circles round it. Eight of something, all hooked together.",
+     "panel": "E07_P22"
+    },
+    {
+     "t": "line",
+     "who": "Then",
+     "text": "CRACK. A loose iron beam swings down off the scaffolding, straight at Kit.",
+     "panel": "E07_P24"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Something round shoots out of Rook's satchel. Sporix plants its feet, puffs its cap up twice its size... FWOOOOMPH!",
+     "panel": "E07_P25"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A cloud of golden spores, thick as whipped cream. The beam sinks into it like a spoon into pudding, and Kit rolls clear.",
+     "panel": "E07_P26"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then Sporix toddles over and climbs right into Kit's lap.",
+     "panel": "E07_P28"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "It... picked me? Nobody's ever picked me first. Not for anything.",
+     "panel": "E07_P29"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Looks like it waited for the right person.",
+     "panel": "E07_P30"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit unwraps a homemade Linker of brass, copper and an old clock. A wobbly cyan beam, a tinkle of wind chimes, and one slightly worrying clunk.",
+     "panel": "E07_P32"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "SPORIX. PARTNER CONFIRMED.",
+     "panel": "E07_P34"
+    },
+    {
+     "t": "flag",
+     "id": "kitSporix"
+    },
+    {
+     "t": "cam",
+     "id": "dax"
+    },
+    {
+     "t": "line",
+     "who": "Forge Miner Dax",
+     "text": "Well. Looks like your little saucer woke up my gate. Rules are rules, kid. Rumbler! Let's see what this one's made of.",
+     "panel": "E07_P37"
+    }
+   ],
+   "next": {
+    "step": "dax",
+    "flags": []
+   }
+  },
+  "endScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "dax"
+    },
+    {
+     "t": "line",
+     "who": "Forge Miner Dax",
+     "text": "My granddad said these gates were built to keep something out. Or keep something in. Never could remember which.",
+     "panel": "E07_P51"
+    },
+    {
+     "t": "line",
+     "who": "Forge Miner Dax",
+     "text": "The Forge Gate's yours."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The blue lights swirl round the inside of the ring like water going down a drain, and the pink sky in the middle wobbles... and vanishes.",
+     "panel": "E07_P52"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In its place hangs a shimmering doorway of blue light. Through it: an orange sky, tall dark shapes, the glint of metal. A far-off train whistle."
+    },
+    {
+     "t": "cam",
+     "id": "kit"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Kit? Do you know where that goes?"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit pulls his goggles down over his eyes."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Yeah. I know exactly where it goes. It goes home."
+    }
+   ],
+   "next": {
+    "step": "done",
+    "objective": "",
+    "flags": [
+     "dustaraDone",
+     "endShown"
+    ]
+   }
+  },
+  "afterRival": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmo did it. But it took everything he had."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "My dad... would've laughed at you."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She walks out of the corral. For a second Rook sees her face. Her eyes are shining, and she wipes them fast with the sleeve of her father's jacket."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She isn't angry, he realizes. She's sad. So sad it's spilling over."
+    }
+   ],
+   "next": {
+    "step": "bay",
+    "objective": "Take Plazmo to the Dustmere Recovery Bay (the dome with the blue cross, plaza)",
+    "flags": [
+     "rival"
+    ]
+   }
+  }
+ },
+ "afterBattle": {
+  "Sola": "afterRival",
+  "Pell": "afterAmbush",
+  "Forge Miner Dax": "endScene"
+ },
+ "actors": [
+  {
+   "name": "Sola",
+   "model": "SolaReyes",
+   "map": "L_DustaraV2",
+   "steps": [
+    "rival",
+    "rivalB"
+   ],
+   "x": 53400,
+   "y": 26200,
+   "z": 8000.0,
+   "role": "talk",
+   "line": "Sola trains out back every morning. So do I. What do you want?"
+  },
+  {
+   "name": "Tamsin",
+   "model": "SteamCoastNavigator",
+   "map": "L_DustaraV2",
+   "steps": [],
+   "x": 71900.0,
+   "y": 8600.0,
+   "z": 8000,
+   "role": "talk",
+   "line": "A capture isn't taking. It's asking."
+  },
+  {
+   "name": "Nurse Coral",
+   "model": "SunshadeWeaver",
+   "map": "L_FrontierV3",
+   "steps": [],
+   "x": 55600.0,
+   "y": 88800.0,
+   "z": 349.9,
+   "role": "heal",
+   "line": "All patched up, love. Your Nana would be so proud."
+  },
+  {
+   "name": "DX-4",
+   "model": "Dx4",
+   "map": "L_DustaraV2",
+   "steps": [
+    "bridge"
+   ],
+   "x": 40800.0,
+   "y": 25600.0,
+   "z": 8000.0,
+   "role": "talk",
+   "line": "FREQUENCY TYPE: STILL FRIENDLY. TWENTY-NINE MINUTES, LINKER."
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "mom": "Mom",
+  "mom0": "Mom",
+  "dx4": "DX-4",
+  "dx4n": "DX-4",
+  "dxFire": "DX-4",
+  "vashti": "Dr. Imogen Vashti",
+  "solaLab": "Sola",
+  "sola": "Sola",
+  "referee": "Referee",
+  "bram": "Bram",
+  "dustyFire": "Old Dusty",
+  "tamsin": "Tamsin",
+  "cactling": "Cactling",
+  "keeper": "Lantern Keeper",
+  "pell": "Pell",
+  "strand": "Strand",
+  "coral": "Nurse Coral",
+  "dax": "Forge Miner Dax",
+  "kit": "Kit",
+  "zib": "",
+  "plazmo": "",
+  "sporix": ""
+ },
+ "startObjective": "Run up to Dr. Vashti's Observatory on Observatory Hill (west of the plaza)"
+}

@@ -1,0 +1,709 @@
+{
+ "world": "Glyphos",
+ "maps": [
+  "L_Glyphos"
+ ],
+ "firstStep": "gy_arrive",
+ "resetForeign": true,
+ "doneStep": "gy_done",
+ "doneBanner": "GLYPHOS - CHAPTERS 23 TO 26 COMPLETE",
+ "steps": [
+  "gy_arrive",
+  "gy_chief",
+  "gy_obelisk",
+  "gy_road",
+  "gy_forum",
+  "gy_echo",
+  "gy_voices",
+  "gy_sanctum",
+  "gy_hall",
+  "gy_mural1",
+  "gy_mural2",
+  "gy_mural3",
+  "gy_done"
+ ],
+ "triggers": {
+  "gy_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_Glyphos"
+  },
+  "gy_chief": {
+   "kind": "actor",
+   "actor": "Dig Chief Odessa",
+   "radius": 500,
+   "scene": "chiefTalk",
+   "map": "L_Glyphos"
+  },
+  "gy_obelisk": {
+   "kind": "actor",
+   "actor": "Pilgrim Ondre",
+   "radius": 450,
+   "scene": "obelisk",
+   "map": "L_Glyphos"
+  },
+  "gy_road": {
+   "kind": "point",
+   "radius": 900,
+   "scene": "overlook",
+   "map": "L_Glyphos",
+   "x": 55200.0,
+   "y": 47000.0,
+   "z": 1800.0
+  },
+  "gy_forum": {
+   "kind": "point",
+   "radius": 1100,
+   "scene": "forum",
+   "map": "L_Glyphos",
+   "x": 56200.0,
+   "y": 67200.0,
+   "z": 1000.0
+  },
+  "gy_echo": {
+   "kind": "point",
+   "radius": 800,
+   "scene": "echo",
+   "map": "L_Glyphos",
+   "x": 76200.0,
+   "y": 69000.0,
+   "z": 1200.0
+  },
+  "gy_voices": {
+   "kind": "place",
+   "place": "gyvoices1",
+   "scene": "voices",
+   "map": "L_Glyphos"
+  },
+  "gy_sanctum": {
+   "kind": "place",
+   "place": "gyvoices3",
+   "scene": "sanctum",
+   "map": "L_Glyphos"
+  },
+  "gy_hall": {
+   "kind": "place",
+   "place": "gymural",
+   "scene": "hall",
+   "map": "L_Glyphos"
+  },
+  "gy_mural1": {
+   "kind": "point",
+   "radius": 260,
+   "scene": "mural1",
+   "map": "L_Glyphos",
+   "x": 86440.0,
+   "y": -110000.0,
+   "z": 0.0
+  },
+  "gy_mural2": {
+   "kind": "point",
+   "radius": 260,
+   "scene": "mural2",
+   "map": "L_Glyphos",
+   "x": 87200.0,
+   "y": -110540.0,
+   "z": 0.0
+  },
+  "gy_mural3": {
+   "kind": "point",
+   "radius": 260,
+   "scene": "mural3",
+   "map": "L_Glyphos",
+   "x": 87960.0,
+   "y": -110000.0,
+   "z": 0.0
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 23,
+     "title": "Murals of Ystra"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Glyphos. Warm, wet air and a low gold sun. Half-drowned ruins stand in a turquoise lagoon, and jungle climbs every hill behind them."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Far to the east, the stepped crown of a great temple catches the light. Its walls are glowing."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Look at that! Every stone here is carved. Dr. Vashti said the dig crew camps right by the water."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... bip."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Zib's gone quiet. It never goes quiet. Come on, let's find whoever's in charge."
+    }
+   ],
+   "next": {
+    "step": "gy_chief",
+    "objective": "Find the Dig Chief at the Dig Camp (up the Wharf Road, by the HQ Tent)",
+    "flags": []
+   }
+  },
+  "chiefTalk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "chief"
+    },
+    {
+     "t": "line",
+     "who": "Dig Chief Odessa",
+     "text": "You must be Vashti's Linker. Good timing. Three nights ago the Temple of Voices started to glow, and it hasn't stopped."
+    },
+    {
+     "t": "line",
+     "who": "Dig Chief Odessa",
+     "text": "Every glyph on that board in my tent came out of the ground this week. Whoever built these ruins knew the stars far better than we do."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Can we get inside the temple?"
+    },
+    {
+     "t": "line",
+     "who": "Dig Chief Odessa",
+     "text": "It sits in Glyph Hollow, at the far east end of the old road. Crossroads, Glyph Junction, the Overlook, the Pillar Hollows, then the Forum."
+    },
+    {
+     "t": "line",
+     "who": "Dig Chief Odessa",
+     "text": "Before you go, talk to the pilgrim at the Humming Obelisk. He's been saying odd things about that crystal of yours."
+    }
+   ],
+   "next": {
+    "step": "gy_obelisk",
+    "objective": "Talk to the pilgrim at the Humming Obelisk (the middle of the Dig Camp plaza)",
+    "flags": []
+   }
+  },
+  "obelisk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "pilgrim"
+    },
+    {
+     "t": "line",
+     "who": "Pilgrim Ondre",
+     "text": "Listen. Do you hear it? The obelisk hums when someone carries Signal Shards near it."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The gold glyphs on the obelisk ripple like water. The hum deepens as you step closer."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip! Bip-bip-bip!"
+    },
+    {
+     "t": "line",
+     "who": "Pilgrim Ondre",
+     "text": "Four Shards, and a little one that glows on its own. The old stones know you, Linker. Go east. The murals are waiting."
+    }
+   ],
+   "next": {
+    "step": "gy_road",
+    "objective": "Take the road east: Ruin Crossroads, Glyph Junction, then up the stair to the Mural Overlook",
+    "flags": []
+   }
+  },
+  "overlook": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "From the Overlook balcony, the gorge drops away into mist. On the far cliff, carved taller than any tower, a giant tree spreads its roots."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Between the roots sit glowing seeds. Above the branches, tiny pods drift away into a sky of carved stars."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "A tree-mother... sending her seeds away. That's not a farming mural. That's a goodbye."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "...bip."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The road goes down the Worn Steps into the Pillar Hollows. Follow the gold lamps, or we'll be lost in there till dinner."
+    }
+   ],
+   "next": {
+    "step": "gy_forum",
+    "objective": "Cross the Pillar Hollows (follow the gold lamps) to the Forgotten Forum",
+    "flags": []
+   }
+  },
+  "forum": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Forgotten Forum: tiers of stone benches around a speaker's platform, and a dry fountain carved like a cracked seed-pod."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Everything here comes back to seed-pods. The fountain, the statues, that mural..."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "East, past the round Temple of Trials, a chiming sound drifts out of Glyph Hollow. Like a bell rung under water."
+    }
+   ],
+   "next": {
+    "step": "gy_echo",
+    "objective": "Go to the Echo Pool in Glyph Hollow (east, past the Temple of Trials)",
+    "flags": []
+   }
+  },
+  "echo": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The five Guardian Stones hum as you pass between them. At the foot of the Temple of Voices, the Echo Pool lies perfectly still."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On Glyphos, a crystal in the biggest temple wall begins to glow."
+    },
+    {
+     "t": "line",
+     "who": "Ystran echo",
+     "text": "Little scout. You came back."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib's lights flash every colour at once."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Did... did that voice just talk to Zib?"
+    },
+    {
+     "t": "line",
+     "who": "Ystran echo",
+     "text": "...the walls remember... climb to the hall of pictures... read what we could not say..."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Who are you?"
+    },
+    {
+     "t": "line",
+     "who": "Ystran echo",
+     "text": "...an echo... of the ones who stayed..."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The light fades back into the stone. The great stair up the temple's face glows, step by step, all the way to the top."
+    }
+   ],
+   "next": {
+    "step": "gy_voices",
+    "objective": "Climb the stair up the Temple of Voices and go inside",
+    "flags": [
+     "ystran_echo"
+    ]
+   }
+  },
+  "voices": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside, the air is cool. Brass chimes hang in long rows from the ceiling, every one of them silent."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "A temple full of bells and not one of them ringing. That's spooky."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Carved into the floor of the hall: a seed with wings. The same glyph waits at the foot of the stairs going up."
+    }
+   ],
+   "next": {
+    "step": "gy_sanctum",
+    "objective": "Climb to the inner sanctum on the third floor",
+    "flags": []
+   }
+  },
+  "sanctum": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The inner sanctum ends at the Great Doors: two slabs of carved stone, taller than a house, with a dark crystal set between them."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib glows. The crystal answers, and with a low grinding sigh the doors part just wide enough for one."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "They only opened a crack. Something's still asleep in there."
+    }
+   ],
+   "next": {
+    "step": "gy_hall",
+    "objective": "Step through the Great Doors into the Mural Hall",
+    "flags": []
+   }
+  },
+  "hall": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Mural Hall. Three great murals glow softly on the walls, gold and turquoise, as if lit from inside."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Three pictures. Let's read them in order, left to right."
+    }
+   ],
+   "next": {
+    "step": "gy_mural1",
+    "objective": "Examine the west mural in the Mural Hall",
+    "flags": []
+   }
+  },
+  "mural1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Mural: A golden sun over a green world. Tall figures raise their arms to it."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The glyphs read: YSTRA. Home. The garden that sang."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Ystra... that's a world. A whole world, and it sang."
+    }
+   ],
+   "next": {
+    "step": "gy_mural2",
+    "objective": "Examine the north mural in the Mural Hall",
+    "flags": []
+   }
+  },
+  "mural2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Mural: A vast tree-mother, roots wrapped around glowing seeds."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The glyphs read: THE SEEDMOTHER. She gave her children wings of pod and light, and sent them far."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Seedpods. Like the ones that fell on Dustara."
+    }
+   ],
+   "next": {
+    "step": "gy_mural3",
+    "objective": "Examine the east mural in the Mural Hall",
+    "flags": []
+   }
+  },
+  "mural3": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Mural: A dark tide swallows the stars one by one. A pale world sits in its mouth."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The glyphs read: THE DEVOURER. It does not hunger. It simply ends."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The murals show it plainly: a dying world called Ystra, a void that ate the stars, and a great tree-mother sending her children away in seedpods."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The Alienmon didn't just fall here. They ran. They're refugees."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Before the tree-mother's mural, Zib pulses sadly in your hands."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "You've got a home now. You've got us."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "At the end of the hall, a newer mural shows four small figures around a cracked seedpod."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Four people and a seedpod... Rook, I've seen that picture before. On Dr. Vashti's desk."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The crystal at the heart of the north mural loosens from the stone and drops, warm, into your palm."
+    },
+    {
+     "t": "flag",
+     "id": "murals_read"
+    },
+    {
+     "t": "flag",
+     "id": "shard_glyphos"
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 600
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "A Signal Shard! The fifth one. The temple wanted you to have it."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Far away, on Helix Station, Sola stands at a window full of stars."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Below the glass floor, rows of caged Alienmon glow in the dark."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Director Thorne: Begin Phase Three. Sola's hands slowly curl into fists."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "...Back on Glyphos, Zib blinks."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "For a split second, its big eye reflects something enormous: a giant dark eye, opening."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Rook? You've gone pale. Let's get these rubbings back to Dr. Vashti on Neonis. She has some explaining to do."
+    },
+    {
+     "t": "banner",
+     "text": "GLYPHOS - CHAPTERS 23 TO 26 COMPLETE"
+    }
+   ],
+   "next": {
+    "step": "gy_done",
+    "objective": "Glyphos' story is complete. Back on Neonis, show Dr. Vashti the murals (the Dandelion flies from the Sunken Landing). Explore: the Drowned Grotto, the Relay Tower, the Temple of Trials",
+    "flags": []
+   }
+  }
+ },
+ "afterBattle": {},
+ "battleSteps": {},
+ "actors": [
+  {
+   "name": "Dig Chief Odessa",
+   "model": "GlassDunePathfinder",
+   "steps": [
+    "gy_arrive",
+    "gy_chief",
+    "gy_obelisk",
+    "gy_road",
+    "gy_forum",
+    "gy_echo",
+    "gy_voices",
+    "gy_sanctum",
+    "gy_hall",
+    "gy_mural1",
+    "gy_mural2",
+    "gy_mural3",
+    "gy_done"
+   ],
+   "role": "talk",
+   "line": "Whoever built these ruins knew the stars far better than we do.",
+   "map": "L_Glyphos",
+   "x": 14782.0,
+   "y": 38560.0,
+   "z": 412.0
+  },
+  {
+   "name": "Pilgrim Ondre",
+   "model": "AshwindPilgrim",
+   "steps": [
+    "gy_arrive",
+    "gy_chief",
+    "gy_obelisk",
+    "gy_road",
+    "gy_forum",
+    "gy_echo",
+    "gy_voices",
+    "gy_sanctum",
+    "gy_hall",
+    "gy_mural1",
+    "gy_mural2",
+    "gy_mural3",
+    "gy_done"
+   ],
+   "role": "talk",
+   "line": "The obelisks in Glyph Hollow hum when you carry Signal Shards near them.",
+   "map": "L_Glyphos",
+   "x": 16700.0,
+   "y": 37500.0,
+   "z": 399.9
+  },
+  {
+   "name": "Ystran echo",
+   "model": "Singer",
+   "steps": [
+    "gy_echo",
+    "gy_voices",
+    "gy_sanctum",
+    "gy_hall",
+    "gy_mural1",
+    "gy_mural2",
+    "gy_mural3",
+    "gy_done"
+   ],
+   "role": "talk",
+   "holo": 1,
+   "line": "...the walls remember... climb to the hall of pictures...",
+   "map": "L_Glyphos",
+   "x": 76200.0,
+   "y": 68700.0,
+   "z": 1200.0
+  }
+ ],
+ "creatures": [],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_Glyphos"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "chief": "Dig Chief Odessa",
+  "pilgrim": "Pilgrim Ondre",
+  "zib": ""
+ },
+ "objectives": {
+  "gy_chief": "Find the Dig Chief at the Dig Camp (up the Wharf Road, by the HQ Tent)",
+  "gy_obelisk": "Talk to the pilgrim at the Humming Obelisk (the middle of the Dig Camp plaza)",
+  "gy_road": "Take the road east: Ruin Crossroads, Glyph Junction, then up the stair to the Mural Overlook",
+  "gy_forum": "Cross the Pillar Hollows (follow the gold lamps) to the Forgotten Forum",
+  "gy_echo": "Go to the Echo Pool in Glyph Hollow (east, past the Temple of Trials)",
+  "gy_voices": "Climb the stair up the Temple of Voices and go inside",
+  "gy_sanctum": "Climb to the inner sanctum on the third floor",
+  "gy_hall": "Step through the Great Doors into the Mural Hall",
+  "gy_mural1": "Examine the west mural in the Mural Hall",
+  "gy_mural2": "Examine the north mural in the Mural Hall",
+  "gy_mural3": "Examine the east mural in the Mural Hall",
+  "gy_done": "Glyphos' story is complete. Back on Neonis, show Dr. Vashti the murals (the Dandelion flies from the Sunken Landing). Explore: the Drowned Grotto, the Relay Tower, the Temple of Trials"
+ },
+ "doneObjective": "Glyphos' story is complete. Back on Neonis, show Dr. Vashti the murals (the Dandelion flies from the Sunken Landing). Explore: the Drowned Grotto, the Relay Tower, the Temple of Trials"
+}

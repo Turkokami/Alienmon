@@ -1,0 +1,546 @@
+{
+ "world": "Pyros",
+ "maps": [
+  "L_Pyros"
+ ],
+ "firstStep": "py_arrive",
+ "resetForeign": true,
+ "doneStep": "py_done",
+ "outside": "door.py.pytrial",
+ "doneBanner": "PYROS - CHAPTER 27 COMPLETE",
+ "steps": [
+  "py_arrive",
+  "py_lift",
+  "py_ashpup",
+  "py_mines",
+  "py_cache",
+  "py_tower",
+  "py_keeper",
+  "py_basalt",
+  "py_done"
+ ],
+ "triggers": {
+  "py_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_Pyros"
+  },
+  "py_lift": {
+   "kind": "actor",
+   "actor": "Old Basalt",
+   "radius": 500,
+   "scene": "basaltTalk",
+   "map": "L_Pyros"
+  },
+  "py_ashpup": {
+   "kind": "caught",
+   "species": "Ashpup",
+   "scene": "ashpup",
+   "map": "L_Pyros"
+  },
+  "py_mines": {
+   "kind": "place",
+   "place": "pymines1",
+   "scene": "minesB1",
+   "map": "L_Pyros"
+  },
+  "py_cache": {
+   "kind": "point",
+   "radius": 300,
+   "scene": "cache",
+   "map": "L_Pyros",
+   "x": 72840.0,
+   "y": -110000.0,
+   "z": 0.0
+  },
+  "py_tower": {
+   "kind": "place",
+   "place": "pytrial",
+   "scene": "trial",
+   "map": "L_Pyros"
+  },
+  "py_keeper": {
+   "kind": "actor",
+   "actor": "Old Basalt",
+   "radius": 700,
+   "scene": "showFire",
+   "need": [
+    "trainer.Story_ApprenticeAsh_1",
+    "trainer.Story_FurnaceWorkerDell_2",
+    "trainer.Story_RockHoundPell_3"
+   ],
+   "map": "L_Pyros",
+   "place": "pykeeper"
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 27,
+     "title": "The Light in the Crater"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Relay Gate's blue shimmer fades behind you. The air is hot and smells of sulfur. Under a dim red-orange sky, black basalt cliffs glow with orange seams, and lava moves slowly in the pools beside the landing pad."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "To the north-east, a great volcano fills the sky. A faint light pulses deep in its crater."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... bip... bip."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Zib's counting. It does that when something's far away and very loud. Come on, the mining town is east along the ash road."
+    }
+   ],
+   "next": {
+    "step": "py_lift",
+    "objective": "Find Old Basalt at the Great Lift (Cinder Hollow, then north up the iron stairs)",
+    "flags": []
+   }
+  },
+  "basaltTalk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "basalt"
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Another Linker come to knock on my tower. I don't battle strangers, child. Tell me who you are first."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "His eyes fall on the old brass badge pinned to your bag. He goes very still."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "R.B. No. 1. Wren's. ...Nana Wren's badge. She pinned that on me once, sixty years back, for pulling her out of a cave-in."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "So you're hers. Then you'd better hear this, because nobody else will tell it straight."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Six years ago a man stood at the crater's edge up there. Teo Reyes. Smiling, like it was a summer morning. He said he could hear a song."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Then he walked into the light. I watched him go. I didn't stop him. I've hung his lamp-hook empty ever since."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Teo... that's Sola's dad."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Take this. His old mining lantern. He left it on my bench. It's never once gone dark."
+    },
+    {
+     "t": "flag",
+     "id": "teo_lantern"
+    },
+    {
+     "t": "banner",
+     "text": "Received Teo's mining lantern"
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Now. You want my Shard, you'll go down where he went first. But nobody goes down the Deep Mines without an Ashpup at their heel."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "They sniff out gas and bad rock. Catch one in the ember grass out at Basalt Crossroads, then we'll talk."
+    }
+   ],
+   "next": {
+    "step": "py_ashpup",
+    "objective": "Catch an Ashpup (the ember grass at Basalt Crossroads, east of the town centre)",
+    "flags": [
+     "basalt_met"
+    ]
+   }
+  },
+  "ashpup": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "An Ashpup! Look at it sniffing the air. It already knows which way the mines are."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip!"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The Deep Mines are past Lava Fork: up the Cinder Slope, along the Magma Flow Bend, through the old shaft hollows. Old Basalt said Teo went down first."
+    }
+   ],
+   "next": {
+    "step": "py_mines",
+    "objective": "Go to the Deep Mines (Lava Fork, up the Cinder Slope, along the Magma Flow Bend, through the Mine Shaft Hollows)",
+    "flags": []
+   }
+  },
+  "minesB1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Timbered tunnels, ore-cart rails, and veins of glowing ore in the walls. The air gets hotter with every step."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Teo's lantern flickers brighter here, as if it remembers the way."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The lift down to B2 is at the far end. Whatever Teo left, it's deeper."
+    }
+   ],
+   "next": {
+    "step": "py_cache",
+    "objective": "Find what Teo left on Deep Mines B2 (follow the lantern's glow to the east wall)",
+    "flags": []
+   }
+  },
+  "cache": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Behind a fall of soot-black rock on the east wall, a thin gap. Your Ashpup squeezes in and comes back out pulling at your sleeve."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On a narrow ledge, wedged in the rock: a small crystal recorder, and a torn journal page."
+    },
+    {
+     "t": "line",
+     "who": "Teo (recording)",
+     "text": "If you find this, Sola... I'm not lost. I'm following them home."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The journal page is singed at the edges. Half a line in Dr. Vashti's hand survives: \"She is scattered so she may live...\""
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Following them home. The Alienmon? Home to where?"
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "...bip."
+    },
+    {
+     "t": "flag",
+     "id": "teo_cache_1"
+    },
+    {
+     "t": "banner",
+     "text": "Found Teo's first cache"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "We have to show Sola. But first, Old Basalt's tower. He'll want to see your fire."
+    }
+   ],
+   "next": {
+    "step": "py_tower",
+    "objective": "Go back to Lava Fork and cross the iron bridge to the Volcano Relay Tower",
+    "flags": []
+   }
+  },
+  "trial": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside the tower, pale crystal walls glow gold, cracked by black basalt and brass scaffolds. The floor is crossed by lava under iron grates and vents that breathe fire."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The dark slabs are the safe path. Basalt's apprentices are waiting on it. The brass lift at the top goes to him."
+    }
+   ],
+   "next": {
+    "step": "py_keeper",
+    "objective": "Beat Basalt's three apprentices on the Trial Floor and ride the brass lift to the top",
+    "flags": []
+   }
+  },
+  "showFire": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "basalt"
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "You found his ledge. I can see it on you. Good."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Teo didn't go into that light because he was lost. He went because he heard something calling. I'm too old to follow."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "But a Keeper doesn't hand his Shard to a story. Show me your fire."
+    }
+   ],
+   "next": {
+    "step": "py_basalt",
+    "objective": "Battle Keeper Old Basalt in the Volcano Tower Keeper Room",
+    "flags": []
+   }
+  },
+  "afterBasalt": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "basalt"
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Ha! That's Wren's grandchild all right. Stubborn as the mountain."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Above you the great crystal flares gold, then blue. A fifth Signal Shard drifts down into your hands, warm as a coal."
+    },
+    {
+     "t": "flag",
+     "id": "shard_pyros"
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 3
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 800
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Teo went into the Rift on purpose, child. Whatever's on the other side, he wanted to reach it."
+    },
+    {
+     "t": "line",
+     "who": "Old Basalt",
+     "text": "Go and find the rest of his trail. And come back and tell an old man how it ends."
+    },
+    {
+     "t": "banner",
+     "text": "PYROS - CHAPTER 27 COMPLETE"
+    }
+   ],
+   "next": {
+    "step": "py_done",
+    "objective": "Pyros' story is complete. Explore: the Magma Pit Arena, the Abandoned Smelter, the Hot Spring Terraces, the lava islands; Old Basalt's lantern is somewhere in the Deep Mines Depths",
+    "flags": []
+   }
+  }
+ },
+ "afterBattle": {
+  "Old Basalt": "afterBasalt"
+ },
+ "battleSteps": {
+  "py_basalt": {
+   "who": "Old Basalt",
+   "team": "Basaltor:31|Pyroclast:31|Coremantle:32|Scorchwyrm:33",
+   "prize": 2000,
+   "place": "pykeeper",
+   "loseStep": "py_keeper",
+   "loseToast": "Old Basalt: Not enough fire yet. Heal up at the Recovery Bay and come back.",
+   "objective": "Battle Keeper Old Basalt in the Volcano Tower Keeper Room"
+  }
+ },
+ "actors": [
+  {
+   "name": "Old Basalt",
+   "model": "OldBasalt",
+   "steps": [
+    "py_arrive",
+    "py_lift",
+    "py_ashpup",
+    "py_mines",
+    "py_cache"
+   ],
+   "role": "talk",
+   "line": "The lift's quiet today. So am I, mostly.",
+   "map": "L_Pyros",
+   "x": 47250.0,
+   "y": 31850.0,
+   "z": 1611.9
+  },
+  {
+   "name": "Apprentice Ash",
+   "model": "PyMagmaMuseumPupil",
+   "steps": [
+    "py_arrive",
+    "py_lift",
+    "py_ashpup",
+    "py_mines",
+    "py_cache",
+    "py_tower",
+    "py_keeper",
+    "py_basalt",
+    "py_done"
+   ],
+   "role": "trainer",
+   "line": "Old Basalt taught me everything. Well, the first chapter.",
+   "map": "L_Pyros",
+   "x": 81550.0,
+   "y": -109700.0,
+   "z": 0.0,
+   "team": "Ashpup:28|Scorchscale:28",
+   "prize": 1680
+  },
+  {
+   "name": "Furnace Worker Dell",
+   "model": "MesaMechanic",
+   "steps": [
+    "py_arrive",
+    "py_lift",
+    "py_ashpup",
+    "py_mines",
+    "py_cache",
+    "py_tower",
+    "py_keeper",
+    "py_basalt",
+    "py_done"
+   ],
+   "role": "trainer",
+   "line": "The floor's lava. The vents are fire. The battle is me.",
+   "map": "L_Pyros",
+   "x": 82450.0,
+   "y": -110550.0,
+   "z": 0.0,
+   "team": "Pyroclast:28|Smogshade:29",
+   "prize": 1740
+  },
+  {
+   "name": "Rock Hound Pell",
+   "model": "Tracker",
+   "steps": [
+    "py_arrive",
+    "py_lift",
+    "py_ashpup",
+    "py_mines",
+    "py_cache",
+    "py_tower",
+    "py_keeper",
+    "py_basalt",
+    "py_done"
+   ],
+   "role": "trainer",
+   "line": "Last stop before the Keeper. Make it count!",
+   "map": "L_Pyros",
+   "x": 82000.0,
+   "y": -110800.0,
+   "z": 0.0,
+   "team": "Basaltor:29|Phoenixia:29",
+   "prize": 1740
+  },
+  {
+   "name": "Old Basalt",
+   "model": "OldBasalt",
+   "steps": [
+    "py_tower",
+    "py_keeper",
+    "py_basalt",
+    "py_done"
+   ],
+   "role": "talk",
+   "line": "Show me your fire.",
+   "map": "L_Pyros",
+   "x": 87200.0,
+   "y": -110700.0,
+   "z": 0.0
+  }
+ ],
+ "creatures": [],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_Pyros"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "basalt": "Old Basalt",
+  "kit": "Kit",
+  "zib": ""
+ },
+ "objectives": {
+  "py_lift": "Find Old Basalt at the Great Lift (Cinder Hollow, then north up the iron stairs)",
+  "py_ashpup": "Catch an Ashpup (the ember grass at Basalt Crossroads, east of the town centre)",
+  "py_mines": "Go to the Deep Mines (Lava Fork, up the Cinder Slope, along the Magma Flow Bend, through the Mine Shaft Hollows)",
+  "py_cache": "Find what Teo left on Deep Mines B2 (follow the lantern's glow to the east wall)",
+  "py_tower": "Go back to Lava Fork and cross the iron bridge to the Volcano Relay Tower",
+  "py_keeper": "Beat Basalt's three apprentices on the Trial Floor and ride the brass lift to the top",
+  "py_basalt": "Battle Keeper Old Basalt in the Volcano Tower Keeper Room",
+  "py_done": "Pyros' story is complete. Explore: the Magma Pit Arena, the Abandoned Smelter, the Hot Spring Terraces, the lava islands; Old Basalt's lantern is somewhere in the Deep Mines Depths"
+ },
+ "doneObjective": "Pyros' story is complete. Explore: the Magma Pit Arena, the Abandoned Smelter, the Hot Spring Terraces, the lava islands; Old Basalt's lantern is somewhere in the Deep Mines Depths"
+}

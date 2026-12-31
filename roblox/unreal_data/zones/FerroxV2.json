@@ -1,0 +1,414 @@
+[
+ {
+  "name": "Scrap Route grass",
+  "x": 530.0,
+  "y": 330.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   8,
+   11
+  ]
+ },
+ {
+  "name": "Crossing grass N",
+  "x": 440.0,
+  "y": 262.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   9,
+   12
+  ]
+ },
+ {
+  "name": "Crossing grass S",
+  "x": 520.0,
+  "y": 372.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   9,
+   12
+  ]
+ },
+ {
+  "name": "Overlook grass",
+  "x": 440.0,
+  "y": 140.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   9,
+   13
+  ]
+ },
+ {
+  "name": "Mine grass",
+  "x": 520.0,
+  "y": 110.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   10,
+   13
+  ]
+ },
+ {
+  "name": "Gully grass",
+  "x": 330.0,
+  "y": 220.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub",
+   "Gleamgrub"
+  ],
+  "grass": true,
+  "levels": [
+   10,
+   13
+  ]
+ },
+ {
+  "name": "Grove grass",
+  "x": 210.0,
+  "y": 230.0,
+  "r": 24.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub"
+  ],
+  "grass": true,
+  "levels": [
+   12,
+   15
+  ]
+ },
+ {
+  "name": "Grove north grass",
+  "x": 270.0,
+  "y": 160.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub"
+  ],
+  "grass": true,
+  "levels": [
+   12,
+   15
+  ]
+ },
+ {
+  "name": "Fork grass",
+  "x": 300.0,
+  "y": 360.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   10,
+   13
+  ]
+ },
+ {
+  "name": "Pond grass",
+  "x": 420.0,
+  "y": 440.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   10,
+   13
+  ]
+ },
+ {
+  "name": "Salvage grass",
+  "x": 640.0,
+  "y": 488.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   8,
+   11
+  ]
+ },
+ {
+  "name": "Junction grass",
+  "x": 270.0,
+  "y": 520.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   12,
+   15
+  ]
+ },
+ {
+  "name": "Back Lot grass",
+  "x": 160.0,
+  "y": 640.0,
+  "r": 22.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   13,
+   16
+  ]
+ },
+ {
+  "name": "Scrap Slope grass",
+  "x": 300.0,
+  "y": 700.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   13,
+   16
+  ]
+ },
+ {
+  "name": "Maze grass",
+  "x": 520.0,
+  "y": 820.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   17
+  ]
+ },
+ {
+  "name": "Foundry grass",
+  "x": 270.0,
+  "y": 860.0,
+  "r": 20.0,
+  "kind": "drift",
+  "species": [
+   "Anvilox",
+   "Coilet",
+   "Gongorr",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   17
+  ]
+ },
+ {
+  "name": "Islands grass",
+  "x": 620.0,
+  "y": 900.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   17
+  ]
+ },
+ {
+  "name": "Ridge grass",
+  "x": 200.0,
+  "y": 380.0,
+  "r": 22.0,
+  "kind": "drift",
+  "species": [
+   "Anvilox",
+   "Coilet",
+   "Gongorr",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   11,
+   14
+  ]
+ },
+ {
+  "name": "Ridge ramp grass",
+  "x": 400.0,
+  "y": 470.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Anvilox",
+   "Coilet",
+   "Gongorr",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   11,
+   14
+  ]
+ },
+ {
+  "name": "Slag Pool grass",
+  "x": 240.0,
+  "y": 540.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Anvilox",
+   "Coilet",
+   "Gongorr",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   12,
+   15
+  ]
+ },
+ {
+  "name": "Farm grass",
+  "x": 650.0,
+  "y": 410.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub",
+   "Magnub"
+  ],
+  "grass": true,
+  "levels": [
+   8,
+   10
+  ]
+ },
+ {
+  "name": "Reservoir shore grass",
+  "x": 640.0,
+  "y": 720.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cogglet",
+   "Coilet",
+   "Gearhound",
+   "Gleamgrub"
+  ],
+  "grass": true,
+  "levels": [
+   10,
+   13
+  ]
+ }
+]

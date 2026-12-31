@@ -1,0 +1,276 @@
+---,Number,Entry,Found,Habitat,HeightCm
+Sporix,1,"A knee-high puffball with a red spotted cap that puffs spores when it's nervous. Heavier than it looks, and braver than it knows.",Starter (Crater Observatory),,39.9
+Mycelith,2,"Pale woody fibers twisted together like rope, under a wide, ragged red cap. It can send its roots through any crack in the ground.",Level 16,Sporeholm,150
+Fungaroth,3,Final form; a towering guardian.,Level 36,Ystra,200
+Plazmo,4,A pumpkin-sized swirl of living fire with one big eye and two orbiting sparks. Prone to sneezing fire. Chosen at the Crater Observatory.,Starter (Crater Observatory),,80
+Plazmet,5,"Plazmo grown fierce, ringed with extra-hot white-gold plasma. Its sneezes are bigger now, too.",Level 16,,86.1
+Gloopa,7,"A wobbly jelly dome with a bubble core, curly tentacles that taste the air, and a gurgling giggle. Chosen at the Crater Observatory.",Starter (Crater Observatory),,40.3
+Tidaloid,8,"Floats beneath a tall, speckled bell like a living lantern of seawater, with a quiet face under the rim. It hums when it's calm.",Level 16,,160
+Abyssor,9,Final form; a deep-sea leviathan.,Level 36,swamp,130
+Zib,10,"A palm-sized silver saucer with a glass dome, and inside it a little round body with one huge eye. Says only ""Bip."" Its lights change with its mood.",Joins in Act 1 (Route 3),StarfallRift,23.4
+Fizzle,11,A fuzzy yellow puff with huge ears tipped in glowing sparks. Feeds on the static that crackles through drift grass.,Found in the wild,,45
+Fizzlord,12,Feeds on the static that crackles through drift grass.,Level 22,,79.4
+Skitterbit,13,"Colonies hum in perfect sync, like a tiny radio choir.",Found in the wild,,17.5
+Skitterdrone,14,A dog-sized gold and bronze flier with two golden wings shaped like satellite dishes. Helix uses them to listen for signals.,Level 15,,90
+Hivemaw,15,"Colonies hum in perfect sync, like a tiny radio choir.",Level 32,,60
+Pebblet,16,A chunky brown stone block with sleepy eyes and indigo crystals in its cracks. Rolls into foes like a bowling ball.,Found in the wild,,40.1
+Bouldron,17,Rolls along the dunes by bending its own weight.,Level 15,Frontier,106.3
+Orbitusk,18,Rolls along the dunes by bending its own weight.,Level 32,Frontier,118
+Blinkit,19,"Stares at the sky for hours, as if listening for home.",Found in the wild,,42.2
+Grayvision,20,"Stares at the sky for hours, as if listening for home.",Level 22,Frontier,130
+Cindermole,21,Burrows in the hot sand along the crater fence.,Found in the wild,Frontier,43.6
+Kilnback,22,Burrows in the hot sand along the crater fence.,Level 22,Frontier,115.8
+Chirpod,23,"A teal and hot-pink pom-pom of feathers with chrome wings, a speaker-shaped ear and a megaphone beak. Copies any sound it hears.",Found in the wild,,42
+Squawktone,24,Chirps in frequencies only a Linker can pick up.,Level 22,Frontier,82.3
+Cactling,25,"Knee-high and covered in cream spines, with one green eye at the heart of the flower on its body. Mistaken for a desert plant until it walks away.",Found in the wild,,35
+Spinelord,26,Mistaken for a desert plant until it walks away.,Level 22,Frontier,112.9
+Shadebit,27,Seen only as a pair of eyes at the edge of lamplight.,Found in the wild,Frontier,40
+Umbrask,28,Seen only as a pair of eyes at the edge of lamplight.,Level 22,Frontier,140
+Liftant,29,Ants that carry stones a hundred times their weight by making them float.,Found in the wild,,22.5
+Hoistant,30,Ants that carry stones a hundred times their weight by making them float.,Level 22,Frontier,122.3
+Spindyn,31,Spins like a top to generate charge.,Found in the wild,,56.4
+Gearhound,34,Builds its own body from whatever scrap it finds.,Level 18,,66
+Coilet,36,Clings to dead power lines to recharge overnight.,Found in the wild,,47.9
+Coilossus,37,Clings to dead power lines to recharge overnight.,Level 26,,113.1
+Gleamgrub,40,"A shy rust slug with a riveted shell and green eyestalks. Its lime-green slime eats metal, and then it eats the rust.",Found in the wild,,29.9
+Smeltpup,42,Forges its own shell in abandoned furnaces.,Found in the wild,Frontier,52.7
+Anvilox,43,The Anvil Hound: a fortress of dark metal and rock with glowing lava seams and an anvil plate on its brow. It drinks fire and grows stronger.,Level 26,,111.5
+Gongorr,45,Hammers on sheet metal to talk to others.,Level 26,,110.7
+Forgemaul,48,Hank Briggs's partner since the towers were built.,Signature Alienmon (one-time gift or postgame encounter),,155.3
+Magnub,49,Magnetizes scrap into floating armor.,Found in the wild,,51.3
+Lumislug,51,"A lime-green slug under a dark mantle covered in glowing green spots, with purple frills. Its bright glow warns others to keep their distance, but it means no harm.",Found in the wild,swamp,34.1
+Neonmire,52,Its glow warns predators to stay away.,Level 26,fungal,74.7
+Puffspore,53,Releases purple spores when startled.,Found in the wild,swamp,50
+Miasmoth,54,Releases purple spores when startled.,Level 18,swamp,45
+Rotbloom,55,Releases purple spores when startled.,Level 36,fungal,98
+Gnatlet,56,Rises over the swamp at dusk in glowing clouds.,Found in the wild,swamp,42.4
+Gnatcloud,57,Rises over the swamp at dusk in glowing clouds.,Level 26,swamp,84.9
+Bogeel,58,Lurks under the bog waiting for prey.,Found in the wild,swamp,82.4
+Sludgeviper,59,Lurks under the bog waiting for prey.,Level 26,"fungal, swamp",136
+Vinewisp,60,Hangs from mangrove roots and sways with the wind.,Found in the wild,"fungal, swamp",57.3
+Lianarch,61,Hangs from mangrove roots and sways with the wind.,Level 26,fungal,110.5
+Moodshroom,62,Its cap changes color with its mood.,Found in the wild,swamp,27.5
+Dreamcap,63,Its cap changes color with its mood.,Level 26,,110
+Stingmire,64,Its sting causes vivid hallucinations.,Found in the wild,swamp,30
+Venomarch,65,Its sting causes vivid hallucinations.,Level 26,"fungal, swamp",77.3
+Lilypod,66,Floats on still water pretending to be a lily pad.,Found in the wild,"fungal, swamp",25
+Lotudrake,67,Floats on still water pretending to be a lily pad.,Level 26,swamp,85.3
+Murkling,68,Drifts through swamp fog like a lost lantern.,Found in the wild,fungal,79.4
+Murkwraith,69,Drifts through swamp fog like a lost lantern.,Level 26,fungal,75
+Mycora,70,Dr. Lysa Moor's research partner.,Signature Alienmon (one-time gift or postgame encounter),,70.6
+Silkpup,71,Spins silk that glows under moonlight.,Found in the wild,swamp,32
+Cocoonix,72,Spins silk that glows under moonlight.,Level 18,swamp,90
+Lunaweaver,73,Spins silk that glows under moonlight.,Level 36,fungal,65
+Drippit,74,Lives in puddles of glowing runoff.,Found in the wild,swamp,60
+Goozilla,75,Lives in puddles of glowing runoff.,Level 26,Neonis,120
+Bubbub,76,A cat-sized Alienmon that rides inside an air bubble it blows from a pouch in its chest. They travel in big giggly groups.,Found in the wild,Neonis,45
+Bubblorca,77,Bounces between waves inside a bubble of air.,Level 30,Neonis,180
+Crabot,78,Grows its shell from shipwreck metal.,Found in the wild,Neonis,45.7
+Clawfort,79,Grows its shell from shipwreck metal.,Level 30,Neonis,111.8
+Bulbit,101,Moths of the city follow it home.,Found in the wild,Neonis,36.9
+Filamaw,102,Moths of the city follow it home.,Level 21,Neonis,59.7
+Arclume,103,Moths of the city follow it home.,Level 40,Neonis,86.9
+Pixbot,104,Displays its mood as pixels on its face.,Found in the wild,Neonis,60
+Datadron,105,Displays its mood as pixels on its face.,Level 30,Neonis,97.5
+Ampup,106,Its bark rattles windows two blocks away.,Found in the wild,Neonis,41.7
+Amplion,107,Its bark rattles windows two blocks away.,Level 30,Neonis,102.8
+Signalet,108,Picks up radio stations in its antennae.,Found in the wild,Neonis,70
+Transmitron,109,Picks up radio stations in its antennae.,Level 30,Neonis,90.6
+Glitchbug,110,"A loaf-sized bug striped yellow and black, with huge cyan eyes and wings that break apart into pixels. Scrambles any screen it touches.",Found in the wild,Neonis,36.2
+Glitchmoth,111,Causes screens to flicker wherever it lands.,Level 30,Neonis,88.4
+Blackwatt,112,Feeds on light and leaves blackouts behind.,Found in the wild,Neonis,40
+Nullgrid,113,Feeds on light and leaves blackouts behind.,Level 30,Neonis,99.9
+Neonewt,114,Coils around neon signs to sleep.,Found in the wild,Neonis,31.4
+Neonagon,115,Coils around neon signs to sleep.,Level 30,Neonis,132.7
+Holopup,116,Projects images of things it remembers.,Found in the wild,Neonis,40.3
+Holofox,117,Projects images of things it remembers.,Level 30,Neonis,80.8
+Bassquake,118,DJ Static's headliner.,Signature Alienmon (one-time gift or postgame encounter),Neonis,68
+Quartzle,119,Squeezing it produces a spark.,Found in the wild,Neonis,54.5
+Piezorn,120,Squeezing it produces a spark.,Level 30,Neonis,137.9
+Turbinit,121,Spins inside turbines to stay warm.,Found in the wild,Neonis,56.8
+Turbinox,122,Spins inside turbines to stay warm.,Level 30,Neonis,99.6
+Glyphling,123,Its glyph changes to show what it is thinking.,Found in the wild,Glyphos,60
+Runeguard,124,Its glyph changes to show what it is thinking.,Resonance: hold Signal Shard 4,Glyphos,137.8
+Monolet,125,A chest-high standing stone with a glowing violet crack and three pebbles orbiting on rings of pink light. Its voice lands inside your head.,Found in the wild,Glyphos,100
+Obeliskor,126,Arranges itself into lines with others of its kind.,Resonance: hold Signal Shard 4,Glyphos,180
+Shardpup,127,Packs howl until the cave walls ring.,Found in the wild,Glyphos,35.8
+Shardwolf,128,Packs howl until the cave walls ring.,Level 24,Glyphos,85.1
+Prismwolf,129,Packs howl until the cave walls ring.,Resonance: hold Signal Shard 4,Glyphos,124.7
+Echoshade,130,An imprint left behind by something long gone.,Found in the wild,Glyphos,77.3
+Memoria,131,An imprint left behind by something long gone.,Resonance: hold Signal Shard 4,Glyphos,85.7
+Fossilily,132,Grew from an Ystra seed sealed in amber.,Found in the wild,Glyphos,56.2
+Ambroot,133,Grew from an Ystra seed sealed in amber.,Resonance: hold Signal Shard 4,Glyphos,99
+Chimelet,134,"A knee-high silver bell with a tiny smiling face, long teal ribbons and a skirt of glass chime tubes. Rings softly in the slightest breeze.",Found in the wild,Glyphos,45.6
+Chimeral,135,Rings softly in the slightest breeze.,Resonance: hold Signal Shard 4,Glyphos,150
+Vortiny,136,Spins sand into tiny storms.,Found in the wild,Glyphos,43.5
+Vortexus,137,Spins sand into tiny storms.,Resonance: hold Signal Shard 4,Glyphos,162.6
+Oracub,138,Was worshipped by whoever built the ruins.,Found in the wild,Glyphos,29.2
+Oraclaw,139,Was worshipped by whoever built the ruins.,Resonance: hold Signal Shard 4,Glyphos,121.6
+Mosaik,140,Assembled itself from broken mural pieces.,Found in the wild,Pyros,100
+Ashpup,141,Leaves glowing pawprints that last for hours.,Found in the wild,Frontier,55
+Cinderhound,142,Leaves glowing pawprints that last for hours.,Level 24,Pyros,120
+Pyroclast,143,Leaves glowing pawprints that last for hours.,Level 44,Pyros,140.8
+Lavorb,144,Its core is denser than iron.,Found in the wild,Pyros,60
+Coremantle,145,Its core is denser than iron.,Level 34,Pyros,171.5
+Obsidimp,146,Cools its body into razor-sharp glass.,Found in the wild,Pyros,60
+Obsidrake,147,Cools its body into razor-sharp glass.,Level 34,Pyros,97
+Kindlefly,148,Swarms light the mine shafts for workers.,Found in the wild,Frontier,42.7
+Blazewing,149,Swarms light the mine shafts for workers.,Level 34,Pyros,110.7
+Drillit,150,Drills through bedrock in minutes.,Found in the wild,Frontier,64.7
+Drillcrag,151,Drills through bedrock in minutes.,Level 34,Pyros,160.6
+Smoglet,152,Hides in the smoke of eruptions.,Found in the wild,Pyros,55
+Smogshade,153,Hides in the smoke of eruptions.,Level 34,Pyros,160
+Rumblet,154,Its rumble warns of eruptions.,Found in the wild,Pyros,59.1
+Tremoroar,155,Its rumble warns of eruptions.,Level 34,Pyros,181.4
+Scorchscale,156,Bathes in lava pools to shed its skin.,Found in the wild,Pyros,110
+Scorchwyrm,157,Bathes in lava pools to shed its skin.,Level 34,Pyros,238.4
+Basaltor,158,Old Basalt's companion for sixty years.,Signature Alienmon (one-time gift or postgame encounter),Pyros,123.8
+Charsprout,159,Only sprouts after wildfires.,Found in the wild,Frontier,50
+Phoenixia,160,Only sprouts after wildfires.,Level 34,Pyros,90.2
+Snoblet,161,Rolls downhill growing bigger with each trip.,Found in the wild,Glacia,44.9
+Iceburr,162,Rolls downhill growing bigger with each trip.,Level 27,Glacia,55.4
+Glaciarch,163,Rolls downhill growing bigger with each trip.,Level 48,Glacia,192.5
+Rimeshard,164,Its frost forms perfect geometric patterns.,Found in the wild,Glacia,80
+Rimecrown,165,Its frost forms perfect geometric patterns.,Level 38,Glacia,139
+Floepup,166,Slides on its belly faster than a sled.,Found in the wild,Glacia,62.3
+Floelord,167,Slides on its belly faster than a sled.,Level 38,Glacia,113.5
+Auroralet,168,Paints the night sky with its aura.,Found in the wild,Glacia,80
+Borealix,169,Paints the night sky with its aura.,Level 38,Glacia,189.7
+Hailorb,170,Drops hailstones on anything that threatens it.,Found in the wild,Glacia,70
+Hailbringer,171,Drops hailstones on anything that threatens it.,Level 38,Glacia,194.2
+Frostmite,172,Colonies sleep inside glaciers for years.,Found in the wild,Glacia,39.6
+Frostcolony,173,Colonies sleep inside glaciers for years.,Level 38,Glacia,125.3
+Chillshade,174,Erases tracks in the snow so nobody can follow.,Found in the wild,Glacia,116.8
+Whiteout,175,Erases tracks in the snow so nobody can follow.,Level 38,Glacia,220
+Lichling,176,Grows lichen fur that keeps it warm.,Found in the wild,Glacia,71.3
+Lichenoth,177,Grows lichen fur that keeps it warm.,Level 38,Glacia,188.3
+Shatterling,178,Cracks the ice with a single shout.,Found in the wild,Glacia,75
+Shatterhorn,179,Cracks the ice with a single shout.,Level 38,Glacia,180
+Glaciryx,180,Ingrid Vale's partner on every expedition.,Signature Alienmon (one-time gift or postgame encounter),Glacia,170.3
+Thawmaw,181,Thawed from the Ystra fossil Ingrid found; it remembers the Devourer.,Found in the wild,Glacia,174.8
+Icicub,182,Hibernates inside icicles hanging from cliffs.,Found in the wild,Glacia,60
+Stalactrix,183,Hibernates inside icicles hanging from cliffs.,Level 38,HelixStation,137.4
+Splicelet,184,Built by Helix by splicing two Alienmon together.,Found in the wild,HelixStation,56.7
+Splicor,185,Built by Helix by splicing two Alienmon together.,Level 27,HelixStation,150
+Chimerax,186,Built by Helix by splicing two Alienmon together.,Level 48,HelixStation,237.3
+Vialit,187,Escaped from a Helix test tube.,Found in the wild,HelixStation,57.5
+Vialord,188,Escaped from a Helix test tube.,Level 38,HelixStation,180
+Cagebot,189,Helix's security drones patrol the Spire.,Found in the wild,HelixStation,87.6
+Wardenix,190,Helix's security drones patrol the Spire.,Level 38,HelixStation,218.8
+Nullbot,191,A failed Helix experiment that deleted itself from the records.,Found in the wild,HelixStation,75.9
+Nulltron,192,A failed Helix experiment that deleted itself from the records.,Level 38,HelixStation,190.5
+Vexhydra,193,Admin Vex's favorite.,Signature Alienmon (one-time gift or postgame encounter),HelixStation,234.6
+Bronnix,194,Admin Bronn built its armor himself.,Signature Alienmon (one-time gift or postgame encounter),HelixStation,81.8
+Thornvoid,195,"Kael Thorne's ace, raised from a pod he stole from the crater.",Signature Alienmon (one-time gift or postgame encounter),Halo,140.8
+Mindlet,196,Can read a Linker's thoughts from across a room.,Found in the wild,Halo,50
+Cerebrix,197,Can read a Linker's thoughts from across a room.,Level 30,Halo,85.2
+Cerebralux,198,Can read a Linker's thoughts from across a room.,Resonance: level up on the Halo Heights tower roof,Halo,160
+Humlet,199,Hums to calm anxious Alienmon.,Found in the wild,Halo,36.4
+Hummingmind,200,Hums to calm anxious Alienmon.,Resonance: level up on the Halo Heights tower roof,Halo,62.1
+Levitot,201,Has never once touched the ground.,Found in the wild,Halo,48.9
+Levitaur,202,Has never once touched the ground.,Resonance: level up on the Halo Heights tower roof,Halo,169.2
+Haloette,203,Wears a halo of floating crystal.,Found in the wild,Halo,50
+Halocene,204,Wears a halo of floating crystal.,Resonance: level up on the Halo Heights tower roof,Halo,103.7
+Zephyrling,205,Rides cliff winds for days without landing.,Found in the wild,Halo,56
+Zephyrion,206,Rides cliff winds for days without landing.,Resonance: level up on the Halo Heights tower roof,Halo,169.2
+Dreamwisp,207,Visits people in their dreams.,Found in the wild,Halo,47.1
+Nightmarra,208,Visits people in their dreams.,Resonance: level up on the Halo Heights tower roof,Halo,178.4
+Astrochick,209,Navigates by the stars.,Found in the wild,Halo,40
+Astrowl,210,Navigates by the stars.,Resonance: level up on the Halo Heights tower roof,Halo,93.8
+Mirrix,211,Echo's partner; it shows you what you fear.,Signature Alienmon (one-time gift or postgame encounter),Halo,130
+Reflix,212,Iris's partner; it shows you what you hope for.,Signature Alienmon (one-time gift or postgame encounter),Halo,110
+Bardlet,213,Speaks in rhymes that predict the weather.,Found in the wild,Halo,60
+Bardseer,214,Speaks in rhymes that predict the weather.,Level 42,Umbra,140
+Sulklet,215,Collects lost things from the sinkhole.,Found in the wild,Umbra,50
+Gloomhaunt,216,Collects lost things from the sinkhole.,Level 30,Umbra,130
+Gloomhulk,217,Collects lost things from the sinkhole.,Level 52,Umbra,205.2
+Wellspawn,218,Born where the ground fell in.,Found in the wild,Umbra,54.7
+Wellmaw,219,Born where the ground fell in.,Level 42,Umbra,158.5
+Ruinbot,220,Rebuilds collapsed buildings at night.,Found in the wild,Umbra,70
+Ruinmech,221,Rebuilds collapsed buildings at night.,Level 42,Umbra,172
+Duskmite,222,Glows faintly in the deepest tunnels.,Found in the wild,Umbra,43.6
+Dusklord,223,Glows faintly in the deepest tunnels.,Level 42,Umbra,90.3
+Wailshade,224,Its wail echoes up from the sinkhole.,Found in the wild,Umbra,70
+Banshriek,225,Its wail echoes up from the sinkhole.,Level 42,Umbra,142.2
+Geopip,226,"Hollow inside, full of crystals.",Found in the wild,Umbra,49.3
+Geodome,227,"Hollow inside, full of crystals.",Level 42,Umbra,156
+Rotroot,228,Blooms only in total darkness.,Found in the wild,Umbra,75.6
+Gravebloom,229,Blooms only in total darkness.,Level 42,Umbra,190.5
+Horizar,230,Mortimer Kade's guardian.,Signature Alienmon (one-time gift or postgame encounter),Umbra,121.5
+Novaling,231,Was born from the heat of the first impact.,Found in the wild,StarfallRift,60
+Novacat,232,Was born from the heat of the first impact.,Level 33,StarfallRift,110
+Supernovyx,233,Was born from the heat of the first impact.,Resonance: hold all 8 Signal Shards,StarfallRift,166
+Quasarling,234,Spins so fast it bends light.,Found in the wild,StarfallRift,45.7
+Quasarus,235,Spins so fast it bends light.,Resonance: hold all 8 Signal Shards,StarfallRift,160
+Prismite,236,Splits sunlight into rainbow beams.,Found in the wild,StarfallRift,70
+Prismora,237,Splits sunlight into rainbow beams.,Resonance: hold all 8 Signal Shards,StarfallRift,123.3
+Eclipsit,238,Half of it is always in shadow.,Found in the wild,StarfallRift,56.5
+Eclipsor,239,Half of it is always in shadow.,Resonance: hold all 8 Signal Shards,StarfallRift,162.8
+Cometlet,240,Leaves a trail of sparkling dust.,Found in the wild,StarfallRift,53.1
+Cometrix,241,Leaves a trail of sparkling dust.,Resonance: hold all 8 Signal Shards,StarfallRift,141.2
+Meteorb,242,A fragment of the original meteor.,Found in the wild,StarfallRift,52.2
+Meteorox,243,A fragment of the original meteor.,Resonance: hold all 8 Signal Shards,StarfallRift,120.2
+Sunbug,244,Colonies glow like a tiny sun at noon.,Found in the wild,StarfallRift,45
+Solarswarm,245,Colonies glow like a tiny sun at noon.,Resonance: hold all 8 Signal Shards,StarfallRift,126.6
+Starsprout,246,Grows only where starlight hits the ground.,Found in the wild,StarfallRift,60
+Starbloom,247,Grows only where starlight hits the ground.,Resonance: hold all 8 Signal Shards,StarfallRift,150
+Podlet,248,An Alienmon that never fully hatched.,Found in the wild,StarfallRift,50
+Podspawn,249,An Alienmon that never fully hatched.,Level 33,StarfallRift,76.3
+Podsentinel,250,An Alienmon that never fully hatched.,Resonance: hold all 8 Signal Shards,StarfallRift,200
+Foldling,251,"Lives at the edge of the Rift, where space folds.",Found in the wild,StarfallRift,57.3
+Foldarch,252,"Lives at the edge of the Rift, where space folds.",Resonance: hold all 8 Signal Shards,StarfallRift,196.7
+Gemmling,253,Grows a new gem every year.,Found in the wild,ApexArray,50.6
+Gemmantle,254,Grows a new gem every year.,Level 46,ApexArray,160.4
+Riffling,255,Practices riffs echoing off the mountains.,Found in the wild,ApexArray,60
+Riffrex,256,Practices riffs echoing off the mountains.,Level 46,ApexArray,165.3
+Cragpull,257,Holds avalanches in place.,Found in the wild,ApexArray,70
+Cragmajor,258,Holds avalanches in place.,Level 46,ApexArray,200
+Flarechick,259,Dives at prey like a falling star.,Found in the wild,ApexArray,47
+Flarehawk,260,Dives at prey like a falling star.,Level 46,ApexArray,103.2
+Diamite,261,Its diamond armor has never been scratched.,Found in the wild,ApexArray,35.6
+Diamondillo,262,Its diamond armor has never been scratched.,Level 46,ApexArray,106.9
+Facetrix,263,Marisol Fenn's crown jewel.,Signature Alienmon (one-time gift or postgame encounter),ApexArray,160
+Encorex,264,Duke Harrow's opening act.,Signature Alienmon (one-time gift or postgame encounter),ApexArray,134.7
+Pyrelyth,265,Saga's silent partner.,Signature Alienmon (one-time gift or postgame encounter),ApexArray,166.2
+Citadrake,266,General Ostrander's unbreakable defense.,Signature Alienmon (one-time gift or postgame encounter),ApexArray,220.2
+Firstlight,267,Orra Venn's partner: the first Alienmon ever bonded to a human.,Signature Alienmon (one-time gift or postgame encounter),ApexArray,190
+Fractling,268,A shard of Ystra that came alive.,Found in the wild,Ystra,60
+Fractalith,269,A shard of Ystra that came alive.,Resonance: level up inside the Rift Expanse,Ystra,190.7
+Riftling,270,Steps between pieces of broken land.,Found in the wild,Ystra,45.7
+Riftwalker,271,Steps between pieces of broken land.,Resonance: level up inside the Rift Expanse,Ystra,152.9
+Blightling,272,Withered by the Devourer but still alive.,Found in the wild,Ystra,60
+Blightroot,273,Withered by the Devourer but still alive.,Resonance: level up inside the Rift Expanse,Ystra,180.6
+Pulsito,274,Pulses like a heartbeat.,Found in the wild,Ystra,60
+Pulsarion,275,Pulses like a heartbeat.,Resonance: level up inside the Rift Expanse,Ystra,150
+Terravox,277,One of the Three Pillars of Ystra; it held up the land.,Story / postgame encounter,Ystra,281.4
+Aquelion,278,One of the Three Pillars of Ystra; it held the oceans.,Story / postgame encounter,Ystra,248.1
+Ignarch,279,One of the Three Pillars of Ystra; it held the sun.,Story / postgame encounter,Ystra,266.5
+Tiktrill,280,Its chirping colony keeps perfect time.,Found in the wild,,20
+Croakle,282,Sings from riverbanks at sunrise.,Found in the wild,Glyphos,42.7
+Croakoustic,283,Sings from riverbanks at sunrise.,Level 30,Glyphos,90.6
+Tarbit,284,Sinks into the ground and waits.,Found in the wild,Glyphos,35.5
+Tarpitan,285,Sinks into the ground and waits.,Level 34,Glyphos,171.1
+Frostflare,286,Burns cold: its blue flame freezes what it touches.,Found in the wild,Glacia,84.3
+Cryoblaze,287,Burns cold: its blue flame freezes what it touches.,Level 38,Glacia,173.2
+Venomite,292,Its crystals are poisonous to touch.,Found in the wild,Pyros,50.5
+Venomineral,293,Its crystals are poisonous to touch.,Level 34,Pyros,139.4
+Drizzlit,294,Its body is a living storm cloud.,Found in the wild,Halo,50
+Thunderhead,295,Its body is a living storm cloud.,Level 38,Halo,102.8
+Stompadon,296,Its booming footsteps can be heard for miles.,Found in the wild,StarfallRift,165.3
+Lumivex,297,Bonded with Sola's father inside the Rift; joins Sola's team after the rescue.,Story / postgame encounter,HelixStation,73
+Novaryx,298,Awakens when all 8 Signal Shards resonate; catchable before the crater.,Story / postgame encounter,StarfallRift,246.5
+Oblivane,299,"The hungry moon-spirit of Ystra. It cannot be beaten, only calmed.",Story / postgame encounter,Ystra,318.8
+Cogglet,301,A single cog with one curious eye. Packs of them spin through Ferrox scrapyards looking for machines to fix.,Level 24,,50
+Girderon,303,A walking steel girder. Crane crews swear it holds up half the Railyard on its back.,Found in the wild,,48.3
+Brineback,306,An old sea turtle carrying a reef on its shell. Fish follow it along the Thalassa coast.,Found in the wild,Thalassa,128.4
+Glowcroak,310,A frog with a glowing throat that sits on Sporeholm mushrooms and croaks light into the mist.,Level 28,"fungal, swamp",71.8
+Gloomtoad,311,Its glow turns purple and bitter with age. It puffs spore bubbles that make other Alienmon drowsy.,Evolves from Glowcroak,"fungal, swamp",55.1
+Mossback,312,"A turtle so still that a whole garden, waterfall and all, has grown on its shell.",Found in the wild,"fungal, swamp",75.7
+Oozel,313,"A grinning purple ooze that slides through the bogs, soaking up spores that would choke others.",Found in the wild,"fungal, swamp",45.6
+Squawkbox,315,A flying radio that picks up every signal in the city and squawks it back out of tune.,Found in the wild,Neonis,30.7
+Puffloon,316,A pink cloud that floats over Halo on a ribbon. Touching it fills you with sleepy calm.,Found in the wild,Halo,60
+Stormquill,317,"A bird made of lightning. Its feathers crackle, and storms over Halo follow its flight.",Found in the wild,Halo,68.5
+Lacefin,318,A seahorse with fins like lace that drifts through the flooded ruins of Glyphos.,Found in the wild,Glyphos,140
+Dunetrot,320,A sandstone dinosaur with a friendly grin. It naps in the sun until a sandstorm wakes it.,Found in the wild,,50.1
+Hexcoil,321,A serpent dripping purple venom. Umbra lantern-keepers hang charms to keep it from their doors.,Found in the wild,Thalassa,207.7
+Rumbler,322,A golem of loose boulders. Pyros miners know a cave-in is coming when the Rumblers start walking.,Found in the wild,Pyros,133.5

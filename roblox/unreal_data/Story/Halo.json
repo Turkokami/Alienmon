@@ -1,0 +1,790 @@
+{
+ "world": "Halo",
+ "maps": [
+  "L_Halo"
+ ],
+ "firstStep": "ha_arrive",
+ "resetForeign": true,
+ "doneStep": "ha_done",
+ "nextPortal": "frontier.tunnel.umbra",
+ "doneBanner": "HALO - CHAPTER 13 COMPLETE",
+ "steps": [
+  "ha_arrive",
+  "ha_plaza",
+  "ha_globe",
+  "ha_shrine1",
+  "ha_shrine2",
+  "ha_prophecy",
+  "ha_temple",
+  "ha_keeper",
+  "ha_twins",
+  "ha_liss",
+  "ha_done"
+ ],
+ "triggers": {
+  "ha_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_Halo"
+  },
+  "ha_plaza": {
+   "kind": "point",
+   "radius": 700,
+   "scene": "twinsMeet",
+   "map": "L_Halo",
+   "x": 45700.0,
+   "y": 18550.0,
+   "z": 8199.9
+  },
+  "ha_globe": {
+   "kind": "point",
+   "radius": 380,
+   "scene": "globe",
+   "map": "L_Halo",
+   "x": 45700.0,
+   "y": 20500.0,
+   "z": 8199.9
+  },
+  "ha_shrine1": {
+   "kind": "point",
+   "radius": 500,
+   "scene": "shrine1",
+   "map": "L_Halo",
+   "x": 58900.0,
+   "y": 16000.0,
+   "z": 8022.9
+  },
+  "ha_shrine2": {
+   "kind": "point",
+   "radius": 500,
+   "scene": "shrine2",
+   "map": "L_Halo",
+   "x": 58700.0,
+   "y": 31600.0,
+   "z": 7590.6
+  },
+  "ha_prophecy": {
+   "kind": "point",
+   "radius": 400,
+   "scene": "prophecy",
+   "map": "L_Halo",
+   "x": 53700.0,
+   "y": 40200.0,
+   "z": 7399.9
+  },
+  "ha_temple": {
+   "kind": "place",
+   "place": "hatrial",
+   "scene": "temple",
+   "map": "L_Halo"
+  },
+  "ha_keeper": {
+   "kind": "actor",
+   "actor": "Echo & Iris",
+   "radius": 700,
+   "scene": "twinsChallenge",
+   "need": [
+    "trainer.Story_ApprenticeRhee_9",
+    "trainer.Story_ApprenticeMilo_10"
+   ],
+   "map": "L_Halo",
+   "place": "hacrystal"
+  },
+  "ha_liss": {
+   "kind": "point",
+   "radius": 400,
+   "scene": "lissFarewell",
+   "map": "L_Halo",
+   "x": 53700.0,
+   "y": 40200.0,
+   "z": 7399.9
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 13,
+     "title": "Twin Visions"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Skyliner sinks through the last layer of cloud and settles against a mooring mast with a soft creak of rope. Below the gangplank there is no ground at all. Only white, rolling away forever."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Islands hang in the air like stepping stones: ivory towers, gold domes, bridges strung between them. The air is thin and tastes of rain."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Halo. The twins live here. Echo and Iris. They see things before they happen. Which is either very useful or very creepy."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip?"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Skyreach Plaza's just east. The big stairs with the tower. Let's say hi before they say hi to us. ...They probably already know we're coming."
+    }
+   ],
+   "next": {
+    "step": "ha_plaza",
+    "objective": "Walk east into Skyreach Plaza and find the grand stairs",
+    "flags": []
+   }
+  },
+  "twinsMeet": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "twins"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "At the top of the grand stairs, on the round tower terrace, two figures stand side by side. Same height. Same silver robes. They speak as if one voice were split in two."
+    },
+    {
+     "t": "line",
+     "who": "Echo & Iris",
+     "text": "We already saw you climb these stairs. We also saw the sky tear open."
+    },
+    {
+     "t": "line",
+     "who": "Echo",
+     "text": "A crack across the stars, wide as a world..."
+    },
+    {
+     "t": "line",
+     "who": "Iris",
+     "text": "...and in the dark behind it, a kind face no one else noticed."
+    },
+    {
+     "t": "line",
+     "who": "Echo",
+     "text": "Look at the globe first."
+    },
+    {
+     "t": "line",
+     "who": "Iris",
+     "text": "Then follow the wind. It knows the way to the temple. So do we, but the wind is better company."
+    }
+   ],
+   "next": {
+    "step": "ha_globe",
+    "objective": "Examine the holo-globe fountain in the middle of the plaza",
+    "flags": [
+     "twins_met"
+    ]
+   }
+  },
+  "globe": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "THE HOLO-GLOBE. Fourteen worlds turn in its light."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Look closely: one of them is slowly dimming."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "That one... that's not on any map I've seen. Red sun. Bits of land floating apart."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... bip... bip."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Zib's gone all quiet. Okay. The twins said follow the wind. There's a wind shrine at the Sky Crossroads, east."
+    }
+   ],
+   "next": {
+    "step": "ha_shrine1",
+    "objective": "Go east to the Sky Crossroads and the First Wind Shrine",
+    "flags": [
+     "globe_seen"
+    ]
+   }
+  },
+  "shrine1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Three stone arches circle a floating crystal. The ribbons tied to them stir, though the air on the plaza was still."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "For a heartbeat, a girl stands among the arches. Pale, see-through, her hair moving in a wind you cannot feel. Then she is gone."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Did you see... no. Okay. You saw it too. Zib saw it. Zib definitely saw it."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip! Bip!"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Next shrine's south, at the Sky Temple Overlook. Down the steps."
+    }
+   ],
+   "next": {
+    "step": "ha_shrine2",
+    "objective": "Take the steps south to the Sky Temple Overlook and the Second Wind Shrine",
+    "flags": [
+     "liss_seen"
+    ]
+   }
+  },
+  "shrine2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Second Wind Shrine is two arches and a harp strung with crystal wire. As you step close, the harp sounds on its own: one long, low note."
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "South. Where the stone remembers."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She is clearer now: a girl in a long Ystran coat, ribbons in her hair. She lifts a hand toward the Floating Gardens, and fades."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "She talked. She actually talked. Rook, I think she's an echo. Like the one on Glyphos."
+    }
+   ],
+   "next": {
+    "step": "ha_prophecy",
+    "objective": "Go south into the Floating Gardens and find the shrine in the west cliff",
+    "flags": []
+   }
+  },
+  "prophecy": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside the half-ruined shrine the air goes still. The ribbons on the arches hang straight down."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The whole shrine wall is one great carving."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A great tree breaks into a thousand glowing seeds and scatters across the stars."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Liss is waiting before it, clearer than she has ever been."
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "You have been told she stayed behind on Ystra. She didn't. She couldn't."
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "As the hungry one ate our sky, the Seedmother broke her whole self apart into the seedpods. Every Alienmon carries a piece of her. Zib. Your partner. All of them."
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "On Ystra only the Heartroot is left, one last root in the crater where her tree stood. And it is fading."
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "This is the rest of the line Teo copied: \"She is scattered so she may live. Whoever reunites all her children will let the Seedmother grow again, and her world with her.\""
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "Reunite, Linker. Not cage. Every one of them stays itself."
+    },
+    {
+     "t": "flag",
+     "id": "prophecy_shrine"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Reunite... not cage. Rook, that's the opposite of everything Helix is doing."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The twins are waiting at the Sky Temple. South, past the Cloudbreak Edge."
+    }
+   ],
+   "next": {
+    "step": "ha_temple",
+    "objective": "Head south past the Cloudbreak Edge to the Sky Temple",
+    "flags": [
+     "prophecy"
+    ]
+   }
+  },
+  "temple": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Sky Temple rises out of its island like a held breath: seventy metres of white stone, a gold ring turning slowly round the spire, a violet crystal heart glowing behind the rose window."
+    },
+    {
+     "t": "line",
+     "who": "Temple Pilgrim",
+     "text": "The twins wait upstairs. Their apprentices will test you first."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Rhee and Milo. Beat them both and Echo and Iris will see us. Well. They've already seen us. You know what I mean."
+    }
+   ],
+   "next": {
+    "step": "ha_keeper",
+    "objective": "Beat apprentices Rhee and Milo in the temple nave, then climb the gold stair to Echo and Iris in the Crystal Hall",
+    "flags": []
+   }
+  },
+  "twinsChallenge": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "twins"
+    },
+    {
+     "t": "line",
+     "who": "Echo",
+     "text": "One twin starts a sentence..."
+    },
+    {
+     "t": "line",
+     "who": "Iris",
+     "text": "...the other finishes it. Don't let it rattle you."
+    },
+    {
+     "t": "line",
+     "who": "Echo & Iris",
+     "text": "We saw this battle a hundred times. We never saw how it ends."
+    }
+   ],
+   "next": {
+    "step": "ha_twins",
+    "objective": "Battle Keepers Echo and Iris in the Crystal Hall",
+    "flags": []
+   }
+  },
+  "afterTwins": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "twins"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Cerebralux sinks to the terrace. The twins look at each other, then at you, and for once neither of them finishes a sentence."
+    },
+    {
+     "t": "line",
+     "who": "Echo & Iris",
+     "text": "The vision is clear now. The Rift opens at the Starfall crater. Take the seventh Shard."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Iris places a Signal Shard in your hand. It hums against the other six in your bag, a chord that wasn't there before."
+    },
+    {
+     "t": "flag",
+     "id": "shard_halo"
+    },
+    {
+     "t": "flag",
+     "id": "vision"
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 5
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 2460
+    },
+    {
+     "t": "line",
+     "who": "Echo",
+     "text": "Go back to the shrine in the gardens."
+    },
+    {
+     "t": "line",
+     "who": "Iris",
+     "text": "Someone there has waited a very long time to say goodbye."
+    }
+   ],
+   "next": {
+    "step": "ha_liss",
+    "objective": "Return to the Prophecy Shrine in the Floating Gardens",
+    "flags": [
+     "keeper_halo"
+    ]
+   }
+  },
+  "lissFarewell": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "At the last wind shrine, Liss is waiting again, clearer than ever."
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "I launched the last seedpod. The one carrying Zib. The fold was closing, and someone had to push it through."
+    },
+    {
+     "t": "line",
+     "who": "Liss",
+     "text": "I stayed behind on purpose. Someone had to sing it on its way."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib's lights flicker through every color, then go soft and blue. It's crying in lights."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...Hey, Zib. Hey. We've got you."
+    },
+    {
+     "t": "banner",
+     "text": "HALO - CHAPTER 13 COMPLETE"
+    }
+   ],
+   "next": {
+    "step": "ha_done",
+    "objective": "",
+    "flags": [
+     "liss_farewell"
+    ]
+   }
+  }
+ },
+ "afterBattle": {
+  "Echo & Iris": "afterTwins"
+ },
+ "battleSteps": {
+  "ha_twins": {
+   "who": "Echo & Iris",
+   "team": "Mirrix:39|Reflix:39|Halocene:39|Hummingmind:39|Cerebralux:41",
+   "prize": 2460,
+   "loseStep": "ha_keeper",
+   "loseToast": "Echo & Iris: We saw you lose. We also saw you come back. Heal up first.",
+   "objective": "Battle Keepers Echo and Iris in the Crystal Hall",
+   "place": "hacrystal"
+  }
+ },
+ "actors": [
+  {
+   "name": "Echo & Iris",
+   "model": "Echo",
+   "steps": [
+    "ha_arrive",
+    "ha_plaza",
+    "ha_globe",
+    "ha_shrine1",
+    "ha_shrine2",
+    "ha_prophecy"
+   ],
+   "role": "talk",
+   "line": "We already saw you climb these stairs.",
+   "map": "L_Halo",
+   "x": 45540.0,
+   "y": 15083.3,
+   "z": 9000.0
+  },
+  {
+   "name": "Iris",
+   "model": "Iris",
+   "steps": [
+    "ha_arrive",
+    "ha_plaza",
+    "ha_globe",
+    "ha_shrine1",
+    "ha_shrine2",
+    "ha_prophecy"
+   ],
+   "role": "talk",
+   "line": "We also saw the sky tear open.",
+   "map": "L_Halo",
+   "x": 45860.0,
+   "y": 15083.3,
+   "z": 9000.0
+  },
+  {
+   "name": "Echo & Iris",
+   "model": "Echo",
+   "steps": [
+    "ha_temple",
+    "ha_keeper",
+    "ha_twins"
+   ],
+   "role": "talk",
+   "line": "Echo: You came. Iris: Of course she... he... they came.",
+   "map": "L_Halo",
+   "x": 71500.0,
+   "y": -110800.0,
+   "z": 0.0
+  },
+  {
+   "name": "Iris",
+   "model": "Iris",
+   "steps": [
+    "ha_temple",
+    "ha_keeper",
+    "ha_twins"
+   ],
+   "role": "talk",
+   "line": "Iris: We saw this battle already. We still want to watch it.",
+   "map": "L_Halo",
+   "x": 71700.0,
+   "y": -110800.0,
+   "z": 0.0
+  },
+  {
+   "name": "Twin Echo",
+   "model": "Echo",
+   "steps": [
+    "ha_done"
+   ],
+   "role": "talk",
+   "line": "Two reflections live in the clouds. Mine is Mirrix.",
+   "map": "L_Halo",
+   "x": 45100.0,
+   "y": 20550.0,
+   "z": 8199.9
+  },
+  {
+   "name": "Twin Iris",
+   "model": "Iris",
+   "steps": [
+    "ha_done"
+   ],
+   "role": "talk",
+   "line": "And mine is Reflix. Echo always forgets to say that.",
+   "map": "L_Halo",
+   "x": 46300.0,
+   "y": 20550.0,
+   "z": 8199.9
+  },
+  {
+   "name": "Liss",
+   "model": "Liss",
+   "steps": [
+    "ha_shrine1"
+   ],
+   "role": "talk",
+   "line": "...",
+   "map": "L_Halo",
+   "x": 59300.0,
+   "y": 16000.0,
+   "z": 8019.3,
+   "holo": 1
+  },
+  {
+   "name": "Liss",
+   "model": "Liss",
+   "steps": [
+    "ha_shrine2"
+   ],
+   "role": "talk",
+   "line": "South. Where the stone remembers.",
+   "map": "L_Halo",
+   "x": 58922.0,
+   "y": 31259.0,
+   "z": 7590.6,
+   "holo": 1
+  },
+  {
+   "name": "Liss",
+   "model": "Liss",
+   "steps": [
+    "ha_prophecy",
+    "ha_liss"
+   ],
+   "role": "talk",
+   "line": "Reunite, Linker. Not cage.",
+   "map": "L_Halo",
+   "x": 53450.0,
+   "y": 40500.0,
+   "z": 7399.9,
+   "holo": 1
+  },
+  {
+   "name": "Apprentice Rhee",
+   "model": "Ritualist",
+   "steps": [
+    "ha_arrive",
+    "ha_plaza",
+    "ha_globe",
+    "ha_shrine1",
+    "ha_shrine2",
+    "ha_prophecy",
+    "ha_temple",
+    "ha_keeper",
+    "ha_twins",
+    "ha_liss",
+    "ha_done"
+   ],
+   "role": "trainer",
+   "line": "The twins saw me lose to you. I'd like to prove them wrong.",
+   "map": "L_Halo",
+   "x": 65980.0,
+   "y": -109980.0,
+   "z": 0.0,
+   "team": "Levitot:37|Zephyrling:37|Haloette:38",
+   "prize": 2280
+  },
+  {
+   "name": "Apprentice Milo",
+   "model": "AshwindPilgrim",
+   "steps": [
+    "ha_arrive",
+    "ha_plaza",
+    "ha_globe",
+    "ha_shrine1",
+    "ha_shrine2",
+    "ha_prophecy",
+    "ha_temple",
+    "ha_keeper",
+    "ha_twins",
+    "ha_liss",
+    "ha_done"
+   ],
+   "role": "trainer",
+   "line": "One battle each. That's the rule. The twins made it up, I just enforce it.",
+   "map": "L_Halo",
+   "x": 66820.0,
+   "y": -109980.0,
+   "z": 0.0,
+   "team": "Astrochick:37|Humlet:37|Dreamwisp:38",
+   "prize": 2280
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "ha_arrive",
+    "ha_plaza",
+    "ha_globe",
+    "ha_shrine1",
+    "ha_shrine2",
+    "ha_prophecy",
+    "ha_temple",
+    "ha_keeper",
+    "ha_twins",
+    "ha_liss",
+    "ha_done"
+   ],
+   "role": "talk",
+   "line": "Dad used to say the clouds here were the softest in the system. I keep wanting to jump in to check.",
+   "map": "L_Halo",
+   "x": 43683.0,
+   "y": 16550.0,
+   "z": 8202.2
+  }
+ ],
+ "creatures": [],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_Halo"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "twins": "Echo & Iris",
+  "kit": "Kit",
+  "zib": "",
+  "liss": "Liss"
+ },
+ "objectives": {
+  "ha_plaza": "Walk east into Skyreach Plaza and find the grand stairs",
+  "ha_globe": "Examine the holo-globe fountain in the middle of the plaza",
+  "ha_shrine1": "Go east to the Sky Crossroads and the First Wind Shrine",
+  "ha_shrine2": "Take the steps south to the Sky Temple Overlook and the Second Wind Shrine",
+  "ha_prophecy": "Go south into the Floating Gardens and find the shrine in the west cliff",
+  "ha_temple": "Head south past the Cloudbreak Edge to the Sky Temple",
+  "ha_keeper": "Beat apprentices Rhee and Milo in the temple nave, then climb the gold stair to Echo and Iris in the Crystal Hall",
+  "ha_twins": "Battle Keepers Echo and Iris in the Crystal Hall",
+  "ha_liss": "Return to the Prophecy Shrine in the Floating Gardens",
+  "ha_done": ""
+ },
+ "doneObjective": "Halo's story is complete. The Shadow Tunnel on the Molten Frontier leads on to Umbra (Kade is waiting there). Explore: the Crystal Hollow, the Sky Colosseum, the Wind Temple; Echo and Iris wait at the holo-globe with a Mirror Match"
+}

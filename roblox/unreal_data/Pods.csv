@@ -1,0 +1,4 @@
+---,Name,CatchMultiplier,SyncSpeed,Colour,Description
+stasis,Stasis Pod,1,1,#5af0e0,"Catches wild Alienmon. Throw it, then tune the Sync bar to lock on."
+harmonic,Harmonic Pod,1.6,1,#c88aff,A stronger pod: much better odds of a catch.
+singularity,Singularity Pod,2.6,0.75,#8a4aff,"The strongest pod, for tough or rare Alienmon."

@@ -7,7 +7,6 @@ local CollectionService = game:GetService("CollectionService")
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local Species = require(Shared.Data.Species)
 local Encounters = require(Shared.Data.Encounters)
-local EncounterAreas = require(Shared.Data.EncounterAreas)
 local Growth = require(Shared.Growth)
 local Battle = require(Shared.BattleEngine)
 
@@ -58,31 +57,38 @@ local function startWild(player, area, surf)
 	local alive = false
 	for _, m in ipairs(d.party) do if m.hp > 0 then alive = true end end
 	if not alive then return end
-	-- area: a planet key (its whole pool) or a web-game section id (that section's own walk table)
-	local a = Encounters[area]
+	-- The Unreal game's encounter zones (Data/Encounters): each grass patch on a map gets one of its world's zones
+	-- (the same one every time, picked from the patch's area id), with that zone's species and level band.
+	local world = player:GetAttribute("World") or "dustara"
+	local W = Encounters[world]
+	if not W then return end
+	local pool, lo, hi
 	if surf then
-		a = nil
-		if not (EncounterAreas[area] and EncounterAreas[area].surf and #EncounterAreas[area].surf > 0) then return end
-	end
-	if not a and EncounterAreas[area] then
-		local pool = {}
-		for _, r in ipairs(surf and EncounterAreas[area].surf or EncounterAreas[area].walk) do
-			if r[5] ~= "night" then table.insert(pool, {name = r[1], min = r[2], max = r[3], weight = r[4]}) end
+		-- Unreal has no surf tables: water meets the world's Hydro Alienmon, if it has any
+		pool, lo, hi = {}, W.levels[1], W.levels[2]
+		for _, e in ipairs(W.pool) do
+			local s = Species.byName[e.name]
+			if s and table.find(s.types, "Hydro") then table.insert(pool, e) end
 		end
-		a = {pool = pool}
+	else
+		local key, h = tostring(area or ""), 7
+		for i = 1, #key do h = (h * 31 + string.byte(key, i)) % 1000003 end
+		local z = W.zones[(h % #W.zones) + 1]
+		pool, lo, hi = z.pool, z.levels[1], z.levels[2]
 	end
-	if not a or #a.pool == 0 then return end
-	local e = weightedPick(a.pool, rng)
-	local foe = Growth.newMon(e.name, rng:NextInteger(e.min, e.max), rng)
+	if #pool == 0 then return end
+	local e = weightedPick(pool, rng)
+	local foe = Growth.newMon(e.name, rng:NextInteger(lo, hi), rng)
 	if LinkerService.jammed(player, foe.level) then return end
 	d.seen[e.name] = true
-	local b = Battle.new(d.party, {foe}, {rng = rng})
+	local b = Battle.new(d.party, {foe}, {rng = rng, shards = d.shards})
 	battles[player] = b
 	setFrozen(player, true)
 	BattleStart:FireClient(player, b:view(), {"A wild " .. e.name .. " appeared!", "Go, " .. (b:P().nick or b:P().species) .. "!"})
 end
 
--- a set wild battle (quest legendaries, Ystra's legends): capture allowed; opts = {species, level, onEnd = fn(result, raw)}
+-- a set wild battle (quest legendaries, Novaryx, Oblivane): capture allowed; opts = {species, level, onEnd = fn(result, raw),
+-- legendary = {syncs, immortal, listen} (Unreal battleSteps "legendary"), ally = {species, level, who} (a guest on Rook's team)}
 local function startFixed(player, opts)
 	local d = DataService.get(player)
 	local alive = false
@@ -90,21 +96,24 @@ local function startFixed(player, opts)
 	if not alive then Notice:FireClient(player, {"Your team needs a rest at the Recovery Bay first."}) return end
 	local foe = Growth.newMon(opts.species, opts.level, rng)
 	d.seen[opts.species] = true
-	local b = Battle.new(d.party, {foe}, {rng = rng})
+	if opts.ally then local g = Growth.newMon(opts.ally.species, opts.ally.level, rng); g.guest = opts.ally.who or "Ally"; table.insert(d.party, 1, g) end
+	local b = Battle.new(d.party, {foe}, {rng = rng, shards = d.shards, legendary = opts.legendary})
 	battles[player] = b
-	battleOpts[player] = {onEnd = opts.onEnd}
+	battleOpts[player] = {onEnd = opts.onEnd, canLose = opts.canLose or opts.legendary ~= nil}
 	setFrozen(player, true)
 	BattleStart:FireClient(player, b:view(), {opts.species .. " appeared!", "Go, " .. (b:P().nick or b:P().species) .. "!"})
 end
 
--- story and Linker battles: opts = {name, team = {{species, level}}, canLose, intro = {lines}, onEnd = fn(result)}
+-- story and Linker battles: opts = {name, team = {{species, level}}, prize, canLose, intro = {lines}, onEnd = fn(result),
+-- ally = {species, level, who} (Sola beside Rook), yieldLast = true (Orra)}
 local function startTrainer(player, opts)
 	local d = DataService.get(player)
 	local foes = {}
 	for _, t in ipairs(opts.team) do table.insert(foes, Growth.newMon(t[1], t[2], rng)); d.seen[t[1]] = true end
-	local b = Battle.new(d.party, foes, {rng = rng, trainer = {name = opts.name}})
+	if opts.ally then local g = Growth.newMon(opts.ally.species, opts.ally.level, rng); g.guest = opts.ally.who or "Ally"; table.insert(d.party, 1, g) end
+	local b = Battle.new(d.party, foes, {rng = rng, shards = d.shards, trainer = {name = opts.name, prize = opts.prize or 0}, yieldLast = opts.yieldLast})
 	battles[player] = b
-	battleOpts[player] = {canLose = opts.canLose, onEnd = opts.onEnd}
+	battleOpts[player] = {canLose = opts.canLose, onEnd = opts.onEnd, prize = opts.prize}
 	setFrozen(player, true)
 	local lines = table.clone(opts.intro or {opts.name .. " wants to battle!"})
 	table.insert(lines, "Go, " .. (b:P().nick or b:P().species) .. "!")
@@ -115,6 +124,12 @@ local function endBattle(player, result, b)
 	battles[player] = nil
 	local opts = battleOpts[player]
 	battleOpts[player] = nil
+	local d0 = DataService.get(player)
+	if d0 then -- a guest (Sola) leaves Rook's team when the battle ends; stat stages and confusion wear off
+		for i = #d0.party, 1, -1 do if d0.party[i].guest then table.remove(d0.party, i) end end
+		for _, m in ipairs(d0.party) do m.bs = nil; m.cf = nil end
+	end
+	if result == "listened" then result = "win" end
 	if opts and opts.canLose and result == "lose" then
 		-- a story battle you may lose: no rush back to the Recovery Bay, your partner hangs on at 1 HP
 		for _, m in ipairs(b.party) do if m.hp <= 0 then m.hp = 1 end end
@@ -146,9 +161,19 @@ local function endBattle(player, result, b)
 			end
 		end
 		if char and bay then char:PivotTo(bay.CFrame + Vector3.new(0, 4, 0)) end
-		Notice:FireClient(player, {"You rushed back to the Recovery Bay.", "Your Alienmon are healed."})
+		-- Unreal: a lost battle costs a quarter of the Stardust
+		local lost = d and math.floor(d.dust / 4) or 0
+		if d then d.dust = d.dust - lost end
+		Notice:FireClient(player, {"Rook dropped " .. lost .. " Stardust and hurried back to the Recovery Bay.", "Everyone was taken care of."})
 	end
-	if d then d.dust = d.dust + (result == "win" and 15 or 0) end
+	-- Unreal rewards: a wild win 20 + 6 x the foe's level; a trainer their prize
+	if d and result == "win" and b then
+		local gain = b.trainer and (b.trainer.prize or 0) or (20 + 6 * b:E().level)
+		if gain > 0 then
+			d.dust = d.dust + gain
+			Notice:FireClient(player, {(b.trainer and "Rook won " or "Rook gathered ") .. gain .. " Stardust" .. (b.trainer and "!" or ".")})
+		end
+	end
 	if opts and opts.onEnd then task.defer(opts.onEnd, result == "win" and "win" or "lose", result) end
 end
 
@@ -159,6 +184,7 @@ local function battleAction(player, action)
 	elseif action.kind == "swap" then action = {kind = "swap", index = tonumber(action.index)}
 	elseif action.kind == "sync" then action = {kind = "sync", x = tonumber(action.x)}
 	elseif action.kind == "run" then action = {kind = "run"}
+	elseif action.kind == "listen" then action = {kind = "listen"}
 	elseif action.kind == "item" then
 		local d = DataService.get(player)
 		local key = tostring(action.key)
@@ -178,6 +204,8 @@ local function battleAction(player, action)
 		if ev.kind == "evolve" then
 			local m = b.party[ev.index]
 			Growth.evolve(m, ev.into)
+			local dd = DataService.get(player)
+			if dd then dd.caught[ev.into] = true; dd.seen[ev.into] = true end
 			Notice:FireClient(player, {"What? " .. ev.from .. " is evolving!", ev.from .. " evolved into " .. ev.into .. "!"})
 		end
 	end
@@ -234,20 +262,6 @@ local function inWater(pos)
 	return ok and mats[1][1][1] == Enum.Material.Water
 end
 
--- the nearest wild area (same world) that has a surf table
-local function surfArea(player, pos)
-	local world = player:GetAttribute("World")
-	local best, bd = nil, 260
-	for _, z in ipairs(zones) do
-		local a = z:GetAttribute("Area")
-		if z:GetAttribute("World") == world and EncounterAreas[a] and EncounterAreas[a].surf and #EncounterAreas[a].surf > 0 then
-			local dist = (z.Position - pos).Magnitude
-			if dist < bd then best, bd = a, dist end
-		end
-	end
-	return best
-end
-
 local lastPos = {}
 task.spawn(function()
 	while true do
@@ -263,8 +277,7 @@ task.spawn(function()
 				if z and rng:NextNumber() < 0.12 then startWild(player, z:GetAttribute("Area")) end
 				-- surfing: swimming in a world's water meets that area's surf table
 				if not z and moved > 1.5 and inWater(root.Position) and rng:NextNumber() < 0.1 then
-					local area = surfArea(player, root.Position)
-					if area then startWild(player, area, true) end
+					startWild(player, nil, true)
 				end
 			end
 		end

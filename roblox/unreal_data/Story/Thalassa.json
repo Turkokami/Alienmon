@@ -1,0 +1,1163 @@
+{
+ "world": "Thalassa",
+ "maps": [
+  "L_ThalassaV2",
+  "L_FrontierV3"
+ ],
+ "firstStep": "t_arrive",
+ "resetForeign": true,
+ "doneStep": "t_done",
+ "doneBanner": "THALASSA - CHAPTERS 16 TO 19 COMPLETE",
+ "steps": [
+  "t_arrive",
+  "t_marsh",
+  "t_ghost",
+  "t_log",
+  "t_siege",
+  "t_pellbattle",
+  "t_orders",
+  "t_arena",
+  "t_marshbattle",
+  "t_ferry",
+  "t_solabattle",
+  "t_done"
+ ],
+ "triggers": {
+  "t_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_ThalassaV2"
+  },
+  "t_marsh": {
+   "kind": "actor",
+   "actor": "Captain Marsh",
+   "radius": 500,
+   "scene": "marshTalk",
+   "map": "L_ThalassaV2"
+  },
+  "t_ghost": {
+   "kind": "point",
+   "radius": 1600,
+   "scene": "ghostScene",
+   "map": "L_ThalassaV2",
+   "x": 67800.0,
+   "y": 25100.0,
+   "z": 190.0
+  },
+  "t_log": {
+   "kind": "actor",
+   "actor": "Captain Marsh",
+   "radius": 500,
+   "scene": "logScene",
+   "map": "L_ThalassaV2"
+  },
+  "t_siege": {
+   "kind": "point",
+   "radius": 1600,
+   "scene": "siegeScene",
+   "need": [
+    "trainer.Story_HelixGrunt_4",
+    "trainer.Story_HelixGrunt_5"
+   ],
+   "map": "L_ThalassaV2",
+   "x": 50000.0,
+   "y": 25200.0,
+   "z": 4200.0
+  },
+  "t_orders": {
+   "kind": "point",
+   "radius": 900,
+   "scene": "shedScene",
+   "need": [
+    "trainer.Story_GruntBrann_9",
+    "trainer.Story_HelixGrunt_10",
+    "trainer.Story_HelixGrunt_11"
+   ],
+   "map": "L_ThalassaV2",
+   "x": 54800.0,
+   "y": 52800.0,
+   "z": 249.9
+  },
+  "t_arena": {
+   "kind": "actor",
+   "actor": "Captain Marsh",
+   "radius": 600,
+   "scene": "arenaScene",
+   "map": "L_ThalassaV2"
+  },
+  "t_ferry": {
+   "kind": "point",
+   "radius": 1400,
+   "scene": "ferryScene",
+   "map": "L_FrontierV3",
+   "x": 88000.0,
+   "y": 93200.0,
+   "z": 160.0
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 16,
+     "title": "Ghost Ship"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Relay Gate spits Rook and Kit out onto the West Pier of Port Saltreach, salt wind and gulls everywhere."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Up on Harbor Point the blue-spiral Harbor Tower sweeps its beam across the bay."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Around it circle four ships: three white Helix freighters, and one black-and-yellow wasp of a ship."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Helix. Here too. They're everywhere we go, Rook."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip..."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Then we find whoever runs this harbor and warn them."
+    }
+   ],
+   "next": {
+    "step": "t_marsh",
+    "objective": "Find the harbor master on the Docks (east along the quay from the West Pier)",
+    "flags": []
+   }
+  },
+  "marshTalk": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "marsh"
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Captain Delia Marsh, harbor master, Keeper of Thalassa. You two came through my Gate looking half-starved."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Those ships? Helix. They've been circling my tower for three days, taking readings and smiling at nobody."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "They took Alienmon in Ferrox. And in Sporeholm. They want the Relay Towers."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Then they'll want mine. Hm. You'll eat, you'll sleep in the Salt Anchor's hammocks, and you'll stay away from Helix. Understood?"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...Understood."
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Night falls over Saltreach. The beam sweeps, the boats creak, and a fog rolls in off the reef."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Out of the fog drifts a dark cargo boat. No lights. No crew. Its wheel turns by itself."
+    },
+    {
+     "t": "line",
+     "who": "Old Fisherman",
+     "text": "Ghost ship. No crew. No lights. No name. Bad luck, lad."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "It came in from the Helix side of the bay."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "...I hate it when you make sense. Fine. The Fog Bank. It's run aground right beside it."
+    }
+   ],
+   "next": {
+    "step": "t_ghost",
+    "objective": "Investigate the ghost ship aground at the Fog Bank (north-east of Harbor Point, across the shallows)",
+    "flags": []
+   }
+  },
+  "ghostScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The boys climb aboard. The lights flicker on and off as they step onto the deck."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "That is not old wiring."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "From somewhere below comes a long, thin howl."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "It sounds like something that's scared."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Lumislug. You'd better lead."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "By Lumislug's glow they find the howler in the hold: a lost baby Chirpod, shaking in a corner."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "The ghost ship monster. It's a pom-pom."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit sits down and lets it curl up in his lap. Then Lumislug's light falls on the walls."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Cages. Rows and rows of them, all empty."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On a desk, a logbook: cargo from Ferrox, from Sporeholm, from Thalassa. All captured Alienmon transferred to the Station. Approved... Admin V."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Folded in an empty cage, a small knitted blanket with a note: For the little one, so it's not cold on the trip. I'm sorry. S."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Somebody in Helix knitted that."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "We take the log to Captain Marsh. Now."
+    }
+   ],
+   "next": {
+    "step": "t_log",
+    "objective": "Take the logbook back to Captain Marsh on the Docks",
+    "flags": [
+     "ghostlog"
+    ]
+   }
+  },
+  "logScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "marsh"
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "I told you to stay away from Helix. And you went and boarded their ship."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She reads the logbook all the way through, very slowly. Then she makes them cocoa."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Admin V. Transferred to the Station. ...You did right, boys. Don't tell anyone I said so."
+    },
+    {
+     "t": "fade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "At sunrise Kit carries the baby Chirpod to the rocks, and it flies off to find its flock."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Then the harbor bells start ringing. All four Helix ships turn at once and race for Harbor Point."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "They weren't circling. They were TESTING. Testing how to get the crystal out. Like the scratches on Moor's crystal."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "My tower. Go! The Tower Stair, behind Bell Square. I'll be right behind you with Barnaby!"
+    }
+   ],
+   "next": {
+    "step": "t_siege",
+    "objective": "Get up to the Harbor Tower: the Tower Stair north of Bell Square (Helix grunts are blocking it)",
+    "flags": []
+   }
+  },
+  "siegeScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "At the top of the cliff road the Harbor Tower's core room is wide open. Helix workers are unbolting a huge sea-blue crystal."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook's two Shards, blue and green, hum against his chest the moment he sees it."
+    },
+    {
+     "t": "line",
+     "who": "Field Agent Pell",
+     "text": "Core reading nominal. Strand, the winch."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Admin Vex. And you are Rook. From Dustmere."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Twice now, Pell. Twice you would bring in the scout, and twice you didn't."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Give that core back! It's Thalassa's!"
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "The Director needs it more than a fishing village does. Pell. Deal with them."
+    }
+   ],
+   "next": {
+    "step": "t_pellbattle",
+    "objective": "Battle Field Agent Pell at the Harbor Tower",
+    "flags": []
+   }
+  },
+  "afterPell": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "vex"
+    },
+    {
+     "t": "line",
+     "who": "Field Agent Pell",
+     "text": "...I told you it wouldn't be easy."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Hello, little scout. The Director says the scout will come to us on its own. When it's time."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Hexcoil. Deal with them."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A purple serpent slides out from behind her, venom dripping from its fangs, and goes straight for Kit."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sporix jumps in front of him and takes the hit. Burned, shaking... and it stands back up."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "I'm right behind you."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Sporix glows. It grows, tier on tier, into a towering red-capped Mycelith!"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Go down! Under the floor! Follow the holes!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Mycelith roots through the melted tiles and ties Hexcoil up in knots."
+    },
+    {
+     "t": "line",
+     "who": "Admin Vex",
+     "text": "Interesting. Release the core. Lift. We already have what we came for. For now."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The wasp ship hauls the crystal core up into the sky and away over the reef."
+    },
+    {
+     "t": "line",
+     "who": "Field Agent Pell",
+     "text": "(to Strand) She notices everything. Don't give her a reason."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kit hugs Mycelith around its stem. Rook's Shards flicker... and one of them goes dark."
+    },
+    {
+     "t": "card",
+     "n": 18,
+     "title": "Captain's Orders"
+    },
+    {
+     "t": "cam",
+     "id": "marsh"
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "A hundred and twelve years that core stood. They unbolted it like a lightbulb."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "No battles. No Signal Shards. Not until every last Helix grunt is off my docks."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "A Keeper's job is to keep. Help me keep this harbor, and then we'll talk."
+    }
+   ],
+   "next": {
+    "step": "t_orders",
+    "objective": "Clear the Helix grunts off the Docks (three of them, round the quay)",
+    "flags": [
+     "thalassa_core_taken"
+    ]
+   }
+  },
+  "shedScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Behind the Net Loft, a shed door hangs open. Inside, a seahorse Alienmon and a little crab are tied up with Helix cable."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Mycelith. Gently."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Mycelith's roots slip the knots loose one by one."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "We look after people. It's a promise."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook touches Nana Wren's brass pin. The two Alienmon scramble out and dive off the quay."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Afterwards the boys help the fishermen mend the nets until the light goes gold."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Captain Marsh is waiting at the Arena Quay. I think it's time."
+    }
+   ],
+   "next": {
+    "step": "t_arena",
+    "objective": "Meet Captain Marsh at the Arena Quay (east of Saltreach Isle, by the buoy ring)",
+    "flags": []
+   }
+  },
+  "arenaScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "marsh2"
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "My docks are clean. My nets are mended. Right."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Now we battle."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Old Barnaby's been in this harbor longer than I have. Very old. Very strong. Hydro types, son, so think before you splash."
+    }
+   ],
+   "next": {
+    "step": "t_marshbattle",
+    "objective": "Battle Keeper Captain Marsh at the Harbor Arena",
+    "flags": []
+   }
+  },
+  "afterMarsh": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "marsh2"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Old Barnaby rolls over on his back in the water, wheezing with laughter."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Ha! He likes you. That's rarer than winning."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She presses something cold into Rook's hand: a faint, flickering sea-blue Shard."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "The only piece of my tower they didn't take. You keep it safe, son."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "I will. I promise."
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 2
+    },
+    {
+     "t": "flag",
+     "id": "shard_thalassa"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook's Linker buzzes. Mom, and DX-4 waving from behind her."
+    },
+    {
+     "t": "line",
+     "who": "DX-4",
+     "text": "THE TOASTER NOW HAS ELEVEN SETTINGS. SETTING ELEVEN IS VOLCANO."
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "Sola came by the house today. She was asking about her dad."
+    },
+    {
+     "t": "line",
+     "who": "Mom",
+     "text": "She said she's going to the Deep Sea Ferry pier in Port Ember tomorrow night. Somebody's meeting her there."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marsh",
+     "text": "Whoever she is, you go and get her. Sometimes they just need somebody to throw them a rope."
+    },
+    {
+     "t": "banner",
+     "text": "THALASSA - CHAPTERS 16 TO 18 COMPLETE"
+    }
+   ],
+   "next": {
+    "step": "t_ferry",
+    "objective": "Back through the Saltreach Relay Gate (West Pier) to Port Ember, then out to the end of the Long Dock",
+    "flags": []
+   }
+  },
+  "ferryScene": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 19,
+     "title": "Sola's Choice"
+    },
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "At the very end of the Long Dock, Sola sits alone with her feet over the water."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Your mom told you."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Helix traced my dad's signal. His last message was three words. Found the door."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Sola, they keep Alienmon in cages. We saw them. Admin Vex took the whole core out of Thalassa's tower!"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "I don't care! He's my DAD! Six years, Rook!"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Then let US help you!"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "You lose every time we battle. Battle me. If you win, I'll listen."
+    }
+   ],
+   "next": {
+    "step": "t_solabattle",
+    "objective": "Battle Sola on the Long Dock",
+    "flags": []
+   }
+  },
+  "afterSola": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Plazmet stays out of reach and lets Tidaloid tire itself out. Then a Comet Dash cuts through the steam."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "For the first time ever, Rook wins. He doesn't cheer. He just feels quiet."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "You got good."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "...I'm still going. If I bring you, you'll get hurt."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "She presses a little paper boat into his hand. On its side, in her writing: Dad."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A Helix shuttle drops out of the sunset and settles beside the dock. Strand is at the controls."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip! BIP!"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Zib, no! That's where they WANT you!"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Sola! We'll come for you!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The shuttle door closes. It lifts, turns, and is gone."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib sulks inside the Linker all the way back along the dock."
+    },
+    {
+     "t": "banner",
+     "text": "CHAPTER 19 - SOLA'S CHOICE"
+    }
+   ],
+   "next": {
+    "step": "t_done",
+    "objective": "Sola has gone with Helix. Dr. Vashti is waiting in Neonis: board the Dandelion at the Saltreach Ship Pad",
+    "flags": [
+     "sola_left"
+    ]
+   }
+  }
+ },
+ "afterBattle": {
+  "Field Agent Pell": "afterPell",
+  "Captain Marsh": "afterMarsh",
+  "Sola": "afterSola"
+ },
+ "battleSteps": {
+  "t_pellbattle": {
+   "who": "Field Agent Pell",
+   "team": "Skitterdrone:19|Glitchmoth:19|Datadron:20",
+   "prize": 1200,
+   "loseStep": "t_siege",
+   "loseToast": "Pell: Told you. Go heal up, kid.",
+   "objective": "Battle Field Agent Pell at the Harbor Tower"
+  },
+  "t_marshbattle": {
+   "who": "Captain Marsh",
+   "team": "Bubblorca:19|Abyssor:20|Brineback:22",
+   "prize": 1260,
+   "loseStep": "t_arena",
+   "loseToast": "Captain Marsh: Not bad for a landlubber. Rest up at the Healers and try me again.",
+   "objective": "Battle Keeper Captain Marsh at the Harbor Arena"
+  },
+  "t_solabattle": {
+   "who": "Sola",
+   "team": "Fizzle:20|Tidaloid:22",
+   "prize": 1320,
+   "loseStep": "t_ferry",
+   "loseToast": "Sola: Fire against water. Still loses. Come back when you can keep up.",
+   "objective": "Battle Sola on the Long Dock"
+  }
+ },
+ "actors": [
+  {
+   "name": "Captain Marsh",
+   "model": "CaptainMarsh",
+   "steps": [
+    "t_arrive",
+    "t_marsh",
+    "t_ghost",
+    "t_log",
+    "t_orders"
+   ],
+   "role": "talk",
+   "line": "Stay on the planks, Linker. The reef cuts deeper than it looks.",
+   "map": "L_ThalassaV2",
+   "x": 51200.0,
+   "y": 53200.0,
+   "z": 249.9
+  },
+  {
+   "name": "Captain Marsh",
+   "model": "CaptainMarsh",
+   "steps": [
+    "t_siege",
+    "t_pellbattle"
+   ],
+   "role": "talk",
+   "line": "Up the back of the tower! The iron ladder! Barnaby and I will hold the road!",
+   "map": "L_ThalassaV2",
+   "x": 50800.0,
+   "y": 26600.0,
+   "z": 4199.7
+  },
+  {
+   "name": "Captain Marsh",
+   "model": "CaptainMarsh",
+   "steps": [
+    "t_arena",
+    "t_marshbattle",
+    "t_ferry",
+    "t_solabattle",
+    "t_done"
+   ],
+   "role": "talk",
+   "line": "A Keeper's job is to keep. Come back any time, son.",
+   "map": "L_ThalassaV2",
+   "x": 64600.0,
+   "y": 45800.0,
+   "z": 399.9
+  },
+  {
+   "name": "Old Fisherman",
+   "model": "OldDusty",
+   "steps": [
+    "t_marsh",
+    "t_ghost"
+   ],
+   "role": "talk",
+   "line": "Ghost ship. No crew. No lights. No name. Bad luck, lad.",
+   "map": "L_ThalassaV2",
+   "x": 50200.0,
+   "y": 53600.0,
+   "z": 249.9
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "t_log",
+    "t_siege"
+   ],
+   "role": "trainer",
+   "line": "The tower's closed for maintenance. Helix maintenance.",
+   "map": "L_ThalassaV2",
+   "x": 49500.0,
+   "y": 34800.0,
+   "z": 1400.0,
+   "team": "Skitterdrone:18|Glitchmoth:18",
+   "prize": 1080
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "t_log",
+    "t_siege"
+   ],
+   "role": "trainer",
+   "line": "You again? The Admin said to keep kids off the cliff road.",
+   "map": "L_ThalassaV2",
+   "x": 50500.0,
+   "y": 34200.0,
+   "z": 1400.0,
+   "team": "Skitterbit:18|Datadron:19",
+   "prize": 1140
+  },
+  {
+   "name": "Field Agent Pell",
+   "model": "PellStory",
+   "steps": [
+    "t_siege",
+    "t_pellbattle"
+   ],
+   "role": "talk",
+   "line": "Core reading nominal. Lift on my count.",
+   "map": "L_ThalassaV2",
+   "x": 50300.0,
+   "y": 25400.0,
+   "z": 4199.7
+  },
+  {
+   "name": "Strand",
+   "model": "StrandStory",
+   "steps": [
+    "t_siege",
+    "t_pellbattle"
+   ],
+   "role": "talk",
+   "line": "...Winch is ready.",
+   "map": "L_ThalassaV2",
+   "x": 49600.0,
+   "y": 25300.0,
+   "z": 4199.7
+  },
+  {
+   "name": "Admin Vex",
+   "model": "Inspector",
+   "steps": [
+    "t_siege",
+    "t_pellbattle"
+   ],
+   "role": "talk",
+   "line": "Admin Vex. And you are Rook. From Dustmere.",
+   "map": "L_ThalassaV2",
+   "x": 50000.0,
+   "y": 24900.0,
+   "z": 4199.7
+  },
+  {
+   "name": "Grunt Brann",
+   "model": "GruntStory",
+   "steps": [
+    "t_orders"
+   ],
+   "role": "trainer",
+   "line": "This boat's ours now. Helix property.",
+   "map": "L_ThalassaV2",
+   "x": 48000.0,
+   "y": 54000.0,
+   "z": 249.9,
+   "team": "Skitterdrone:19|Pixbot:19",
+   "prize": 1140
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "t_orders"
+   ],
+   "role": "trainer",
+   "line": "The barge is leaving without us! Out of my way!",
+   "map": "L_ThalassaV2",
+   "x": 54000.0,
+   "y": 53800.0,
+   "z": 249.9,
+   "team": "Glitchbug:19|Skitterbit:19",
+   "prize": 1140
+  },
+  {
+   "name": "Helix Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "t_orders"
+   ],
+   "role": "trainer",
+   "line": "Orders are orders. Even when nobody's left to give them.",
+   "map": "L_ThalassaV2",
+   "x": 51200.0,
+   "y": 54500.0,
+   "z": 249.9,
+   "team": "Datadron:20|Skitterdrone:19",
+   "prize": 1200
+  },
+  {
+   "name": "Young Grunt",
+   "model": "GruntStory",
+   "steps": [
+    "t_orders"
+   ],
+   "role": "talk",
+   "line": "I named him Pip. I joined for a job. I didn't know about the cages... Is that barge going home?",
+   "map": "L_ThalassaV2",
+   "x": 52600.0,
+   "y": 53000.0,
+   "z": 249.9
+  },
+  {
+   "name": "Mina",
+   "model": "Dancer",
+   "steps": [
+    "t_orders",
+    "t_arena"
+   ],
+   "role": "talk",
+   "line": "Splodge and I netted two of them! Bubbub nets are the best nets.",
+   "map": "L_ThalassaV2",
+   "x": 49600.0,
+   "y": 52800.0,
+   "z": 249.9
+  },
+  {
+   "name": "Sola",
+   "model": "SolaReyes",
+   "steps": [
+    "t_ferry",
+    "t_solabattle"
+   ],
+   "role": "talk",
+   "line": "Your mom told you.",
+   "map": "L_FrontierV3",
+   "x": 88600.0,
+   "y": 93100.0,
+   "z": 160.0
+  },
+  {
+   "name": "Strand",
+   "model": "StrandStory",
+   "steps": [
+    "t_solabattle"
+   ],
+   "role": "talk",
+   "line": "...Time to go, Sola.",
+   "map": "L_FrontierV3",
+   "x": 86800.0,
+   "y": 93000.0,
+   "z": 160.0
+  }
+ ],
+ "creatures": [
+  {
+   "species": "Chirpod",
+   "scale": 0.6,
+   "steps": [
+    "t_ghost"
+   ],
+   "map": "L_ThalassaV2",
+   "x": 67500.0,
+   "y": 25000.0,
+   "z": 190.0
+  },
+  {
+   "species": "Hexcoil",
+   "scale": 1.0,
+   "steps": [
+    "t_siege",
+    "t_pellbattle"
+   ],
+   "map": "L_ThalassaV2",
+   "x": 49400.0,
+   "y": 24700.0,
+   "z": 4200.0
+  },
+  {
+   "species": "Mycelith",
+   "scale": 0.9,
+   "steps": [
+    "t_orders",
+    "t_arena"
+   ],
+   "map": "L_ThalassaV2",
+   "x": 51800.0,
+   "y": 52400.0,
+   "z": 226.4
+  },
+  {
+   "species": "Bubbub",
+   "scale": 0.9,
+   "steps": [
+    "t_orders"
+   ],
+   "map": "L_ThalassaV2",
+   "x": 49800.0,
+   "y": 52600.0,
+   "z": 264.3
+  },
+  {
+   "species": "Brineback",
+   "scale": 1.5,
+   "steps": [
+    "t_arena",
+    "t_marshbattle",
+    "t_ferry",
+    "t_solabattle",
+    "t_done"
+   ],
+   "map": "L_ThalassaV2",
+   "x": 65200.0,
+   "y": 46300.0,
+   "z": 555.3
+  },
+  {
+   "species": "Tidaloid",
+   "scale": 1.0,
+   "steps": [
+    "t_ferry",
+    "t_solabattle"
+   ],
+   "map": "L_FrontierV3",
+   "x": 89000.0,
+   "y": 93050.0,
+   "z": 160.0
+  }
+ ],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_ThalassaV2"
+  },
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_FrontierV3"
+  }
+ ],
+ "nightSteps": [
+  "t_ghost"
+ ],
+ "daySteps": [
+  "t_log"
+ ],
+ "camNames": {
+  "rook": "",
+  "marsh": "Captain Marsh",
+  "marsh2": "Captain Marsh",
+  "vex": "Admin Vex",
+  "sola": "Sola",
+  "zib": ""
+ },
+ "objectives": {
+  "t_marsh": "Find the harbor master on the Docks (east along the quay from the West Pier)",
+  "t_ghost": "Investigate the ghost ship aground at the Fog Bank (north-east of Harbor Point, across the shallows)",
+  "t_log": "Take the logbook back to Captain Marsh on the Docks",
+  "t_siege": "Get up to the Harbor Tower: the Tower Stair north of Bell Square (Helix grunts are blocking it)",
+  "t_pellbattle": "Battle Field Agent Pell at the Harbor Tower",
+  "t_orders": "Clear the Helix grunts off the Docks (three of them, round the quay)",
+  "t_arena": "Meet Captain Marsh at the Arena Quay (east of Saltreach Isle, by the buoy ring)",
+  "t_marshbattle": "Battle Keeper Captain Marsh at the Harbor Arena",
+  "t_ferry": "Back through the Saltreach Relay Gate (West Pier) to Port Ember, then out to the end of the Long Dock",
+  "t_solabattle": "Battle Sola on the Long Dock",
+  "t_done": "Sola has gone with Helix. Dr. Vashti is waiting in Neonis: board the Dandelion at the Saltreach Ship Pad"
+ },
+ "doneObjective": "Sola has gone with Helix. Dr. Vashti is waiting in Neonis: board the Dandelion at the Saltreach Ship Pad"
+}

@@ -1,0 +1,400 @@
+{
+ "world": "SporeFrontier",
+ "maps": [
+  "L_SporeFrontier"
+ ],
+ "firstStep": "sf_arrive",
+ "resetForeign": true,
+ "doneStep": "sf_done",
+ "doneBanner": "THE SPORE FRONTIER - THE EMBERHEART",
+ "steps": [
+  "sf_arrive",
+  "sf_ashby",
+  "sf_orrin",
+  "sf_marrow",
+  "sf_brannoc",
+  "sf_kael",
+  "sf_kaelbattle",
+  "sf_oda",
+  "sf_done"
+ ],
+ "triggers": {
+  "sf_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_SporeFrontier"
+  },
+  "sf_ashby": {
+   "kind": "actor",
+   "actor": "Ranger Captain Ashby",
+   "radius": 450,
+   "scene": "ashbyScene",
+   "map": "L_SporeFrontier"
+  },
+  "sf_orrin": {
+   "kind": "actor",
+   "actor": "Lighthouse Keeper Orrin",
+   "radius": 450,
+   "scene": "orrinScene",
+   "map": "L_SporeFrontier"
+  },
+  "sf_marrow": {
+   "kind": "actor",
+   "actor": "Captain Marrow",
+   "radius": 450,
+   "scene": "marrowScene",
+   "map": "L_SporeFrontier"
+  },
+  "sf_brannoc": {
+   "kind": "actor",
+   "actor": "Master Smith Brannoc",
+   "radius": 450,
+   "scene": "brannocScene",
+   "map": "L_SporeFrontier"
+  },
+  "sf_kael": {
+   "kind": "actor",
+   "actor": "Caldera Warden Kael",
+   "radius": 500,
+   "scene": "kaelScene",
+   "map": "L_SporeFrontier"
+  },
+  "sf_oda": {
+   "kind": "actor",
+   "actor": "Shrine-keeper Oda",
+   "radius": 450,
+   "scene": "odaScene",
+   "map": "L_SporeFrontier"
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 0,
+     "title": "The Emberheart"
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Past the Sporeholm fen the land opens into five wild countries: amber woods, coral tide, white salt, smoking vents, and a black caldera."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Rook's Linker crackles. Dr. Lysa Moor's face fills the little screen."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "Rook. You're through the gate? Good. Listen. The vents under this whole frontier are breathing out of rhythm."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "In, out, in... and then a skip. Like a heart that's missed a beat. I've never heard the ground do that."
+    },
+    {
+     "t": "line",
+     "who": "Dr. Lysa Moor",
+     "text": "Ranger Captain Ashby keeps the Amberwood trails. If anything's changed out there, Ashby will have seen it first."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip?"
+    }
+   ],
+   "next": {
+    "step": "sf_ashby",
+    "objective": "Find Ranger Captain Ashby at Shelfwood Camp in the Amberwood",
+    "flags": []
+   }
+  },
+  "ashbyScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "ashby"
+    },
+    {
+     "t": "line",
+     "who": "Ranger Captain Ashby",
+     "text": "Moor sent you? Then she's felt it too."
+    },
+    {
+     "t": "line",
+     "who": "Ranger Captain Ashby",
+     "text": "The river under the shelf-pillars runs warm. Warm, in the middle of the amber season. The Silkpups won't drink from it."
+    },
+    {
+     "t": "line",
+     "who": "Ranger Captain Ashby",
+     "text": "It's coming from the south and the east, where the tide country meets the vents. Old Orrin at the Tidecap light watches that water every night."
+    }
+   ],
+   "next": {
+    "step": "sf_orrin",
+    "objective": "Ask Lighthouse Keeper Orrin at the Tidecap lighthouse about the warm water",
+    "flags": []
+   }
+  },
+  "orrinScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "orrin"
+    },
+    {
+     "t": "line",
+     "who": "Lighthouse Keeper Orrin",
+     "text": "Warm water? Aye. And my lamp flickers. Every time the big geyser in the hot marsh blows, the light dips."
+    },
+    {
+     "t": "line",
+     "who": "Lighthouse Keeper Orrin",
+     "text": "Something's pulling at the same power, lad. I'll not be the keeper who lets it go dark."
+    },
+    {
+     "t": "line",
+     "who": "Lighthouse Keeper Orrin",
+     "text": "Captain Marrow's been out on the Saltglass since his ship ran aground. He keeps a log of everything. Ask him what the mist did."
+    }
+   ],
+   "next": {
+    "step": "sf_marrow",
+    "objective": "Find Captain Marrow by the wreck of the Lantern Gull on Wreck Isle (Saltglass)",
+    "flags": []
+   }
+  },
+  "marrowScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "marrow"
+    },
+    {
+     "t": "line",
+     "who": "Captain Marrow",
+     "text": "The mist? I'll tell you exactly when it came. It's in the log."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He opens a salt-stained logbook to a page circled three times."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marrow",
+     "text": "The night the Caldera glowed red. Glowed, mind - not erupted. Red as a forge, then the fog rolled out over the salt and never left."
+    },
+    {
+     "t": "line",
+     "who": "Captain Marrow",
+     "text": "If you're going up into those vents, get your Linker seen to first. Brannoc at the Great Anvil. The heat up there cooks cheap gear."
+    }
+   ],
+   "next": {
+    "step": "sf_brannoc",
+    "objective": "Have Master Smith Brannoc temper your Linker at the Great Anvil in Forge Hollow (Ember Vents)",
+    "flags": []
+   }
+  },
+  "brannocScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "brannoc"
+    },
+    {
+     "t": "line",
+     "who": "Master Smith Brannoc",
+     "text": "Give it here. A Linker's mostly glass and nerve, and the Caldera's hard on both."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Brannoc lays the Linker on the Great Anvil, wraps it in ember-wire, and taps it three times with a tiny hammer. It rings like a bell."
+    },
+    {
+     "t": "line",
+     "who": "Master Smith Brannoc",
+     "text": "There. Tempered. It'll take the heat now."
+    },
+    {
+     "t": "line",
+     "who": "Master Smith Brannoc",
+     "text": "Warden Kael guards the way up to the Caldera. Kael doesn't let anyone past who hasn't proven they can bring their team home again."
+    },
+    {
+     "t": "give",
+     "item": "fullgel",
+     "n": 1
+    },
+    {
+     "t": "flag",
+     "id": "linker_tempered"
+    }
+   ],
+   "next": {
+    "step": "sf_kael",
+    "objective": "Climb to Warden's Ledge and face Caldera Warden Kael",
+    "flags": []
+   }
+  },
+  "kaelScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kael"
+    },
+    {
+     "t": "line",
+     "who": "Caldera Warden Kael",
+     "text": "Tempered Linker. Moor's word. Orrin's lamp. Marrow's log. You've walked the whole frontier for this."
+    },
+    {
+     "t": "line",
+     "who": "Caldera Warden Kael",
+     "text": "Then show me your team can take the heat. Murk types and venom. Nothing up there is gentle."
+    }
+   ],
+   "next": {
+    "step": "sf_kaelbattle",
+    "objective": "Battle Caldera Warden Kael on Warden's Ledge",
+    "flags": []
+   }
+  },
+  "afterKael": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kael"
+    },
+    {
+     "t": "line",
+     "who": "Caldera Warden Kael",
+     "text": "...Good. You can go up. Shrine-keeper Oda tends the Emberheart brazier at the very top."
+    },
+    {
+     "t": "line",
+     "who": "Caldera Warden Kael",
+     "text": "It has never once gone out. Ask her why it's been burning strange."
+    }
+   ],
+   "next": {
+    "step": "sf_oda",
+    "objective": "Find Shrine-keeper Oda at the Emberheart brazier on the Caldera rim",
+    "flags": []
+   }
+  },
+  "odaScene": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "oda"
+    },
+    {
+     "t": "line",
+     "who": "Shrine-keeper Oda",
+     "text": "The Emberheart has never gone out. Not in my life, not in my mother's."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In the great stone bowl the fire flickers... and for a moment burns pure blue."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "BIP!"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib's eye flashes the same blue. The Linker's tempered glass hums in Rook's hand."
+    },
+    {
+     "t": "line",
+     "who": "Shrine-keeper Oda",
+     "text": "You see it too. Blue. Every eleven heartbeats, blue."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "The pulse from the crater. Stargazer Wynn counted it in Thalassa. Every eleven seconds."
+    },
+    {
+     "t": "line",
+     "who": "Shrine-keeper Oda",
+     "text": "Then it isn't the mountain that's sick. Something is calling through it. Through every fire, every vent, every tower."
+    },
+    {
+     "t": "line",
+     "who": "Shrine-keeper Oda",
+     "text": "Whoever is calling, Linker, they are a long way past this world. Keep your little one close."
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 2
+    },
+    {
+     "t": "flag",
+     "id": "emberheart_blue"
+    },
+    {
+     "t": "banner",
+     "text": "THE SPORE FRONTIER - THE EMBERHEART"
+    }
+   ],
+   "next": {
+    "step": "sf_done",
+    "objective": "The Emberheart burns blue. Explore the five frontier lands - every catch quest here is open",
+    "flags": []
+   }
+  }
+ },
+ "afterBattle": {
+  "Caldera Warden Kael": "afterKael"
+ },
+ "battleSteps": {
+  "sf_kaelbattle": {
+   "who": "Caldera Warden Kael",
+   "team": "Venomarch:30|Murkwraith:31|Rotbloom:31|Sludgeviper:32",
+   "prize": 1920,
+   "loseStep": "sf_kael",
+   "loseToast": "Caldera Warden Kael: Not yet. Heal your team and come back.",
+   "objective": "Battle Caldera Warden Kael on Warden's Ledge"
+  }
+ },
+ "actors": [],
+ "creatures": [],
+ "companions": [],
+ "camNames": {
+  "rook": "",
+  "ashby": "Ranger Captain Ashby",
+  "orrin": "Lighthouse Keeper Orrin",
+  "marrow": "Captain Marrow",
+  "brannoc": "Master Smith Brannoc",
+  "kael": "Caldera Warden Kael",
+  "oda": "Shrine-keeper Oda",
+  "zib": ""
+ },
+ "objectives": {
+  "sf_ashby": "Find Ranger Captain Ashby at Shelfwood Camp in the Amberwood",
+  "sf_orrin": "Ask Lighthouse Keeper Orrin at the Tidecap lighthouse about the warm water",
+  "sf_marrow": "Find Captain Marrow by the wreck of the Lantern Gull on Wreck Isle (Saltglass)",
+  "sf_brannoc": "Have Master Smith Brannoc temper your Linker at the Great Anvil in Forge Hollow (Ember Vents)",
+  "sf_kael": "Climb to Warden's Ledge and face Caldera Warden Kael",
+  "sf_kaelbattle": "Battle Caldera Warden Kael on Warden's Ledge",
+  "sf_oda": "Find Shrine-keeper Oda at the Emberheart brazier on the Caldera rim",
+  "sf_done": "The Emberheart burns blue. Explore the five frontier lands - every catch quest here is open"
+ },
+ "doneObjective": "The Emberheart burns blue. Explore the five frontier lands - every catch quest here is open"
+}

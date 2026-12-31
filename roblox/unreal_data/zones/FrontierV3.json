@@ -1,0 +1,360 @@
+[
+ {
+  "name": "Tunnel Mouth grass",
+  "x": 130.0,
+  "y": 730.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Cindermole",
+   "Dunetrot",
+   "Liftant",
+   "Pebblet",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   6,
+   8
+  ]
+ },
+ {
+  "name": "Ash Trail West grass",
+  "x": 180.0,
+  "y": 744.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Bouldron",
+   "Charsprout",
+   "Cindermole",
+   "Dunetrot",
+   "Liftant",
+   "Orbitusk"
+  ],
+  "grass": true,
+  "levels": [
+   6,
+   9
+  ]
+ },
+ {
+  "name": "Basin rim grass",
+  "x": 140.0,
+  "y": 676.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Bouldron",
+   "Charsprout",
+   "Cindermole",
+   "Dunetrot",
+   "Liftant",
+   "Orbitusk"
+  ],
+  "grass": true,
+  "levels": [
+   7,
+   9
+  ]
+ },
+ {
+  "name": "Ash Trail East grass",
+  "x": 400.0,
+  "y": 726.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Charsprout",
+   "Cindermole",
+   "Dunetrot",
+   "Hoistant",
+   "Kilnback",
+   "Kindlefly",
+   "Liftant"
+  ],
+  "grass": true,
+  "levels": [
+   7,
+   9
+  ]
+ },
+ {
+  "name": "Beach grass",
+  "x": 520.0,
+  "y": 818.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Charsprout",
+   "Cindermole",
+   "Dunetrot",
+   "Hoistant",
+   "Kilnback",
+   "Kindlefly",
+   "Liftant"
+  ],
+  "grass": true,
+  "levels": [
+   6,
+   8
+  ]
+ },
+ {
+  "name": "Palm Isle grass",
+  "x": 584.0,
+  "y": 874.0,
+  "r": 10.0,
+  "kind": "drift",
+  "species": [
+   "Blinkit",
+   "Bogeel",
+   "Cactling",
+   "Drippit",
+   "Dunetrot",
+   "Skitterdrone",
+   "Spinelord"
+  ],
+  "grass": true,
+  "levels": [
+   7,
+   10
+  ]
+ },
+ {
+  "name": "Dock beach grass",
+  "x": 930.0,
+  "y": 822.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Bogeel",
+   "Cactling",
+   "Chirpod",
+   "Drippit",
+   "Dunetrot",
+   "Grayvision",
+   "Spinelord"
+  ],
+  "grass": true,
+  "levels": [
+   7,
+   10
+  ]
+ },
+ {
+  "name": "Jungle grass",
+  "x": 690.0,
+  "y": 640.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Bouldron",
+   "Cindermole",
+   "Dunetrot",
+   "Hoistant",
+   "Pebblet",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   8,
+   10
+  ]
+ },
+ {
+  "name": "Fern grass",
+  "x": 790.0,
+  "y": 610.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Bouldron",
+   "Cindermole",
+   "Dunetrot",
+   "Hoistant",
+   "Pebblet",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   8,
+   10
+  ]
+ },
+ {
+  "name": "Deep jungle grass",
+  "x": 900.0,
+  "y": 600.0,
+  "r": 22.0,
+  "kind": "drift",
+  "species": [
+   "Bouldron",
+   "Cindermole",
+   "Dunetrot",
+   "Hoistant",
+   "Pebblet",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   9,
+   11
+  ]
+ },
+ {
+  "name": "Ridge grass",
+  "x": 600.0,
+  "y": 420.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Dunetrot",
+   "Hoistant",
+   "Kilnback",
+   "Orbitusk",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   9,
+   11
+  ]
+ },
+ {
+  "name": "Forge grass",
+  "x": 540.0,
+  "y": 476.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Dunetrot",
+   "Hoistant",
+   "Kilnback",
+   "Orbitusk",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   9,
+   12
+  ]
+ },
+ {
+  "name": "Bridges West grass",
+  "x": 300.0,
+  "y": 500.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Charsprout",
+   "Cindermole",
+   "Dunetrot",
+   "Hoistant",
+   "Kilnback",
+   "Liftant",
+   "Smeltpup"
+  ],
+  "grass": true,
+  "levels": [
+   10,
+   12
+  ]
+ },
+ {
+  "name": "Bridges East grass",
+  "x": 110.0,
+  "y": 490.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Dunetrot",
+   "Kilnback",
+   "Orbitusk",
+   "Pebblet",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   10,
+   12
+  ]
+ },
+ {
+  "name": "Shelf grass",
+  "x": 60.0,
+  "y": 210.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Dunetrot",
+   "Kilnback",
+   "Orbitusk",
+   "Pebblet",
+   "Smeltpup",
+   "Spindyn"
+  ],
+  "grass": true,
+  "levels": [
+   11,
+   13
+  ]
+ },
+ {
+  "name": "Shadow grass",
+  "x": 300.0,
+  "y": 236.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Dunetrot",
+   "Liftant",
+   "Magnub",
+   "Orbitusk",
+   "Shadebit",
+   "Squawktone",
+   "Umbrask"
+  ],
+  "grass": true,
+  "levels": [
+   11,
+   14
+  ]
+ },
+ {
+  "name": "Mines grass",
+  "x": 420.0,
+  "y": 248.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Ashpup",
+   "Bouldron",
+   "Cindermole",
+   "Drillit",
+   "Dunetrot",
+   "Kilnback",
+   "Orbitusk",
+   "Smeltpup"
+  ],
+  "grass": true,
+  "levels": [
+   11,
+   14
+  ]
+ }
+]

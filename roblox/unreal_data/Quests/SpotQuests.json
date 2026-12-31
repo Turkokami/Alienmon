@@ -1,0 +1,834 @@
+[
+ {
+  "id": "ne_s52",
+  "map": "L_Neonis",
+  "npc": "Dr. Imogen Vashti",
+  "require": "story.shard_neonis",
+  "ask": [
+   "Retune three city antennas to the crater pulse and we'll triangulate the source.",
+   "One on the Skyline Overlook, one on the mast behind Static's Broadcast House, and one up on Kit's rooftop."
+  ],
+  "progress": [
+   "The pulse is still smeared across half the sky. Keep tuning."
+  ],
+  "thanks": [
+   "Triangulated. The pulse comes from inside the crater... and from somewhere far beyond it."
+  ],
+  "after": [
+   "I keep listening. Every night it's a little louder."
+  ],
+  "spots": [
+   {
+    "label": "Retune the Overlook antenna",
+    "msg": "You retune the antenna to the crater pulse.",
+    "x": 75850.0,
+    "y": 21600.0,
+    "z": 4804.2
+   },
+   {
+    "label": "Retune the Broadcast House mast",
+    "msg": "You retune the antenna to the crater pulse. Static's mast whines, then settles.",
+    "x": 71600.0,
+    "y": 77000.0,
+    "z": 599.7
+   },
+   {
+    "label": "Retune the rooftop antenna",
+    "msg": "You retune the antenna to the crater pulse. The old dish beside it hums along.",
+    "x": 62300.0,
+    "y": 52100.0,
+    "z": 6000.0
+   }
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 2,
+   "name": "Harmonic Pods"
+  },
+  "dust": 0
+ },
+ {
+  "id": "ne_s53",
+  "map": "L_Neonis",
+  "npc": "Repair Coder Vi",
+  "require": "story.shard_neonis",
+  "ask": [
+   "A Helix shuttle just crashed in the Arcade District! Its cargo hold burst open, and now there are Glitchbugs everywhere.",
+   "They're scrambling every screen in the city. Can you round them up before the whole grid goes dark?",
+   "Start with the shuttle in the fenced yard, east of the Pixel Fountain."
+  ],
+  "progress": [
+   "Still more out there! Listen for the buzzing."
+  ],
+  "thanks": [
+   "That's the last of them! The grid is back up.",
+   "Huh. That last little one won't leave your side. I think it's picked you."
+  ],
+  "after": [
+   "Not a single glitch on the Giant Screen since. Well. Almost none."
+  ],
+  "spots": [
+   {
+    "label": "Search the crashed Helix shuttle",
+    "msg": "The shuttle's cargo hold is burst wide open. Something inside is buzzing. Four Glitchbugs zip off into the alleys!",
+    "x": 87750.0,
+    "y": 79500.0,
+    "z": 603.3,
+    "first": true
+   },
+   {
+    "label": "Scoop up the stray Glitchbug",
+    "msg": "You scoop up a stray Glitchbug!",
+    "x": 81200.0,
+    "y": 77200.0,
+    "z": 599.7,
+    "creature": "Glitchbug"
+   },
+   {
+    "label": "Scoop up the stray Glitchbug",
+    "msg": "You scoop up a stray Glitchbug!",
+    "x": 86800.0,
+    "y": 81200.0,
+    "z": 603.3,
+    "creature": "Glitchbug"
+   },
+   {
+    "label": "Scoop up the stray Glitchbug",
+    "msg": "You scoop up a stray Glitchbug!",
+    "x": 74400.0,
+    "y": 79200.0,
+    "z": 599.7,
+    "creature": "Glitchbug"
+   },
+   {
+    "label": "Scoop up the stray Glitchbug",
+    "msg": "You scoop up a stray Glitchbug!",
+    "x": 82200.0,
+    "y": 85800.0,
+    "z": 599.7,
+    "creature": "Glitchbug"
+   }
+  ],
+  "dust": 800,
+  "gift": {
+   "species": "Glitchbug",
+   "lv": 22
+  }
+ },
+ {
+  "id": "dx_s02",
+  "map": "L_DustaraV2",
+  "npc": "DX-4",
+  "require": "story.badge",
+  "ask": [
+   "BZZT. THREE OF MY BOLTS ROLLED OFF TOWARD THE TRADING POST.",
+   "ONE IN THE MARKET. ONE AT THE EAST END OF THE BRIDGE. ONE BY THE TRADING POST CRATES. RETRIEVE THEM?"
+  ],
+  "progress": [
+   "BOLTS RECOVERED: NOT ALL OF THEM. CONTINUE SEARCH."
+  ],
+  "thanks": [
+   "SYSTEMS AT ONE HUNDRED PERCENT. ACCEPT THIS STUN SPRAY, LINKER."
+  ],
+  "after": [
+   "FREQUENCY TYPE: STILL FRIENDLY."
+  ],
+  "spots": [
+   {
+    "x": 31200.0,
+    "y": 25800.0,
+    "z": 8002.0,
+    "label": "Pick up the brass bolt",
+    "msg": "Found one of DX-4's bolts!"
+   },
+   {
+    "x": 49000.0,
+    "y": 25800.0,
+    "z": 8002.0,
+    "label": "Pick up the brass bolt",
+    "msg": "Found one of DX-4's bolts!"
+   },
+   {
+    "x": 53800.0,
+    "y": 26600.0,
+    "z": 8002.0,
+    "label": "Pick up the brass bolt",
+    "msg": "Found one of DX-4's bolts!"
+   }
+  ],
+  "reward": {
+   "item": "stun",
+   "n": 2,
+   "name": "Stun Sprays"
+  },
+  "dust": 0
+ },
+ {
+  "id": "gy_s60",
+  "map": "L_Glyphos",
+  "npc": "Researcher Alba",
+  "require": "story.murals_read",
+  "ask": [
+   "You read the murals? Then help me with the stones. Make rubbings of the five Guardian Stones around this hollow.",
+   "Paper's in the satchel. Press, rub, don't sneeze. I think they're a map."
+  ],
+  "progress": [
+   "Five stones, five rubbings. The carvings only line up when you have all of them."
+  ],
+  "thanks": [
+   "Lay them side by side... there! It IS a map, of the Relay Towers! Eight of them, in a ring.",
+   "Dr. Vashti will want copies. So will Helix, I'm afraid. Here, for your trouble."
+  ],
+  "after": [
+   "Eight towers in a ring around the sun. Whoever carved this was drawing a fence. Or a lock."
+  ],
+  "spots": [
+   {
+    "label": "Take a rubbing of the Guardian Stone",
+    "msg": "You take a rubbing of the carved stone.",
+    "x": 74564.4,
+    "y": 66546.2,
+    "z": 1202.2
+   },
+   {
+    "label": "Take a rubbing of the Guardian Stone",
+    "msg": "You take a rubbing of the carved stone.",
+    "x": 77835.6,
+    "y": 66546.2,
+    "z": 1210.3
+   },
+   {
+    "label": "Take a rubbing of the Guardian Stone",
+    "msg": "You take a rubbing of the carved stone.",
+    "x": 74935.1,
+    "y": 69626.3,
+    "z": 1191.1
+   },
+   {
+    "label": "Take a rubbing of the Guardian Stone",
+    "msg": "You take a rubbing of the carved stone.",
+    "x": 78019.8,
+    "y": 69273.8,
+    "z": 1176.4
+   },
+   {
+    "label": "Take a rubbing of the Guardian Stone",
+    "msg": "You take a rubbing of the carved stone.",
+    "x": 79430.2,
+    "y": 70660.1,
+    "z": 1211.0
+   }
+  ],
+  "dust": 600
+ },
+ {
+  "id": "gy_s62",
+  "map": "L_Glyphos",
+  "npc": "Chime Pilgrim Sefa",
+  "require": "story.murals_read",
+  "ask": [
+   "The Great Doors only opened a crack for you. They say the doors sleep until the sun reaches the door crystal.",
+   "Turn the light mirrors, one on the second floor and two up here, so the sunbeam lands on the doors.",
+   "Then go and see what's at the very back of the Mural Hall. Nobody alive has."
+  ],
+  "progress": [
+   "The beam still falls short of the doors. Another mirror, maybe?"
+  ],
+  "thanks": [
+   "You saw it? The oldest mural... tiny crystal people waving goodbye to a sky full of seedpods.",
+   "The temple sang when you passed. I heard it all the way down here. Take this, Linker. It was left for whoever woke the doors."
+  ],
+  "after": [
+   "Every dawn now, a little bell somewhere in the temple rings once. Just once. Like a thank-you."
+  ],
+  "spots": [
+   {
+    "label": "Turn the light mirror",
+    "msg": "You turn the mirror. A beam of light jumps toward the great doors.",
+    "x": 77100.0,
+    "y": -109780.0,
+    "z": 0.0
+   },
+   {
+    "label": "Turn the light mirror",
+    "msg": "You turn the mirror. A beam of light jumps toward the great doors.",
+    "x": 81650.0,
+    "y": -110180.0,
+    "z": 0.0
+   },
+   {
+    "label": "Turn the light mirror",
+    "msg": "You turn the mirror. A beam of light jumps toward the great doors.",
+    "x": 82350.0,
+    "y": -110180.0,
+    "z": 0.0
+   },
+   {
+    "label": "Look at the oldest mural",
+    "msg": "Behind the back arch, the oldest mural of all: tiny crystal people waving goodbye to a sky full of seedpods. A whisper: ...you listened... thank you...",
+    "x": 86500.0,
+    "y": -110580.0,
+    "z": 0.0
+   }
+  ],
+  "reward": {
+   "item": "singularity",
+   "n": 1,
+   "name": "Singularity Pod"
+  },
+  "dust": 0
+ },
+ {
+  "id": "py_s70",
+  "map": "L_Pyros",
+  "npc": "Old Basalt",
+  "require": "story.shard_pyros",
+  "ask": [
+   "Down in the Depths, by the bottom of the old lift shaft, there's a lantern on a ledge. Mine. Lost it the day the cage broke.",
+   "If it's still burning, bring it up. I'd like to hang it back on the Lamp Wall."
+  ],
+  "progress": [
+   "The Depths are past B2. Mind the magma pool."
+  ],
+  "thanks": [
+   "Still burning. Forty years in the dark and still burning. Thank you, child.",
+   "Take these. Every Linker who goes down there should come back up."
+  ],
+  "after": [
+   "Two lamps on the wall now, side by side. Mine, and the hook I keep for Teo."
+  ],
+  "spots": [
+   {
+    "label": "Take the old brass lantern",
+    "msg": "You lift the brass lantern off the ledge. It's warm, and still glowing.",
+    "x": 75910.0,
+    "y": -110890.0,
+    "z": 0.0
+   }
+  ],
+  "reward": {
+   "item": "revive",
+   "n": 3,
+   "name": "Revive Sparks"
+  },
+  "dust": 0
+ },
+ {
+  "id": "py_s15",
+  "map": "L_Pyros",
+  "npc": "Mine Clerk Rho",
+  "require": "story.teo_cache_1",
+  "ask": [
+   "That blue crystal in the cliff by the mine mouth? Miners say it hums words some nights. Nobody's brave enough to listen."
+  ],
+  "progress": [
+   "It's the pale blue cluster in the west cliff. You can't miss it. It's the only thing here that isn't red."
+  ],
+  "thanks": [
+   "You heard it too? 'The mountain remembers the little ones.' That's what it said to me, once. I thought I'd dreamed it."
+  ],
+  "after": [
+   "The crystal's been quiet since. Like it said what it had to say."
+  ],
+  "spots": [
+   {
+    "label": "Listen to the Humming Crystal",
+    "msg": "The crystal hums. Under the hum, a soft voice: ...the mountain remembers the little ones... the song goes on...",
+    "x": 74350.0,
+    "y": 9000.0,
+    "z": 2867.3
+   }
+  ],
+  "dust": 500
+ },
+ {
+  "id": "gl_s80",
+  "map": "L_Glacia",
+  "npc": "Ingrid Vale",
+  "require": "story.shard_glacia",
+  "ask": [
+   "The aurora is acting strangely. Check it from three lookouts.",
+   "Aurora Watch Hill above the Igloo Quarter, the Aurora Overlook south of the Crossroads, and the snowfield past the Hidden Ice Grove."
+  ],
+  "progress": [
+   "Three lookouts. Note the colour and the pulse. Keep at it, Linker."
+  ],
+  "thanks": [
+   "It pulses with the crater signal. The whole system is listening.",
+   "Take these. And keep your eyes on the sky."
+  ],
+  "after": [
+   "Green, then gold, then green. Every forty breaths. I've started counting in my sleep."
+  ],
+  "spots": [
+   {
+    "label": "Watch the aurora",
+    "msg": "The aurora pulses green, then gold, in a slow steady beat, like something breathing.",
+    "x": 47250.0,
+    "y": 10750.0,
+    "z": 2364.1
+   },
+   {
+    "label": "Watch the aurora",
+    "msg": "Over the fjords the aurora bends toward the west, toward the Relay Tower's crystal.",
+    "x": 52750.0,
+    "y": 45583.3,
+    "z": 1599.7
+   },
+   {
+    "label": "Watch the aurora",
+    "msg": "Here it's brightest. For a moment the ribbons pulse in time with Zib's light.",
+    "x": 14250.0,
+    "y": 21750.0,
+    "z": 1999.8
+   }
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 2,
+   "name": "Harmonic Pods"
+  },
+  "dust": 0
+ },
+ {
+  "id": "gl_s81",
+  "map": "L_Glacia",
+  "npc": "Stranded Researcher Ulla",
+  "require": "story.shard_glacia",
+  "ask": [
+   "My Alienmon fainted in the cold. Do you have a Revive Spark?",
+   "It's just here, under the blanket by the dead heat lamp."
+  ],
+  "progress": [
+   "The cavern draughts are getting colder. Please hurry."
+  ],
+  "thanks": [
+   "You saved us both. Please, take these supplies."
+  ],
+  "after": [
+   "We're heading back to Frostmark as soon as the heat lamp's fixed. Never again without spare Sparks."
+  ],
+  "spots": [
+   {
+    "label": "Use a Revive Spark on the fainted Alienmon",
+    "msg": "The Spark crackles. Under the blanket, a small Snoblet blinks, sneezes, and wriggles free.",
+    "x": 36400.0,
+    "y": 12733.3,
+    "z": 2189.2
+   }
+  ],
+  "reward": {
+   "item": "megagel",
+   "n": 2,
+   "name": "Mega Gels"
+  },
+  "dust": 400
+ },
+ {
+  "id": "hx_s90",
+  "map": "L_HelixStation",
+  "npc": "Admin Bronn",
+  "require": "story.bronn_beaten",
+  "ask": [
+   "This whole wing is Project Unity: one of every species Helix has found, catalogued like museum pieces.",
+   "Open the cages and Thorne's collection is broken. Five consoles: two on the first floor, three upstairs."
+  ],
+  "progress": [
+   "Keep at it, Linker. You've got this."
+  ],
+  "thanks": [
+   "The freed Alienmon chirp their thanks. Several follow your transfer beam to your ship's storage.",
+   "Project Unity is broken. Helix's collection is gone. ...Good."
+  ],
+  "after": [
+   "Thorne's going to be furious. I'm going to enjoy that."
+  ],
+  "spots": [
+   {
+    "label": "Open the cage console",
+    "msg": "The console blinks green. Cage after cage hisses open; small Alienmon blink at the light and creep out.",
+    "x": 47000.0,
+    "y": -109880.0,
+    "z": 0.0
+   },
+   {
+    "label": "Open the cage console",
+    "msg": "Another bank of cages unlocks. A Splicelet presses its stitched nose against your boot, then scampers off.",
+    "x": 48200.0,
+    "y": -109880.0,
+    "z": 0.0
+   },
+   {
+    "label": "Open the cage console",
+    "msg": "A sticky note on the screen says ASK BRONN FOR THE CODE. Under it, in Bronn's handwriting: 0451. The cages open.",
+    "x": 52200.0,
+    "y": -111080.0,
+    "z": 0.0
+   },
+   {
+    "label": "Open the cage console",
+    "msg": "The screen says SEDATED, with a doodled sad face. You hold the button; the tanks drain and the sleepers stir.",
+    "x": 53000.0,
+    "y": -111080.0,
+    "z": 0.0
+   },
+   {
+    "label": "Open the cage console",
+    "msg": "The last console. Somewhere deep in the wing, every cage door unlocks at once. The whole wing chirps.",
+    "x": 53800.0,
+    "y": -111080.0,
+    "z": 0.0
+   }
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 3,
+   "name": "Harmonic Pods"
+  },
+  "dust": 1000,
+  "gift": {
+   "species": "Splicelet",
+   "lv": 33
+  }
+ },
+ {
+  "id": "hx_s91",
+  "map": "L_HelixStation",
+  "npc": "Strand",
+  "require": "story.bronn_beaten",
+  "ask": [
+   "The Nullbots guard Thorne's files. Beat three and the server unlocks.",
+   "They power up in front of the server racks. I'll run the override; you keep them busy."
+  ],
+  "progress": [
+   "Two more racks. They reboot fast, be quicker."
+  ],
+  "thanks": [
+   "Thorne's files... the Rift engine schematics. This proves everything.",
+   "And this one won't stop following you. Take it."
+  ],
+  "after": [
+   "I'm going to send these to every Relay Keeper in the system. Let them try to call this an acceptable loss."
+  ],
+  "spots": [
+   {
+    "label": "Override the Nullbot",
+    "msg": "A Nullbot's visor flares void-black and it lunges; your partner knocks it flat and Strand's override shuts it down.",
+    "x": 36340.0,
+    "y": -109700.0,
+    "z": 0.0
+   },
+   {
+    "label": "Override the Nullbot",
+    "msg": "The second Nullbot powers up, wobbles, and sits down with a sad beep as the override bites.",
+    "x": 36500.0,
+    "y": -109700.0,
+    "z": 0.0
+   },
+   {
+    "label": "Override the Nullbot",
+    "msg": "The last Nullbot powers down. Behind it, Thorne's file terminal unlocks with a soft chime.",
+    "x": 36660.0,
+    "y": -109700.0,
+    "z": 0.0
+   }
+  ],
+  "reward": {
+   "item": "singularity",
+   "n": 1,
+   "name": "Singularity core"
+  },
+  "dust": 0,
+  "gift": {
+   "species": "Nullbot",
+   "lv": 36
+  }
+ },
+ {
+  "id": "um_s92",
+  "map": "L_Umbra",
+  "npc": "Mortimer Kade",
+  "require": "story.kade_met",
+  "ask": [
+   "Light the four old lanterns. The Wailshades fear warm light.",
+   "They stand on the diagonals of the Waymoon circle at the Crossroads. They'll take a flame from you. They never took one from me."
+  ],
+  "progress": [
+   "Keep at it, Linker. You've got this."
+  ],
+  "thanks": [
+   "Gravewell glows amber again. The children come out to play."
+  ],
+  "after": [
+   "Hear that? Children laughing on the plaza. I'd forgotten what it sounds like."
+  ],
+  "spots": [
+   {
+    "label": "Light the dark lantern",
+    "msg": "You light the lantern. Warm light spills across the street.",
+    "light": "lantern_s92_1",
+    "x": 44533.3,
+    "y": 52533.3,
+    "z": 4000.0
+   },
+   {
+    "label": "Light the dark lantern",
+    "msg": "You light the lantern. Warm light spills across the street.",
+    "light": "lantern_s92_2",
+    "x": 45466.7,
+    "y": 52533.3,
+    "z": 4000.0
+   },
+   {
+    "label": "Light the dark lantern",
+    "msg": "You light the lantern. Warm light spills across the street.",
+    "light": "lantern_s92_3",
+    "x": 45466.7,
+    "y": 53466.7,
+    "z": 4000.0
+   },
+   {
+    "label": "Light the dark lantern",
+    "msg": "You light the lantern. Warm light spills across the street.",
+    "light": "lantern_s92_4",
+    "x": 44533.3,
+    "y": 53466.7,
+    "z": 4000.0
+   }
+  ],
+  "reward": {
+   "item": "revive",
+   "n": 2,
+   "name": "Revive Sparks"
+  },
+  "dust": 0
+ },
+ {
+  "id": "um_s93",
+  "map": "L_Umbra",
+  "npc": "Mortimer Kade",
+  "require": "story.lab_seen",
+  "ask": [
+   "My old notes are scattered around this lab. They prove Thorne knew the Devourer was real.",
+   "Three pages: under the fallen shelf, on the cot, and by the void window. Mind the window. It's cracked, and so is what's behind it."
+  ],
+  "progress": [
+   "Keep at it, Linker. You've got this."
+  ],
+  "thanks": [
+   "Now everyone will know the truth about Helix."
+  ],
+  "after": [
+   "I sent copies to every Relay Keeper I still trust. It's a short list. It's longer than it was."
+  ],
+  "spots": [
+   {
+    "label": "Look under the fallen shelf",
+    "msg": "A page pinned under the fallen shelf. Kade's Notes: 'Thorne knew. The engine does not open a door. It rings a bell, and something below is listening.'",
+    "x": 22990.0,
+    "y": -117600.0,
+    "z": 0.0
+   },
+   {
+    "label": "Check the cot",
+    "msg": "A page folded under the thin pillow, in a shaking hand: 'Test four. The orb turned toward the floor again. Thorne calls it a calibration fault. It is not a fault.'",
+    "x": 24690.0,
+    "y": -117300.0,
+    "z": 0.0
+   },
+   {
+    "label": "Look beside the void window",
+    "msg": "A page stuck to the cracked glass with old wax: 'Tune the key slot to the eighth tower and he needs the Shard. Leave it and the seal fails anyway. Either way, I built the lock.'",
+    "x": 24473.0,
+    "y": -118240.0,
+    "z": 0.0
+   }
+  ],
+  "dust": 800,
+  "flag": "kade_notes"
+ },
+ {
+  "id": "ap_s99",
+  "map": "L_ApexArray",
+  "npc": "Telescope Technician",
+  "require": "story.champ",
+  "ask": [
+   "Align the three nodes and we can see the Warp Gate from here.",
+   "One's on this stair terrace, one's at the east end of Telescope Ridge, one's on the Observatory Terrace balcony."
+  ],
+  "progress": [
+   "Keep at it, Linker. You've got this."
+  ],
+  "thanks": [
+   "Through the lens, the far Warp Gate flickers... like it's breathing."
+  ],
+  "after": [
+   "It's still breathing. I check every hour. I've stopped sleeping, but in a good way."
+  ],
+  "spots": [
+   {
+    "label": "Align the node",
+    "msg": "You turn the node until it clicks into line. Far up the stair, the great barrel answers with a hum.",
+    "x": 37600.0,
+    "y": 46800.0,
+    "z": 7750.0
+   },
+   {
+    "label": "Align the node",
+    "msg": "You turn the node until it clicks into line. All five ridge telescopes swing round to look the same way.",
+    "x": 71900.0,
+    "y": 78700.0,
+    "z": 6200.0
+   },
+   {
+    "label": "Align the node",
+    "msg": "You turn the node until it clicks into line. Through the little eyepiece a ring of light hangs in the dark, and then it blinks.",
+    "x": 50000.0,
+    "y": 22800.0,
+    "z": 9500.0
+   }
+  ],
+  "dust": 1500,
+  "flag": "gate_seen"
+ },
+ {
+  "id": "sr_s97",
+  "map": "L_StarfallRift",
+  "npc": "Teo Reyes",
+  "require": "story.rift",
+  "ask": [
+   "Each shell holds a memory of Ystra. Help me gather five.",
+   "They're all round this field, the ones with the gold glow. Put your hand on each and listen."
+  ],
+  "progress": [
+   "Any luck? They're shy. Hum a little. I'm serious."
+  ],
+  "thanks": [
+   "Lumivex can hear them singing. Thank you."
+  ],
+  "after": [
+   "I'm writing them all down. Somebody should have, the first time."
+  ],
+  "spots": [
+   {
+    "label": "Listen to the shell",
+    "msg": "Warm to the touch. For a moment you smell rain on a garden you have never seen.",
+    "x": 49400.0,
+    "y": 39400.0,
+    "z": 11573.7
+   },
+   {
+    "label": "Listen to the shell",
+    "msg": "Inside, very faint, someone is laughing in a language like bells.",
+    "x": 53600.0,
+    "y": 40200.0,
+    "z": 11659.8
+   },
+   {
+    "label": "Listen to the shell",
+    "msg": "A white tower over green terraces, and then only your own reflection.",
+    "x": 52800.0,
+    "y": 43600.0,
+    "z": 11509.9
+   },
+   {
+    "label": "Listen to the shell",
+    "msg": "Somebody is counting seeds, out loud, and losing count, and starting again.",
+    "x": 49200.0,
+    "y": 44600.0,
+    "z": 11385.1
+   },
+   {
+    "label": "Listen to the shell",
+    "msg": "A lullaby. The Spore Choir's song, sung by one tired voice.",
+    "x": 48200.0,
+    "y": 36600.0,
+    "z": 11788.9
+   }
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 5,
+   "name": "Harmonic Pods"
+  },
+  "dust": 0
+ },
+ {
+  "id": "sr_s98",
+  "map": "L_StarfallRift",
+  "npc": "Sola Reyes",
+  "require": "story.rift",
+  "ask": [
+   "Dad left his journal at his old camp. Can we find it together?",
+   "He used a crate for a desk. Of course he did."
+  ],
+  "progress": [
+   "The crate, by the tent. Go on, I'll... I'll be there in a second."
+  ],
+  "thanks": [
+   "\"Day one: the light is beautiful.\" ...Thanks for coming with me."
+  ],
+  "after": [
+   "I read him the last page. He went very quiet and then made tea. For three."
+  ],
+  "spots": [
+   {
+    "label": "Open the journal",
+    "msg": "The last page: \"The light at the bottom is singing. I think it knows my name. If Sola ever reads this - I didn't leave you. I went to find out why they came.\"",
+    "x": 59700.0,
+    "y": 50200.0,
+    "z": 11600.0
+   }
+  ],
+  "dust": 500,
+  "flag": "journal"
+ },
+ {
+  "id": "ys_s110",
+  "map": "L_Ystra",
+  "npc": "Memory Keeper",
+  "ask": [
+   "Ystran echo: ...gather our voices... so the Seedmother can hear...",
+   "Three of us never left the Crystal Ruins. Two sing in the Choir Chamber, one in the Library above. Put your hand on their crystals."
+  ],
+  "progress": [
+   "The voices are in the Ruins, beside the Sun Forge. Two below, one above. They are shy, but they want to come."
+  ],
+  "thanks": [
+   "The echoes merge into one clear song. Their song drifts across the bare land toward the Heartroot's crater."
+  ],
+  "after": [
+   "Listen at the window, when the wind is in the east. That is all of us, at last."
+  ],
+  "spots": [
+   {
+    "label": "Touch the echo crystal",
+    "msg": "A soft voice rises from the crystal and joins you. \"I taught the little ones their numbers.\"",
+    "x": 98880.0,
+    "y": -110950.0,
+    "z": 60.0
+   },
+   {
+    "label": "Touch the echo crystal",
+    "msg": "A soft voice rises from the crystal and joins you. \"I kept the lamps on Lantern Night.\"",
+    "x": 101120.0,
+    "y": -109250.0,
+    "z": 60.0
+   },
+   {
+    "label": "Touch the echo crystal",
+    "msg": "A soft voice rises from the crystal and joins you. \"I was going to be a painter. I still am.\"",
+    "x": 104700.0,
+    "y": -108950.0,
+    "z": 60.0
+   }
+  ],
+  "reward": {
+   "item": "maxrevive",
+   "n": 2,
+   "name": "Max Revives"
+  },
+  "dust": 2000,
+  "flag": "echoes"
+ }
+]

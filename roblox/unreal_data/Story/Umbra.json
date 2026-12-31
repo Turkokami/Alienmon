@@ -1,0 +1,995 @@
+{
+ "world": "Umbra",
+ "maps": [
+  "L_Umbra",
+  "L_FrontierV3"
+ ],
+ "firstStep": "um_call",
+ "resetForeign": true,
+ "doneStep": "um_done",
+ "claimSteps": [
+  "hx_done",
+  "ha_done"
+ ],
+ "firstStepOn": {
+  "L_Umbra": "um_arrive"
+ },
+ "mapEntry": {
+  "L_Umbra": "umbra.tunnel",
+  "L_FrontierV3": "frontier.tunnel.umbra"
+ },
+ "outside": "door.um.umtrial",
+ "doneBanner": "UMBRA - CHAPTER 14 COMPLETE",
+ "steps": [
+  "um_call",
+  "um_arrive",
+  "um_town",
+  "um_road",
+  "um_helix",
+  "um_tower",
+  "um_descent",
+  "um_sinkhole",
+  "um_lab",
+  "um_trial",
+  "um_keeper",
+  "um_kade",
+  "um_done"
+ ],
+ "triggers": {
+  "um_call": {
+   "kind": "point",
+   "radius": 900,
+   "scene": "call",
+   "map": "L_FrontierV3",
+   "x": 28000.0,
+   "y": 19800.0,
+   "z": 10999.6
+  },
+  "um_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_Umbra"
+  },
+  "um_town": {
+   "kind": "actor",
+   "actor": "Mortimer Kade",
+   "radius": 700,
+   "scene": "kadeMeet",
+   "map": "L_Umbra"
+  },
+  "um_road": {
+   "kind": "point",
+   "radius": 1000,
+   "scene": "farmer",
+   "map": "L_Umbra",
+   "x": 57800.0,
+   "y": 52000.0,
+   "z": 3799.9
+  },
+  "um_helix": {
+   "kind": "point",
+   "radius": 600,
+   "scene": "helixPast",
+   "need": [
+    "trainer.Story_HelixGuardVarro_8",
+    "trainer.Story_HelixGuardNyle_9"
+   ],
+   "map": "L_Umbra",
+   "x": 73600.0,
+   "y": 53200.0,
+   "z": 3891.0
+  },
+  "um_tower": {
+   "kind": "actor",
+   "actor": "Mortimer Kade",
+   "radius": 800,
+   "scene": "towerKade",
+   "map": "L_Umbra"
+  },
+  "um_descent": {
+   "kind": "point",
+   "radius": 700,
+   "scene": "sinkGate",
+   "map": "L_Umbra",
+   "x": 70500.0,
+   "y": 79400.0,
+   "z": 629.7
+  },
+  "um_sinkhole": {
+   "kind": "place",
+   "place": "umsink4",
+   "scene": "sink4",
+   "map": "L_Umbra"
+  },
+  "um_lab": {
+   "kind": "actor",
+   "actor": "Mortimer Kade",
+   "radius": 700,
+   "scene": "lab",
+   "place": "umlab",
+   "map": "L_Umbra"
+  },
+  "um_trial": {
+   "kind": "place",
+   "place": "umtrial",
+   "scene": "trial",
+   "map": "L_Umbra"
+  },
+  "um_keeper": {
+   "kind": "actor",
+   "actor": "Mortimer Kade",
+   "radius": 900,
+   "scene": "kadeChallenge",
+   "need": [
+    "trainer.Story_ApprenticeFenn_10",
+    "trainer.Story_ApprenticePip_11"
+   ],
+   "place": "umkeeper",
+   "map": "L_Umbra"
+  }
+ },
+ "scenes": {
+  "call": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 14,
+     "title": "Voices in the Dark"
+    },
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The violet glow in the Shadow Tunnel's mouth flickers, then gathers into a figure of blue light: a tall man in a long coat. On his chest, where a badge should be, there is only a pale, scratched square."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "Seven Shards, Linker. Come to my lab on Umbra before you win the eighth. There's something you need to see."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "That's Mortimer Kade. Thorne's old engineer. Everyone at Helix said he just... vanished."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The hologram fizzles out. Deep inside the tunnel, lanterns wake one after another, a line of amber running away into the dark."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Well. The tunnel's awake. I'm going to call that an invitation."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip."
+    }
+   ],
+   "next": {
+    "step": "um_arrive",
+    "objective": "Walk through the Shadow Tunnel to Umbra",
+    "flags": [
+     "kade_call"
+    ]
+   }
+  },
+  "arrive": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The tunnel ends under an arch of pale Ystran stone. Beyond it there is no day: a black sky with a slow violet swirl at its heart, and lanterns, hundreds of them, climbing the dark rock in warm amber lines."
+    },
+    {
+     "t": "line",
+     "who": "Traveller Hesk",
+     "text": "You made it through the Shadow Tunnel? Most folk turn back halfway. Gravewell's just north."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Umbra. No sun at all. Just... that. Stay near the lanterns, Rook. The dark here goes down a long way."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip... bip."
+    }
+   ],
+   "next": {
+    "step": "um_town",
+    "objective": "Climb the Crag Stair north to the Lantern Crossroads, then go west under the lantern arch into Gravewell",
+    "flags": []
+   }
+  },
+  "kadeMeet": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On the west side of the plaza, by a stone tower that leans like a tired man, the figure from the hologram waits in the flesh. His coat is patched at the elbows. The scratched square is real."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "You came. Good. I'm Kade. Mortimer Kade. I built things for Helix once. I'm not proud of most of them."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "The eighth Shard sleeps in the Gravewell Relay Tower, east past the farms. I'm its Keeper."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "But don't climb it yet. Read my schematics first. My old lab is at the bottom of the Sinkhole, and I can't make you understand up here."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The bottom of the... of course it is."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "Take the Lantern Steps north, cross the Rift Bridge, then follow the road south past the Overlook and down to the farms. I'll meet you at the tower."
+    }
+   ],
+   "next": {
+    "step": "um_road",
+    "objective": "Climb the Lantern Steps, cross the Rift Bridge to the Abyss Fork, then take the Overlook switchbacks down to the farms",
+    "flags": [
+     "kade_met"
+    ]
+   }
+  },
+  "farmer": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "Farmer Hollin",
+     "text": "Evening, traveller. Well. It's always evening."
+    },
+    {
+     "t": "line",
+     "who": "Farmer Hollin",
+     "text": "Mind the grey fence at the east end of the fields. Helix put it up last spring. Folk who go poking at it come back with no memory of the afternoon."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Helix. Here too. Of course."
+    }
+   ],
+   "next": {
+    "step": "um_helix",
+    "objective": "Get through the Helix compound east of the farms (its gate guards won't let you pass without a battle)",
+    "flags": [
+     "fence_warned"
+    ]
+   }
+  },
+  "helixPast": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Behind you the east gatehouse barrier clanks back down. The compound's floodlights hum, cold and white: the only light on Umbra that isn't amber."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "A Helix lab behind that blast door, and a dark glass tank full of swirling... nope. Later. Kade's waiting at the tower."
+    }
+   ],
+   "next": {
+    "step": "um_tower",
+    "objective": "Meet Kade on the forecourt of the Gravewell Relay Tower",
+    "flags": [
+     "helix_gate"
+    ]
+   }
+  },
+  "towerKade": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Relay Tower climbs out of the black rock, pale ribs under dark slate, lanterns on every buttress. Far above, a great amber ring turns around a crystal so dark it seems to drink the light."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "There she is. The Gravewell Relay Tower. The door stays shut until you've seen what I built."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "Read my schematics before you win the eighth. South over the Commons and the Mist Bridge, then down the rim to the Sinkhole Gate. Four floors down. My lab's at the bottom."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "I'll go ahead. I know the short way. Don't take it. It's mostly falling."
+    }
+   ],
+   "next": {
+    "step": "um_descent",
+    "objective": "Go south over the Gloom Commons and the Mist Bridge, then down the Rim Descent to the Sinkhole Gate",
+    "flags": []
+   }
+  },
+  "sinkGate": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The ledges end at a timbered tunnel mouth hung with two lanterns and an iron bell. Wind breathes out of it, cold, smelling of stone and something sweeter underneath."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The Sinkhole. Kade's lab is four floors down. One floor at a time, okay? And heal first. Please."
+    }
+   ],
+   "next": {
+    "step": "um_sinkhole",
+    "objective": "Go down through the Sinkhole, floor by floor, to B4",
+    "flags": []
+   }
+  },
+  "sink4": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The fourth floor opens around a well of perfect dark. No bottom, no echo: just a soft whispering, like many voices too far away to understand."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Across it stands a ruined building, its door buckled outward. A warm light burns in the doorway."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "That has to be the lab. Go around the rift, never across. That's what the pilgrim said. I'm taking her word for it."
+    }
+   ],
+   "next": {
+    "step": "um_lab",
+    "objective": "Go around the well and through the buckled door into Kade's Lab",
+    "flags": []
+   }
+  },
+  "lab": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Mortimer Kade spreads the Rift engine plans across the table."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "I scratched the logo off my coat the day I understood what it would wake."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "I built Thorne's Rift engine. Look at the key slot. It's tuned to one frequency."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "The eighth tower's resonance. The moment you win Shard 8, Thorne gets his key."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "But if you don't, the cracked seal fails on its own. There is no safe answer."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Kade waits. Win Shard 8, knowing it helps Thorne?"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "\"We go ahead, together,\" you say. Kit swallows hard, then nods. \"There's no other way. Go on.\""
+    },
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "Sola Reyes",
+     "text": "Then we do it together. And we stop him at the other end."
+    },
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "...All right. Gravewell Tower. I'll be waiting."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "My old notes are scattered around this lab, if you want the whole truth. Ask me before you go."
+    },
+    {
+     "t": "flag",
+     "id": "schematics"
+    }
+   ],
+   "next": {
+    "step": "um_trial",
+    "objective": "Climb back up to the Gravewell Relay Tower: its door is open now",
+    "flags": [
+     "lab_seen"
+    ]
+   }
+  },
+  "trial": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Inside the tower a hundred lanterns stand on stone pedestals, a winding path of light between pits that open straight onto the void."
+    },
+    {
+     "t": "line",
+     "who": "Tower Guard Merrow",
+     "text": "Keeper Kade waits upstairs. Beat his apprentices first; he only sees challengers who've earned it."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Two apprentices and somebody with a void meter. Stay on the lantern path, Rook. Those pits don't have a bottom either."
+    }
+   ],
+   "next": {
+    "step": "um_keeper",
+    "objective": "Beat apprentices Fenn and Pip on the Trial Floor, then ride the crystal lift up to Kade",
+    "flags": []
+   }
+  },
+  "kadeChallenge": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Keeper Room is a ring of amber light round the walls. Overhead the dark crystal turns slowly, and thin cracks in the floor's orbit inlay pulse in time with it."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "I built the engine that will open the Rift. The least I can do is make you strong enough to close it."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "Five of mine. No holding back. The dark doesn't."
+    }
+   ],
+   "next": {
+    "step": "um_kade",
+    "objective": "Battle Keeper Mortimer Kade in the Keeper Room",
+    "flags": []
+   }
+  },
+  "afterKade": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Horizar's orbit ring flickers and goes dark. Kade kneels and lays a hand on its back until it stops trembling."
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "Good. Good. You'll need every bit of that, where you're going."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "He lifts the eighth Signal Shard from the crystal's cradle and closes your hand around it."
+    },
+    {
+     "t": "flag",
+     "id": "shard_umbra"
+    },
+    {
+     "t": "give",
+     "item": "harmonic",
+     "n": 5
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 2700
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "All eight Shards ring at once. Zib rises into the air, and its big eye projects a soft, shimmering light."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "A woman's voice fills the room, warm and huge, and you know it before she says a word."
+    },
+    {
+     "t": "line",
+     "who": "Seedmother",
+     "text": "If you hear this, my scout found a true listener."
+    },
+    {
+     "t": "line",
+     "who": "Seedmother",
+     "text": "I am not gone. I am in every one of you, scattered so I may live."
+    },
+    {
+     "t": "line",
+     "who": "Seedmother",
+     "text": "Heal the one who hungers, my sibling who took in too much. Then bring my children home together, and I will grow again."
+    },
+    {
+     "t": "line",
+     "who": "Zib",
+     "text": "Bip..."
+    },
+    {
+     "t": "cam",
+     "id": "kade"
+    },
+    {
+     "t": "line",
+     "who": "Mortimer Kade",
+     "text": "Eight Shards. The towers will sing. Go to the crater before Thorne does."
+    },
+    {
+     "t": "banner",
+     "text": "UMBRA - CHAPTER 14 COMPLETE"
+    }
+   ],
+   "next": {
+    "step": "um_done",
+    "objective": "",
+    "flags": [
+     "keeper_umbra",
+     "seedmother_voice"
+    ]
+   }
+  }
+ },
+ "afterBattle": {
+  "Mortimer Kade": "afterKade"
+ },
+ "battleSteps": {
+  "um_kade": {
+   "who": "Mortimer Kade",
+   "team": "Banshriek:43|Wellmaw:43|Geodome:43|Dusklord:43|Horizar:45",
+   "prize": 2700,
+   "place": "umkeeper",
+   "loseStep": "um_keeper",
+   "loseToast": "Mortimer Kade: Back down, heal up, come back. The dark's patient. So am I.",
+   "objective": "Battle Keeper Mortimer Kade in the Keeper Room"
+  }
+ },
+ "actors": [
+  {
+   "name": "Mortimer Kade",
+   "model": "MortimerKade",
+   "steps": [
+    "um_call"
+   ],
+   "role": "talk",
+   "line": "Seven Shards, Linker. Come to my lab on Umbra before you win the eighth.",
+   "map": "L_FrontierV3",
+   "x": 28400.0,
+   "y": 18600.0,
+   "z": 10999.6,
+   "holo": 1
+  },
+  {
+   "name": "Mortimer Kade",
+   "model": "MortimerKade",
+   "steps": [
+    "um_arrive",
+    "um_town"
+   ],
+   "role": "talk",
+   "line": "Read my schematics first. Then we talk about towers.",
+   "map": "L_Umbra",
+   "x": 32500.0,
+   "y": 52700.0,
+   "z": 3999.8
+  },
+  {
+   "name": "Mortimer Kade",
+   "model": "MortimerKade",
+   "steps": [
+    "um_road",
+    "um_helix",
+    "um_tower"
+   ],
+   "role": "talk",
+   "line": "The tower can wait. The schematics can't.",
+   "map": "L_Umbra",
+   "x": 77900.0,
+   "y": 52100.0,
+   "z": 3999.8
+  },
+  {
+   "name": "Mortimer Kade",
+   "model": "MortimerKade",
+   "steps": [
+    "um_descent",
+    "um_sinkhole",
+    "um_lab",
+    "um_trial"
+   ],
+   "role": "talk",
+   "line": "Everything I built started on this table. Everything I regret, too.",
+   "map": "L_Umbra",
+   "x": 23530.0,
+   "y": -117410.0,
+   "z": 0.0
+  },
+  {
+   "name": "Mortimer Kade",
+   "model": "MortimerKade",
+   "steps": [
+    "um_keeper",
+    "um_kade",
+    "um_done"
+   ],
+   "role": "talk",
+   "line": "Come up, Linker. The ring's been waiting.",
+   "map": "L_Umbra",
+   "x": 51650.0,
+   "y": -118700.0,
+   "z": 0.0
+  },
+  {
+   "name": "Mortimer Kade",
+   "model": "MortimerKade",
+   "steps": [
+    "um_done"
+   ],
+   "role": "talk",
+   "line": "Eight Shards. Go to the crater before Thorne does.",
+   "map": "L_Umbra",
+   "x": 34700.0,
+   "y": 52300.0,
+   "z": 3999.8
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "um_arrive",
+    "um_town",
+    "um_road",
+    "um_helix",
+    "um_tower",
+    "um_descent",
+    "um_sinkhole",
+    "um_trial",
+    "um_keeper",
+    "um_kade",
+    "um_done"
+   ],
+   "role": "talk",
+   "line": "Dad worked with Kade, once. He said Kade was the only one at Helix who ever said no to Thorne. Out loud, anyway.",
+   "map": "L_Umbra",
+   "x": 33700.0,
+   "y": 51400.0,
+   "z": 3997.6
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "um_lab"
+   ],
+   "role": "talk",
+   "line": "We do this together, Rook. Whatever's on that table.",
+   "map": "L_Umbra",
+   "x": 23970.0,
+   "y": -117390.0,
+   "z": 0.0
+  },
+  {
+   "name": "Helix Guard Varro",
+   "model": "GruntStory",
+   "steps": [
+    "um_call",
+    "um_arrive",
+    "um_town",
+    "um_road",
+    "um_helix",
+    "um_tower",
+    "um_descent",
+    "um_sinkhole",
+    "um_lab",
+    "um_trial",
+    "um_keeper",
+    "um_kade",
+    "um_done"
+   ],
+   "role": "trainer",
+   "line": "Road's closed. Helix business. You can turn around, or you can lose and then turn around.",
+   "map": "L_Umbra",
+   "x": 63000.0,
+   "y": 52800.0,
+   "z": 3799.9,
+   "team": "Hexcoil:40|Ruinmech:40|Duskmite:41",
+   "prize": 2460
+  },
+  {
+   "name": "Helix Guard Nyle",
+   "model": "GruntStory",
+   "steps": [
+    "um_call",
+    "um_arrive",
+    "um_town",
+    "um_road",
+    "um_helix",
+    "um_tower",
+    "um_descent",
+    "um_sinkhole",
+    "um_lab",
+    "um_trial",
+    "um_keeper",
+    "um_kade",
+    "um_done"
+   ],
+   "role": "trainer",
+   "line": "Nobody passes the void condenser. Nobody. That includes you, kid.",
+   "map": "L_Umbra",
+   "x": 71200.0,
+   "y": 52800.0,
+   "z": 3800.4,
+   "team": "Wellspawn:40|Gloomhaunt:40|Hexcoil:41",
+   "prize": 2460
+  },
+  {
+   "name": "Apprentice Fenn",
+   "model": "Pupil",
+   "steps": [
+    "um_call",
+    "um_arrive",
+    "um_town",
+    "um_road",
+    "um_helix",
+    "um_tower",
+    "um_descent",
+    "um_sinkhole",
+    "um_lab",
+    "um_trial",
+    "um_keeper",
+    "um_kade",
+    "um_done"
+   ],
+   "role": "trainer",
+   "line": "Kade made me walk the lantern path blindfolded. You get to keep your eyes open. Lucky.",
+   "map": "L_Umbra",
+   "x": 47550.0,
+   "y": -117200.0,
+   "z": 0.0,
+   "team": "Gloomhaunt:42|Banshriek:42|Duskmite:43",
+   "prize": 2580
+  },
+  {
+   "name": "Apprentice Pip",
+   "model": "FossilBrushApprentice",
+   "steps": [
+    "um_call",
+    "um_arrive",
+    "um_town",
+    "um_road",
+    "um_helix",
+    "um_tower",
+    "um_descent",
+    "um_sinkhole",
+    "um_lab",
+    "um_trial",
+    "um_keeper",
+    "um_kade",
+    "um_done"
+   ],
+   "role": "trainer",
+   "line": "One step off the lanterns and the pit takes you. One wrong move and I do.",
+   "map": "L_Umbra",
+   "x": 48700.0,
+   "y": -118050.0,
+   "z": 0.0,
+   "team": "Geopip:42|Ruinmech:42|Geodome:43",
+   "prize": 2580
+  },
+  {
+   "name": "Void Researcher Sabine",
+   "model": "Researcher",
+   "steps": [
+    "um_call",
+    "um_arrive",
+    "um_town",
+    "um_road",
+    "um_helix",
+    "um_tower",
+    "um_descent",
+    "um_sinkhole",
+    "um_lab",
+    "um_trial",
+    "um_keeper",
+    "um_kade",
+    "um_done"
+   ],
+   "role": "trainer",
+   "line": "My readings say you'll lose. My readings have been wrong before. Once.",
+   "map": "L_Umbra",
+   "x": 48430.0,
+   "y": -117730.0,
+   "z": 0.0,
+   "team": "Wellmaw:43|Dusklord:44|Hexcoil:44",
+   "prize": 2640
+  },
+  {
+   "name": "Veiled Mourner",
+   "model": "Preserver",
+   "steps": [
+    "um_call",
+    "um_arrive",
+    "um_town",
+    "um_road",
+    "um_helix",
+    "um_tower",
+    "um_descent",
+    "um_sinkhole",
+    "um_lab",
+    "um_trial",
+    "um_keeper",
+    "um_kade"
+   ],
+   "role": "talk",
+   "line": "The mirror shows the ones we lost, if you hang a lantern for them. I hung three.",
+   "map": "L_Umbra",
+   "x": 11650.0,
+   "y": 53000.0,
+   "z": 4199.8
+  },
+  {
+   "name": "Veiled Mourner",
+   "model": "Preserver",
+   "steps": [
+    "um_done"
+   ],
+   "role": "talk",
+   "line": "The yew's lanterns burn a little brighter tonight. I think they heard the Shards ring.",
+   "map": "L_Umbra",
+   "x": 15000.0,
+   "y": 42400.0,
+   "z": 4249.8
+  },
+  {
+   "name": "Lantern Kid Tilly",
+   "model": "Kid",
+   "steps": [],
+   "role": "talk",
+   "line": "The lanterns on the crossroads are lit! Mum says we can stay out till the swirl turns!",
+   "map": "L_Umbra",
+   "x": 33300.0,
+   "y": 53900.0,
+   "z": 3999.8,
+   "showFlag": "quest.um_s92"
+  },
+  {
+   "name": "Lantern Kid Bram",
+   "model": "SheepishKid",
+   "steps": [],
+   "role": "talk",
+   "line": "Tag! You're it! ...You have to chase me now. That's how it works.",
+   "map": "L_Umbra",
+   "x": 23700.0,
+   "y": 52200.0,
+   "z": 3999.8,
+   "showFlag": "quest.um_s92"
+  }
+ ],
+ "creatures": [],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_Umbra"
+  },
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_FrontierV3"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "kade": "Mortimer Kade",
+  "sola": "Sola Reyes",
+  "kit": "Kit",
+  "zib": ""
+ },
+ "objectives": {
+  "um_arrive": "Walk through the Shadow Tunnel to Umbra",
+  "um_town": "Climb the Crag Stair north to the Lantern Crossroads, then go west under the lantern arch into Gravewell",
+  "um_road": "Climb the Lantern Steps, cross the Rift Bridge to the Abyss Fork, then take the Overlook switchbacks down to the farms",
+  "um_helix": "Get through the Helix compound east of the farms (its gate guards won't let you pass without a battle)",
+  "um_tower": "Meet Kade on the forecourt of the Gravewell Relay Tower",
+  "um_descent": "Go south over the Gloom Commons and the Mist Bridge, then down the Rim Descent to the Sinkhole Gate",
+  "um_sinkhole": "Go down through the Sinkhole, floor by floor, to B4",
+  "um_lab": "Go around the well and through the buckled door into Kade's Lab",
+  "um_trial": "Climb back up to the Gravewell Relay Tower: its door is open now",
+  "um_keeper": "Beat apprentices Fenn and Pip on the Trial Floor, then ride the crystal lift up to Kade",
+  "um_kade": "Battle Keeper Mortimer Kade in the Keeper Room",
+  "um_done": ""
+ },
+ "doneObjective": "Umbra's story is complete: all eight Signal Shards are yours. Explore: the Wailing Cave, the Lantern Pit, the Old Mine Gallery, the Umbra Helix Lab; Kade has work for you (Lantern Lighting, Kade's Notes) and the farmer at Farmstead Edge wants a Wellspawn"
+}

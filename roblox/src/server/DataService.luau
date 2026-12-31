@@ -5,14 +5,17 @@ local DataStoreService = game:GetService("DataStoreService")
 local Items = require(game:GetService("ReplicatedStorage").Shared.Data.Items)
 
 local DataService = {}
-local SAVE_VERSION = 1
+-- v2 (2026-12-31): Unreal rules: new roster, moves and PP. Older saves start over (the game is still in testing).
+local SAVE_VERSION = 2
 local store = nil
 pcall(function() store = DataStoreService:GetDataStore("AlienmonSave_v1") end)
 
 local sessions = {}
 
 local function blank()
-	return {v = SAVE_VERSION, party = {}, box = {}, pods = {stasis = 10, harmonic = 5, singularity = 2}, items = table.clone(Items.START), dust = 200, seen = {}, caught = {}, starter = nil, shards = 0, jam = 0}
+	-- Unreal NewGame / EnsureStarterTeam: 200 Stardust; the new Linker's kit (5 Stasis, 1 Harmonic, 3 Med Gel, 1 Revive Spark, 2 Cure Spray)
+	-- comes with the first partner
+	return {v = SAVE_VERSION, party = {}, box = {}, pods = {stasis = 0, harmonic = 0, singularity = 0}, items = {}, dust = 200, seen = {}, caught = {}, starter = nil, shards = 0, jam = 0}
 end
 
 local function withRetry(fn)
@@ -56,6 +59,13 @@ function DataService.release(player)
 	sessions[player] = nil
 end
 
+-- the first partner arrives with a new Linker's kit (added on top, so nothing bought before is lost)
+function DataService.starterKit(player)
+	local d = sessions[player]
+	d.pods.stasis = (d.pods.stasis or 0) + 5; d.pods.harmonic = (d.pods.harmonic or 0) + 1
+	for k, n in pairs(Items.START) do d.items[k] = (d.items[k] or 0) + n end
+end
+
 function DataService.addMon(player, mon)
 	local d = sessions[player]
 	d.caught[mon.species] = true
@@ -69,7 +79,7 @@ function DataService.healAll(player)
 	local Growth = require(game:GetService("ReplicatedStorage").Shared.Growth)
 	local d = sessions[player]
 	for _, list in ipairs({d.party, d.box}) do
-		for _, m in ipairs(list) do m.hp = Growth.stat(m, 1); m.status = nil end
+		for _, m in ipairs(list) do m.hp = Growth.stat(m, 1); m.status = nil; Growth.refillPP(m) end
 	end
 	if (d.pods.stasis or 0) + (d.pods.harmonic or 0) + (d.pods.singularity or 0) == 0 and d.dust < 20 then d.pods.stasis = 5 end
 end

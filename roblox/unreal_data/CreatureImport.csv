@@ -1,0 +1,530 @@
+---,Species,BodyPlan,Fbx,HeightCm,Notes
+Ashpup,Ashpup,Creature,SourceArt/Creatures/Ashpup/SK_Ashpup.fbx,55,"battle rig (lo_gearhound body, legs walk); our own fire pup (was Quadruped rig)"
+Rook,Rook,Humanoid,SourceArt/Characters/Rook/SK_Rook.fbx,165,Protagonist age 16; Tripo H3.1 HD + UniRig fingers
+RookGame,RookGame,RookGame,SourceArt/Characters/Rook/Squatch/SK_RookGame.fbx,165,Squatch Rook v23 on the live web-game skeleton + 35 clips (retarget source only)
+Cactling,Cactling,Creature,SourceArt/Creatures/Cactling/SK_Cactling.fbx,35,"battle rig (n3_cactling, legs walk); mon_models"
+Sporix,Sporix,Creature,SourceArt/Creatures/Sporix/SK_Sporix.fbx,39.9,"battle rig (lo_sporix, legs walk); embedded"
+Gloopa,Gloopa,Creature,SourceArt/Creatures/Gloopa/SK_Gloopa.fbx,40.3,"battle rig (lo_gloopa, blob walk); embedded"
+Chirpod,Chirpod,Creature,SourceArt/Creatures/Chirpod/SK_Chirpod.fbx,42,"battle rig (lo_chirpod, legs walk); embedded"
+Blinkit,Blinkit,Creature,SourceArt/Creatures/Blinkit/SK_Blinkit.fbx,42.2,"battle rig (lo_blinkit, blob walk); embedded"
+Pebblet,Pebblet,Creature,SourceArt/Creatures/Pebblet/SK_Pebblet.fbx,40.1,"battle rig (lo_pebblet, blob walk); embedded"
+Mycora,Mycora,Creature,SourceArt/Creatures/Mycora/SK_Mycora.fbx,70.6,"battle rig (lo_mycora, legs walk); embedded"
+Dreamcap,Dreamcap,Creature,SourceArt/Creatures/Dreamcap/SK_Dreamcap.fbx,110,"battle rig (lo_dreamcap, legs walk); embedded"
+Abyssor,Abyssor,Creature,SourceArt/Creatures/Abyssor/SK_Abyssor.fbx,195.0,"battle rig (n4_abyssor, serpent walk); embedded"
+Bogeel,Bogeel,Creature,SourceArt/Creatures/Bogeel/SK_Bogeel.fbx,82.4,"battle rig (n4_bogeel, serpent walk); embedded"
+Cocoonix,Cocoonix,Creature,SourceArt/Creatures/Cocoonix/SK_Cocoonix.fbx,90,"battle rig (n4_cocoonix, blob walk); embedded"
+Drippit,Drippit,Creature,SourceArt/Creatures/Drippit/SK_Drippit.fbx,60,"battle rig (n4_drippit, legs walk); embedded"
+Gloomtoad,Gloomtoad,Creature,SourceArt/Creatures/Gloomtoad/SK_Gloomtoad.fbx,55.1,"battle rig (n4_gloomtoad, legs walk); embedded"
+Glowcroak,Glowcroak,Creature,SourceArt/Creatures/Glowcroak/SK_Glowcroak.fbx,71.8,"battle rig (n4_glowcroak, blob walk); embedded"
+Gnatcloud,Gnatcloud,Creature,SourceArt/Creatures/Gnatcloud/SK_Gnatcloud.fbx,84.9,"battle rig (n4_gnatcloud, fly walk); embedded"
+Gnatlet,Gnatlet,Creature,SourceArt/Creatures/Gnatlet/SK_Gnatlet.fbx,42.4,"battle rig (n4_gnatlet, fly walk); embedded"
+Lianarch,Lianarch,Creature,SourceArt/Creatures/Lianarch/SK_Lianarch.fbx,110.5,"battle rig (n4_lianarch, legs walk); embedded"
+Lilypod,Lilypod,Creature,SourceArt/Creatures/Lilypod/SK_Lilypod.fbx,25,"battle rig (n4_lilypod, legs walk); embedded"
+Lotudrake,Lotudrake,Creature,SourceArt/Creatures/Lotudrake/SK_Lotudrake.fbx,85.3,"battle rig (n4_lotudrake, legs walk); embedded"
+Lumislug,Lumislug,Creature,SourceArt/Creatures/Lumislug/SK_Lumislug.fbx,34.1,"battle rig (n4_lumislug, serpent walk); embedded"
+Lunaweaver,Lunaweaver,Creature,SourceArt/Creatures/Lunaweaver/SK_Lunaweaver.fbx,65,"battle rig (n4_lunaweaver, fly walk); embedded"
+Miasmoth,Miasmoth,Creature,SourceArt/Creatures/Miasmoth/SK_Miasmoth.fbx,45,"battle rig (n4_miasmoth, fly walk); embedded"
+Moodshroom,Moodshroom,Creature,SourceArt/Creatures/Moodshroom/SK_Moodshroom.fbx,27.5,"battle rig (n4_moodshroom, legs walk); embedded"
+Mossback,Mossback,Creature,SourceArt/Creatures/Mossback/SK_Mossback.fbx,75.7,"battle rig (n4_mossback, legs walk); embedded"
+Murkling,Murkling,Creature,SourceArt/Creatures/Murkling/SK_Murkling.fbx,79.4,"battle rig (n4_murkling, blob walk); embedded"
+Murkwraith,Murkwraith,Creature,SourceArt/Creatures/Murkwraith/SK_Murkwraith.fbx,105.0,"battle rig (n4_murkwraith, blob walk); embedded"
+Neonmire,Neonmire,Creature,SourceArt/Creatures/Neonmire/SK_Neonmire.fbx,74.7,"battle rig (n4_neonmire, legs walk); embedded"
+Oozel,Oozel,Creature,SourceArt/Creatures/Oozel/SK_Oozel.fbx,45.6,"battle rig (n4_oozel, blob walk); embedded"
+Puffspore,Puffspore,Creature,SourceArt/Creatures/Puffspore/SK_Puffspore.fbx,50,"battle rig (n4_puffspore, legs walk); embedded"
+Rotbloom,Rotbloom,Creature,SourceArt/Creatures/Rotbloom/SK_Rotbloom.fbx,98,"battle rig (n4_rotbloom, blob walk); embedded"
+Silkpup,Silkpup,Creature,SourceArt/Creatures/Silkpup/SK_Silkpup.fbx,32,"battle rig (n4_silkpup, serpent walk); embedded"
+Sludgeviper,Sludgeviper,Creature,SourceArt/Creatures/Sludgeviper/SK_Sludgeviper.fbx,136,"battle rig (n4_sludgeviper, serpent walk); embedded"
+Stingmire,Stingmire,Creature,SourceArt/Creatures/Stingmire/SK_Stingmire.fbx,30,"battle rig (n4_stingmire, fly walk); embedded"
+Venomarch,Venomarch,Creature,SourceArt/Creatures/Venomarch/SK_Venomarch.fbx,77.3,"battle rig (n4_venomarch, legs walk); embedded"
+Vinewisp,Vinewisp,Creature,SourceArt/Creatures/Vinewisp/SK_Vinewisp.fbx,57.3,"battle rig (n4_vinewisp, blob walk); embedded"
+Tidaloid,Tidaloid,Creature,SourceArt/Creatures/Tidaloid/SK_Tidaloid.fbx,160,"battle rig (n5_tidaloid, blob walk); mon_models"
+Plazmet,Plazmet,Creature,SourceArt/Creatures/Plazmet/SK_Plazmet.fbx,86.1,"battle rig (n5_plazmet, blob walk); mon_models"
+Skitterdrone,Skitterdrone,Creature,SourceArt/Creatures/Skitterdrone/SK_Skitterdrone.fbx,90,"battle rig (n5_skitterdrone, fly walk); mon_models"
+Dunetrot,Dunetrot,Creature,SourceArt/Creatures/Dunetrot/SK_Dunetrot.fbx,50.1,"battle rig (lo_dunetrot, legs walk); mon_models"
+Fizzle,Fizzle,Creature,SourceArt/Creatures/Fizzle/SK_Fizzle.fbx,45,"battle rig (lo_fizzle, legs walk); mon_models"
+Fizzlord,Fizzlord,Creature,SourceArt/Creatures/Fizzlord/SK_Fizzlord.fbx,79.4,"battle rig (lo_fizzlord, legs walk); mon_models"
+Skitterbit,Skitterbit,Creature,SourceArt/Creatures/Skitterbit/SK_Skitterbit.fbx,17.5,"battle rig (lo_skitterbit, legs walk); mon_models"
+Hivemaw,Hivemaw,Creature,SourceArt/Creatures/Hivemaw/SK_Hivemaw.fbx,99.0,"battle rig (lo_hivemaw, legs walk); mon_models"
+Liftant,Liftant,Creature,SourceArt/Creatures/Liftant/SK_Liftant.fbx,22.5,"battle rig (lo_liftant, legs walk); mon_models"
+Spindyn,Spindyn,Creature,SourceArt/Creatures/Spindyn/SK_Spindyn.fbx,56.4,"battle rig (lo_spindyn, blob walk); mon_models"
+Tiktrill,Tiktrill,Creature,SourceArt/Creatures/Tiktrill/SK_Tiktrill.fbx,20,"battle rig (lo_tiktrill, legs walk); mon_models"
+Cogglet,Cogglet,Creature,SourceArt/Creatures/Cogglet/SK_Cogglet.fbx,50,"battle rig (lo_cogglet, blob walk); mon_models"
+Gleamgrub,Gleamgrub,Creature,SourceArt/Creatures/Gleamgrub/SK_Gleamgrub.fbx,29.9,"battle rig (lo_gleamgrub, serpent walk); mon_models"
+Girderon,Girderon,Creature,SourceArt/Creatures/Girderon/SK_Girderon.fbx,48.3,"battle rig (lo_girderon, legs walk); mon_models"
+Anvilox,Anvilox,Creature,SourceArt/Creatures/Anvilox/SK_Anvilox.fbx,111.5,"battle rig (lo_anvilox, legs walk); mon_models"
+Magnub,Magnub,Creature,SourceArt/Creatures/Magnub/SK_Magnub.fbx,51.3,"battle rig (lo_magnub, blob walk); mon_models"
+Coilet,Coilet,Creature,SourceArt/Creatures/Coilet/SK_Coilet.fbx,47.9,"battle rig (lo_coilet, legs walk); mon_models"
+Coilossus,Coilossus,Creature,SourceArt/Creatures/Coilossus/SK_Coilossus.fbx,113.1,"battle rig (lo_coilossus, legs walk); mon_models"
+Gearhound,Gearhound,Creature,SourceArt/Creatures/Gearhound/SK_Gearhound.fbx,66,"battle rig (lo_gearhound, legs walk); mon_models"
+Gongorr,Gongorr,Creature,SourceArt/Creatures/Gongorr/SK_Gongorr.fbx,110.7,"battle rig (lo_gongorr, legs walk); mon_models"
+Forgemaul,Forgemaul,Creature,SourceArt/Creatures/Forgemaul/SK_Forgemaul.fbx,155.3,"battle rig (lo_forgemaul, legs walk); mon_models"
+Plazmo,Plazmo,Creature,SourceArt/Creatures/Plazmo/SK_Plazmo.fbx,80.0,"battle rig (Plazmet blob plan, blob walk); Squatch rnd_17ee44b393174ee2 Plazmo game model"
+BasaltStormSentinel,BasaltStormSentinel,NPC,SourceArt/Characters/NPCs/BasaltStormSentinel/SK_BasaltStormSentinel.fbx,180.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Bram,Bram,NPC,SourceArt/Characters/NPCs/Bram/SK_Bram.fbx,178.0,Dustara NPC (web d010_bram)
+BrassCoolingFanMaker,BrassCoolingFanMaker,NPC,SourceArt/Characters/NPCs/BrassCoolingFanMaker/SK_BrassCoolingFanMaker.fbx,170.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+CactusNectarVendor,CactusNectarVendor,NPC,SourceArt/Characters/NPCs/CactusNectarVendor/SK_CactusNectarVendor.fbx,160.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+CamelBugGroomer,CamelBugGroomer,NPC,SourceArt/Characters/NPCs/CamelBugGroomer/SK_CamelBugGroomer.fbx,174.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+CanyonCourier,CanyonCourier,NPC,SourceArt/Characters/NPCs/CanyonCourier/SK_CanyonCourier.fbx,165.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+ClayCisternMason,ClayCisternMason,NPC,SourceArt/Characters/NPCs/ClayCisternMason/SK_ClayCisternMason.fbx,176.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+CopperWashbasinMaker,CopperWashbasinMaker,NPC,SourceArt/Characters/NPCs/CopperWashbasinMaker/SK_CopperWashbasinMaker.fbx,172.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+CraterStargazer,CraterStargazer,NPC,SourceArt/Characters/NPCs/CraterStargazer/SK_CraterStargazer.fbx,170.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DeepWellDiver,DeepWellDiver,NPC,SourceArt/Characters/NPCs/DeepWellDiver/SK_DeepWellDiver.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DesertElder,DesertElder,NPC,SourceArt/Characters/NPCs/DesertElder/SK_DesertElder.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DesertKiteChild,DesertKiteChild,NPC,SourceArt/Characters/NPCs/DesertKiteChild/SK_DesertKiteChild.fbx,130.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DrImogenVashti,DrImogenVashti,NPC,SourceArt/Characters/NPCs/DrImogenVashti/SK_DrImogenVashti.fbx,175.0,Dustara NPC (web d004_dr_imogen_vashti)
+DriedFlowerPerfumer,DriedFlowerPerfumer,NPC,SourceArt/Characters/NPCs/DriedFlowerPerfumer/SK_DriedFlowerPerfumer.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DuneFarmer,DuneFarmer,NPC,SourceArt/Characters/NPCs/DuneFarmer/SK_DuneFarmer.fbx,178.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DuneFlutePupil,DuneFlutePupil,NPC,SourceArt/Characters/NPCs/DuneFlutePupil/SK_DuneFlutePupil.fbx,130.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DuneHerder,DuneHerder,NPC,SourceArt/Characters/NPCs/DuneHerder/SK_DuneHerder.fbx,170.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DuneSeedCustodian,DuneSeedCustodian,NPC,SourceArt/Characters/NPCs/DuneSeedCustodian/SK_DuneSeedCustodian.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+DustBellRinger,DustBellRinger,NPC,SourceArt/Characters/NPCs/DustBellRinger/SK_DustBellRinger.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Dx4,Dx4,NPC,SourceArt/Characters/NPCs/Dx4/SK_Dx4.fbx,195.0,Dustara NPC (web d005_dx_4)
+FennaStory,FennaStory,NPC,SourceArt/Characters/NPCs/FennaStory/SK_FennaStory.fbx,160.0,Dustara NPC (web n2_story_fenna)
+FossilBrushApprentice,FossilBrushApprentice,NPC,SourceArt/Characters/NPCs/FossilBrushApprentice/SK_FossilBrushApprentice.fbx,150.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+GlassDunePathfinder,GlassDunePathfinder,NPC,SourceArt/Characters/NPCs/GlassDunePathfinder/SK_GlassDunePathfinder.fbx,165.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+HeatShieldCaravanEscort,HeatShieldCaravanEscort,NPC,SourceArt/Characters/NPCs/HeatShieldCaravanEscort/SK_HeatShieldCaravanEscort.fbx,170.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+KitStory,KitStory,NPC,SourceArt/Characters/NPCs/KitStory/SK_KitStory.fbx,145.0,Dustara NPC (web n2_story_kit)
+MesaMechanic,MesaMechanic,NPC,SourceArt/Characters/NPCs/MesaMechanic/SK_MesaMechanic.fbx,172.0,Dustara NPC (web d021_mesa_mechanic)
+MirageSurveyor,MirageSurveyor,NPC,SourceArt/Characters/NPCs/MirageSurveyor/SK_MirageSurveyor.fbx,170.0,Dustara NPC (web d034_mirage_surveyor)
+Mom,Mom,NPC,SourceArt/Characters/NPCs/Mom/SK_Mom.fbx,168.0,Dustara NPC (web d003_mom)
+MrAbernathy,MrAbernathy,NPC,SourceArt/Characters/NPCs/MrAbernathy/SK_MrAbernathy.fbx,170.0,Dustara NPC (web d009_mr_abernathy)
+OasisOrchardTender,OasisOrchardTender,NPC,SourceArt/Characters/NPCs/OasisOrchardTender/SK_OasisOrchardTender.fbx,162.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+ObsidianBeadCutter,ObsidianBeadCutter,NPC,SourceArt/Characters/NPCs/ObsidianBeadCutter/SK_ObsidianBeadCutter.fbx,170.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+OldDusty,OldDusty,NPC,SourceArt/Characters/NPCs/OldDusty/SK_OldDusty.fbx,172.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Referee,Referee,NPC,SourceArt/Characters/NPCs/Referee/SK_Referee.fbx,175.0,Dustara NPC (web d012_referee)
+RockGirl,RockGirl,NPC,SourceArt/Characters/NPCs/RockGirl/SK_RockGirl.fbx,130.0,Dustara NPC (web d011_rock_girl)
+SaltBreadCartPusher,SaltBreadCartPusher,NPC,SourceArt/Characters/NPCs/SaltBreadCartPusher/SK_SaltBreadCartPusher.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SaltFlatRunner,SaltFlatRunner,NPC,SourceArt/Characters/NPCs/SaltFlatRunner/SK_SaltFlatRunner.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SaltstormShelterBuilder,SaltstormShelterBuilder,NPC,SourceArt/Characters/NPCs/SaltstormShelterBuilder/SK_SaltstormShelterBuilder.fbx,180.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SandRanger,SandRanger,NPC,SourceArt/Characters/NPCs/SandRanger/SK_SandRanger.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SandSailMechanic,SandSailMechanic,NPC,SourceArt/Characters/NPCs/SandSailMechanic/SK_SandSailMechanic.fbx,170.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SeedpodHunter,SeedpodHunter,NPC,SourceArt/Characters/NPCs/SeedpodHunter/SK_SeedpodHunter.fbx,165.0,Dustara NPC (web d020_seedpod_hunter)
+SheepishKid,SheepishKid,NPC,SourceArt/Characters/NPCs/SheepishKid/SK_SheepishKid.fbx,125.0,Dustara NPC (web d014_sheepish_kid)
+SnackTrader,SnackTrader,NPC,SourceArt/Characters/NPCs/SnackTrader/SK_SnackTrader.fbx,170.0,Dustara NPC (web d013_snack_trader)
+SolaReyes,SolaReyes,NPC,SourceArt/Characters/NPCs/SolaReyes/SK_SolaReyes.fbx,162.0,Dustara NPC (web d002_sola_reyes)
+SolarOvenCook,SolarOvenCook,NPC,SourceArt/Characters/NPCs/SolarOvenCook/SK_SolarOvenCook.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SteamCoastNavigator,SteamCoastNavigator,NPC,SourceArt/Characters/NPCs/SteamCoastNavigator/SK_SteamCoastNavigator.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SunshadeWeaver,SunshadeWeaver,NPC,SourceArt/Characters/NPCs/SunshadeWeaver/SK_SunshadeWeaver.fbx,166.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+TerracottaTilePainter,TerracottaTilePainter,NPC,SourceArt/Characters/NPCs/TerracottaTilePainter/SK_TerracottaTilePainter.fbx,172.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+WaterTokenClerk,WaterTokenClerk,NPC,SourceArt/Characters/NPCs/WaterTokenClerk/SK_WaterTokenClerk.fbx,174.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+WindmillTender,WindmillTender,NPC,SourceArt/Characters/NPCs/WindmillTender/SK_WindmillTender.fbx,166.0,Dustara NPC (web d044_windmill_tender)
+NanaWren,NanaWren,NPC,SourceArt/Characters/NPCs/NanaWren/SK_NanaWren.fbx,170.0,web NPC model d006_nana_wren
+TeoReyes,TeoReyes,NPC,SourceArt/Characters/NPCs/TeoReyes/SK_TeoReyes.fbx,170.0,web NPC model d008_teo_reyes
+SpiceVendor,SpiceVendor,NPC,SourceArt/Characters/NPCs/SpiceVendor/SK_SpiceVendor.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+CaravanNegotiator,CaravanNegotiator,NPC,SourceArt/Characters/NPCs/CaravanNegotiator/SK_CaravanNegotiator.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SandGlassStoryteller,SandGlassStoryteller,NPC,SourceArt/Characters/NPCs/SandGlassStoryteller/SK_SandGlassStoryteller.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SunDiscProcessionLeader,SunDiscProcessionLeader,NPC,SourceArt/Characters/NPCs/SunDiscProcessionLeader/SK_SunDiscProcessionLeader.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+ScorpionShellPacker,ScorpionShellPacker,NPC,SourceArt/Characters/NPCs/ScorpionShellPacker/SK_ScorpionShellPacker.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+AshwindPilgrim,AshwindPilgrim,NPC,SourceArt/Characters/NPCs/AshwindPilgrim/SK_AshwindPilgrim.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+SunwellRescueClimber,SunwellRescueClimber,NPC,SourceArt/Characters/NPCs/SunwellRescueClimber/SK_SunwellRescueClimber.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+HankBriggs,HankBriggs,NPC,SourceArt/Characters/NPCs/HankBriggs/SK_HankBriggs.fbx,170.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Baker,Baker,NPC,SourceArt/Characters/NPCs/Baker/SK_Baker.fbx,168.0,web NPC model n2_baker
+Basket,Basket,NPC,SourceArt/Characters/NPCs/Basket/SK_Basket.fbx,172.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Caretaker,Caretaker,NPC,SourceArt/Characters/NPCs/Caretaker/SK_Caretaker.fbx,172.0,web NPC model n2_caretaker
+Cartographer,Cartographer,NPC,SourceArt/Characters/NPCs/Cartographer/SK_Cartographer.fbx,172.0,web NPC model n2_cartographer
+Coach,Coach,NPC,SourceArt/Characters/NPCs/Coach/SK_Coach.fbx,185.0,web NPC model n2_coach
+Courier,Courier,NPC,SourceArt/Characters/NPCs/Courier/SK_Courier.fbx,175.0,web NPC model n2_courier
+Dancer,Dancer,NPC,SourceArt/Characters/NPCs/Dancer/SK_Dancer.fbx,172.0,web NPC model n2_dancer
+Dyer,Dyer,NPC,SourceArt/Characters/NPCs/Dyer/SK_Dyer.fbx,165.0,web NPC model n2_dyer
+Ferry,Ferry,NPC,SourceArt/Characters/NPCs/Ferry/SK_Ferry.fbx,185.0,web NPC model n2_ferry
+Gatekeeper,Gatekeeper,NPC,SourceArt/Characters/NPCs/Gatekeeper/SK_Gatekeeper.fbx,185.0,web NPC model n2_gatekeeper
+Glazier,Glazier,NPC,SourceArt/Characters/NPCs/Glazier/SK_Glazier.fbx,172.0,web NPC model n2_glazier
+Hivekeeper,Hivekeeper,NPC,SourceArt/Characters/NPCs/Hivekeeper/SK_Hivekeeper.fbx,175.0,web NPC model n2_hivekeeper
+Inspector,Inspector,NPC,SourceArt/Characters/NPCs/Inspector/SK_Inspector.fbx,180.0,web NPC model n2_inspector
+Librarian,Librarian,NPC,SourceArt/Characters/NPCs/Librarian/SK_Librarian.fbx,175.0,web NPC model n2_librarian
+Listener,Listener,NPC,SourceArt/Characters/NPCs/Listener/SK_Listener.fbx,130.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Midwife,Midwife,NPC,SourceArt/Characters/NPCs/Midwife/SK_Midwife.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Muralist,Muralist,NPC,SourceArt/Characters/NPCs/Muralist/SK_Muralist.fbx,172.0,web NPC model n2_muralist
+Musician,Musician,NPC,SourceArt/Characters/NPCs/Musician/SK_Musician.fbx,175.0,web NPC model n2_musician
+Optician,Optician,NPC,SourceArt/Characters/NPCs/Optician/SK_Optician.fbx,178.0,web NPC model n2_optician
+Plumber,Plumber,NPC,SourceArt/Characters/NPCs/Plumber/SK_Plumber.fbx,162.0,web NPC model n2_plumber
+Potter,Potter,NPC,SourceArt/Characters/NPCs/Potter/SK_Potter.fbx,175.0,web NPC model n2_potter
+Preserver,Preserver,NPC,SourceArt/Characters/NPCs/Preserver/SK_Preserver.fbx,172.0,web NPC model n2_preserver
+Pupil,Pupil,NPC,SourceArt/Characters/NPCs/Pupil/SK_Pupil.fbx,130.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Raincollector,Raincollector,NPC,SourceArt/Characters/NPCs/Raincollector/SK_Raincollector.fbx,165.0,web NPC model n2_raincollector
+Ritualist,Ritualist,NPC,SourceArt/Characters/NPCs/Ritualist/SK_Ritualist.fbx,178.0,web NPC model n2_ritualist
+Sampler,Sampler,NPC,SourceArt/Characters/NPCs/Sampler/SK_Sampler.fbx,182.0,web NPC model n2_sampler
+Scribe,Scribe,NPC,SourceArt/Characters/NPCs/Scribe/SK_Scribe.fbx,172.0,"T-pose Squatch Tripo rnd_bced355825bd4cc6 (fit_core_rig.py + bone heat + mocap, 2026-12-22); old web n2_scribe in Scribe/Old"
+Seedvault,Seedvault,NPC,SourceArt/Characters/NPCs/Seedvault/SK_Seedvault.fbx,160.0,web NPC model n2_seedvault
+GruntStory,GruntStory,NPC,SourceArt/Characters/NPCs/GruntStory/SK_GruntStory.fbx,168.0,web NPC model n2_story_grunt
+MoorStory,MoorStory,NPC,SourceArt/Characters/NPCs/MoorStory/SK_MoorStory.fbx,170.0,web NPC model n2_story_moor
+PellStory,PellStory,NPC,SourceArt/Characters/NPCs/PellStory/SK_PellStory.fbx,170.0,web NPC model n2_story_pell
+SolaStory,SolaStory,NPC,SourceArt/Characters/NPCs/SolaStory/SK_SolaStory.fbx,170.0,web NPC model n2_story_sola
+StrandStory,StrandStory,NPC,SourceArt/Characters/NPCs/StrandStory/SK_StrandStory.fbx,168.0,web NPC model n2_story_strand
+Tailor,Tailor,NPC,SourceArt/Characters/NPCs/Tailor/SK_Tailor.fbx,185.0,web NPC model n2_tailor
+Teacher,Teacher,NPC,SourceArt/Characters/NPCs/Teacher/SK_Teacher.fbx,170.0,web NPC model n2_teacher
+Teahost,Teahost,NPC,SourceArt/Characters/NPCs/Teahost/SK_Teahost.fbx,178.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Technician,Technician,NPC,SourceArt/Characters/NPCs/Technician/SK_Technician.fbx,172.0,web NPC model n2_technician
+Thatcher,Thatcher,NPC,SourceArt/Characters/NPCs/Thatcher/SK_Thatcher.fbx,170.0,web NPC model n2_thatcher
+Toymaker,Toymaker,NPC,SourceArt/Characters/NPCs/Toymaker/SK_Toymaker.fbx,172.0,web NPC model n2_toymaker
+Tracker,Tracker,NPC,SourceArt/Characters/NPCs/Tracker/SK_Tracker.fbx,188.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Builder,Builder,NPC,SourceArt/Characters/NPCs/Builder/SK_Builder.fbx,185.0,web NPC model r2_builder
+Fisher,Fisher,NPC,SourceArt/Characters/NPCs/Fisher/SK_Fisher.fbx,180.0,web NPC model r2_fisher
+Forager,Forager,NPC,SourceArt/Characters/NPCs/Forager/SK_Forager.fbx,175.0,web NPC model r2_forager
+Herbalist,Herbalist,NPC,SourceArt/Characters/NPCs/Herbalist/SK_Herbalist.fbx,175.0,web NPC model r2_herbalist
+Kid,Kid,NPC,SourceArt/Characters/NPCs/Kid/SK_Kid.fbx,135.0,web NPC model r2_kid
+Ranger,Ranger,NPC,SourceArt/Characters/NPCs/Ranger/SK_Ranger.fbx,180.0,web NPC model r2_ranger
+Researcher,Researcher,NPC,SourceArt/Characters/NPCs/Researcher/SK_Researcher.fbx,182.0,web NPC model r2_researcher
+Singer,Singer,NPC,SourceArt/Characters/NPCs/Singer/SK_Singer.fbx,195.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Bouldron,Bouldron,Creature,SourceArt/Creatures/Bouldron/SK_Bouldron.fbx,106.3,"battle rig (lo_pebblet body, blob walk); Squatch"
+Orbitusk,Orbitusk,Creature,SourceArt/Creatures/Orbitusk/SK_Orbitusk.fbx,118,"battle rig (lo_pebblet body, blob walk); Squatch"
+Cindermole,Cindermole,Creature,SourceArt/Creatures/Cindermole/SK_Cindermole.fbx,43.6,"battle rig (lo_magnub body, blob walk); Squatch"
+Spinelord,Spinelord,Creature,SourceArt/Creatures/Spinelord/SK_Spinelord.fbx,112.9,"battle rig (lo_pebblet body, blob walk); Squatch"
+Charsprout,Charsprout,Creature,SourceArt/Creatures/Charsprout/SK_Charsprout.fbx,50,"battle rig (lo_coilet body, legs walk); Squatch"
+Drillit,Drillit,Creature,SourceArt/Creatures/Drillit/SK_Drillit.fbx,64.7,"battle rig (lo_dunetrot body, legs walk); Squatch"
+Kilnback,Kilnback,Creature,SourceArt/Creatures/Kilnback/SK_Kilnback.fbx,115.8,"battle rig (lo_anvilox body, legs walk); Squatch"
+Smeltpup,Smeltpup,Creature,SourceArt/Creatures/Smeltpup/SK_Smeltpup.fbx,52.7,"battle rig (lo_gearhound body, legs walk); Squatch"
+Umbrask,Umbrask,Creature,SourceArt/Creatures/Umbrask/SK_Umbrask.fbx,140,"battle rig (lo_gearhound body, legs walk); Squatch"
+Hoistant,Hoistant,Creature,SourceArt/Creatures/Hoistant/SK_Hoistant.fbx,122.3,"battle rig (lo_liftant body, legs walk); Squatch"
+Kindlefly,Kindlefly,Creature,SourceArt/Creatures/Kindlefly/SK_Kindlefly.fbx,42.7,"battle rig (n4_gnatlet body, fly walk); Squatch"
+Squawktone,Squawktone,Creature,SourceArt/Creatures/Squawktone/SK_Squawktone.fbx,82.3,"battle rig (n5_skitterdrone body, fly walk); Squatch"
+Grayvision,Grayvision,Creature,SourceArt/Creatures/Grayvision/SK_Grayvision.fbx,130,"battle rig (n4_murkling body, blob walk); Squatch"
+Shadebit,Shadebit,Creature,SourceArt/Creatures/Shadebit/SK_Shadebit.fbx,40,"battle rig (n4_murkling body, blob walk); Squatch"
+RookTripo,RookTripo,Player,SourceArt/Characters/RookTripo/SK_RookTripo.fbx,165,Rook on Tripo's own rig + 6 Tripo clips (idle walk run jump fall turn; walk/run made in place) - the player model since 2026-12-13
+Amplion,Amplion,Creature,SourceArt/Creatures/Amplion/SK_Amplion.fbx,102.8,"battle rig (lo_gearhound body, legs walk); Squatch, Neonis"
+Arclume,Arclume,Creature,SourceArt/Creatures/Arclume/SK_Arclume.fbx,86.9,"battle rig (lo_anvilox body, legs walk); Squatch, Neonis"
+Datadron,Datadron,Creature,SourceArt/Creatures/Datadron/SK_Datadron.fbx,97.5,"battle rig (lo_magnub body, blob walk); Squatch, Neonis"
+Glitchmoth,Glitchmoth,Creature,SourceArt/Creatures/Glitchmoth/SK_Glitchmoth.fbx,88.4,"battle rig (n4_gnatlet body, fly walk); Squatch, Neonis"
+Holofox,Holofox,Creature,SourceArt/Creatures/Holofox/SK_Holofox.fbx,80.8,"battle rig (lo_gearhound body, legs walk); Squatch, Neonis"
+Piezorn,Piezorn,Creature,SourceArt/Creatures/Piezorn/SK_Piezorn.fbx,137.9,"battle rig (lo_gearhound body, legs walk); Squatch, Neonis"
+Transmitron,Transmitron,Creature,SourceArt/Creatures/Transmitron/SK_Transmitron.fbx,90.6,"battle rig (lo_magnub body, blob walk); Squatch, Neonis"
+Turbinox,Turbinox,Creature,SourceArt/Creatures/Turbinox/SK_Turbinox.fbx,99.6,"battle rig (n5_plazmet body, blob walk); Squatch, Neonis"
+Bubblorca,Bubblorca,Creature,SourceArt/Creatures/Bubblorca/SK_Bubblorca.fbx,180,"battle rig (n4_abyssor body, serpent walk); Squatch, Neonis"
+Clawfort,Clawfort,Creature,SourceArt/Creatures/Clawfort/SK_Clawfort.fbx,111.8,"battle rig (lo_skitterbit body, legs walk); Squatch, Neonis"
+Goozilla,Goozilla,Creature,SourceArt/Creatures/Goozilla/SK_Goozilla.fbx,120,"battle rig (n4_oozel body, blob walk); Squatch, Neonis"
+Glitchbug,Glitchbug,Creature,SourceArt/Creatures/Glitchbug/SK_Glitchbug.fbx,36.2,"battle rig (lo_skitterbit body, legs walk); Squatch, Neonis"
+Pixbot,Pixbot,Creature,SourceArt/Creatures/Pixbot/SK_Pixbot.fbx,60,"battle rig (lo_magnub body, blob walk); Squatch, Neonis"
+Ampup,Ampup,Creature,SourceArt/Creatures/Ampup/SK_Ampup.fbx,41.7,"battle rig (lo_gearhound body, legs walk); Squatch, Neonis"
+Neonewt,Neonewt,Creature,SourceArt/Creatures/Neonewt/SK_Neonewt.fbx,31.4,"battle rig (n4_neonmire body, legs walk); Squatch, Neonis"
+Holopup,Holopup,Creature,SourceArt/Creatures/Holopup/SK_Holopup.fbx,40.3,"battle rig (lo_gearhound body, legs walk); Squatch, Neonis"
+Signalet,Signalet,Creature,SourceArt/Creatures/Signalet/SK_Signalet.fbx,70,"battle rig (lo_gearhound body, legs walk); Squatch, Neonis"
+Bulbit,Bulbit,Creature,SourceArt/Creatures/Bulbit/SK_Bulbit.fbx,36.9,"battle rig (lo_magnub body, blob walk); Squatch, Neonis"
+Squawkbox,Squawkbox,Creature,SourceArt/Creatures/Squawkbox/SK_Squawkbox.fbx,30.7,"battle rig (lo_pebblet body, blob walk); Squatch, Neonis"
+Turbinit,Turbinit,Creature,SourceArt/Creatures/Turbinit/SK_Turbinit.fbx,56.8,"battle rig (n5_plazmet body, blob walk); Squatch, Neonis"
+Blackwatt,Blackwatt,Creature,SourceArt/Creatures/Blackwatt/SK_Blackwatt.fbx,40,"battle rig (n4_neonmire body, legs walk); Squatch, Neonis"
+Filamaw,Filamaw,Creature,SourceArt/Creatures/Filamaw/SK_Filamaw.fbx,59.7,"battle rig (lo_anvilox body, legs walk); Squatch, Neonis"
+Quartzle,Quartzle,Creature,SourceArt/Creatures/Quartzle/SK_Quartzle.fbx,54.5,"battle rig (lo_pebblet body, blob walk); Squatch, Neonis"
+Bassquake,Bassquake,Creature,SourceArt/Creatures/Bassquake/SK_Bassquake.fbx,68,"battle rig (lo_coilet body, legs walk); Squatch, Neonis"
+Neonagon,Neonagon,Creature,SourceArt/Creatures/Neonagon/SK_Neonagon.fbx,132.7,"battle rig (n4_lotudrake body, legs walk); Squatch, Neonis"
+Nullgrid,Nullgrid,Creature,SourceArt/Creatures/Nullgrid/SK_Nullgrid.fbx,99.9,"battle rig (lo_magnub body, blob walk); Squatch, Neonis"
+Bubbub,Bubbub,Creature,SourceArt/Creatures/Bubbub/SK_Bubbub.fbx,45,"battle rig (n4_silkpup body, serpent walk); Squatch, Neonis"
+Crabot,Crabot,Creature,SourceArt/Creatures/Crabot/SK_Crabot.fbx,45.7,"battle rig (lo_skitterbit body, legs walk); Squatch, Neonis"
+DJStatic,DJStatic,NPC,SourceArt/Characters/NPCs/DJStatic/SK_DJStatic.fbx,172.0,"Neonis Keeper DJ Static (Squatch rnd_d9b4f6beea7a418f, Tripo rig rnd_03246ef10a88446b: idle + run as walk_v2)"
+Hexcoil,Hexcoil,Creature,SourceArt/Creatures/Hexcoil/SK_Hexcoil.fbx,207.7,"battle rig (n4_sludgeviper serpent); Squatch Tripo text model, Admin Vex's (Book 1 ch17)"
+Brineback,Brineback,Creature,SourceArt/Creatures/Brineback/SK_Brineback.fbx,128.4,"battle rig (n4_mossback, legs walk); Squatch bulk F4W, Captain Marsh's Old Barnaby"
+Mycelith,Mycelith,Creature,SourceArt/Creatures/Mycelith/SK_Mycelith.fbx,150,"battle rig (lo_magnub solid body); Squatch bulk F4W, Kit's Sporix evolves into it"
+Shardwolf,Shardwolf,Creature,SourceArt/Creatures/Shardwolf/SK_Shardwolf.fbx,85.1,"battle rig (lo_gearhound body, legs walk); Squatch, Glyphos"
+Lacefin,Lacefin,Creature,SourceArt/Creatures/Lacefin/SK_Lacefin.fbx,140,"battle rig (n4_abyssor body, serpent walk); Squatch, Glyphos"
+Tarpitan,Tarpitan,Creature,SourceArt/Creatures/Tarpitan/SK_Tarpitan.fbx,171.1,"battle rig (lo_anvilox body, legs walk); Squatch, Glyphos"
+Tarbit,Tarbit,Creature,SourceArt/Creatures/Tarbit/SK_Tarbit.fbx,35.5,"battle rig (n4_oozel body, blob walk); Squatch, Glyphos"
+Croakoustic,Croakoustic,Creature,SourceArt/Creatures/Croakoustic/SK_Croakoustic.fbx,90.6,"battle rig (n4_neonmire body, legs walk); Squatch, Glyphos"
+Oraclaw,Oraclaw,Creature,SourceArt/Creatures/Oraclaw/SK_Oraclaw.fbx,121.6,"battle rig (lo_magnub body, blob walk); Squatch, Glyphos"
+Oracub,Oracub,Creature,SourceArt/Creatures/Oracub/SK_Oracub.fbx,29.2,"battle rig (lo_magnub body, blob walk); Squatch, Glyphos"
+Vortexus,Vortexus,Creature,SourceArt/Creatures/Vortexus/SK_Vortexus.fbx,162.6,"battle rig (n5_plazmet body, blob walk); Squatch, Glyphos"
+Vortiny,Vortiny,Creature,SourceArt/Creatures/Vortiny/SK_Vortiny.fbx,43.5,"battle rig (n5_plazmet body, blob walk); Squatch, Glyphos"
+Chimeral,Chimeral,Creature,SourceArt/Creatures/Chimeral/SK_Chimeral.fbx,150,"battle rig (lo_gearhound body, legs walk); Squatch, Glyphos"
+Chimelet,Chimelet,Creature,SourceArt/Creatures/Chimelet/SK_Chimelet.fbx,45.6,"battle rig (n5_plazmet body, blob walk); Squatch, Glyphos"
+Ambroot,Ambroot,Creature,SourceArt/Creatures/Ambroot/SK_Ambroot.fbx,99,"battle rig (lo_gearhound body, legs walk); Squatch, Glyphos"
+Fossilily,Fossilily,Creature,SourceArt/Creatures/Fossilily/SK_Fossilily.fbx,56.2,"battle rig (lo_magnub body, blob walk); Squatch, Glyphos"
+Memoria,Memoria,Creature,SourceArt/Creatures/Memoria/SK_Memoria.fbx,85.7,"battle rig (n5_plazmet body, blob walk); Squatch, Glyphos"
+Echoshade,Echoshade,Creature,SourceArt/Creatures/Echoshade/SK_Echoshade.fbx,77.3,"battle rig (lo_gearhound body, legs walk); Squatch, Glyphos"
+Prismwolf,Prismwolf,Creature,SourceArt/Creatures/Prismwolf/SK_Prismwolf.fbx,124.7,"battle rig (lo_gearhound body, legs walk); Squatch, Glyphos"
+Shardpup,Shardpup,Creature,SourceArt/Creatures/Shardpup/SK_Shardpup.fbx,35.8,"battle rig (lo_gearhound body, legs walk); Squatch, Glyphos"
+Obeliskor,Obeliskor,Creature,SourceArt/Creatures/Obeliskor/SK_Obeliskor.fbx,180,"battle rig (n5_plazmet body, blob walk); Squatch, Glyphos"
+Monolet,Monolet,Creature,SourceArt/Creatures/Monolet/SK_Monolet.fbx,100,"battle rig (n5_plazmet body, blob walk); Squatch, Glyphos"
+Runeguard,Runeguard,Creature,SourceArt/Creatures/Runeguard/SK_Runeguard.fbx,137.8,"battle rig (lo_magnub body, blob walk); Squatch, Glyphos"
+Glyphling,Glyphling,Creature,SourceArt/Creatures/Glyphling/SK_Glyphling.fbx,60,"battle rig (n5_plazmet body, blob walk); Squatch, Glyphos"
+Croakle,Croakle,Creature,SourceArt/Creatures/Croakle/SK_Croakle.fbx,42.7,"battle rig (n4_neonmire body, legs walk); Squatch, Glyphos"
+Basaltor,Basaltor,Creature,SourceArt/Creatures/Basaltor/SK_Basaltor.fbx,123.8,"battle rig (lo_anvilox body, legs walk); Squatch, Pyros"
+Blazewing,Blazewing,Creature,SourceArt/Creatures/Blazewing/SK_Blazewing.fbx,110.7,"battle rig (n4_gnatlet body, fly walk); Squatch, Pyros"
+Cinderhound,Cinderhound,Creature,SourceArt/Creatures/Cinderhound/SK_Cinderhound.fbx,120,"battle rig (lo_gearhound body, legs walk); Squatch, Pyros"
+Coremantle,Coremantle,Creature,SourceArt/Creatures/Coremantle/SK_Coremantle.fbx,171.5,"battle rig (lo_magnub body, blob walk); Squatch, Pyros"
+Drillcrag,Drillcrag,Creature,SourceArt/Creatures/Drillcrag/SK_Drillcrag.fbx,160.6,"battle rig (lo_magnub body, blob walk); Squatch, Pyros"
+Lavorb,Lavorb,Creature,SourceArt/Creatures/Lavorb/SK_Lavorb.fbx,60,"battle rig (n5_plazmet body, blob walk); Squatch, Pyros"
+Mosaik,Mosaik,Creature,SourceArt/Creatures/Mosaik/SK_Mosaik.fbx,100,"battle rig (lo_magnub body, blob walk); Squatch, Pyros"
+Obsidimp,Obsidimp,Creature,SourceArt/Creatures/Obsidimp/SK_Obsidimp.fbx,60,"battle rig (lo_magnub body, blob walk); Squatch, Pyros"
+Obsidrake,Obsidrake,Creature,SourceArt/Creatures/Obsidrake/SK_Obsidrake.fbx,97,"battle rig (n4_lotudrake body, legs walk); Squatch, Pyros"
+Phoenixia,Phoenixia,Creature,SourceArt/Creatures/Phoenixia/SK_Phoenixia.fbx,90.2,"battle rig (n4_lotudrake body, legs walk); Squatch, Pyros"
+Pyroclast,Pyroclast,Creature,SourceArt/Creatures/Pyroclast/SK_Pyroclast.fbx,140.8,"battle rig (lo_gearhound body, legs walk); Squatch, Pyros"
+Rumblet,Rumblet,Creature,SourceArt/Creatures/Rumblet/SK_Rumblet.fbx,59.1,"battle rig (lo_pebblet body, blob walk); Squatch, Pyros"
+Scorchscale,Scorchscale,Creature,SourceArt/Creatures/Scorchscale/SK_Scorchscale.fbx,110,"battle rig (lo_gearhound body, legs walk); Squatch, Pyros"
+Scorchwyrm,Scorchwyrm,Creature,SourceArt/Creatures/Scorchwyrm/SK_Scorchwyrm.fbx,238.4,"battle rig (n4_sludgeviper body, serpent walk); Squatch, Pyros"
+Smoglet,Smoglet,Creature,SourceArt/Creatures/Smoglet/SK_Smoglet.fbx,55,"battle rig (n5_plazmet body, blob walk); Squatch, Pyros"
+Smogshade,Smogshade,Creature,SourceArt/Creatures/Smogshade/SK_Smogshade.fbx,160,"battle rig (lo_magnub body, blob walk); Squatch, Pyros"
+Tremoroar,Tremoroar,Creature,SourceArt/Creatures/Tremoroar/SK_Tremoroar.fbx,181.4,"battle rig (lo_magnub body, blob walk); Squatch, Pyros"
+Venomite,Venomite,Creature,SourceArt/Creatures/Venomite/SK_Venomite.fbx,50.5,"battle rig (lo_gearhound body, legs walk); Squatch, Pyros"
+Venomineral,Venomineral,Creature,SourceArt/Creatures/Venomineral/SK_Venomineral.fbx,139.4,"battle rig (lo_anvilox body, legs walk); Squatch, Pyros"
+Rumbler,Rumbler,Creature,SourceArt/Creatures/Rumbler/SK_Rumbler.fbx,133.5,"battle rig (lo_magnub body, blob walk); Squatch Tripo text, Pyros"
+PyAshbrickLayer,PyAshbrickLayer,NPC,SourceArt/Characters/NPCs/PyAshbrickLayer/SK_PyAshbrickLayer.fbx,178.0,"Pyros NPC 06 (Squatch rnd_d2a3d052a1084c7b, Ashbrick layer; core rig + bone heat + mocap)"
+PyGeothermalValveKeeper,PyGeothermalValveKeeper,NPC,SourceArt/Characters/NPCs/PyGeothermalValveKeeper/SK_PyGeothermalValveKeeper.fbx,173.0,"Pyros NPC 01 (Squatch rnd_dab983c8d1ea4164, Geothermal valve keeper; core rig + bone heat + mocap)"
+PyVolcanicGlassBlower,PyVolcanicGlassBlower,NPC,SourceArt/Characters/NPCs/PyVolcanicGlassBlower/SK_PyVolcanicGlassBlower.fbx,180.0,"Pyros NPC 02 (Squatch rnd_2413ddb971b04def, Volcanic glass blower; core rig + bone heat + mocap)"
+PyHeatCeramicCook,PyHeatCeramicCook,NPC,SourceArt/Characters/NPCs/PyHeatCeramicCook/SK_PyHeatCeramicCook.fbx,172.0,"Pyros NPC 03 (Squatch rnd_7ae997456b924be1, Heat ceramic cook; core rig + bone heat + mocap)"
+PyCooledLavaSculptor,PyCooledLavaSculptor,NPC,SourceArt/Characters/NPCs/PyCooledLavaSculptor/SK_PyCooledLavaSculptor.fbx,179.0,"Pyros NPC 04 (Squatch rnd_e3bc8e468bad431e, Cooled lava sculptor; core rig + bone heat + mocap)"
+PyFumaroleSoundRecorder,PyFumaroleSoundRecorder,NPC,SourceArt/Characters/NPCs/PyFumaroleSoundRecorder/SK_PyFumaroleSoundRecorder.fbx,171.0,"Pyros NPC 05 (Squatch rnd_c8dd615f06f74716, Fumarole sound recorder; core rig + bone heat + mocap)"
+PyCopperRadiatorFixer,PyCopperRadiatorFixer,NPC,SourceArt/Characters/NPCs/PyCopperRadiatorFixer/SK_PyCopperRadiatorFixer.fbx,170.0,"Pyros NPC 07 (Squatch rnd_20ab5f619ea349fa, Copper radiator fixer; core rig + bone heat + mocap)"
+PyChiliTerraceGrower,PyChiliTerraceGrower,NPC,SourceArt/Characters/NPCs/PyChiliTerraceGrower/SK_PyChiliTerraceGrower.fbx,177.0,"Pyros NPC 08 (Squatch rnd_9f67d282c645412c, Chili terrace grower; core rig + bone heat + mocap)"
+PyMagmaMuseumPupil,PyMagmaMuseumPupil,NPC,SourceArt/Characters/NPCs/PyMagmaMuseumPupil/SK_PyMagmaMuseumPupil.fbx,125.0,"Pyros NPC 09 (Squatch rnd_c9289c5eac204d80, Magma museum pupil; core rig + bone heat + mocap)"
+PyBasaltTileMerchant,PyBasaltTileMerchant,NPC,SourceArt/Characters/NPCs/PyBasaltTileMerchant/SK_PyBasaltTileMerchant.fbx,176.0,"Pyros NPC 10 (Squatch rnd_6270f9402ffe4b3d, Basalt tile merchant; core rig + bone heat + mocap)"
+PyEmberKilnStoker,PyEmberKilnStoker,NPC,SourceArt/Characters/NPCs/PyEmberKilnStoker/SK_PyEmberKilnStoker.fbx,168.0,"Pyros NPC 11 (Squatch rnd_642eabd88f9f40ea, Ember kiln stoker; core rig + bone heat + mocap)"
+PySteamTramConductor,PySteamTramConductor,NPC,SourceArt/Characters/NPCs/PySteamTramConductor/SK_PySteamTramConductor.fbx,175.0,"Pyros NPC 12 (Squatch rnd_5b05ba4272434e56, Steam tram conductor; core rig + bone heat + mocap)"
+PyThermalBlanketStitcher,PyThermalBlanketStitcher,NPC,SourceArt/Characters/NPCs/PyThermalBlanketStitcher/SK_PyThermalBlanketStitcher.fbx,167.0,"Pyros NPC 13 (Squatch rnd_dc59046f830d459d, Thermal blanket stitcher; core rig + bone heat + mocap)"
+PyCalderaWeatherReader,PyCalderaWeatherReader,NPC,SourceArt/Characters/NPCs/PyCalderaWeatherReader/SK_PyCalderaWeatherReader.fbx,174.0,"Pyros NPC 14 (Squatch rnd_e0d9885c37a24089, Caldera weather reader; core rig + bone heat + mocap)"
+PyCoolingPondTender,PyCoolingPondTender,NPC,SourceArt/Characters/NPCs/PyCoolingPondTender/SK_PyCoolingPondTender.fbx,166.0,"Pyros NPC 15 (Squatch rnd_4b70b81d310b4296, Cooling pond tender; core rig + bone heat + mocap)"
+PyFireproofBootMaker,PyFireproofBootMaker,NPC,SourceArt/Characters/NPCs/PyFireproofBootMaker/SK_PyFireproofBootMaker.fbx,173.0,"Pyros NPC 16 (Squatch rnd_f68e09c4c62b41df, Fireproof boot maker; core rig + bone heat + mocap)"
+PyRedMineralPigmentGrinder,PyRedMineralPigmentGrinder,NPC,SourceArt/Characters/NPCs/PyRedMineralPigmentGrinder/SK_PyRedMineralPigmentGrinder.fbx,180.0,"Pyros NPC 17 (Squatch rnd_c81a2eaff29443cd, Red mineral pigment grinder; core rig + bone heat + mocap)"
+PyObsidianBoardGameChild,PyObsidianBoardGameChild,NPC,SourceArt/Characters/NPCs/PyObsidianBoardGameChild/SK_PyObsidianBoardGameChild.fbx,120.0,"Pyros NPC 18 (Squatch rnd_616b05c412664648, Obsidian board game child; core rig + bone heat + mocap)"
+PyHotSpringTowelAttendant,PyHotSpringTowelAttendant,NPC,SourceArt/Characters/NPCs/PyHotSpringTowelAttendant/SK_PyHotSpringTowelAttendant.fbx,179.0,"Pyros NPC 19 (Squatch rnd_f4764abfbad84f93, Hot spring towel attendant; core rig + bone heat + mocap)"
+PyHeatpipeInstrumentBuilder,PyHeatpipeInstrumentBuilder,NPC,SourceArt/Characters/NPCs/PyHeatpipeInstrumentBuilder/SK_PyHeatpipeInstrumentBuilder.fbx,171.0,"Pyros NPC 20 (Squatch rnd_2099f01067954a2c, Heatpipe instrument builder; core rig + bone heat + mocap)"
+PyCinderLanternSetter,PyCinderLanternSetter,NPC,SourceArt/Characters/NPCs/PyCinderLanternSetter/SK_PyCinderLanternSetter.fbx,178.0,"Pyros NPC 21 (Squatch rnd_e03ce50fcf354810, Cinder lantern setter; core rig + bone heat + mocap)"
+PyVolcanoSketchStudent,PyVolcanoSketchStudent,NPC,SourceArt/Characters/NPCs/PyVolcanoSketchStudent/SK_PyVolcanoSketchStudent.fbx,150.0,"Pyros NPC 22 (Squatch rnd_5bcd4ed1d8ef4d8d, Volcano sketch student; core rig + bone heat + mocap)"
+PyThermalBatteryTester,PyThermalBatteryTester,NPC,SourceArt/Characters/NPCs/PyThermalBatteryTester/SK_PyThermalBatteryTester.fbx,177.0,"Pyros NPC 23 (Squatch rnd_3825dd01a63b4cca, Thermal battery tester; core rig + bone heat + mocap)"
+PyRockWoolWeaver,PyRockWoolWeaver,NPC,SourceArt/Characters/NPCs/PyRockWoolWeaver/SK_PyRockWoolWeaver.fbx,169.0,"Pyros NPC 24 (Squatch rnd_cee01a0402c74d3c, Rock wool weaver; core rig + bone heat + mocap)"
+PyVentChimneySweep,PyVentChimneySweep,NPC,SourceArt/Characters/NPCs/PyVentChimneySweep/SK_PyVentChimneySweep.fbx,176.0,"Pyros NPC 25 (Squatch rnd_71537fda93704ee4, Vent chimney sweep; core rig + bone heat + mocap)"
+PyBasaltMantleEruptionScout,PyBasaltMantleEruptionScout,NPC,SourceArt/Characters/NPCs/PyBasaltMantleEruptionScout/SK_PyBasaltMantleEruptionScout.fbx,184.0,"Pyros NPC 26 (Squatch rnd_9872e3b16d484bec, Basalt mantle eruption scout; core rig + bone heat + mocap)"
+PyCeramicPlateRescueCaptain,PyCeramicPlateRescueCaptain,NPC,SourceArt/Characters/NPCs/PyCeramicPlateRescueCaptain/SK_PyCeramicPlateRescueCaptain.fbx,180.0,"Pyros NPC 27 (Squatch rnd_d6a16ae3ec3c464a, Ceramic plate rescue captain; core rig + bone heat + mocap)"
+PyGreatCoolingPackTunnelGuide,PyGreatCoolingPackTunnelGuide,NPC,SourceArt/Characters/NPCs/PyGreatCoolingPackTunnelGuide/SK_PyGreatCoolingPackTunnelGuide.fbx,167.0,"Pyros NPC 28 (Squatch rnd_8747ac6d7a474d38, Great cooling-pack tunnel guide; core rig + bone heat + mocap)"
+PyHeatshieldLavaChannelEngineer,PyHeatshieldLavaChannelEngineer,NPC,SourceArt/Characters/NPCs/PyHeatshieldLavaChannelEngineer/SK_PyHeatshieldLavaChannelEngineer.fbx,174.0,"Pyros NPC 29 (Squatch rnd_89e1108569454c84, Heatshield lava channel engineer; core rig + bone heat + mocap)"
+PyCinderStormGatekeeper,PyCinderStormGatekeeper,NPC,SourceArt/Characters/NPCs/PyCinderStormGatekeeper/SK_PyCinderStormGatekeeper.fbx,186.0,"Pyros NPC 30 (Squatch rnd_86d9a3580305474d, Cinder storm gatekeeper; core rig + bone heat + mocap)"
+PyObsidianScaleExpeditionElder,PyObsidianScaleExpeditionElder,NPC,SourceArt/Characters/NPCs/PyObsidianScaleExpeditionElder/SK_PyObsidianScaleExpeditionElder.fbx,172.0,"Pyros NPC 31 (Squatch rnd_71e4363cc6014d7c, Obsidian scale expedition elder; core rig + bone heat + mocap)"
+PyPressureVesselRecoverySpecialist,PyPressureVesselRecoverySpecialist,NPC,SourceArt/Characters/NPCs/PyPressureVesselRecoverySpecialist/SK_PyPressureVesselRecoverySpecialist.fbx,180.0,"Pyros NPC 32 (Squatch rnd_62cb3a00fff94813, Pressure vessel recovery specialist; core rig + bone heat + mocap)"
+PyLayeredFurnaceApronChief,PyLayeredFurnaceApronChief,NPC,SourceArt/Characters/NPCs/PyLayeredFurnaceApronChief/SK_PyLayeredFurnaceApronChief.fbx,182.0,"Pyros NPC 33 (Squatch rnd_6d3f0f7d9d224fd5, Layered furnace apron chief; core rig + bone heat + mocap)"
+PyVolcanicSeedVaultCustodian,PyVolcanicSeedVaultCustodian,NPC,SourceArt/Characters/NPCs/PyVolcanicSeedVaultCustodian/SK_PyVolcanicSeedVaultCustodian.fbx,179.0,"Pyros NPC 34 (Squatch rnd_76304bf9b9b24f6f, Volcanic seed-vault custodian; core rig + bone heat + mocap)"
+PySteamproofHazardBeaconTender,PySteamproofHazardBeaconTender,NPC,SourceArt/Characters/NPCs/PySteamproofHazardBeaconTender/SK_PySteamproofHazardBeaconTender.fbx,171.0,"Pyros NPC 35 (Squatch rnd_74e9a40974234c03, Steamproof hazard beacon tender; core rig + bone heat + mocap)"
+Snoblet,Snoblet,Creature,SourceArt/Creatures/Snoblet/SK_Snoblet.fbx,44.9,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Iceburr,Iceburr,Creature,SourceArt/Creatures/Iceburr/SK_Iceburr.fbx,55.4,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Glaciarch,Glaciarch,Creature,SourceArt/Creatures/Glaciarch/SK_Glaciarch.fbx,192.5,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Rimeshard,Rimeshard,Creature,SourceArt/Creatures/Rimeshard/SK_Rimeshard.fbx,80,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Rimecrown,Rimecrown,Creature,SourceArt/Creatures/Rimecrown/SK_Rimecrown.fbx,139,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Floepup,Floepup,Creature,SourceArt/Creatures/Floepup/SK_Floepup.fbx,62.3,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Floelord,Floelord,Creature,SourceArt/Creatures/Floelord/SK_Floelord.fbx,113.5,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Auroralet,Auroralet,Creature,SourceArt/Creatures/Auroralet/SK_Auroralet.fbx,80,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Borealix,Borealix,Creature,SourceArt/Creatures/Borealix/SK_Borealix.fbx,189.7,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Hailorb,Hailorb,Creature,SourceArt/Creatures/Hailorb/SK_Hailorb.fbx,70,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Hailbringer,Hailbringer,Creature,SourceArt/Creatures/Hailbringer/SK_Hailbringer.fbx,194.2,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Frostmite,Frostmite,Creature,SourceArt/Creatures/Frostmite/SK_Frostmite.fbx,39.6,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Frostcolony,Frostcolony,Creature,SourceArt/Creatures/Frostcolony/SK_Frostcolony.fbx,125.3,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Chillshade,Chillshade,Creature,SourceArt/Creatures/Chillshade/SK_Chillshade.fbx,116.8,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Whiteout,Whiteout,Creature,SourceArt/Creatures/Whiteout/SK_Whiteout.fbx,220,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Lichling,Lichling,Creature,SourceArt/Creatures/Lichling/SK_Lichling.fbx,71.3,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Lichenoth,Lichenoth,Creature,SourceArt/Creatures/Lichenoth/SK_Lichenoth.fbx,188.3,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Shatterling,Shatterling,Creature,SourceArt/Creatures/Shatterling/SK_Shatterling.fbx,75,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Shatterhorn,Shatterhorn,Creature,SourceArt/Creatures/Shatterhorn/SK_Shatterhorn.fbx,180,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Glaciryx,Glaciryx,Creature,SourceArt/Creatures/Glaciryx/SK_Glaciryx.fbx,170.3,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Thawmaw,Thawmaw,Creature,SourceArt/Creatures/Thawmaw/SK_Thawmaw.fbx,174.8,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Icicub,Icicub,Creature,SourceArt/Creatures/Icicub/SK_Icicub.fbx,60,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Frostflare,Frostflare,Creature,SourceArt/Creatures/Frostflare/SK_Frostflare.fbx,84.3,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+Cryoblaze,Cryoblaze,Creature,SourceArt/Creatures/Cryoblaze/SK_Cryoblaze.fbx,173.2,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Glacia"
+IngridVale,IngridVale,NPC,SourceArt/Characters/NPCs/IngridVale/SK_IngridVale.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Stalactrix,Stalactrix,Creature,SourceArt/Creatures/Stalactrix/SK_Stalactrix.fbx,137.4,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Splicelet,Splicelet,Creature,SourceArt/Creatures/Splicelet/SK_Splicelet.fbx,56.7,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Splicor,Splicor,Creature,SourceArt/Creatures/Splicor/SK_Splicor.fbx,150,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Chimerax,Chimerax,Creature,SourceArt/Creatures/Chimerax/SK_Chimerax.fbx,237.3,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Vialit,Vialit,Creature,SourceArt/Creatures/Vialit/SK_Vialit.fbx,57.5,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Vialord,Vialord,Creature,SourceArt/Creatures/Vialord/SK_Vialord.fbx,180,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Cagebot,Cagebot,Creature,SourceArt/Creatures/Cagebot/SK_Cagebot.fbx,87.6,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Wardenix,Wardenix,Creature,SourceArt/Creatures/Wardenix/SK_Wardenix.fbx,218.8,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Nullbot,Nullbot,Creature,SourceArt/Creatures/Nullbot/SK_Nullbot.fbx,75.9,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Nulltron,Nulltron,Creature,SourceArt/Creatures/Nulltron/SK_Nulltron.fbx,190.5,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Vexhydra,Vexhydra,Creature,SourceArt/Creatures/Vexhydra/SK_Vexhydra.fbx,234.6,"battle rig (serpent walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Bronnix,Bronnix,Creature,SourceArt/Creatures/Bronnix/SK_Bronnix.fbx,81.8,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+Lumivex,Lumivex,Creature,SourceArt/Creatures/Lumivex/SK_Lumivex.fbx,73,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Helix Station"
+AdminVex,AdminVex,NPC,SourceArt/Characters/NPCs/AdminVex/SK_AdminVex.fbx,170.0,Helix Admin Vex (Squatch Tripo rnd_54310f8c4dc6430e; fit_core_rig.py + bone heat + coat_weights + mocap)
+AdminBronn,AdminBronn,NPC,SourceArt/Characters/NPCs/AdminBronn/SK_AdminBronn.fbx,188.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+WLD001,WLD001,Wildlife,SourceArt/Creatures/Wildlife/WLD001/SK_WLD001.fbx,29.9,"ambient Shardback Dune Skitter (ground crawler, legs rig) - Living Worlds V08 Dustara"
+WLD002,WLD002,Wildlife,SourceArt/Creatures/Wildlife/WLD002/SK_WLD002.fbx,56,"ambient Sailfin Sand Glider (flyer, fly rig) - Living Worlds V08 Dustara"
+WLD003,WLD003,Wildlife,SourceArt/Creatures/Wildlife/WLD003/SK_WLD003.fbx,32.7,"ambient Cistern Dew Mite (crawler, legs rig) - Living Worlds V08 Dustara"
+WLD004,WLD004,Wildlife,SourceArt/Creatures/Wildlife/WLD004/SK_WLD004.fbx,59.3,"ambient Canyon Fan Grazer (walker, legs rig) - Living Worlds V08 Dustara"
+WLD005,WLD005,Wildlife,SourceArt/Creatures/Wildlife/WLD005/SK_WLD005.fbx,34.4,"ambient Tumblecoil Beetle (crawler, legs rig) - Living Worlds V08 Dustara"
+WLD006,WLD006,Wildlife,SourceArt/Creatures/Wildlife/WLD006/SK_WLD006.fbx,35.1,"ambient Glasswing Needlefly (flyer, fly rig) - Living Worlds V08 Dustara"
+WLD007,WLD007,Wildlife,SourceArt/Creatures/Wildlife/WLD007/SK_WLD007.fbx,5.7,"ambient Dune Ribbon Burrower (burrower, serpent rig) - Living Worlds V08 Dustara"
+WLD008,WLD008,Wildlife,SourceArt/Creatures/Wildlife/WLD008/SK_WLD008.fbx,69,"ambient Pebble-Ear Hopper (hopper, legs rig) - Living Worlds V08 Dustara"
+WLD009,WLD009,Wildlife,SourceArt/Creatures/Wildlife/WLD009/SK_WLD009.fbx,18.7,"ambient Sunstripe Seed Snail (crawler, legs rig) - Living Worlds V08 Dustara"
+WLD010,WLD010,Wildlife,SourceArt/Creatures/Wildlife/WLD010/SK_WLD010.fbx,46.2,"ambient Vanecrest Canyon Percher (flyer, blob rig) - Living Worlds V08 Dustara"
+WLD011,WLD011,Wildlife,SourceArt/Creatures/Wildlife/WLD011/SK_WLD011.fbx,52,"ambient Gillcap Hoverer (flyer, fly rig) - Living Worlds V08 Sporeholm"
+WLD012,WLD012,Wildlife,SourceArt/Creatures/Wildlife/WLD012/SK_WLD012.fbx,22.5,"ambient Mycelium Thread Walker (crawler, legs rig) - Living Worlds V08 Sporeholm"
+WLD013,WLD013,Wildlife,SourceArt/Creatures/Wildlife/WLD013/SK_WLD013.fbx,36.3,"ambient Puffball Roller (crawler, legs rig) - Living Worlds V08 Sporeholm"
+WLD014,WLD014,Wildlife,SourceArt/Creatures/Wildlife/WLD014/SK_WLD014.fbx,82.8,"ambient Rootfin Scuttler (walker, legs rig) - Living Worlds V08 Sporeholm"
+WLD015,WLD015,Wildlife,SourceArt/Creatures/Wildlife/WLD015/SK_WLD015.fbx,47.2,"ambient Sporeveil Flutterer (flyer, fly rig) - Living Worlds V08 Sporeholm"
+WLD016,WLD016,Wildlife,SourceArt/Creatures/Wildlife/WLD016/SK_WLD016.fbx,12.9,"ambient Honeygill Grazer (crawler, legs rig) - Living Worlds V08 Sporeholm"
+WLD017,WLD017,Wildlife,SourceArt/Creatures/Wildlife/WLD017/SK_WLD017.fbx,21,"ambient Mosscoil Slug (crawler, legs rig) - Living Worlds V08 Sporeholm"
+WLD018,WLD018,Wildlife,SourceArt/Creatures/Wildlife/WLD018/SK_WLD018.fbx,80,"ambient Stemfork Jumper (hopper, legs rig) - Living Worlds V08 Sporeholm"
+WLD019,WLD019,Wildlife,SourceArt/Creatures/Wildlife/WLD019/SK_WLD019.fbx,45.4,"ambient Dripcap Kite (flyer, fly rig) - Living Worlds V08 Sporeholm"
+WLD020,WLD020,Wildlife,SourceArt/Creatures/Wildlife/WLD020/SK_WLD020.fbx,90,"ambient Pearlbud Shellback (walker, legs rig) - Living Worlds V08 Sporeholm"
+WLD021,WLD021,Wildlife,SourceArt/Creatures/Wildlife/WLD021/SK_WLD021.fbx,52.6,"ambient Clinkerscale Runner (walker, legs rig) - Living Worlds V08 Pyros"
+WLD022,WLD022,Wildlife,SourceArt/Creatures/Wildlife/WLD022/SK_WLD022.fbx,32,"ambient Ashveil Flier (flyer, fly rig) - Living Worlds V08 Pyros"
+WLD023,WLD023,Wildlife,SourceArt/Creatures/Wildlife/WLD023/SK_WLD023.fbx,22.5,"ambient Cinderbell Crawler (crawler, legs rig) - Living Worlds V08 Pyros"
+WLD024,WLD024,Wildlife,SourceArt/Creatures/Wildlife/WLD024/SK_WLD024.fbx,14.3,"ambient Heatfin Sifter (burrower, serpent rig) - Living Worlds V08 Pyros"
+WLD025,WLD025,Wildlife,SourceArt/Creatures/Wildlife/WLD025/SK_WLD025.fbx,69.1,"ambient Scoria Springtail (hopper, legs rig) - Living Worlds V08 Pyros"
+WLD026,WLD026,Wildlife,SourceArt/Creatures/Wildlife/WLD026/SK_WLD026.fbx,41.9,"ambient Basalt Vane Percher (flyer, fly rig) - Living Worlds V08 Pyros"
+WLD027,WLD027,Wildlife,SourceArt/Creatures/Wildlife/WLD027/SK_WLD027.fbx,26.9,"ambient Sulfur Cup Mite (crawler, legs rig) - Living Worlds V08 Pyros"
+WLD028,WLD028,Wildlife,SourceArt/Creatures/Wildlife/WLD028/SK_WLD028.fbx,7.6,"ambient Coppercoil Wormlet (burrower, serpent rig) - Living Worlds V08 Pyros"
+WLD029,WLD029,Wildlife,SourceArt/Creatures/Wildlife/WLD029/SK_WLD029.fbx,19,"ambient Emberpod Forager (walker, legs rig) - Living Worlds V08 Pyros"
+WLD030,WLD030,Wildlife,SourceArt/Creatures/Wildlife/WLD030/SK_WLD030.fbx,38,"ambient Obsidian Diskwings (flyer, fly rig) - Living Worlds V08 Pyros"
+WLD031,WLD031,Wildlife,SourceArt/Creatures/Wildlife/WLD031/SK_WLD031.fbx,30,"ambient Tideribbon Skimmer (flyer, fly rig) - Living Worlds V08 Thalassa"
+WLD032,WLD032,Wildlife,SourceArt/Creatures/Wildlife/WLD032/SK_WLD032.fbx,27.4,"ambient Shellfin Scuttler (crawler, legs rig) - Living Worlds V08 Thalassa"
+WLD033,WLD033,Wildlife,SourceArt/Creatures/Wildlife/WLD033/SK_WLD033.fbx,29,"ambient Pearlfloat Drifter (drifter, blob rig) - Living Worlds V08 Thalassa"
+WLD034,WLD034,Wildlife,SourceArt/Creatures/Wildlife/WLD034/SK_WLD034.fbx,102,"ambient Coralcomb Walker (walker, legs rig) - Living Worlds V08 Thalassa"
+WLD035,WLD035,Wildlife,SourceArt/Creatures/Wildlife/WLD035/SK_WLD035.fbx,9.4,"ambient Sandspindle Wormlet (burrower, serpent rig) - Living Worlds V08 Thalassa"
+WLD036,WLD036,Wildlife,SourceArt/Creatures/Wildlife/WLD036/SK_WLD036.fbx,56.9,"ambient Opal Shell Hopper (hopper, legs rig) - Living Worlds V08 Thalassa"
+WLD037,WLD037,Wildlife,SourceArt/Creatures/Wildlife/WLD037/SK_WLD037.fbx,45.3,"ambient Brineglass Flitter (flyer, fly rig) - Living Worlds V08 Thalassa"
+WLD038,WLD038,Wildlife,SourceArt/Creatures/Wildlife/WLD038/SK_WLD038.fbx,22.1,"ambient Marshcurl Grazeling (crawler, legs rig) - Living Worlds V08 Thalassa"
+WLD039,WLD039,Wildlife,SourceArt/Creatures/Wildlife/WLD039/SK_WLD039.fbx,51.8,"ambient Wavecrest Percher (flyer, fly rig) - Living Worlds V08 Thalassa"
+WLD040,WLD040,Wildlife,SourceArt/Creatures/Wildlife/WLD040/SK_WLD040.fbx,3.6,"ambient Nacre Ripple Sprite (drifter, blob rig) - Living Worlds V08 Thalassa"
+WLD041,WLD041,Wildlife,SourceArt/Creatures/Wildlife/WLD041/SK_WLD041.fbx,42.1,"ambient Prismwing Flinger (flyer, fly rig) - Living Worlds V08 Neonis"
+WLD042,WLD042,Wildlife,SourceArt/Creatures/Wildlife/WLD042/SK_WLD042.fbx,15.8,"ambient Pixelgrain Scuttle (crawler, legs rig) - Living Worlds V08 Neonis"
+WLD043,WLD043,Wildlife,SourceArt/Creatures/Wildlife/WLD043/SK_WLD043.fbx,44.3,"ambient Chromasail Glider (flyer, fly rig) - Living Worlds V08 Neonis"
+WLD044,WLD044,Wildlife,SourceArt/Creatures/Wildlife/WLD044/SK_WLD044.fbx,72,"ambient Latticeback Grazer (walker, legs rig) - Living Worlds V08 Neonis"
+WLD045,WLD045,Wildlife,SourceArt/Creatures/Wildlife/WLD045/SK_WLD045.fbx,14.3,"ambient Pulsecoil Wormlet (burrower, serpent rig) - Living Worlds V08 Neonis"
+WLD046,WLD046,Wildlife,SourceArt/Creatures/Wildlife/WLD046/SK_WLD046.fbx,77.7,"ambient Halofoot Jumper (hopper, legs rig) - Living Worlds V08 Neonis"
+WLD047,WLD047,Wildlife,SourceArt/Creatures/Wildlife/WLD047/SK_WLD047.fbx,24.9,"ambient Glasspetal Mite (crawler, legs rig) - Living Worlds V08 Neonis"
+WLD048,WLD048,Wildlife,SourceArt/Creatures/Wildlife/WLD048/SK_WLD048.fbx,29,"ambient Iridescent Float Seedling (drifter, blob rig) - Living Worlds V08 Neonis"
+WLD049,WLD049,Wildlife,SourceArt/Creatures/Wildlife/WLD049/SK_WLD049.fbx,30.1,"ambient Photon Fan Percher (flyer, fly rig) - Living Worlds V08 Neonis"
+WLD050,WLD050,Wildlife,SourceArt/Creatures/Wildlife/WLD050/SK_WLD050.fbx,17,"ambient Facetfoot Slug (crawler, legs rig) - Living Worlds V08 Neonis"
+WLD051,WLD051,Wildlife,SourceArt/Creatures/Wildlife/WLD051/SK_WLD051.fbx,25.8,"ambient Ironleaf Skitter (crawler, legs rig) - Living Worlds V08 Ferrox"
+WLD052,WLD052,Wildlife,SourceArt/Creatures/Wildlife/WLD052/SK_WLD052.fbx,49.7,"ambient Copperfoil Flitter (flyer, fly rig) - Living Worlds V08 Ferrox"
+WLD053,WLD053,Wildlife,SourceArt/Creatures/Wildlife/WLD053/SK_WLD053.fbx,47.6,"ambient Ferrite Plate Grazer (walker, legs rig) - Living Worlds V08 Ferrox"
+WLD054,WLD054,Wildlife,SourceArt/Creatures/Wildlife/WLD054/SK_WLD054.fbx,6.2,"ambient Magnetgrain Worm (burrower, serpent rig) - Living Worlds V08 Ferrox"
+WLD055,WLD055,Wildlife,SourceArt/Creatures/Wildlife/WLD055/SK_WLD055.fbx,57.6,"ambient Brassfork Jumper (hopper, legs rig) - Living Worlds V08 Ferrox"
+WLD056,WLD056,Wildlife,SourceArt/Creatures/Wildlife/WLD056/SK_WLD056.fbx,41.9,"ambient Orewing Percher (flyer, fly rig) - Living Worlds V08 Ferrox"
+WLD057,WLD057,Wildlife,SourceArt/Creatures/Wildlife/WLD057/SK_WLD057.fbx,22.2,"ambient Verdigris Foot Snail (crawler, legs rig) - Living Worlds V08 Ferrox"
+WLD058,WLD058,Wildlife,SourceArt/Creatures/Wildlife/WLD058/SK_WLD058.fbx,64.4,"ambient Shingle Tail Scuttler (walker, legs rig) - Living Worlds V08 Ferrox"
+WLD059,WLD059,Wildlife,SourceArt/Creatures/Wildlife/WLD059/SK_WLD059.fbx,56,"ambient Pyrite Dust Midge (flyer, fly rig) - Living Worlds V08 Ferrox"
+WLD060,WLD060,Wildlife,SourceArt/Creatures/Wildlife/WLD060/SK_WLD060.fbx,11,"ambient Rustweave Fan Crawler (crawler, legs rig) - Living Worlds V08 Ferrox"
+WLD061,WLD061,Wildlife,SourceArt/Creatures/Wildlife/WLD061/SK_WLD061.fbx,71.9,"ambient Frosttuft Grazer (walker, legs rig) - Living Worlds V08 Glacia"
+WLD062,WLD062,Wildlife,SourceArt/Creatures/Wildlife/WLD062/SK_WLD062.fbx,53.2,"ambient Snowglass Glider (flyer, fly rig) - Living Worlds V08 Glacia"
+WLD063,WLD063,Wildlife,SourceArt/Creatures/Wildlife/WLD063/SK_WLD063.fbx,21.4,"ambient Iceplate Skitter (crawler, legs rig) - Living Worlds V08 Glacia"
+WLD064,WLD064,Wildlife,SourceArt/Creatures/Wildlife/WLD064/SK_WLD064.fbx,57.5,"ambient Polar Wool Hopper (hopper, legs rig) - Living Worlds V08 Glacia"
+WLD065,WLD065,Wildlife,SourceArt/Creatures/Wildlife/WLD065/SK_WLD065.fbx,12.9,"ambient Cryo Thread Burrower (burrower, serpent rig) - Living Worlds V08 Glacia"
+WLD066,WLD066,Wildlife,SourceArt/Creatures/Wildlife/WLD066/SK_WLD066.fbx,42.3,"ambient Hoarfrost Midge (flyer, fly rig) - Living Worlds V08 Glacia"
+WLD067,WLD067,Wildlife,SourceArt/Creatures/Wildlife/WLD067/SK_WLD067.fbx,53.4,"ambient Icefan Percher (flyer, fly rig) - Living Worlds V08 Glacia"
+WLD068,WLD068,Wildlife,SourceArt/Creatures/Wildlife/WLD068/SK_WLD068.fbx,64.4,"ambient Snowshoe Shellwalker (walker, legs rig) - Living Worlds V08 Glacia"
+WLD069,WLD069,Wildlife,SourceArt/Creatures/Wildlife/WLD069/SK_WLD069.fbx,18.8,"ambient Crystal Lobe Slug (crawler, legs rig) - Living Worlds V08 Glacia"
+WLD070,WLD070,Wildlife,SourceArt/Creatures/Wildlife/WLD070/SK_WLD070.fbx,26,"ambient Fluffwheel Drifter (drifter, blob rig) - Living Worlds V08 Glacia"
+WLD071,WLD071,Wildlife,SourceArt/Creatures/Wildlife/WLD071/SK_WLD071.fbx,50.9,"ambient Moonveil Glider (flyer, fly rig) - Living Worlds V08 Umbra"
+WLD072,WLD072,Wildlife,SourceArt/Creatures/Wildlife/WLD072/SK_WLD072.fbx,27.7,"ambient Nightsilk Spinner (crawler, legs rig) - Living Worlds V08 Umbra"
+WLD073,WLD073,Wildlife,SourceArt/Creatures/Wildlife/WLD073/SK_WLD073.fbx,32.4,"ambient Eclipse Shell Crawler (crawler, legs rig) - Living Worlds V08 Umbra"
+WLD074,WLD074,Wildlife,SourceArt/Creatures/Wildlife/WLD074/SK_WLD074.fbx,29,"ambient Starbell Drifter (drifter, blob rig) - Living Worlds V08 Umbra"
+WLD075,WLD075,Wildlife,SourceArt/Creatures/Wildlife/WLD075/SK_WLD075.fbx,80.6,"ambient Velvet Prowler (walker, legs rig) - Living Worlds V08 Umbra"
+WLD076,WLD076,Wildlife,SourceArt/Creatures/Wildlife/WLD076/SK_WLD076.fbx,80,"ambient Obsidian Hoplet (hopper, blob rig) - Living Worlds V08 Umbra"
+WLD077,WLD077,Wildlife,SourceArt/Creatures/Wildlife/WLD077/SK_WLD077.fbx,11.4,"ambient Lunar Stripe Wormlet (burrower, serpent rig) - Living Worlds V08 Umbra"
+WLD078,WLD078,Wildlife,SourceArt/Creatures/Wildlife/WLD078/SK_WLD078.fbx,37.2,"ambient Mistwing Flitter (flyer, fly rig) - Living Worlds V08 Umbra"
+WLD079,WLD079,Wildlife,SourceArt/Creatures/Wildlife/WLD079/SK_WLD079.fbx,46.4,"ambient Duskfangless Percher (flyer, fly rig) - Living Worlds V08 Umbra"
+WLD080,WLD080,Wildlife,SourceArt/Creatures/Wildlife/WLD080/SK_WLD080.fbx,30.2,"ambient Pearlroot Fan Mite (crawler, legs rig) - Living Worlds V08 Umbra"
+WLD081,WLD081,Wildlife,SourceArt/Creatures/Wildlife/WLD081/SK_WLD081.fbx,25.5,"ambient Jadeleaf Glider (flyer, fly rig) - Living Worlds V08 Ystra"
+WLD082,WLD082,Wildlife,SourceArt/Creatures/Wildlife/WLD082/SK_WLD082.fbx,22.7,"ambient Ivory Tile Scuttle (crawler, legs rig) - Living Worlds V08 Ystra"
+WLD083,WLD083,Wildlife,SourceArt/Creatures/Wildlife/WLD083/SK_WLD083.fbx,62.9,"ambient Auric Crest Grazer (walker, legs rig) - Living Worlds V08 Ystra"
+WLD084,WLD084,Wildlife,SourceArt/Creatures/Wildlife/WLD084/SK_WLD084.fbx,5.2,"ambient Goldthread Worm (burrower, serpent rig) - Living Worlds V08 Ystra"
+WLD085,WLD085,Wildlife,SourceArt/Creatures/Wildlife/WLD085/SK_WLD085.fbx,73.9,"ambient Jewel Shell Hopper (hopper, blob rig) - Living Worlds V08 Ystra"
+WLD086,WLD086,Wildlife,SourceArt/Creatures/Wildlife/WLD086/SK_WLD086.fbx,54.9,"ambient Ivoryfan Percher (flyer, fly rig) - Living Worlds V08 Ystra"
+WLD087,WLD087,Wildlife,SourceArt/Creatures/Wildlife/WLD087/SK_WLD087.fbx,20.8,"ambient Hexseed Shell Slider (crawler, legs rig) - Living Worlds V08 Ystra"
+WLD088,WLD088,Wildlife,SourceArt/Creatures/Wildlife/WLD088/SK_WLD088.fbx,45.3,"ambient Terrace Petal Midge (flyer, fly rig) - Living Worlds V08 Ystra"
+WLD089,WLD089,Wildlife,SourceArt/Creatures/Wildlife/WLD089/SK_WLD089.fbx,58.2,"ambient Jade Frill Groundwalker (walker, legs rig) - Living Worlds V08 Ystra"
+WLD090,WLD090,Wildlife,SourceArt/Creatures/Wildlife/WLD090/SK_WLD090.fbx,27.8,"ambient Golden Veil Floater (drifter, blob rig) - Living Worlds V08 Ystra"
+Thornvoid,Thornvoid,Creature,SourceArt/Creatures/Thornvoid/SK_Thornvoid.fbx,140.8,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Mindlet,Mindlet,Creature,SourceArt/Creatures/Mindlet/SK_Mindlet.fbx,50,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Cerebrix,Cerebrix,Creature,SourceArt/Creatures/Cerebrix/SK_Cerebrix.fbx,85.2,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Cerebralux,Cerebralux,Creature,SourceArt/Creatures/Cerebralux/SK_Cerebralux.fbx,160,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Humlet,Humlet,Creature,SourceArt/Creatures/Humlet/SK_Humlet.fbx,36.4,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Hummingmind,Hummingmind,Creature,SourceArt/Creatures/Hummingmind/SK_Hummingmind.fbx,62.1,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Levitot,Levitot,Creature,SourceArt/Creatures/Levitot/SK_Levitot.fbx,48.9,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Levitaur,Levitaur,Creature,SourceArt/Creatures/Levitaur/SK_Levitaur.fbx,169.2,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Haloette,Haloette,Creature,SourceArt/Creatures/Haloette/SK_Haloette.fbx,50,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Halocene,Halocene,Creature,SourceArt/Creatures/Halocene/SK_Halocene.fbx,103.7,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Zephyrling,Zephyrling,Creature,SourceArt/Creatures/Zephyrling/SK_Zephyrling.fbx,56,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Zephyrion,Zephyrion,Creature,SourceArt/Creatures/Zephyrion/SK_Zephyrion.fbx,169.2,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Dreamwisp,Dreamwisp,Creature,SourceArt/Creatures/Dreamwisp/SK_Dreamwisp.fbx,47.1,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Nightmarra,Nightmarra,Creature,SourceArt/Creatures/Nightmarra/SK_Nightmarra.fbx,178.4,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Astrochick,Astrochick,Creature,SourceArt/Creatures/Astrochick/SK_Astrochick.fbx,40,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Astrowl,Astrowl,Creature,SourceArt/Creatures/Astrowl/SK_Astrowl.fbx,93.8,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Mirrix,Mirrix,Creature,SourceArt/Creatures/Mirrix/SK_Mirrix.fbx,130,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Reflix,Reflix,Creature,SourceArt/Creatures/Reflix/SK_Reflix.fbx,110,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Bardlet,Bardlet,Creature,SourceArt/Creatures/Bardlet/SK_Bardlet.fbx,60,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Drizzlit,Drizzlit,Creature,SourceArt/Creatures/Drizzlit/SK_Drizzlit.fbx,50,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Thunderhead,Thunderhead,Creature,SourceArt/Creatures/Thunderhead/SK_Thunderhead.fbx,102.8,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Puffloon,Puffloon,Creature,SourceArt/Creatures/Puffloon/SK_Puffloon.fbx,60,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Halo"
+Bardseer,Bardseer,Creature,SourceArt/Creatures/Bardseer/SK_Bardseer.fbx,140,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Sulklet,Sulklet,Creature,SourceArt/Creatures/Sulklet/SK_Sulklet.fbx,50,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Gloomhaunt,Gloomhaunt,Creature,SourceArt/Creatures/Gloomhaunt/SK_Gloomhaunt.fbx,130,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Gloomhulk,Gloomhulk,Creature,SourceArt/Creatures/Gloomhulk/SK_Gloomhulk.fbx,205.2,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Wellspawn,Wellspawn,Creature,SourceArt/Creatures/Wellspawn/SK_Wellspawn.fbx,54.7,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Wellmaw,Wellmaw,Creature,SourceArt/Creatures/Wellmaw/SK_Wellmaw.fbx,158.5,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Ruinbot,Ruinbot,Creature,SourceArt/Creatures/Ruinbot/SK_Ruinbot.fbx,70,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Ruinmech,Ruinmech,Creature,SourceArt/Creatures/Ruinmech/SK_Ruinmech.fbx,172,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Duskmite,Duskmite,Creature,SourceArt/Creatures/Duskmite/SK_Duskmite.fbx,43.6,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Dusklord,Dusklord,Creature,SourceArt/Creatures/Dusklord/SK_Dusklord.fbx,90.3,"battle rig (fly walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Wailshade,Wailshade,Creature,SourceArt/Creatures/Wailshade/SK_Wailshade.fbx,70,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Banshriek,Banshriek,Creature,SourceArt/Creatures/Banshriek/SK_Banshriek.fbx,142.2,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Geopip,Geopip,Creature,SourceArt/Creatures/Geopip/SK_Geopip.fbx,49.3,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Geodome,Geodome,Creature,SourceArt/Creatures/Geodome/SK_Geodome.fbx,156,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Rotroot,Rotroot,Creature,SourceArt/Creatures/Rotroot/SK_Rotroot.fbx,75.6,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Gravebloom,Gravebloom,Creature,SourceArt/Creatures/Gravebloom/SK_Gravebloom.fbx,190.5,"battle rig (blob walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Horizar,Horizar,Creature,SourceArt/Creatures/Horizar/SK_Horizar.fbx,121.5,"battle rig (legs walk); Squatch Tripo from a Nano Banana 3D redraw of the card art, Umbra"
+Novacat,Novacat,Creature,SourceArt/Creatures/Novacat/SK_Novacat.fbx,110,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Supernovyx,Supernovyx,Creature,SourceArt/Creatures/Supernovyx/SK_Supernovyx.fbx,166,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Prismora,Prismora,Creature,SourceArt/Creatures/Prismora/SK_Prismora.fbx,123.3,"battle rig (fly walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Eclipsor,Eclipsor,Creature,SourceArt/Creatures/Eclipsor/SK_Eclipsor.fbx,162.8,"battle rig (fly walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Cometlet,Cometlet,Creature,SourceArt/Creatures/Cometlet/SK_Cometlet.fbx,53.1,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Cometrix,Cometrix,Creature,SourceArt/Creatures/Cometrix/SK_Cometrix.fbx,141.2,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Solarswarm,Solarswarm,Creature,SourceArt/Creatures/Solarswarm/SK_Solarswarm.fbx,126.6,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Starsprout,Starsprout,Creature,SourceArt/Creatures/Starsprout/SK_Starsprout.fbx,60,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Starbloom,Starbloom,Creature,SourceArt/Creatures/Starbloom/SK_Starbloom.fbx,150,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Podsentinel,Podsentinel,Creature,SourceArt/Creatures/Podsentinel/SK_Podsentinel.fbx,200,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Foldarch,Foldarch,Creature,SourceArt/Creatures/Foldarch/SK_Foldarch.fbx,196.7,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Stompadon,Stompadon,Creature,SourceArt/Creatures/Stompadon/SK_Stompadon.fbx,165.3,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Novaryx,Novaryx,Creature,SourceArt/Creatures/Novaryx/SK_Novaryx.fbx,246.5,"battle rig (fly walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Zib,Zib,Creature,SourceArt/Creatures/Zib/SK_Zib.fbx,23.4,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Gemmantle,Gemmantle,Creature,SourceArt/Creatures/Gemmantle/SK_Gemmantle.fbx,160.4,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Riffling,Riffling,Creature,SourceArt/Creatures/Riffling/SK_Riffling.fbx,60,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Riffrex,Riffrex,Creature,SourceArt/Creatures/Riffrex/SK_Riffrex.fbx,165.3,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Cragmajor,Cragmajor,Creature,SourceArt/Creatures/Cragmajor/SK_Cragmajor.fbx,200,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Flarehawk,Flarehawk,Creature,SourceArt/Creatures/Flarehawk/SK_Flarehawk.fbx,103.2,"battle rig (fly walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Facetrix,Facetrix,Creature,SourceArt/Creatures/Facetrix/SK_Facetrix.fbx,160,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Encorex,Encorex,Creature,SourceArt/Creatures/Encorex/SK_Encorex.fbx,134.7,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Pyrelyth,Pyrelyth,Creature,SourceArt/Creatures/Pyrelyth/SK_Pyrelyth.fbx,166.2,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Citadrake,Citadrake,Creature,SourceArt/Creatures/Citadrake/SK_Citadrake.fbx,220.2,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Firstlight,Firstlight,Creature,SourceArt/Creatures/Firstlight/SK_Firstlight.fbx,190,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Fractalith,Fractalith,Creature,SourceArt/Creatures/Fractalith/SK_Fractalith.fbx,190.7,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Riftling,Riftling,Creature,SourceArt/Creatures/Riftling/SK_Riftling.fbx,45.7,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Riftwalker,Riftwalker,Creature,SourceArt/Creatures/Riftwalker/SK_Riftwalker.fbx,152.9,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Blightroot,Blightroot,Creature,SourceArt/Creatures/Blightroot/SK_Blightroot.fbx,180.6,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Pulsarion,Pulsarion,Creature,SourceArt/Creatures/Pulsarion/SK_Pulsarion.fbx,150,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Terravox,Terravox,Creature,SourceArt/Creatures/Terravox/SK_Terravox.fbx,281.4,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Aquelion,Aquelion,Creature,SourceArt/Creatures/Aquelion/SK_Aquelion.fbx,248.1,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Ignarch,Ignarch,Creature,SourceArt/Creatures/Ignarch/SK_Ignarch.fbx,266.5,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Oblivane,Oblivane,Creature,SourceArt/Creatures/Oblivane/SK_Oblivane.fbx,318.8,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Fungaroth,Fungaroth,Creature,SourceArt/Creatures/Fungaroth/SK_Fungaroth.fbx,200,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Stormquill,Stormquill,Creature,SourceArt/Creatures/Stormquill/SK_Stormquill.fbx,68.5,"battle rig (fly walk); from a Nano Banana 3D redraw of the card art, Halo"
+Novaling,Novaling,Creature,SourceArt/Creatures/Novaling/SK_Novaling.fbx,60,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Quasarling,Quasarling,Creature,SourceArt/Creatures/Quasarling/SK_Quasarling.fbx,45.7,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Quasarus,Quasarus,Creature,SourceArt/Creatures/Quasarus/SK_Quasarus.fbx,160,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Prismite,Prismite,Creature,SourceArt/Creatures/Prismite/SK_Prismite.fbx,70,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Eclipsit,Eclipsit,Creature,SourceArt/Creatures/Eclipsit/SK_Eclipsit.fbx,56.5,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Meteorb,Meteorb,Creature,SourceArt/Creatures/Meteorb/SK_Meteorb.fbx,52.2,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Meteorox,Meteorox,Creature,SourceArt/Creatures/Meteorox/SK_Meteorox.fbx,120.2,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Sunbug,Sunbug,Creature,SourceArt/Creatures/Sunbug/SK_Sunbug.fbx,45,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Podlet,Podlet,Creature,SourceArt/Creatures/Podlet/SK_Podlet.fbx,50,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Podspawn,Podspawn,Creature,SourceArt/Creatures/Podspawn/SK_Podspawn.fbx,76.3,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Foldling,Foldling,Creature,SourceArt/Creatures/Foldling/SK_Foldling.fbx,57.3,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, StarfallRift"
+Gemmling,Gemmling,Creature,SourceArt/Creatures/Gemmling/SK_Gemmling.fbx,50.6,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Cragpull,Cragpull,Creature,SourceArt/Creatures/Cragpull/SK_Cragpull.fbx,70,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Flarechick,Flarechick,Creature,SourceArt/Creatures/Flarechick/SK_Flarechick.fbx,47,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Diamite,Diamite,Creature,SourceArt/Creatures/Diamite/SK_Diamite.fbx,35.6,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Diamondillo,Diamondillo,Creature,SourceArt/Creatures/Diamondillo/SK_Diamondillo.fbx,106.9,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, ApexArray"
+Fractling,Fractling,Creature,SourceArt/Creatures/Fractling/SK_Fractling.fbx,60,"battle rig (legs walk); from a Nano Banana 3D redraw of the card art, Ystra"
+Blightling,Blightling,Creature,SourceArt/Creatures/Blightling/SK_Blightling.fbx,60,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, Ystra"
+DirectorThorne,DirectorThorne,NPC,SourceArt/Characters/NPCs/DirectorThorne/SK_DirectorThorne.fbx,182.0,Director Kael Thorne (Squatch Hunyuan from a redraw of the character sheet; cast_rig.sh + mocap)
+GeneralOstrander,GeneralOstrander,NPC,SourceArt/Characters/NPCs/GeneralOstrander/SK_GeneralOstrander.fbx,180.0,General Ostrander (Squatch Hunyuan from a redraw of the character sheet; cast_rig.sh + mocap)
+OrraVenn,OrraVenn,NPC,SourceArt/Characters/NPCs/OrraVenn/SK_OrraVenn.fbx,172.0,Orra Venn (Squatch Hunyuan from a redraw of the character sheet; cast_rig.sh + mocap)
+QuorumMarisol,QuorumMarisol,NPC,SourceArt/Characters/NPCs/QuorumMarisol/SK_QuorumMarisol.fbx,170.0,"Marisol Fenn, Quorum of Four (Squatch Hunyuan from a redraw of the character sheet; cast_rig.sh + mocap)"
+QuorumHarrow,QuorumHarrow,NPC,SourceArt/Characters/NPCs/QuorumHarrow/SK_QuorumHarrow.fbx,184.0,"Duke Harrow, Quorum of Four (Squatch Hunyuan from a redraw of the character sheet; cast_rig.sh + mocap)"
+QuorumSaga,QuorumSaga,NPC,SourceArt/Characters/NPCs/QuorumSaga/SK_QuorumSaga.fbx,176.0,"Saga, Quorum of Four (Squatch Hunyuan from a redraw of the character sheet; cast_rig.sh + mocap)"
+Pulsito,Pulsito,Creature,SourceArt/Creatures/Pulsito/SK_Pulsito.fbx,60,"battle rig (blob walk); from a Nano Banana 3D redraw of the card art, Ystra"
+MortimerKade,MortimerKade,NPC,SourceArt/Characters/NPCs/MortimerKade/SK_MortimerKade.fbx,183.0,Umbra Keeper Mortimer Kade (user's sheet -> Squatch Hunyuan rnd_dc428bad52fb44b5; fit_core_rig.py + bone heat + coat_weights + mocap)
+Echo,Echo,NPC,SourceArt/Characters/NPCs/Echo/SK_Echo.fbx,160.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Iris,Iris,NPC,SourceArt/Characters/NPCs/Iris/SK_Iris.fbx,160.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Liss,Liss,NPC,SourceArt/Characters/NPCs/Liss/SK_Liss.fbx,185.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Nurse,Nurse,NPC,SourceArt/Characters/NPCs/Nurse/SK_Nurse.fbx,168.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+CaptainMarsh,CaptainMarsh,NPC,SourceArt/Characters/NPCs/CaptainMarsh/SK_CaptainMarsh.fbx,165.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+Grub,Grub,NPC,SourceArt/Characters/NPCs/Grub/SK_Grub.fbx,155.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+OldBasalt,OldBasalt,NPC,SourceArt/Characters/NPCs/OldBasalt/SK_OldBasalt.fbx,160.0,the user's T-pose sheet -> Squatch Hunyuan -> Tools/Cast/person.sh (2026-12-30)
+WLD101,WLD101,Wildlife,SourceArt/Creatures/Wildlife/WLD101/SK_WLD101.fbx,80,"ambient Springcap Pollinator (walker, legs rig) - the user's SPH-006 (2026-12-30), Sporeholm"

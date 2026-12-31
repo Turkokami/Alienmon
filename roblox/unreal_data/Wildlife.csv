@@ -1,0 +1,92 @@
+---,Name,World,Category,LongestM,HeightCm,Rig,Movement
+WLD001,Shardback Dune Skitter,Dustara,ground crawler,0.4,29.9,legs,Scuttle in short bursts and pause beneath rocks
+WLD002,Sailfin Sand Glider,Dustara,flyer,0.56,56,fly,Glide in wide arcs; occasionally bank
+WLD003,Cistern Dew Mite,Dustara,crawler,0.4,32.7,legs,Slowly creep toward shaded damp sites
+WLD004,Canyon Fan Grazer,Dustara,walker,1.12,59.3,legs,Nose ground; take short deliberate steps
+WLD005,Tumblecoil Beetle,Dustara,crawler,0.4,34.4,legs,Roll a short distance then unfold and crawl
+WLD006,Glasswing Needlefly,Dustara,flyer,0.56,35.1,fly,Hover briefly and dart sideways
+WLD007,Dune Ribbon Burrower,Dustara,burrower,0.4,5.7,serpent,Ripple through sand; briefly surface and dive
+WLD008,Pebble-Ear Hopper,Dustara,hopper,0.8,69,legs,Two or three quick hops; then sit still
+WLD009,Sunstripe Seed Snail,Dustara,crawler,0.4,18.7,legs,Slide slowly; retract feelers near disturbance
+WLD010,Vanecrest Canyon Percher,Dustara,flyer,0.56,46.2,blob,Perch; swivel head; glide to nearby ledge
+WLD011,Gillcap Hoverer,Sporeholm,flyer,0.56,52,fly,Bob smoothly above low vegetation
+WLD012,Mycelium Thread Walker,Sporeholm,crawler,0.4,22.5,legs,Traverse roots in careful alternating steps
+WLD013,Puffball Roller,Sporeholm,crawler,0.4,36.3,legs,Slow roll; pause; wobble
+WLD014,Rootfin Scuttler,Sporeholm,walker,1.12,82.8,legs,Short shuffle steps then settle
+WLD015,Sporeveil Flutterer,Sporeholm,flyer,0.56,47.2,fly,Flit between caps; fold wings when perched
+WLD016,Honeygill Grazer,Sporeholm,crawler,0.4,12.9,legs,Slow grazing movement along a cap edge
+WLD017,Mosscoil Slug,Sporeholm,crawler,0.4,21,legs,Undulate slowly with gentle antenna sway
+WLD018,Stemfork Jumper,Sporeholm,hopper,0.8,80,legs,Hop between adjacent stems
+WLD019,Dripcap Kite,Sporeholm,flyer,0.56,45.4,fly,Drift down in slow spirals
+WLD020,Pearlbud Shellback,Sporeholm,walker,1.12,90,legs,Wander gently and pause to forage
+WLD021,Clinkerscale Runner,Pyros,walker,1.12,52.6,legs,Rapid short trots then bask
+WLD022,Ashveil Flier,Pyros,flyer,0.56,32,fly,Flutter low over cooled ledges
+WLD023,Cinderbell Crawler,Pyros,crawler,0.4,22.5,legs,Scuttle and hide between clinker stones
+WLD024,Heatfin Sifter,Pyros,burrower,0.4,14.3,serpent,Shovel ash visually; partly burrow and emerge
+WLD025,Scoria Springtail,Pyros,hopper,0.8,69.1,legs,Hop and rock on landing
+WLD026,Basalt Vane Percher,Pyros,flyer,0.56,41.9,fly,Perch; launch into a short glide
+WLD027,Sulfur Cup Mite,Pyros,crawler,0.4,26.9,legs,Slowly rotate and inch across mineral crust
+WLD028,Coppercoil Wormlet,Pyros,burrower,0.4,7.6,serpent,Contract rhythmically; surface briefly
+WLD029,Emberpod Forager,Pyros,walker,1.12,19,legs,Nose and graze among seed pods
+WLD030,Obsidian Diskwings,Pyros,flyer,0.56,38,fly,Fast short aerial zigzags; settle on rock
+WLD031,Tideribbon Skimmer,Thalassa,flyer,0.56,30,fly,Skim in slow arcs above water edge
+WLD032,Shellfin Scuttler,Thalassa,crawler,0.4,27.4,legs,Scuttle sideways then stop in shallow crevice
+WLD033,Pearlfloat Drifter,Thalassa,drifter,0.29,29,blob,Bob and drift with current; no player collision
+WLD034,Coralcomb Walker,Thalassa,walker,1.12,102,legs,Wander along rocks and forage
+WLD035,Sandspindle Wormlet,Thalassa,burrower,0.4,9.4,serpent,Wriggle; briefly disappear into sand
+WLD036,Opal Shell Hopper,Thalassa,hopper,0.8,56.9,legs,Hop at edge of tidal wrack
+WLD037,Brineglass Flitter,Thalassa,flyer,0.56,45.3,fly,Flutter in irregular loops
+WLD038,Marshcurl Grazeling,Thalassa,crawler,0.4,22.1,legs,Glide along surfaces and retract flanges
+WLD039,Wavecrest Percher,Thalassa,flyer,0.56,51.8,fly,Perch then glide parallel to coast
+WLD040,Nacre Ripple Sprite,Thalassa,drifter,0.29,3.6,blob,Pulsate and drift slowly
+WLD041,Prismwing Flinger,Neonis,flyer,0.56,42.1,fly,Hover and dart between illuminated blooms
+WLD042,Pixelgrain Scuttle,Neonis,crawler,0.4,15.8,legs,Rapid stop-and-go crawl
+WLD043,Chromasail Glider,Neonis,flyer,0.56,44.3,fly,Drift and bank softly
+WLD044,Latticeback Grazer,Neonis,walker,1.12,72,legs,Wander slowly with head down
+WLD045,Pulsecoil Wormlet,Neonis,burrower,0.4,14.3,serpent,Undulate and slip beneath soil
+WLD046,Halofoot Jumper,Neonis,hopper,0.8,77.7,legs,Spring between low platform edges
+WLD047,Glasspetal Mite,Neonis,crawler,0.4,24.9,legs,Creep among stalks
+WLD048,Iridescent Float Seedling,Neonis,drifter,0.29,29,blob,Drift at low altitude in slow patterns
+WLD049,Photon Fan Percher,Neonis,flyer,0.56,30.1,fly,Settle on perched ledges; quick wingbeat
+WLD050,Facetfoot Slug,Neonis,crawler,0.4,17,legs,Slow glide and gentle body flex
+WLD051,Ironleaf Skitter,Ferrox,crawler,0.4,25.8,legs,Scuttle between mineral chips
+WLD052,Copperfoil Flitter,Ferrox,flyer,0.56,49.7,fly,Short trembling flights
+WLD053,Ferrite Plate Grazer,Ferrox,walker,1.12,47.6,legs,Slow graze beside shrubs
+WLD054,Magnetgrain Worm,Ferrox,burrower,0.4,6.2,serpent,Extend and retract in soft sediment
+WLD055,Brassfork Jumper,Ferrox,hopper,0.8,57.6,legs,Hop off rocks and freeze briefly
+WLD056,Orewing Percher,Ferrox,flyer,0.56,41.9,fly,Perch and glide short distances
+WLD057,Verdigris Foot Snail,Ferrox,crawler,0.4,22.2,legs,Slide slowly; retract short eyestalks
+WLD058,Shingle Tail Scuttler,Ferrox,walker,1.12,64.4,legs,Dash; flick tail; pause
+WLD059,Pyrite Dust Midge,Ferrox,flyer,0.56,56,fly,Hover in small swarms
+WLD060,Rustweave Fan Crawler,Ferrox,crawler,0.4,11,legs,Wiggle through low cracks
+WLD061,Frosttuft Grazer,Glacia,walker,1.12,71.9,legs,Trudge in small steps; pause to graze
+WLD062,Snowglass Glider,Glacia,flyer,0.56,53.2,fly,Glide in short low arcs
+WLD063,Iceplate Skitter,Glacia,crawler,0.4,21.4,legs,Slow scuttle on stable rock
+WLD064,Polar Wool Hopper,Glacia,hopper,0.8,57.5,legs,Hop along snow; rest
+WLD065,Cryo Thread Burrower,Glacia,burrower,0.4,12.9,serpent,Wriggle into snow; emerge briefly
+WLD066,Hoarfrost Midge,Glacia,flyer,0.56,42.3,fly,Hover rapidly then perch
+WLD067,Icefan Percher,Glacia,flyer,0.56,53.4,fly,Perch; fluff body; short flight
+WLD068,Snowshoe Shellwalker,Glacia,walker,1.12,64.4,legs,Shuffle along sheltered ground
+WLD069,Crystal Lobe Slug,Glacia,crawler,0.4,18.8,legs,Glide under sheltered rocks
+WLD070,Fluffwheel Drifter,Glacia,drifter,0.29,26,blob,Drift gently like a living puff; tumble on landing
+WLD071,Moonveil Glider,Umbra,flyer,0.56,50.9,fly,Slow glides through canopy
+WLD072,Nightsilk Spinner,Umbra,crawler,0.4,27.7,legs,Carefully navigate along branches
+WLD073,Eclipse Shell Crawler,Umbra,crawler,0.4,32.4,legs,Creep in slow crescents
+WLD074,Starbell Drifter,Umbra,drifter,0.29,29,blob,Gentle pulsing float
+WLD075,Velvet Prowler,Umbra,walker,1.12,80.6,legs,Slow creeping steps; stop to sniff
+WLD076,Obsidian Hoplet,Umbra,hopper,0.8,80,blob,Quick two-hop shuffle
+WLD077,Lunar Stripe Wormlet,Umbra,burrower,0.4,11.4,serpent,Rippling surface crawl then burrow
+WLD078,Mistwing Flitter,Umbra,flyer,0.56,37.2,fly,Flutter in small low loops
+WLD079,Duskfangless Percher,Umbra,flyer,0.56,46.4,fly,Perch and rotate head; take short flights
+WLD080,Pearlroot Fan Mite,Umbra,crawler,0.4,30.2,legs,Slow scuttle in sheltered creases
+WLD081,Jadeleaf Glider,Ystra,flyer,0.56,25.5,fly,Glide across open garden spaces
+WLD082,Ivory Tile Scuttle,Ystra,crawler,0.4,22.7,legs,Scuttle across exposed rocks
+WLD083,Auric Crest Grazer,Ystra,walker,1.12,62.9,legs,Walk and graze slowly
+WLD084,Goldthread Worm,Ystra,burrower,0.4,5.2,serpent,Contract and extend beneath soil
+WLD085,Jewel Shell Hopper,Ystra,hopper,0.8,73.9,blob,Leap between low surfaces
+WLD086,Ivoryfan Percher,Ystra,flyer,0.56,54.9,fly,Perch and launch into a glide
+WLD087,Hexseed Shell Slider,Ystra,crawler,0.4,20.8,legs,Smooth gliding creep
+WLD088,Terrace Petal Midge,Ystra,flyer,0.56,45.3,fly,Hover and loop between stalks
+WLD089,Jade Frill Groundwalker,Ystra,walker,1.12,58.2,legs,Wander and occasionally rest
+WLD090,Golden Veil Floater,Ystra,drifter,0.29,27.8,blob,Float slowly and bob
+WLD101,Springcap Pollinator,Sporeholm,walker,0.8,80,legs,Graze from bloom to bloom; nose the pollen

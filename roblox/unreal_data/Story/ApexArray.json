@@ -1,0 +1,1408 @@
+{
+ "world": "ApexArray",
+ "maps": [
+  "L_ApexArray"
+ ],
+ "firstStep": "ap_arrive",
+ "resetForeign": true,
+ "doneStep": "ap_done",
+ "mapEntry": {
+  "L_ApexArray": "apex.ship"
+ },
+ "doneBanner": "APEX ARRAY - THE PRIME LINKER",
+ "steps": [
+  "ap_arrive",
+  "ap_star",
+  "ap_marisol",
+  "ap_r5go",
+  "ap_r5",
+  "ap_h1",
+  "ap_crystal",
+  "ap_h2",
+  "ap_sonic",
+  "ap_h3",
+  "ap_plasma",
+  "ap_h4",
+  "ap_gravity",
+  "ap_gate",
+  "ap_orrago",
+  "ap_orra",
+  "ap_light",
+  "ap_done"
+ ],
+ "triggers": {
+  "ap_arrive": {
+   "kind": "start",
+   "scene": "arrive",
+   "map": "L_ApexArray"
+  },
+  "ap_star": {
+   "kind": "actor",
+   "actor": "Orra Venn",
+   "radius": 700,
+   "scene": "star",
+   "map": "L_ApexArray"
+  },
+  "ap_marisol": {
+   "kind": "actor",
+   "actor": "Marisol Fenn",
+   "radius": 700,
+   "scene": "marisol",
+   "map": "L_ApexArray"
+  },
+  "ap_r5go": {
+   "kind": "actor",
+   "actor": "Sola Reyes",
+   "radius": 900,
+   "scene": "solaGo",
+   "map": "L_ApexArray"
+  },
+  "ap_gate": {
+   "kind": "actor",
+   "actor": "Telescope Guard Yorick",
+   "radius": 700,
+   "scene": "gate",
+   "map": "L_ApexArray"
+  },
+  "ap_orrago": {
+   "kind": "actor",
+   "actor": "Orra Venn",
+   "radius": 900,
+   "scene": "orraGo",
+   "map": "L_ApexArray"
+  },
+  "ap_light": {
+   "kind": "actor",
+   "actor": "Orra Venn",
+   "radius": 1800,
+   "scene": "light",
+   "map": "L_ApexArray"
+  },
+  "ap_h1": {
+   "kind": "actor",
+   "actor": "Marisol Fenn",
+   "radius": 900,
+   "scene": "hall1",
+   "map": "L_ApexArray",
+   "place": "aphall1"
+  },
+  "ap_h2": {
+   "kind": "actor",
+   "actor": "Duke Harrow",
+   "radius": 900,
+   "scene": "hall2",
+   "map": "L_ApexArray",
+   "place": "aphall2"
+  },
+  "ap_h3": {
+   "kind": "actor",
+   "actor": "Saga",
+   "radius": 900,
+   "scene": "hall3",
+   "map": "L_ApexArray",
+   "place": "aphall3"
+  },
+  "ap_h4": {
+   "kind": "actor",
+   "actor": "General Ostrander",
+   "radius": 900,
+   "scene": "hall4",
+   "map": "L_ApexArray",
+   "place": "aphall4"
+  }
+ },
+ "scenes": {
+  "arrive": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 18,
+     "title": "The Summit"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The Dandelion breaks out of the cloud sea. Above it there is only snow, gold light and more stars than you have ever seen."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "The letter said 'whenever you are ready'. It didn't say how to know when that is."
+    },
+    {
+     "t": "cam",
+     "id": "guard"
+    },
+    {
+     "t": "line",
+     "who": "Summit Guard",
+     "text": "Halt. Shards, please."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "One by one the eight Signal Shards lift out of your bag. The guard counts them under his breath, and stands a little straighter at every one."
+    },
+    {
+     "t": "line",
+     "who": "Summit Guard",
+     "text": "Only Linkers with all eight Signal Shards ride the lift. Go on, you've earned it."
+    },
+    {
+     "t": "line",
+     "who": "Summit Guard",
+     "text": "Recovery Bay's on the square, on your left. Orra Venn's at the Founding Star. She said she'd wait. She's been there since noon."
+    }
+   ],
+   "next": {
+    "step": "ap_star",
+    "objective": "Follow the avenue east to the Founding Star and find Orra Venn",
+    "flags": [
+     "apex_in"
+    ]
+   }
+  },
+  "star": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "orra"
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "So you're the one with eight Shards and a passenger."
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib bips at her. She bips back, perfectly in tune."
+    },
+    {
+     "t": "cam",
+     "id": "orra"
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "I bonded the first Alienmon on the spot you're standing on. No Codex, no lift. Just a very bad idea and three very good friends."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "The Quorum waits in four halls. Beat them all, then come find me under the great telescope."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Did the actual Prime Linker just bip?"
+    }
+   ],
+   "next": {
+    "step": "ap_marisol",
+    "objective": "Go east to the Array Ring: someone from the Quorum is waiting there",
+    "flags": [
+     "m20"
+    ]
+   }
+  },
+  "marisol": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "marisol"
+    },
+    {
+     "t": "line",
+     "who": "Marisol Fenn",
+     "text": "The Quorum waits in four halls. Are you ready?"
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "Ask me again at the top."
+    },
+    {
+     "t": "line",
+     "who": "Marisol Fenn",
+     "text": "Oh, I like you. The lift's straight up the road. I'll go and light the hall."
+    }
+   ],
+   "next": {
+    "step": "ap_r5go",
+    "objective": "Take the road north to the Summit Lift",
+    "flags": []
+   }
+  },
+  "solaGo": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Before you go up there and get famous. One more. You and me, like the first time."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "No Helix. No Rift. Nobody's dad is in a crater. I just want to know."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "In Sola's pack something small and crystal chimes, delighted."
+    },
+    {
+     "t": "line",
+     "who": "Rook",
+     "text": "You're on."
+    }
+   ],
+   "next": {
+    "step": "ap_r5",
+    "objective": "Sola's friendly match on the lift platform",
+    "flags": []
+   }
+  },
+  "afterSola": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Ha! Oh, that was good. That was SO good. I'd do that every day."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "First town, first day, you had one Alienmon and no idea. Look at us."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "I'm riding up first. Somebody has to boo the Quorum. Go and win, Rook."
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The gold wheel turns. High above, where the cable meets the spire, something with starry wings circles the lift once and follows it in."
+    }
+   ],
+   "next": {
+    "step": "ap_h1",
+    "objective": "Ride the Summit Lift to the Crystal Hall",
+    "flags": [
+     "r5_done"
+    ]
+   }
+  },
+  "hall1": {
+   "beats": [
+    {
+     "t": "card",
+     "n": 18,
+     "title": "The Quorum"
+    },
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Up here! This is Astrowl! She landed on my head! Hit it with something heavy!"
+    },
+    {
+     "t": "cam",
+     "id": "marisol"
+    },
+    {
+     "t": "line",
+     "who": "Marisol Fenn",
+     "text": "Welcome to the Crystal hall. Twenty years of champions have stood where you're standing. Shine for me!"
+    }
+   ],
+   "next": {
+    "step": "ap_crystal",
+    "objective": "Battle Marisol Fenn in the Crystal Hall",
+    "flags": []
+   }
+  },
+  "won1": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "marisol"
+    },
+    {
+     "t": "line",
+     "who": "Marisol Fenn",
+     "text": "Brilliant. Truly brilliant."
+    },
+    {
+     "t": "line",
+     "who": "Marisol Fenn",
+     "text": "This crystal cut the first Signal Shard. Twenty years ago, four kids built the very first Linker around it."
+    },
+    {
+     "t": "line",
+     "who": "Marisol Fenn",
+     "text": "Vashti did the biology, Orra the signal, Kael the engineering. Teo just kept saying it would work. It did."
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "ap_h2",
+    "objective": "Ride the orrery lift behind Marisol up to the Sonic Hall",
+    "flags": [
+     "quorum1"
+    ]
+   }
+  },
+  "hall2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "harrow"
+    },
+    {
+     "t": "line",
+     "who": "Duke Harrow",
+     "text": "Welcome to the Sonic hall, kid! Let's make some noise!"
+    }
+   ],
+   "next": {
+    "step": "ap_sonic",
+    "objective": "Battle Duke Harrow in the Sonic Hall",
+    "flags": []
+   }
+  },
+  "won2": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "harrow"
+    },
+    {
+     "t": "line",
+     "who": "Duke Harrow",
+     "text": "What a finale! Encore, encore!"
+    },
+    {
+     "t": "line",
+     "who": "Duke Harrow",
+     "text": "I wrote the anthem they played the day the Linker League was founded."
+    },
+    {
+     "t": "line",
+     "who": "Duke Harrow",
+     "text": "That same night, Orra and Vashti locked the Codex away in this mountain. I watched them do it. Nobody sang about that part."
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "ap_h3",
+    "objective": "Ride the lift behind Harrow up to the Plasma Hall",
+    "flags": [
+     "quorum2"
+    ]
+   }
+  },
+  "hall3": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "saga"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "(Saga says nothing. The hooded figure only bows... and the battle begins.)"
+    }
+   ],
+   "next": {
+    "step": "ap_plasma",
+    "objective": "Battle Saga in the Plasma Hall",
+    "flags": []
+   }
+  },
+  "won3": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "saga"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "(Saga's hood dips in one slow, deep bow.)"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "As Saga's last Alienmon falls, Saga leans close and whispers one word. It isn't any language you know.",
+     "panel": "cut_72"
+    },
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib's lights flash every color at once. Nobody else seems to notice."
+    },
+    {
+     "t": "cam",
+     "id": "kit"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "What did they say? What did Saga SAY? ...Zib, why are you doing that?",
+     "panel": ""
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "ap_h4",
+    "objective": "Ride the lift behind Saga up to the Gravity Hall",
+    "flags": [
+     "quorum3"
+    ]
+   }
+  },
+  "hall4": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "ostrander"
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "The Gravity hall. I held a crater for twenty years. Let's see if you can hold your ground."
+    }
+   ],
+   "next": {
+    "step": "ap_gravity",
+    "objective": "Battle General Ostrander in the Gravity Hall",
+    "flags": []
+   }
+  },
+  "won4": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "ostrander"
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "...You held. Good."
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "I guarded that crater for twenty years. I'll tell you something I never put in a report."
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "Six years ago I saw Teo Reyes walk into the light. I could have stopped him. He looked so happy. So I let him go."
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "He came back, General. He came back out."
+    },
+    {
+     "t": "line",
+     "who": "General Ostrander",
+     "text": "...So he did. Go on, then. The Prime Linker is waiting."
+    },
+    {
+     "t": "banner",
+     "text": "THE QUORUM - ALL FOUR HALLS WON"
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "ap_gate",
+    "objective": "Ride the lift down, then climb the Summit Stairs to the Telescope Gate",
+    "flags": [
+     "quorum4",
+     "quorum"
+    ]
+   }
+  },
+  "gate": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "gateguard"
+    },
+    {
+     "t": "line",
+     "who": "Telescope Guard",
+     "text": "Four halls. All four. I heard the bell from here."
+    },
+    {
+     "t": "line",
+     "who": "Telescope Guard",
+     "text": "Prime Linker Orra Venn bonded the very first Alienmon. Show respect, then show your best."
+    },
+    {
+     "t": "cam",
+     "id": "sola"
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "I'd say good luck, but I've met you."
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "ap_orrago",
+    "objective": "Walk up the nave to Orra Venn under the Great Telescope",
+    "flags": []
+   }
+  },
+  "orraGo": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "orra"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The dome is open to the north. The great barrel points at one faint star, and Orra Venn stands under it with an old, scratched Linker in her hand."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "My first Linker still works. Let's see if yours can carry what mine carried."
+    }
+   ],
+   "next": {
+    "step": "ap_orra",
+    "objective": "Battle the Prime Linker, Orra Venn",
+    "flags": [
+     "m21"
+    ]
+   }
+  },
+  "orraTest": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "zib"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Orra's Firstlight gathers a blinding attack... and aims it straight at Zib!"
+    },
+    {
+     "t": "shake",
+     "n": 1.0
+    },
+    {
+     "t": "choice",
+     "text": "Orra's Firstlight is aiming at Zib!",
+     "options": [
+      "Shield Zib",
+      "Attack"
+     ],
+     "scenes": [
+      "orraShield",
+      "orraAttack"
+     ],
+     "flag": "orra_test"
+    }
+   ]
+  },
+  "orraShield": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "You don't think. You step in front of Zib and put your arms up."
+    },
+    {
+     "t": "shake",
+     "n": 2.0
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "The light fills the whole dome... and fades, an inch from your sleeves, as gently as a lamp being turned down."
+    },
+    {
+     "t": "cam",
+     "id": "orra"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Orra lowers her Linker. Firstlight bows its burning head. The battle is over."
+    },
+    {
+     "t": "flag",
+     "id": "shielded_zib"
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "I kept the Codex locked up for nineteen years and called it protecting people."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "You carried the truth across fourteen worlds, in the open. That's the difference."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "Tonight Imogen and I will tell every world the whole prophecy, in the open. They should know what the Reunion is."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "And when it mattered, you put yourself between your friend and the light. That was the test."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "The Unifier has to choose a partner over winning. Otherwise they'd only collect. Not unite."
+    }
+   ],
+   "next": {
+    "step": "ap_light",
+    "objective": "Orra Venn has one more thing to say",
+    "flags": [
+     "orra_beaten"
+    ]
+   }
+  },
+  "orraAttack": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Your partner strikes first. Firstlight's glow scatters into a thousand slow sparks, and not one of them touches Zib."
+    },
+    {
+     "t": "cam",
+     "id": "orra"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Orra lowers her Linker. The battle is over."
+    },
+    {
+     "t": "heal"
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "I kept the Codex locked up for nineteen years and called it protecting people."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "You carried the truth across fourteen worlds, in the open. That's the difference."
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "Tonight Imogen and I will tell every world the whole prophecy, in the open. They should know what the Reunion is."
+    }
+   ],
+   "next": {
+    "step": "ap_light",
+    "objective": "Orra Venn has one more thing to say",
+    "flags": [
+     "orra_beaten"
+    ]
+   }
+  },
+  "light": {
+   "beats": [
+    {
+     "t": "cam",
+     "id": "orra"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Under the Great Telescope, Orra Venn bows.",
+     "panel": "cut_56"
+    },
+    {
+     "t": "line",
+     "who": "Orra Venn",
+     "text": "The Kessler system has a new Prime Linker. Carry the secret differently. Carry it in the open."
+    },
+    {
+     "t": "give",
+     "item": "dust",
+     "n": 10000
+    },
+    {
+     "t": "flag",
+     "id": "champ"
+    },
+    {
+     "t": "cam",
+     "id": "kit"
+    },
+    {
+     "t": "line",
+     "who": "Kit",
+     "text": "Prime Linker. PRIME LINKER! Mom's going to frame something!",
+     "panel": ""
+    },
+    {
+     "t": "cam",
+     "id": "rook"
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "On every world, on every screen and wall and crackling old speaker, two voices begin to tell the whole story, from the beginning."
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "Zib hums along. And behind its small lights, for a moment, you see all of it: a desert street, a crane yard, a marsh full of songs, a door in the sky."
+    },
+    {
+     "t": "credits"
+    },
+    {
+     "t": "sky",
+     "id": "dawn"
+    },
+    {
+     "t": "wait",
+     "n": 2.0
+    },
+    {
+     "t": "line",
+     "who": "",
+     "text": "When you walk back out onto the summit, the long night over the Array is ending. The cloud sea is on fire from edge to edge."
+    },
+    {
+     "t": "line",
+     "who": "Sola",
+     "text": "Thought you'd want to see this. I've been saving you a spot."
+    },
+    {
+     "t": "banner",
+     "text": "APEX ARRAY - THE PRIME LINKER"
+    },
+    {
+     "t": "heal"
+    }
+   ],
+   "next": {
+    "step": "ap_done",
+    "objective": "",
+    "flags": [
+     "champ"
+    ]
+   }
+  }
+ },
+ "skies": {
+  "dawn": "/Game/Alienmon/Core/Sky/T_Sky_ApexArray_Dawn.T_Sky_ApexArray_Dawn"
+ },
+ "skySteps": {
+  "ap_done": "dawn"
+ },
+ "afterBattle": {},
+ "battleSteps": {
+  "ap_r5": {
+   "who": "Sola Reyes",
+   "team": "Lumivex:54|Stormquill:54|Whiteout:54|Starbloom:54|Abyssor:56",
+   "prize": 3360,
+   "arena": {
+    "x": 47300.0,
+    "y": 46000.0,
+    "z": 6800.0,
+    "yaw": 180.0
+   },
+   "after": "afterSola",
+   "objective": "Sola's friendly match on the lift platform"
+  },
+  "ap_orra": {
+   "who": "Orra Venn",
+   "team": "Prismwolf:58|Riffrex:58|Cragmajor:58|Nulltron:58|Bubblorca:58|Firstlight:60",
+   "prize": 3600,
+   "arena": {
+    "x": 34700.0,
+    "y": 33200.0,
+    "z": 10000.0,
+    "yaw": 90.0
+   },
+   "after": "orraTest",
+   "yieldLast": true,
+   "loseStep": "ap_orrago",
+   "loseToast": "Orra Venn: It took me eleven tries to get this one to like me. Rest, and come back up.",
+   "objective": "Battle the Prime Linker, Orra Venn"
+  },
+  "ap_crystal": {
+   "who": "Marisol Fenn",
+   "team": "Gemmantle:52|Diamondillo:52|Shardwolf:52|Rimecrown:52|Facetrix:54",
+   "prize": 3240,
+   "place": "aphall1",
+   "arena": {
+    "x": 3750.0,
+    "y": -119100.0,
+    "z": 0.0,
+    "yaw": 90.0
+   },
+   "after": "won1",
+   "loseStep": "ap_h1",
+   "loseToast": "Marisol Fenn: Even a cracked crystal catches the light, darling. Mend, then come back.",
+   "objective": "Battle Marisol Fenn"
+  },
+  "ap_sonic": {
+   "who": "Duke Harrow",
+   "team": "Riffrex:53|Chimeral:53|Shatterhorn:53|Bassquake:53|Encorex:55",
+   "prize": 3300,
+   "place": "aphall2",
+   "arena": {
+    "x": 8050.0,
+    "y": -119100.0,
+    "z": 0.0,
+    "yaw": 90.0
+   },
+   "after": "won2",
+   "loseStep": "ap_h2",
+   "loseToast": "Duke Harrow: That's only the sound check, kid! From the top!",
+   "objective": "Battle Duke Harrow"
+  },
+  "ap_plasma": {
+   "who": "Saga",
+   "team": "Flarehawk:54|Cryoblaze:54|Plazmet:54|Pyrelyth:56",
+   "prize": 3360,
+   "place": "aphall3",
+   "arena": {
+    "x": 12350.0,
+    "y": -119100.0,
+    "z": 0.0,
+    "yaw": 90.0
+   },
+   "after": "won3",
+   "loseStep": "ap_h3",
+   "loseToast": "(Saga waits, perfectly still, for you to come back.)",
+   "objective": "Battle Saga"
+  },
+  "ap_gravity": {
+   "who": "General Ostrander",
+   "team": "Cragmajor:55|Foldarch:55|Vortexus:55|Obeliskor:55|Citadrake:57",
+   "prize": 3420,
+   "place": "aphall4",
+   "arena": {
+    "x": 16650.0,
+    "y": -119100.0,
+    "z": 0.0,
+    "yaw": 90.0
+   },
+   "after": "won4",
+   "loseStep": "ap_h4",
+   "loseToast": "General Ostrander: Down is easy. Up again, Linker.",
+   "objective": "Battle General Ostrander"
+  }
+ },
+ "actors": [
+  {
+   "name": "Summit Guard Aksel",
+   "model": "Inspector",
+   "steps": [
+    "ap_arrive",
+    "ap_star",
+    "ap_marisol",
+    "ap_r5go",
+    "ap_r5",
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity",
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light",
+    "ap_done"
+   ],
+   "role": "talk",
+   "line": "Only Linkers with all eight Signal Shards ride the lift. Go on, you've earned it.",
+   "map": "L_ApexArray",
+   "x": 12100.0,
+   "y": 55900.0,
+   "z": 5974.1
+  },
+  {
+   "name": "Orra Venn",
+   "model": "OrraVenn",
+   "steps": [
+    "ap_arrive",
+    "ap_star"
+   ],
+   "role": "talk",
+   "line": "The first lift ran on rope. I should know. I was holding the rope.",
+   "map": "L_ApexArray",
+   "x": 34700.0,
+   "y": 57550.0,
+   "z": 6400.0
+  },
+  {
+   "name": "Orra Venn",
+   "model": "OrraVenn",
+   "steps": [
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light"
+   ],
+   "role": "talk",
+   "line": "Take your time. The sky isn't going anywhere.",
+   "map": "L_ApexArray",
+   "x": 34700.0,
+   "y": 32650.0,
+   "z": 10000.0,
+   "team": "Prismwolf:58|Riffrex:58|Cragmajor:58|Nulltron:58|Bubblorca:58|Firstlight:60",
+   "prize": 3600
+  },
+  {
+   "name": "Marisol Fenn",
+   "model": "QuorumMarisol",
+   "steps": [
+    "ap_arrive",
+    "ap_star",
+    "ap_marisol"
+   ],
+   "role": "talk",
+   "line": "Crystal first, then thunder, then fire, then the long fall. Don't be late, darling.",
+   "map": "L_ApexArray",
+   "x": 45100.0,
+   "y": 57500.0,
+   "z": 6599.7
+  },
+  {
+   "name": "Marisol Fenn",
+   "model": "QuorumMarisol",
+   "steps": [
+    "ap_r5go",
+    "ap_r5",
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity",
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light"
+   ],
+   "role": "talk",
+   "line": "Go on up. Harrow's been tuning since breakfast.",
+   "map": "L_ApexArray",
+   "x": 3750.0,
+   "y": -119600.0,
+   "z": 0.0,
+   "team": "Gemmantle:52|Diamondillo:52|Shardwolf:52|Rimecrown:52|Facetrix:54",
+   "prize": 3240
+  },
+  {
+   "name": "Duke Harrow",
+   "model": "QuorumHarrow",
+   "steps": [
+    "ap_arrive",
+    "ap_star",
+    "ap_marisol",
+    "ap_r5go",
+    "ap_r5",
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity",
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light"
+   ],
+   "role": "talk",
+   "line": "Every hall needs an encore, kid. Mind the third stair, it's flat.",
+   "map": "L_ApexArray",
+   "x": 8050.0,
+   "y": -119600.0,
+   "z": 0.0,
+   "team": "Riffrex:53|Chimeral:53|Shatterhorn:53|Bassquake:53|Encorex:55",
+   "prize": 3300
+  },
+  {
+   "name": "Saga",
+   "model": "QuorumSaga",
+   "steps": [
+    "ap_arrive",
+    "ap_star",
+    "ap_marisol",
+    "ap_r5go",
+    "ap_r5",
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity",
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light"
+   ],
+   "role": "talk",
+   "line": "(Saga tilts the hood toward Zib and says nothing at all.)",
+   "map": "L_ApexArray",
+   "x": 12350.0,
+   "y": -119600.0,
+   "z": 0.0,
+   "team": "Flarehawk:54|Cryoblaze:54|Plazmet:54|Pyrelyth:56",
+   "prize": 3360
+  },
+  {
+   "name": "General Ostrander",
+   "model": "GeneralOstrander",
+   "steps": [
+    "ap_arrive",
+    "ap_star",
+    "ap_marisol",
+    "ap_r5go",
+    "ap_r5",
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity",
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light"
+   ],
+   "role": "talk",
+   "line": "I left the crater to people who sing at it. It's never been safer. Don't repeat that.",
+   "map": "L_ApexArray",
+   "x": 16650.0,
+   "y": -119600.0,
+   "z": 0.0,
+   "team": "Cragmajor:55|Foldarch:55|Vortexus:55|Obeliskor:55|Citadrake:57",
+   "prize": 3420
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "ap_arrive",
+    "ap_star",
+    "ap_marisol",
+    "ap_r5go",
+    "ap_r5"
+   ],
+   "role": "talk",
+   "line": "Best view on the mountain, and I'm nervous enough to be sick off it.",
+   "map": "L_ApexArray",
+   "x": 47800.0,
+   "y": 46000.0,
+   "z": 6800.0,
+   "team": "Lumivex:54|Stormquill:54|Whiteout:54|Starbloom:54|Abyssor:56",
+   "prize": 3360
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity"
+   ],
+   "role": "talk",
+   "line": "Meet Astrowl. She landed on my head at the top of the lift. I've decided that counts as asking.",
+   "map": "L_ApexArray",
+   "x": 5090.0,
+   "y": -117750.0,
+   "z": 0.0
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light"
+   ],
+   "role": "talk",
+   "line": "She's in there. I'll be right out here, shouting.",
+   "map": "L_ApexArray",
+   "x": 33900.0,
+   "y": 39100.0,
+   "z": 10000.0
+  },
+  {
+   "name": "Sola Reyes",
+   "model": "SolaStory",
+   "steps": [
+    "ap_done"
+   ],
+   "role": "talk",
+   "line": "Prime Linker. I'm going to call you that at breakfast until you hate it. Dad sends his love. And a kettle.",
+   "map": "L_ApexArray",
+   "x": 34000.0,
+   "y": 39400.0,
+   "z": 10000.0
+  },
+  {
+   "name": "Telescope Guard Yorick",
+   "model": "Gatekeeper",
+   "steps": [
+    "ap_arrive",
+    "ap_star",
+    "ap_marisol",
+    "ap_r5go",
+    "ap_r5",
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity",
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light",
+    "ap_done"
+   ],
+   "role": "talk",
+   "line": "Prime Linker Orra Venn bonded the very first Alienmon. Show respect, then show your best.",
+   "map": "L_ApexArray",
+   "x": 35200.0,
+   "y": 39100.0,
+   "z": 10000.0
+  },
+  {
+   "name": "Dr. Imogen Vashti",
+   "model": "DrImogenVashti",
+   "steps": [
+    "ap_done"
+   ],
+   "role": "talk",
+   "line": "The lens isn't ready yet. Soon. I've waited twenty years, I can wait for a polishing cloth.",
+   "map": "L_ApexArray",
+   "x": 34050.0,
+   "y": 33600.0,
+   "z": 10000.0
+  },
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "steps": [
+    "ap_done"
+   ],
+   "role": "talk",
+   "line": "The lens is Teo's crystal map, ground down layer by layer. If this works, we're walking to another world. No pressure.",
+   "map": "L_ApexArray",
+   "x": 35350.0,
+   "y": 33700.0,
+   "z": 10000.0
+  }
+ ],
+ "creatures": [
+  {
+   "species": "Zib",
+   "map": "L_ApexArray",
+   "steps": [
+    "ap_arrive"
+   ],
+   "x": 11700.0,
+   "y": 56700.0,
+   "z": 6000.0
+  },
+  {
+   "species": "Zib",
+   "map": "L_ApexArray",
+   "steps": [
+    "ap_star"
+   ],
+   "x": 34350.0,
+   "y": 57700.0,
+   "z": 6400.0
+  },
+  {
+   "species": "Zib",
+   "map": "L_ApexArray",
+   "steps": [
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4"
+   ],
+   "x": 12610.0,
+   "y": -119440.0,
+   "z": 0.0
+  },
+  {
+   "species": "Zib",
+   "map": "L_ApexArray",
+   "steps": [
+    "ap_orrago",
+    "ap_orra",
+    "ap_light",
+    "ap_done"
+   ],
+   "x": 34350.0,
+   "y": 33400.0,
+   "z": 10000.0
+  },
+  {
+   "species": "Astrowl",
+   "map": "L_ApexArray",
+   "steps": [
+    "ap_h1",
+    "ap_crystal",
+    "ap_h2",
+    "ap_sonic",
+    "ap_h3",
+    "ap_plasma",
+    "ap_h4",
+    "ap_gravity"
+   ],
+   "x": 4910.0,
+   "y": -117630.0,
+   "z": 0.0
+  },
+  {
+   "species": "Astrowl",
+   "map": "L_ApexArray",
+   "steps": [
+    "ap_gate",
+    "ap_orrago",
+    "ap_orra",
+    "ap_light",
+    "ap_done"
+   ],
+   "x": 33700.0,
+   "y": 39250.0,
+   "z": 10000.0
+  },
+  {
+   "species": "Firstlight",
+   "map": "L_ApexArray",
+   "steps": [
+    "ap_light"
+   ],
+   "x": 35060.0,
+   "y": 32700.0,
+   "z": 10000.0
+  }
+ ],
+ "companions": [
+  {
+   "name": "Kit",
+   "model": "KitStory",
+   "map": "L_ApexArray"
+  }
+ ],
+ "camNames": {
+  "rook": "",
+  "guard": "Summit Guard Aksel",
+  "gateguard": "Telescope Guard Yorick",
+  "orra": "Orra Venn",
+  "marisol": "Marisol Fenn",
+  "harrow": "Duke Harrow",
+  "saga": "Saga",
+  "ostrander": "General Ostrander",
+  "sola": "Sola Reyes",
+  "kit": "Kit",
+  "zib": "Zib"
+ },
+ "objectives": {
+  "ap_star": "Follow the avenue east to the Founding Star and find Orra Venn",
+  "ap_marisol": "Go east to the Array Ring: someone from the Quorum is waiting there",
+  "ap_r5go": "Take the road north to the Summit Lift",
+  "ap_r5": "Sola's friendly match on the lift platform",
+  "ap_h1": "Ride the Summit Lift to the Crystal Hall",
+  "ap_crystal": "Battle Marisol Fenn in the Crystal Hall",
+  "ap_h2": "Ride the orrery lift behind Marisol up to the Sonic Hall",
+  "ap_sonic": "Battle Duke Harrow in the Sonic Hall",
+  "ap_h3": "Ride the lift behind Harrow up to the Plasma Hall",
+  "ap_plasma": "Battle Saga in the Plasma Hall",
+  "ap_h4": "Ride the lift behind Saga up to the Gravity Hall",
+  "ap_gravity": "Battle General Ostrander in the Gravity Hall",
+  "ap_gate": "Ride the lift down, then climb the Summit Stairs to the Telescope Gate",
+  "ap_orrago": "Walk up the nave to Orra Venn under the Great Telescope",
+  "ap_orra": "Battle the Prime Linker, Orra Venn",
+  "ap_light": "Orra Venn has one more thing to say"
+ },
+ "doneObjective": "You are the Prime Linker. Dr. Vashti and Kit are at the Great Telescope, the champions' gate in the Secret Grove is open and the Quorum wants a rematch"
+}

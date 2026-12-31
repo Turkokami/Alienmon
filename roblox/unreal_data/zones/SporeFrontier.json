@@ -1,0 +1,503 @@
+[
+ {
+  "name": "Amberwood Edge litter",
+  "x": 120.0,
+  "y": 320.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Silkpup",
+   "Vinewisp",
+   "Gnatlet",
+   "Cocoonix",
+   "Moodshroom",
+   "Puffspore"
+  ],
+  "grass": true,
+  "levels": [
+   13,
+   15
+  ]
+ },
+ {
+  "name": "Pillar Grove litter",
+  "x": 140.0,
+  "y": 560.0,
+  "r": 22.0,
+  "kind": "drift",
+  "species": [
+   "Silkpup",
+   "Vinewisp",
+   "Gnatlet",
+   "Cocoonix",
+   "Moodshroom",
+   "Puffspore",
+   "Lianarch"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   16
+  ]
+ },
+ {
+  "name": "Bluff Foot litter",
+  "x": 220.0,
+  "y": 290.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Silkpup",
+   "Vinewisp",
+   "Lianarch",
+   "Gnatcloud",
+   "Lunaweaver",
+   "Dreamcap"
+  ],
+  "grass": true,
+  "levels": [
+   14,
+   16
+  ]
+ },
+ {
+  "name": "Canyon Rim litter",
+  "x": 372.0,
+  "y": 470.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Silkpup",
+   "Vinewisp",
+   "Lianarch",
+   "Gnatcloud",
+   "Lunaweaver",
+   "Dreamcap",
+   "Gnatlet"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   17
+  ]
+ },
+ {
+  "name": "South Wood litter",
+  "x": 220.0,
+  "y": 700.0,
+  "r": 24.0,
+  "kind": "drift",
+  "species": [
+   "Gnatlet",
+   "Cocoonix",
+   "Miasmoth",
+   "Rotbloom",
+   "Vinewisp",
+   "Puffspore"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Headland litter",
+  "x": 220.0,
+  "y": 880.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Gnatlet",
+   "Cocoonix",
+   "Miasmoth",
+   "Rotbloom",
+   "Vinewisp",
+   "Puffspore",
+   "Lunaweaver"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   18
+  ]
+ },
+ {
+  "name": "Canyon Floor reeds",
+  "x": 296.0,
+  "y": 770.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Gnatlet",
+   "Cocoonix",
+   "Lilypod",
+   "Bogeel"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   18
+  ]
+ },
+ {
+  "name": "Coral Shallows dunes",
+  "x": 440.0,
+  "y": 884.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Lilypod",
+   "Bogeel",
+   "Drippit",
+   "Mossback",
+   "Glowcroak"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Saltmarsh reeds",
+  "x": 410.0,
+  "y": 820.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Lilypod",
+   "Bogeel",
+   "Drippit",
+   "Mossback",
+   "Glowcroak",
+   "Oozel"
+  ],
+  "grass": true,
+  "levels": [
+   15,
+   18
+  ]
+ },
+ {
+  "name": "Harbour Dunes",
+  "x": 672.0,
+  "y": 800.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Lilypod",
+   "Drippit",
+   "Lotudrake",
+   "Sludgeviper",
+   "Lumislug",
+   "Oozel",
+   "Abyssor"
+  ],
+  "grass": true,
+  "levels": [
+   16,
+   19
+  ]
+ },
+ {
+  "name": "Lighthouse Dunes",
+  "x": 690.0,
+  "y": 880.0,
+  "r": 10.0,
+  "kind": "drift",
+  "species": [
+   "Lilypod",
+   "Drippit",
+   "Lotudrake",
+   "Sludgeviper"
+  ],
+  "grass": true,
+  "levels": [
+   17,
+   20
+  ]
+ },
+ {
+  "name": "Salt Road dunes",
+  "x": 760.0,
+  "y": 690.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Lotudrake",
+   "Sludgeviper",
+   "Mossback",
+   "Bogeel",
+   "Drippit",
+   "Glowcroak"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   22
+  ]
+ },
+ {
+  "name": "Shoal Flats crust",
+  "x": 880.0,
+  "y": 686.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Lotudrake",
+   "Sludgeviper",
+   "Mossback",
+   "Bogeel",
+   "Drippit",
+   "Glowcroak",
+   "Abyssor"
+  ],
+  "grass": true,
+  "levels": [
+   20,
+   23
+  ]
+ },
+ {
+  "name": "Mistfall West",
+  "x": 826.0,
+  "y": 852.0,
+  "r": 10.0,
+  "kind": "drift",
+  "species": [
+   "Lotudrake",
+   "Sludgeviper",
+   "Abyssor",
+   "Lilypod",
+   "Lunaweaver"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   25
+  ]
+ },
+ {
+  "name": "Shrine Isle",
+  "x": 892.0,
+  "y": 884.0,
+  "r": 11.0,
+  "kind": "drift",
+  "species": [
+   "Lotudrake",
+   "Sludgeviper",
+   "Abyssor",
+   "Lilypod",
+   "Lunaweaver",
+   "Bogeel"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   26
+  ]
+ },
+ {
+  "name": "Wreck Isle",
+  "x": 954.0,
+  "y": 890.0,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Lotudrake",
+   "Sludgeviper",
+   "Abyssor",
+   "Lilypod",
+   "Lunaweaver"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   26
+  ]
+ },
+ {
+  "name": "Smolder North fen",
+  "x": 520.0,
+  "y": 430.0,
+  "r": 22.0,
+  "kind": "drift",
+  "species": [
+   "Neonmire",
+   "Oozel",
+   "Stingmire",
+   "Lumislug",
+   "Venomarch",
+   "Gloomtoad"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "Steam Fen",
+  "x": 630.0,
+  "y": 660.0,
+  "r": 16.0,
+  "kind": "drift",
+  "species": [
+   "Neonmire",
+   "Oozel",
+   "Stingmire",
+   "Lumislug",
+   "Venomarch",
+   "Gloomtoad",
+   "Sludgeviper"
+  ],
+  "grass": true,
+  "levels": [
+   22,
+   25
+  ]
+ },
+ {
+  "name": "Sulfur Flats ash",
+  "x": 830.0,
+  "y": 446.0,
+  "r": 18.0,
+  "kind": "drift",
+  "species": [
+   "Neonmire",
+   "Stingmire",
+   "Mycora",
+   "Miasmoth",
+   "Rotbloom",
+   "Murkwraith",
+   "Sludgeviper"
+  ],
+  "grass": true,
+  "levels": [
+   23,
+   26
+  ]
+ },
+ {
+  "name": "Forge Outskirts",
+  "x": 800.0,
+  "y": 250.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Neonmire",
+   "Stingmire",
+   "Mycora",
+   "Miasmoth",
+   "Rotbloom",
+   "Murkwraith",
+   "Sludgeviper"
+  ],
+  "grass": true,
+  "levels": [
+   24,
+   27
+  ]
+ },
+ {
+  "name": "Cinder Slope ash",
+  "x": 630.0,
+  "y": 110.0,
+  "r": 20.0,
+  "kind": "drift",
+  "species": [
+   "Neonmire",
+   "Oozel",
+   "Stingmire",
+   "Lumislug",
+   "Venomarch",
+   "Gloomtoad",
+   "Murkwraith"
+  ],
+  "grass": true,
+  "levels": [
+   25,
+   28
+  ]
+ },
+ {
+  "name": "Obsidian Hollow ash",
+  "x": 878.0,
+  "y": 398.0,
+  "r": 12.0,
+  "kind": "drift",
+  "species": [
+   "Venomarch",
+   "Murkwraith",
+   "Rotbloom",
+   "Neonmire",
+   "Gloomtoad"
+  ],
+  "grass": true,
+  "levels": [
+   26,
+   29
+  ]
+ },
+ {
+  "name": "Warden's Ledge ash",
+  "x": 962.0,
+  "y": 392.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Venomarch",
+   "Murkwraith",
+   "Rotbloom",
+   "Neonmire",
+   "Gloomtoad",
+   "Mycora"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   30
+  ]
+ },
+ {
+  "name": "Caldera Lip ash",
+  "x": 838.0,
+  "y": 120.0,
+  "r": 14.0,
+  "kind": "drift",
+  "species": [
+   "Venomarch",
+   "Miasmoth",
+   "Sludgeviper",
+   "Mycora",
+   "Lunaweaver",
+   "Murkwraith"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Caldera East lip",
+  "x": 976.0,
+  "y": 190.0,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Venomarch",
+   "Miasmoth",
+   "Sludgeviper",
+   "Mycora",
+   "Lunaweaver",
+   "Murkwraith"
+  ],
+  "grass": true,
+  "levels": [
+   29,
+   32
+  ]
+ }
+]

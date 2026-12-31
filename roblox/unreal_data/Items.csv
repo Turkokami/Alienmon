@@ -1,0 +1,17 @@
+---,Name,Effect,Amount,Price,ShopOrder,Description
+gel,Med Gel,heal,30,15,2,Restores 30 HP.
+megagel,Mega Gel,heal,100,45,8,Restores 100 HP.
+fullgel,Full Gel,healall,0,120,0,Fully heals your whole team.
+revive,Revive Spark,revive,0.5,80,4,Revives a fainted Alienmon with half HP.
+maxrevive,Max Revive,revive,1,300,0,Revives a fainted Alienmon with full HP.
+cure,Cure Spray,cure,0,20,3,"Cures burn, poison, shock and freeze."
+ether,Ether Gel,pp,10,60,9,Restores 10 PP to each of an Alienmon's moves.
+tether,Tether Pulse,tether,0,30,5,Weakens the foe but never knocks it out. Great before a capture.
+stun,Stun Spray,stun,0,30,6,Shocks the foe. Shocked Alienmon are easier to capture.
+jammer,Signal Jammer,jam,200,35,10,Wild Alienmon keep away for 200 steps.
+stasis,Stasis Pod,pod,1,50,1,"Catches wild Alienmon. Throw it, then tune the Sync bar to lock on."
+harmonic,Harmonic Pod,pod,1.6,150,7,A stronger pod: much better odds of a catch.
+singularity,Singularity Pod,pod,2.6,400,0,"The strongest pod, for tough or rare Alienmon."
+linker,Linker,key,0,0,0,"Your partner device. It tunes in to wild Alienmon, fires the Transfer Beam and stores the partners you link with."
+fieldlog,Field Log,key,0,0,0,Records every Alienmon you have seen and linked with.
+signalshard,Signal Shard,key,0,0,0,"A sliver of a Relay Tower's crystal heart, given by its Keeper. It hums when another tower is near."

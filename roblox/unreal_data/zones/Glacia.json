@@ -1,0 +1,999 @@
+[
+ {
+  "name": "Crossroads grass NW",
+  "x": 527.5,
+  "y": 320.1666666666667,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Crossroads grass NE",
+  "x": 593.5,
+  "y": 323.8333333333333,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Crossroads grass SW",
+  "x": 523.8333333333334,
+  "y": 393.5,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Crossroads grass SE",
+  "x": 588.0,
+  "y": 386.1666666666667,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Route grass N",
+  "x": 410.1666666666667,
+  "y": 327.5,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Route grass NE",
+  "x": 483.5,
+  "y": 327.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Route grass S",
+  "x": 413.8333333333333,
+  "y": 386.1666666666667,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Route grass SE",
+  "x": 483.5,
+  "y": 388.0,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Watch Hill grass",
+  "x": 415.6666666666667,
+  "y": 122.16666666666667,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Quiet meadow N",
+  "x": 703.5,
+  "y": 327.5,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Quiet meadow S",
+  "x": 703.5,
+  "y": 393.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Farm grass W",
+  "x": 765.8333333333334,
+  "y": 400.8333333333333,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Farm grass E",
+  "x": 802.5,
+  "y": 400.8333333333333,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Fork grass NW",
+  "x": 307.5,
+  "y": 320.1666666666667,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Glaciryx",
+   "Goozilla",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Fork grass SW",
+  "x": 296.5,
+  "y": 389.8333333333333,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Glaciryx",
+   "Goozilla",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Fork grass S",
+  "x": 322.1666666666667,
+  "y": 393.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Glaciryx",
+   "Goozilla",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Fork grass SE",
+  "x": 373.5,
+  "y": 386.1666666666667,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Glaciryx",
+   "Goozilla",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Junction grass NW",
+  "x": 303.8333333333333,
+  "y": 210.16666666666669,
+  "r": 8.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Junction grass E",
+  "x": 362.5,
+  "y": 243.16666666666666,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Junction grass S",
+  "x": 311.1666666666667,
+  "y": 283.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Cavern grass W",
+  "x": 307.5,
+  "y": 125.83333333333333,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Cavern grass E",
+  "x": 362.5,
+  "y": 147.83333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Grove silver grass N",
+  "x": 197.5,
+  "y": 217.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Grove silver grass S",
+  "x": 208.5,
+  "y": 272.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Grove silver grass E",
+  "x": 256.1666666666667,
+  "y": 217.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Snowfield meadow W",
+  "x": 83.83333333333334,
+  "y": 246.83333333333334,
+  "r": 9.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Snowfield meadow S",
+  "x": 98.5,
+  "y": 276.1666666666667,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Slope grass N",
+  "x": 307.5,
+  "y": 430.1666666666667,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Slope grass E",
+  "x": 366.1666666666667,
+  "y": 463.1666666666667,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Slope grass S",
+  "x": 307.5,
+  "y": 481.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Falls grass W",
+  "x": 300.1666666666667,
+  "y": 558.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Floelord",
+   "Floepup",
+   "Glaciryx",
+   "Iceburr",
+   "Icicub",
+   "Shatterhorn"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   35
+  ]
+ },
+ {
+  "name": "Falls grass NE",
+  "x": 362.5,
+  "y": 536.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Floelord",
+   "Floepup",
+   "Glaciryx",
+   "Iceburr",
+   "Icicub",
+   "Shatterhorn"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   35
+  ]
+ },
+ {
+  "name": "Dig grass N",
+  "x": 362.5,
+  "y": 646.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Dig grass W",
+  "x": 296.5,
+  "y": 719.8333333333334,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Waterfall grass E",
+  "x": 252.5,
+  "y": 701.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Waterfall grass W",
+  "x": 182.83333333333334,
+  "y": 661.1666666666666,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Overlook grass N",
+  "x": 531.1666666666666,
+  "y": 430.1666666666667,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Overlook grass E",
+  "x": 586.1666666666666,
+  "y": 463.1666666666667,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Overlook grass S",
+  "x": 534.8333333333334,
+  "y": 499.8333333333333,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floepup",
+   "Glaciryx",
+   "Rimeshard",
+   "Shatterling"
+  ],
+  "grass": true,
+  "levels": [
+   28,
+   32
+  ]
+ },
+ {
+  "name": "Floe grass",
+  "x": 523.8333333333334,
+  "y": 547.5,
+  "r": 7.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Floepup",
+   "Glaciarch",
+   "Goozilla",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Hollows grass",
+  "x": 707.1666666666666,
+  "y": 481.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Hollows grass N",
+  "x": 637.5,
+  "y": 426.5,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Glaciarch",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Island grass",
+  "x": 641.1666666666666,
+  "y": 547.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Floepup",
+   "Glaciarch",
+   "Goozilla",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Island grass E",
+  "x": 696.1666666666666,
+  "y": 573.1666666666666,
+  "r": 5.0,
+  "kind": "drift",
+  "species": [
+   "Floelord",
+   "Floepup",
+   "Glaciarch",
+   "Goozilla",
+   "Hailbringer",
+   "Lichenoth",
+   "Lichling",
+   "Whiteout"
+  ],
+  "grass": true,
+  "levels": [
+   31,
+   35
+  ]
+ },
+ {
+  "name": "Fjord grass",
+  "x": 758.5,
+  "y": 540.1666666666666,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Goozilla",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Arena grass W",
+  "x": 747.5,
+  "y": 510.8333333333333,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Goozilla",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Arena grass E",
+  "x": 802.5,
+  "y": 510.8333333333333,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Goozilla",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ },
+ {
+  "name": "Annex yard grass",
+  "x": 879.5,
+  "y": 492.5,
+  "r": 6.0,
+  "kind": "drift",
+  "species": [
+   "Auroralet",
+   "Cryoblaze",
+   "Floelord",
+   "Floepup",
+   "Frostflare",
+   "Frostmite",
+   "Glaciryx",
+   "Goozilla",
+   "Snoblet"
+  ],
+  "grass": true,
+  "levels": [
+   27,
+   31
+  ]
+ }
+]

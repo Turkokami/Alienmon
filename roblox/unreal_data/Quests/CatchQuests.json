@@ -1,0 +1,658 @@
+[
+ {
+  "id": "rw_weaver",
+  "npc": "Weaver Tansy",
+  "scene": "A6",
+  "need": "Mycora",
+  "n": 1,
+  "ask": [
+   "Spore-thread comes from Mycora fluff, and my basket is empty. Catch me a Mycora and I'll weave you something warm.",
+   "Mycora like the glowing grass in caves and hollows. Try Glowroot Hollow, south past the Downs."
+  ],
+  "thanks": [
+   "A Mycora! Look at that fluff. Here, this scarf is yours: amber and teal, Rootwell colours. Wear it and every hamlet will know you've been here."
+  ],
+  "after": [
+   "Still warm? Rootwell scarves never quite stop glowing."
+  ]
+ },
+ {
+  "id": "rw_pip",
+  "npc": "Pip",
+  "scene": "A6",
+  "need": "Chirpod",
+  "n": 1,
+  "ask": [
+   "My Chirpod flew off toward the meadows west of here and didn't come back. Can you catch one? Any Chirpod! They all chirp the same."
+  ],
+  "thanks": [
+   "You found one! It's not mine, but it likes me already. I'm going to call it Pip Two."
+  ],
+  "after": [
+   "Pip Two can whistle the well song now. Almost."
+  ]
+ },
+ {
+  "id": "rw_elder",
+  "npc": "Elder Bramblewick",
+  "scene": "roothall",
+  "need": "*",
+  "n": 5,
+  "ask": [
+   "You walk the grass like one who listens. Show me you can befriend the Wilds: come back when your field log holds five Alienmon.",
+   "The grass tells me things. Walk through it slowly and see who comes to meet you."
+  ],
+  "thanks": [
+   "Five! The Wilds trust you. Then hear the root-song: when the tower's seal breaks, the old light will rise through every root on Sporeholm. Be there when it does.",
+   "Take this root-charm. The Well-Root grew it for whoever came next."
+  ],
+  "after": [
+   "The root-charm will warm when you're near the old light. Follow it."
+  ]
+ },
+ {
+  "id": "ll_ondine",
+  "npc": "Lantern-keeper Ondine",
+  "scene": "D7",
+  "need": "Gloopa",
+  "n": 1,
+  "ask": [
+   "A Gloopa nibbled through half my lantern wicks last night. If you can catch one, I'll take it off the lake's hands and you'll have a lantern of your own.",
+   "They hide in the wet reeds. Try the North Shore reeds, or out on the Isles."
+  ],
+  "thanks": [
+   "Got the little wick-eater! Here: a lake lantern. Set it adrift when you need somebody to find you."
+  ],
+  "after": [
+   "Your lantern's still out there on the water. I can see it from the point."
+  ]
+ },
+ {
+  "id": "ll_lune",
+  "npc": "Shrine-tender Lune",
+  "scene": "E7",
+  "need": "Blinkit",
+  "n": 2,
+  "ask": [
+   "The shrine stays lit by Blinkit glow, and the Isles have gone dim this season. Two Blinkit would light it for a year.",
+   "Blinkit love the glowing grass. There's some on this isle, and plenty in Glowroot Hollow."
+  ],
+  "thanks": [
+   "Two! Look how the stones brighten. Take this shrine-pearl, it's warm from the light. The Old Singers left a thousand of them."
+  ],
+  "after": [
+   "The shrine is singing again. Can you hear it under the water?"
+  ]
+ },
+ {
+  "id": "ys_ysolde",
+  "npc": "Scholar Ysolde",
+  "scene": "D3",
+  "need": "Pebblet",
+  "n": 2,
+  "ask": [
+   "Pebblet chew old stone and leave the glyphs bright. Catch two for me and I can finally read the north tablets.",
+   "They live in the rocky grass, here and in Pebble Barrens to the east."
+  ],
+  "thanks": [
+   "Two Pebblet, and they're already polishing! Look: the north tablet says 'the light sleeps under the singing hill'. That's the vault."
+  ],
+  "after": [
+   "The tablets are clearer every day. My Pebblet are very proud of themselves."
+  ]
+ },
+ {
+  "id": "bw_wick",
+  "npc": "Old Wick the Hermit",
+  "scene": "E6",
+  "need": "Gloopa",
+  "n": 2,
+  "ask": [
+   "My old Gloopa friends used to keep the mosquitoes off the porch. They've wandered. Bring me two Gloopa and the porch is yours to sit on any time.",
+   "They like the wet reeds. East, on the lake, or anywhere the water's still."
+  ],
+  "thanks": [
+   "Two of the slippery things! Go on, sit. Here: an old marsh compass. It never points north. It points to whatever you've lost."
+  ],
+  "after": [
+   "The porch is yours. Mind the third plank."
+  ]
+ },
+ {
+  "id": "fr_quill",
+  "npc": "Lodge Keeper Quill",
+  "scene": "D1",
+  "need": "Lunaweaver",
+  "n": 1,
+  "ask": [
+   "Our record of the Lunaweaver is three generations old and half of it is guesswork. Link with one and bring it here so I can sketch it properly.",
+   "They hang high in the shelf-pillars at dusk. Look in the tall grass under the biggest pillars."
+  ],
+  "thanks": [
+   "Oh, look at the shimmer on those wings. Hold still... there. Take these Mega Gels from the lodge stores, with our thanks."
+  ],
+  "after": [
+   "Your Lunaweaver is in the record now, page one hundred and twelve."
+  ],
+  "reward": {
+   "item": "megagel",
+   "n": 2,
+   "name": "Mega Gels"
+  }
+ },
+ {
+  "id": "fr_ashby",
+  "npc": "Ranger Captain Ashby",
+  "scene": "D1",
+  "need": "Silkpup",
+  "n": 3,
+  "ask": [
+   "Silkpups have been nesting in our supply crates again. Link with three of them so we can move them somewhere they'll be happier.",
+   "They love the leaf litter under the pillars. You'll hear them before you see them."
+  ],
+  "thanks": [
+   "Three Silkpups, and every one of them grinning. Here: a ranger's kit of Harmonic Pods. You've earned them."
+  ],
+  "after": [
+   "The crates have never been so quiet. Almost miss them."
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 3,
+   "name": "Harmonic Pods"
+  }
+ },
+ {
+  "id": "fr_juniper",
+  "npc": "Forager Juniper",
+  "scene": "D2",
+  "need": "Puffspore",
+  "n": 2,
+  "ask": [
+   "Puffspores keep bursting all over my baskets. If you link with two of them, I'll make it worth your while.",
+   "They hide in the tall grass on the forest floor, south of the road."
+  ],
+  "thanks": [
+   "Two Puffspores, and my baskets are safe again. Have some Med Gels from my pack."
+  ],
+  "after": [
+   "Clean baskets, full baskets. Thank you, traveller."
+  ],
+  "reward": {
+   "item": "gel",
+   "n": 4,
+   "name": "Med Gels"
+  }
+ },
+ {
+  "id": "fr_orrin",
+  "npc": "Lighthouse Keeper Orrin",
+  "scene": "E4",
+  "need": "Lotudrake",
+  "n": 1,
+  "ask": [
+   "There's an old tale that a Lotudrake guided the first boats home through the fog. I'd love to see one up close before my eyes give out.",
+   "They glide through the reeds in the saltmarsh, west of town."
+  ],
+  "thanks": [
+   "There it is. Just like the old tale. Here, the lamp-keeper's gift: Harmonic Pods, from the lighthouse stores."
+  ],
+  "after": [
+   "I'll remember that Lotudrake every night I light the lamp."
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 4,
+   "name": "Harmonic Pods"
+  }
+ },
+ {
+  "id": "fr_tess",
+  "npc": "Harbourmaster Tess",
+  "scene": "E4",
+  "need": "Bogeel",
+  "n": 2,
+  "ask": [
+   "The Bogeels keep tangling themselves in the mooring lines. Link with two and I'll find them a nicer home than my harbour.",
+   "They're thick in the kelp beds off the Coral Shallows."
+  ],
+  "thanks": [
+   "Two Bogeels off my moorings. Take these Full Gels, with the harbour's thanks."
+  ],
+  "after": [
+   "The moorings are clear. Nothing's ever this easy for long."
+  ],
+  "reward": {
+   "item": "fullgel",
+   "n": 2,
+   "name": "Full Gels"
+  }
+ },
+ {
+  "id": "fr_brannick",
+  "npc": "Old Salt Brannick",
+  "scene": "E3",
+  "need": "Abyssor",
+  "n": 1,
+  "ask": [
+   "They say an Abyssor comes up the channels when the tide runs high. Sixty years I've waited to see one. Link with one for an old man?",
+   "It's rare. Look in the kelp beds and the deep water. Bring plenty of pods."
+  ],
+  "thanks": [
+   "An Abyssor... Sixty years. Thank you. Take my lucky Singularity Pods. I won't need them now."
+  ],
+  "after": [
+   "Now I can retire happy. Well. Happier."
+  ],
+  "reward": {
+   "item": "singularity",
+   "n": 2,
+   "name": "Singularity Pods"
+  }
+ },
+ {
+  "id": "fr_rime",
+  "npc": "Elder Rime",
+  "scene": "Z2",
+  "need": "Murkling",
+  "n": 3,
+  "ask": [
+   "Murklings have been stealing warmth from the Great Fire at night. Link with three and the fire will thank you.",
+   "They lurk in the shadows of the frost-caps along the pass and in the hollow."
+  ],
+  "thanks": [
+   "Three Murklings, and the fire burns brighter already. Take these Harmonic Pods, for the lodge's thanks."
+  ],
+  "after": [
+   "The fire hasn't burned this bright in years."
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 5,
+   "name": "Harmonic Pods"
+  }
+ },
+ {
+  "id": "fr_nell",
+  "npc": "Ice-sculptor Nell",
+  "scene": "Z2",
+  "need": "Moodshroom",
+  "n": 2,
+  "ask": [
+   "Link with two Moodshrooms and I'll finally have models that hold still. Well, stiller.",
+   "They drift around the frosty moors in Frostcap Pass."
+  ],
+  "thanks": [
+   "Perfect! Look at those expressions. Here, Ether Gels from the lodge. You've earned them."
+  ],
+  "after": [
+   "The Moodshroom carving is coming along nicely. Come back and see it."
+  ],
+  "reward": {
+   "item": "ether",
+   "n": 2,
+   "name": "Ether Gels"
+  }
+ },
+ {
+  "id": "fr_brannoc",
+  "npc": "Master Smith Brannoc",
+  "scene": "B8",
+  "need": "Venomarch",
+  "n": 1,
+  "ask": [
+   "Venomarch scales hold heat better than anything. I need one to study for a new kind of Linker casing. Link with one?",
+   "They nest near the vents on Cinder Rise and in the Sulfur Flats."
+  ],
+  "thanks": [
+   "Feel how warm those scales are! This will change everything. Take these Mega Gels for your trouble."
+  ],
+  "after": [
+   "The new casings are coming along. I'll name them after you."
+  ],
+  "reward": {
+   "item": "megagel",
+   "n": 3,
+   "name": "Mega Gels"
+  }
+ },
+ {
+  "id": "fr_wren",
+  "npc": "Apprentice Wren",
+  "scene": "B8",
+  "need": "Neonmire",
+  "n": 1,
+  "ask": [
+   "If I could show Master Brannoc a Neonmire, he'd see I know my vent creatures. Link with one for me?",
+   "They glow in the mud pots of the Sulfur Flats, south of town."
+  ],
+  "thanks": [
+   "A Neonmire! He'll have to let me on the big anvil now. Here, take these Harmonic Pods I've been saving."
+  ],
+  "after": [
+   "I got to use the big anvil! Only for a minute. But still!"
+  ],
+  "reward": {
+   "item": "harmonic",
+   "n": 5,
+   "name": "Harmonic Pods"
+  }
+ },
+ {
+  "id": "fr_ferris",
+  "npc": "Geologist Ferris",
+  "scene": "C7",
+  "need": "Oozel",
+  "n": 2,
+  "ask": [
+   "Oozels keep slurping up my mineral samples. Link with two of them before I lose the whole collection.",
+   "They ooze about the hot pools here in the Smolder Marsh."
+  ],
+  "thanks": [
+   "My samples are safe! Take these Ether Gels. Careful, they're still warm."
+  ],
+  "after": [
+   "The samples are all labelled. Mostly."
+  ],
+  "reward": {
+   "item": "ether",
+   "n": 3,
+   "name": "Ether Gels"
+  }
+ },
+ {
+  "id": "fr_oda",
+  "npc": "Shrine-keeper Oda",
+  "scene": "A9",
+  "need": "Murkwraith",
+  "n": 2,
+  "ask": [
+   "Murkwraiths drift up from the lava lake at night and try to smother the brazier. Link with two of them and the shrine will be safe for a season.",
+   "They haunt the dark ground of the Caldera Rim and Obsidian Hollow."
+  ],
+  "thanks": [
+   "The brazier burns clean again. Take these Singularity Pods from the shrine's offerings. The Emberheart wants you to have them."
+  ],
+  "after": [
+   "The Emberheart burns bright. Thank you, traveller."
+  ],
+  "reward": {
+   "item": "singularity",
+   "n": 3,
+   "name": "Singularity Pods"
+  }
+ },
+ {
+  "id": "fr_mirro",
+  "npc": "Salt-gatherer Mirro",
+  "scene": "D8",
+  "need": "Sludgeviper",
+  "n": 2,
+  "ask": [
+   "Sludgevipers keep sliding through my drying racks and turning the salt to sludge. Link with two before I lose the whole harvest.",
+   "They lurk in the lagoons and kelp out on the shoals."
+  ],
+  "thanks": [
+   "Clean racks at last! Here, Full Gels from my pack, salted for freshness. That's a joke. Mostly."
+  ],
+  "after": [
+   "The pink salt's coming in beautifully this year."
+  ],
+  "reward": {
+   "item": "fullgel",
+   "n": 3,
+   "name": "Full Gels"
+  }
+ },
+ {
+  "id": "ne_glitchhunt",
+  "npc": "The Technician",
+  "scene": "B3",
+  "need": "Glitchbug",
+  "n": 3,
+  "ask": [
+   "Glitchbugs keep crashing the starport. Collect three and I'll rehome them.",
+   "They nest in the glowing grass at the Crossroads and in the Arcade Alleys. Weaken them first, they're slippery."
+  ],
+  "thanks": [
+   "Systems stable. Thanks, Linker!",
+   "Keep your Glitchbugs, by the way. They're happier with you than in my server racks."
+  ],
+  "after": [
+   "Not one glitch since you came through. I could get used to that."
+  ],
+  "reward": {
+   "item": "stun",
+   "n": 3,
+   "name": "Stun Sprays"
+  }
+ },
+ {
+  "id": "gy_chimes",
+  "npc": "Pilgrim Wen",
+  "scene": "A4",
+  "need": "Chimelet",
+  "n": 1,
+  "ask": [
+   "The Bell Court's song fell silent long ago. A Chimelet could bring it back.",
+   "They ring softly in the tall grass at the Ruin Crossroads and up the Glyph Steps. Catch one and let it sing here?"
+  ],
+  "thanks": [
+   "Listen... the Chime Tower is humming along with your Chimelet. The bells ring again!",
+   "I've waited my whole life to hear that. Please, take these for your journey."
+  ],
+  "after": [
+   "Every dawn the bells ring now. The whole camp wakes up smiling. Well, most of it."
+  ],
+  "reward": {
+   "item": "megagel",
+   "n": 2,
+   "name": "Mega Gels"
+  }
+ },
+ {
+  "id": "py_emberrain",
+  "npc": "Miner Calla",
+  "scene": "C4",
+  "need": "Kindlefly",
+  "n": 2,
+  "ask": [
+   "Kindleflies light the tunnels for us. Catch two for the night shift?",
+   "They glow in the ember grass along this bank at dusk, and out at the Crossroads. Two will do."
+  ],
+  "thanks": [
+   "Look at them glow! The deep crew will see their own boots tonight. Here, take these for your trouble."
+  ],
+  "after": [
+   "Night shift's been brighter since. Somebody even sang down there. Badly."
+  ],
+  "reward": {
+   "item": "fullgel",
+   "n": 2,
+   "name": "Full Gels"
+  }
+ },
+ {
+  "id": "gl_glaciryx",
+  "npc": "Keeper Ingrid",
+  "scene": "B2",
+  "need": "Glaciryx",
+  "n": 1,
+  "ask": [
+   "A Glaciryx nests behind the frozen waterfall. Only the bravest try.",
+   "They come down to feed in the grass all over Glacia. Catch one and bring it here. I want to see it up close."
+  ],
+  "thanks": [
+   "Incredible. You have the coldest nerve I've ever seen.",
+   "It's beautiful. Look at the growth rings in its crest. Here, for the expedition fund. You've earned it."
+  ],
+  "after": [
+   "Keep at it, Linker. The ice still has stories for you.",
+   "I've started a new journal: Glaciryx behaviour. Chapter one is you."
+  ],
+  "reward": {
+   "item": "dust",
+   "n": 1000,
+   "name": "Stardust"
+  }
+ },
+ {
+  "id": "ha_mirrix",
+  "npc": "Twin Echo",
+  "scene": "B3",
+  "need": "Mirrix",
+  "n": 1,
+  "ask": [
+   "Two reflections live in the clouds: Mirrix and Reflix. Catch both.",
+   "Mirrix is mine to ask for. It shows you what you fear."
+  ],
+  "thanks": [
+   "We knew you'd do it. But it's still nice to watch.",
+   "Here. A Singularity core. It hums like the Shards do."
+  ],
+  "after": [
+   "Mirrix likes you. It only shows you small fears now. Spiders, mostly."
+  ],
+  "reward": {
+   "item": "singularity",
+   "n": 1,
+   "name": "Singularity core"
+  }
+ },
+ {
+  "id": "ha_reflix",
+  "npc": "Twin Iris",
+  "scene": "B3",
+  "need": "Reflix",
+  "n": 1,
+  "ask": [
+   "Two reflections live in the clouds: Mirrix and Reflix. Catch both.",
+   "Reflix is mine to ask for. It shows you what you hope for."
+  ],
+  "thanks": [
+   "We knew you'd do it. But it's still nice to watch.",
+   "Take these. Echo says I'm too generous. Echo is wrong."
+  ],
+  "after": [
+   "What did Reflix show you? No, don't tell me. I already know. It's nice."
+  ],
+  "reward": {
+   "item": "fullgel",
+   "n": 2,
+   "name": "Full Gels"
+  }
+ },
+ {
+  "id": "um_wellspawn",
+  "npc": "Farmer Hollin",
+  "scene": "E5",
+  "need": "Wellspawn",
+  "n": 1,
+  "ask": [
+   "The ground under the south field fell in last spring. Something rolled out of the hole: a little rock with a swirl of dark in it.",
+   "Folk call them Wellspawn. Born where the ground fell, they say. Catch one and bring it by? I want to know what's living under my melons."
+  ],
+  "thanks": [
+   "So that's what's been rolling through my rows at night! It's... honestly sort of sweet.",
+   "Here, for your trouble. And tell it to keep away from the moonmelons."
+  ],
+  "after": [
+   "The hole in the south field hums at night now. I've decided it's a happy hum."
+  ],
+  "reward": {
+   "item": "fullgel",
+   "n": 2,
+   "name": "Full Gels"
+  },
+  "dust": 600
+ },
+ {
+  "id": "sr_novaling",
+  "npc": "Wind Wanderer",
+  "scene": "E1",
+  "need": "Novaling",
+  "n": 1,
+  "ask": [
+   "I chased a Novaling all the way up here. If you ever catch one, show me?",
+   "They like the starry grass. The Crossroads, the Grove, anywhere it's quiet."
+  ],
+  "thanks": [
+   "A real Novaling! It's like holding a star.",
+   "Here. I've carried this a long way. It was always for whoever caught one first."
+  ],
+  "after": [
+   "I still leave a cup by the fire. But I think somebody's been drinking it."
+  ],
+  "reward": {
+   "item": "dust",
+   "n": 700,
+   "name": "Stardust"
+  }
+ },
+ {
+  "id": "dx_s01",
+  "npc": "Old Dusty",
+  "scene": "DB1",
+  "need": "Cactling",
+  "n": 1,
+  "ask": [
+   "Haven't seen a Cactling bloom in years. They grow out in the Cactus Gardens. Catch one and show me?"
+  ],
+  "thanks": [
+   "Look at those petals! Here, a little something for your trouble."
+  ],
+  "after": [
+   "Twenty years I've been telling stories at that fire. Never once told the ending."
+  ],
+  "reward": {
+   "item": "gel",
+   "n": 3,
+   "name": "Med Gels"
+  },
+  "dust": 100
+ },
+ {
+  "id": "ys_s111",
+  "npc": "Liss the Listener",
+  "scene": "B10",
+  "need": "Blightling",
+  "n": 5,
+  "ask": [
+   "The little shadows in this forest are pieces of Oblivane's hunger. They are not attacking you. They are begging.",
+   "Meet them gently. Bond with five of them, and the forest will breathe a little easier."
+  ],
+  "thanks": [
+   "The little shadow creatures settle, one by one, like birds coming home to roost.",
+   "Take these. They were made for holding something precious."
+  ],
+  "after": [
+   "The forest is greener than it was this morning. Just by one leaf. I counted."
+  ],
+  "reward": {
+   "item": "singularity",
+   "n": 2,
+   "name": "Singularity Pods"
+  }
+ },
+ {
+  "id": "ap_s101",
+  "npc": "Dr. Imogen Vashti",
+  "scene": "Z3",
+  "need": "*",
+  "n": 150,
+  "ask": [
+   "Register 150 Alienmon with your Linker and I'll give you three of my rarest pods."
+  ],
+  "thanks": [
+   "One hundred and fifty catalogued! You've earned these."
+  ],
+  "after": [
+   "The lens isn't ready yet. Soon. Look up while you wait. That's what it's for."
+  ],
+  "reward": {
+   "item": "singularity",
+   "n": 3,
+   "name": "Singularity Pods"
+  }
+ }
+]
