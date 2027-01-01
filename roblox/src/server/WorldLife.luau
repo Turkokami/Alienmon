@@ -14,6 +14,9 @@ local CollectionService = game:GetService("CollectionService")
 
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local People = require(Shared.Data.WorldPeople)
+-- the finished Unreal game's trainers and townsfolk (tools/gen_unreal_people.py) replace the old lists where a world has them
+local UPeople = require(Shared.Data.UnrealPeople)
+local FOLK_CAP = 40 -- townsfolk per world (all trainers are placed)
 local QData = require(Shared.Data.WorldQuests)
 local Species = require(Shared.Data.Species)
 local Items = require(Shared.Data.Items)
@@ -452,11 +455,11 @@ local function battleTeam(team)
 	return out
 end
 
-local function trainerBattle(player, name, team, intro, onWin, canLose)
+local function trainerBattle(player, name, team, intro, onWin, canLose, prize)
 	local lines = {}
 	if intro and intro ~= "" then table.insert(lines, sayAs(name, intro)) end
 	table.insert(lines, name .. " wants to battle!")
-	deps.startTrainer(player, {name = name, team = battleTeam(team), intro = lines, canLose = canLose, onEnd = function(result)
+	deps.startTrainer(player, {name = name, team = battleTeam(team), intro = lines, canLose = canLose, prize = prize, onEnd = function(result)
 		local d = deps.DataService.get(player)
 		if d then onWin(result == "win", d) end
 	end})
@@ -766,8 +769,6 @@ local function buildKeeper(key, folder)
 			d2.keepers[key] = true
 			local lines = {}
 			if k.lose ~= "" then table.insert(lines, sayAs(k.name, k.lose)) end
-			d2.dust = d2.dust + (k.dust or 0)
-			table.insert(lines, "You got " .. (k.dust or 0) .. " Stardust!")
 			if k.shard then
 				d2.shards = (d2.shards or 0) + 1
 				table.insert(lines, "You won the " .. TITLE[key] .. " Star Shard! (" .. d2.shards .. " of 8)")
@@ -776,8 +777,15 @@ local function buildKeeper(key, folder)
 			notice(player, lines)
 			for id in pairs(table.clone(d2.q.active)) do advance(player, d2, QBY[id]) end
 			refresh(player)
-		end, false)
+		end, false, k.dust or 0)
 	end)
+end
+
+local STORY_NAMES = {"sola", "hank", "moor", "marsh", "static", "basalt", "orra", "ingrid", "kade", "teo", "vashti", "kit", "fenna",
+	"strand", "thorne", "vex", "bronn", "iris", "oblivane", "general"}
+local function townsOf(key)
+	local p = People[key]
+	return (p and #p.towns > 0) and p.towns or {p and p.arrival}
 end
 
 local function buildTrainers(key, folder)
@@ -787,32 +795,42 @@ local function buildTrainers(key, folder)
 		if s:IsDescendantOf(w.root) then table.insert(spots, s) end
 	end
 	table.sort(spots, function(a, b) return a.Position.X + a.Position.Z * 0.37 < b.Position.X + b.Position.Z * 0.37 end)
-	local list = People[key].trainers
-	if #spots == 0 then return end
-	local step = math.max(1, #spots / math.max(1, #list))
+	local list = {}
+	for _, tr in ipairs((UPeople[key] and UPeople[key].trainers) or People[key].trainers) do
+		local n = " " .. tr.name:lower() .. " "
+		local story = false
+		for _, w in ipairs(STORY_NAMES) do if n:find("%f[%w]" .. w .. "%f[%W]") then story = true end end
+		if (tr.show or "") == "" and not story then table.insert(list, tr) end -- story people battle in the story
+	end
+	local towns = townsOf(key)
 	for i, tr in ipairs(list) do
-		local s = spots[math.floor((i - 1) * step) + 1]
-		if not s then break end
-		local hitg = groundAt(s.Position)
-		local at = Vector3.new(s.Position.X, hitg and hitg.Position.Y or s.Position.Y, s.Position.Z)
-		local ang = (i * 1.7) % (math.pi * 2)
-		local m = placeModel(castFor(tr.name, tr.model), at, at + Vector3.new(math.cos(ang), 0, math.sin(ang)), folder)
+		-- trainer spots first (spread evenly), then the towns' free ground
+		local at, look
+		local s = #list <= #spots and spots[math.floor((i - 1) * #spots / #list) + 1] or spots[i]
+		if s then
+			local hitg = groundAt(s.Position)
+			at = Vector3.new(s.Position.X, hitg and hitg.Position.Y or s.Position.Y, s.Position.Z)
+			local ang = (i * 1.7) % (math.pi * 2)
+			look = at + Vector3.new(math.cos(ang), 0, math.sin(ang))
+		else
+			at, look = spotIn(key, towns[(i - 1) % #towns + 1], "tr" .. tr.id)
+		end
+		local m = at and placeModel(castFor(tr.name, tr.model), at, look, folder)
 		if m then
 			m.Name = tr.name
 			tag(m, tr.name, "TRAINER", Color3.fromRGB(255, 170, 90))
 			m:SetAttribute("TrainerId", tr.id)
 			CollectionService:AddTag(m, "WorldTrainer")
+			local lines = tr.lines or {}
 			prompt(m, "Battle", tr.name, function(player, d)
 				save(d)
-				if d.beat[tr.id] then notice(player, {tr.name .. ": Good battle! Keep exploring, Linker."}) return end
-				trainerBattle(player, tr.name, tr.team, "Hey, Linker! Let's see what your team can do!", function(won, d2)
+				if d.beat[tr.id] then notice(player, {sayAs(tr.name, lines[2] or "Good battle! Keep exploring, Linker.")}) return end
+				trainerBattle(player, tr.name, tr.team, lines[1] or "Hey, Linker! Let's see what your team can do!", function(won, d2)
 					if not won then return end
 					d2.beat[tr.id] = true
-					local reward = 30 * tr.team[#tr.team][2]
-					d2.dust = d2.dust + reward
-					notice(player, {tr.name .. ": Wow, you two are in sync. Good luck out there!", "You got " .. reward .. " Stardust!"})
+					notice(player, {sayAs(tr.name, lines[2] or "Wow, you two are in sync. Good luck out there!")})
 					refresh(player)
-				end, false)
+				end, false, tr.prize or 60 * tr.team[#tr.team][2])
 			end)
 		end
 		if i % 4 == 0 then task.wait() end
@@ -820,16 +838,24 @@ local function buildTrainers(key, folder)
 end
 
 local function buildFolk(key, folder)
-	local p = People[key]
-	local towns = #p.towns > 0 and p.towns or {p.arrival}
-	for i, f in ipairs(p.folk) do
-		local at, centre = spotIn(key, towns[(i - 1) % #towns + 1], "folk" .. i)
-		if at then
-			local m = placeModel(castFor(f.name, f.model), at, centre, folder)
-			if m then
-				m.Name = f.name
-				prompt(m, "Talk", f.name, function(player) notice(player, {f.name .. ": " .. f.line}) end)
+	local list = (UPeople[key] and UPeople[key].folk) or People[key].folk
+	local towns = townsOf(key)
+	local n = 0
+	for i, f in ipairs(list) do
+		if n >= FOLK_CAP then break end
+		if (f.show or "") == "" then
+			local at, centre = spotIn(key, towns[(i - 1) % #towns + 1], "folk" .. i)
+			if at then
+				local m = placeModel(castFor(f.name, f.model), at, centre, folder)
+				if m then
+					n = n + 1
+					m.Name = f.name
+					local said = {}
+					for _, l in ipairs(f.lines or {f.line}) do table.insert(said, sayAs(f.name, l)) end
+					prompt(m, "Talk", f.name, function(player) notice(player, said) end)
+				end
 			end
+			if n % 4 == 0 then task.wait() end
 		end
 	end
 end
