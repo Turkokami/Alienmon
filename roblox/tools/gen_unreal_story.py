@@ -178,6 +178,9 @@ for ufile, key in ORDER:
                 for i, n in v.items():
                     rew.setdefault("items", {})[i] = rew["items"].get(i, 0) + n if "items" in rew else n
 
+    # a battle step that is only the retry point after a loss (a loseStep nobody's scene leads to) is not its own objective
+    reached = {(sc.get("next") or {}).get("step") for sc in d["scenes"].values()} | {d.get("firstStep")}
+    retry_only = {b.get("loseStep") for b in d["battleSteps"].values()} - reached
     last_keeper = None
     for st2 in d["steps"]:
         b2 = d["battleSteps"].get(st2)
@@ -188,6 +191,8 @@ for ufile, key in ORDER:
             continue
         trig = d["triggers"].get(step)
         bat = d["battleSteps"].get(step)
+        if bat and step in retry_only and step not in d["triggers"]:
+            continue
         if bat:
             after = bat.get("after") or d.get("afterBattle", {}).get(bat.get("who", ""))
             alines, arew, achoice, ashard = beats(after) if after else ([], {}, None, False)
@@ -248,7 +253,7 @@ for ufile, key in ORDER:
         if choice:
             objs.append({"t": "choice", "target": choice.get("flag", step), "hint": choice.get("text"), "scene": o.get("scene") or arrival,
                          "options": choice["options"], "optLines": [beats(s)[0] for s in choice.get("scenes", [])]})
-        hint = nxt.get("objective") or hint
+        hint = re.sub(r"\s*\(\{done\}[^)]*\)", "", nxt.get("objective") or "") or hint
     # the next trigger's objective text becomes the hint of the objective after it (it names where to go)
     qid = "U_" + key
     q = {"id": qid, "type": "main", "title": TITLES[key], "world": key, "prereq": [prev] if prev else [], "start": [], "done": [d.get("doneBanner") or ""],

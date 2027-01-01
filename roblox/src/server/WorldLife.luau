@@ -354,7 +354,7 @@ local function hasKeeperObj(q)
 end
 
 local function giveRewards(player, d, q)
-	local r, got = q.rew, {}
+	local r, got = q.rew or {}, {}
 	if r.dust then d.dust = d.dust + r.dust; table.insert(got, r.dust .. " Stardust") end
 	for k, n in pairs(r.items or {}) do
 		if d.pods[k] ~= nil or k == "stasis" or k == "harmonic" or k == "singularity" then
@@ -786,8 +786,8 @@ local function buildKeeper(key, folder)
 				return
 			end
 		end
-		-- side quests this Keeper gives
-		for _, q in ipairs(QUESTS) do
+		-- side quests this Keeper gives (once Rook has beaten them: the Keeper battle comes first)
+		for _, q in ipairs(d.keepers[key] and QUESTS or {}) do
 			if q.world == key and q.type == "side" and q.giver and samePerson(q.giver.name, k.name) and not d.q.done[q.id] then
 				if d.q.active[q.id] and d.keepers[key] then
 					local o, st = currentObj(d, q.id)
@@ -987,6 +987,37 @@ local function sceneTick(player)
 	end
 end
 
+-- ---------- Studio test hook ----------
+-- ServerStorage.QuestDebug:Invoke(player, "state") names the story objective Rook is on;
+-- (player, "hit") plays it as if Rook had walked to its marker; (player, "skip") moves past it.
+local function questDebug(player, cmd)
+	local d = deps.DataService.get(player)
+	if not d then return "no save" end
+	save(d)
+	for id, st in pairs(d.q.active) do
+		local q = QBY[id]
+		if q and q.type == "main" then
+			local o = q.objs[st.o]
+			if not o then return id .. " done" end
+			local mid = id .. ":" .. st.o .. ":1"
+			if cmd == "hit" then
+				if markers[mid] then hit(player, mid) return "hit " .. o.t .. " " .. tostring(o.target) end
+				return "no marker for " .. o.t .. " " .. tostring(o.target)
+			elseif cmd == "skip" then
+				objDone(player, d, q)
+				return "skipped " .. o.t
+			elseif cmd == "finish" then
+				while d.q.active[id] do objDone(player, d, q) end
+				return "finished " .. id
+			end
+			return id .. " " .. st.o .. "/" .. #q.objs .. " " .. o.t .. " " .. tostring(o.target) .. " | " .. tostring(objText(o, st)) .. " | scene " .. tostring(o.scene)
+		end
+	end
+	local done = {}
+	for id in pairs(d.q.done) do table.insert(done, id) end
+	return "no main quest active; done: " .. table.concat(done, ",")
+end
+
 -- ---------- init ----------
 function WorldLife.init(dependencies)
 	deps = dependencies
@@ -1010,6 +1041,10 @@ function WorldLife.init(dependencies)
 	for k in pairs(People) do TITLE[k] = k:sub(1, 1):upper() .. k:sub(2) end
 	People._models = nil
 
+	if game:GetService("RunService"):IsStudio() then
+		local bf = Instance.new("BindableFunction"); bf.Name = "QuestDebug"; bf.Parent = ServerStorage
+		bf.OnInvoke = questDebug
+	end
 	placed.Name = "WorldPeople"; placed.Parent = workspace
 	markerFolder = Instance.new("Folder"); markerFolder.Name = "QuestMarkers"; markerFolder.Parent = placed
 	task.spawn(function()

@@ -317,7 +317,7 @@ WorldLife.init({
 if game:GetService("RunService"):IsStudio() then
 	local bf = Instance.new("BindableFunction"); bf.Name = "BattleDebug"; bf.Parent = game:GetService("ServerStorage")
 	bf.OnInvoke = function(player, species, level) startFixed(player, {species = species, level = level or 20}) return "ok" end
-	-- BattleAuto:Invoke(player) plays the current battle out with the lead's first move (swapping in the
+	-- BattleAuto:Invoke(player) plays the current battle out with the lead's strongest move (swapping in the
 	-- next Alienmon when one faints) so Keepers and quests can be tested without tapping
 	local auto = Instance.new("BindableFunction"); auto.Name = "BattleAuto"; auto.Parent = game:GetService("ServerStorage")
 	auto.OnInvoke = function(player)
@@ -328,7 +328,16 @@ if game:GetService("RunService"):IsStudio() then
 			if lead and lead.hp <= 0 then
 				for i, m in ipairs(b.party) do if m.hp > 0 then battleAction(player, {kind = "swap", index = i}) break end end
 			else
-				battleAction(player, {kind = "move", slot = 1})
+				-- the strongest move that still has PP (Listen when Oblivane allows it)
+				local v = b:view()
+				if v.listen then battleAction(player, {kind = "listen"}) else
+					local best, slot = -1, 1
+					for i, mv in ipairs(v.player and v.player.moves or {}) do
+						local pw = ((mv.pp or 1) > 0) and (mv.power or 0) or -1
+						if pw > best then best, slot = pw, i end
+					end
+					battleAction(player, {kind = "move", slot = slot})
+				end
 			end
 			task.wait(0.4)
 		end
