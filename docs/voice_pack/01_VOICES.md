@@ -8,7 +8,7 @@ How to make a new voice in ElevenLabs: Voices > Add a new voice > **Voice Design
 |---|---|---|
 | Narrator | 201 | Book 1 voice: "warm, funny, vivid sensory detail, dialogue-driven, real emotion". Kids 7-10. |
 | Dr. Imogen Vashti | 9 | Book 1: about 33 (13 at the Starfall). "kind, warm, brilliant and a little scatterbrained". Line: "...After twenty years. Hello again, little one." |
-| Kit Briggs | 10 | Owner decision 2026-10-14: Kit is a GIRL (she/her). The Book 1 audiobook still has Kit as they/them, so keep the same voice actor/voice if one was used, just with she/her lines. |
+| Kit Briggs | 10 | Kit is a BOY (he/him), per the Oct 27 revision of Book 1. Voice: ElevenLabs "Sammy - Sweet, Warm and Quirky", as in the Book 1 audiobook. |
 | Sola Reyes | 11 | Book: "Fierce, proud, funny and hurting"; "She didn't shout". Lines: "He's not data. He's my dad." / "You absolute idiot." |
 | Mom | 2 | Book: "warm and teasing", "loving, playful, cries easily, proud of her son". |
 | DX-4 | 1 | Book 1: "Speaks in ALL CAPS in a creaky, tinny voice with statistics jokes"; ends with "PROBABLY." |
@@ -64,7 +64,7 @@ Woman in her early 30s with prematurely silver hair: a kind, warm, brilliant sci
 ```
 Girl about 12: quiet, clever, a bit shy, slightly fast and mumbly when nervous, warm and brave underneath. Light young voice, not squeaky.
 ```
-**Book notes:** Owner decision 2026-10-14: Kit is a GIRL (she/her). The Book 1 audiobook still has Kit as they/them, so keep the same voice actor/voice if one was used, just with she/her lines.
+**Book notes:** Kit is a BOY (he/him), per the Oct 27 revision of Book 1. Voice: ElevenLabs "Sammy - Sweet, Warm and Quirky", as in the Book 1 audiobook.
 
 **Sample line to preview:** Hey! You're the one Dad's been talking about. I'm Kit. Kit Briggs. Hank's kid.
 

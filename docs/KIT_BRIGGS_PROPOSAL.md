@@ -24,8 +24,8 @@ The original proposal follows.
 
 ## Who Kit is
 
-- **Who she is:** Kit Briggs (she/her) is Hank Briggs's kid and the hero's best friend in the books and the anime.
-- **Her saga question:** *Can someone who fixes everything learn she's worth choosing?*
+- **Who he is:** Kit Briggs (he/him) is Hank Briggs's kid and the hero's best friend in the books and the anime.
+- **Her saga question:** *Can someone who fixes everything learn he's worth choosing?*
 - **Her book beats:**
   - Chosen by Sporix (Book 1).
   - Frees the captives, and her Fungaroth evolves (Book 2).
@@ -76,7 +76,7 @@ Estimate: about half a day with placeholder art.
 
 1. **Placement:** should Kit appear from Ferrox onward (the book order), or from the start in Dustmere?
 2. **Team:** should Kit always use Sporix as in the books (so a Sporix player meets a second Sporix), or take the leftover starter (suggested)?
-3. **Art:** who makes Kit's sprite and portrait? Kit is a girl, she/her (owner decision, 2026-10-14).
+3. **Art:** who makes Kit's sprite and portrait? Kit is a boy, he/him (Oct 27 revision of Book 1).
 4. **Book lines:** a few Book Sync lines currently give Kit's book moments to others. Should they go back to Kit once Kit exists?
    - Vashti builds the Vortex lens "with us".
    - The Keepers' relay is run by Hank.

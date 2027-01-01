@@ -7,7 +7,7 @@ Copy for alienmon.com, written from the saga plan (`docs/SAGA_MASTER_PLAN.md`), 
 - Later books are teased with questions, not answers.
 - Never say the Seedmother is scattered, split into the seedpods, or living in the Alienmon. The public belief is that she stayed behind on Ystra.
 - Never say who Oblivane is, or how the saga ends.
-- Kit is a girl: "she" (owner decision, 2026-10-14).
+- Kit is a boy: "he" (Oct 27 revision of Book 1).
 
 ---
 

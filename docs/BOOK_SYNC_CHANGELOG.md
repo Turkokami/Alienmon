@@ -158,7 +158,7 @@ The new edition of *The Kessler Signal* (about 100,000 words; it was 85,000) red
 - **Art sets the look** (owner rule, 2026-10-14): the Xenodex sprites define each Alienmon, and the Oct 14 book was written to match them. Every redesigned species matches its sprite. The Lumislug and Skitterdrone descriptions were corrected to the sprites (lime-green slug with a dark spotted mantle; gold and bronze dish-winged flier), and the book text should follow.
 - The Helix logo is now an orange ring with a diagonal slash; any Helix art with the old twisting-ladder mark needs repainting.
 - New book NPCs not in the game: Brann (a grunt with a static-net launcher), Pip (a young grunt's Skitterdrone), Mr. Abernathy (the Dustmere baker). New item: Dr. Moor's Spore tonic.
-- Kit is a girl, she/her (owner decision, 2026-10-14). The game, the docs and the website use she/her; the Book 1 text (and the recorded audiobook) still say they/them and need updating.
+- Kit is a boy, he/him (Oct 27 revision of Book 1; this replaces the 2026-10-14 she/her decision). The Book 1 text and audiobook use he/him; any game line or website copy that calls Kit "she" needs updating.
 - Later-book gags kept for now: Strand's "...Resigning" (M18) and Pell's "...Former" (M19b) still reference "Field Division, Second Class", which Book 1 now only uses once (Strand, Ch 20).
 
 ## Seedmother Revision 2 (docs/ALIENMON_SEEDMOTHER_REVISION.md, current)
