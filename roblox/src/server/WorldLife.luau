@@ -34,7 +34,34 @@ local STARTERS = {"Sporix", "Plazmo", "Gloopa"}
 local COUNTER = {Plazmo = "Gloopa", Gloopa = "Sporix", Sporix = "Plazmo"}
 local TITLE = {}
 
-local QUESTS, QBY = QData.quests, {}
+-- The finished Unreal game's story (tools/gen_unreal_story.py) replaces the old main quests of the worlds it covers.
+-- Side quests stay; a side quest that waited on an old main quest now waits on that world's Unreal chapter.
+local UStory = require(Shared.Data.UnrealStory)
+local QUESTS, QBY = {}, {}
+do
+	local covered, oldMain = {}, {}
+	for _, q in ipairs(UStory.quests) do covered[q.world] = q.id end
+	for _, q in ipairs(QData.quests) do
+		if q.type == "main" and covered[q.world] then oldMain[q.id] = covered[q.world] end
+	end
+	for _, q in ipairs(QData.quests) do
+		if not oldMain[q.id] then
+			local pre = {}
+			for _, p in ipairs(q.prereq or {}) do
+				local np = oldMain[p] or p
+				if not table.find(pre, np) then table.insert(pre, np) end
+			end
+			q.prereq = pre
+			table.insert(QUESTS, q)
+		end
+	end
+	for _, q in ipairs(UStory.quests) do table.insert(QUESTS, q) end
+	-- the eight Signal Shard Keepers fight with their Unreal teams, prizes and after-battle scenes
+	for key, k in pairs(UStory.keepers or {}) do
+		local pk = People[key] and People[key].keeper
+		if pk then pk.team = k.team; pk.dust = k.prize; pk.lose = k.lose; pk.intro = "" end
+	end
+end
 for _, q in ipairs(QUESTS) do
 	QBY[q.id] = q
 	for _, o in ipairs(q.objs) do
@@ -257,6 +284,7 @@ local function save(d)
 	d.q.active = d.q.active or {}
 	d.q.done = d.q.done or {}
 	d.keyItems = d.keyItems or {}
+	for id in pairs(d.q.active) do if not QBY[id] then d.q.active[id] = nil end end -- old main quests the Unreal story replaced
 	return d
 end
 
@@ -316,7 +344,7 @@ local refresh
 local advance
 
 local function prereqsDone(d, q)
-	for _, p in ipairs(q.prereq) do if not d.q.done[p] then return false end end
+	for _, p in ipairs(q.prereq) do if QBY[p] and not d.q.done[p] then return false end end
 	return true
 end
 
@@ -455,11 +483,13 @@ local function battleTeam(team)
 	return out
 end
 
-local function trainerBattle(player, name, team, intro, onWin, canLose, prize)
+local function trainerBattle(player, name, team, intro, onWin, canLose, prize, extra)
 	local lines = {}
 	if intro and intro ~= "" then table.insert(lines, sayAs(name, intro)) end
 	table.insert(lines, name .. " wants to battle!")
-	deps.startTrainer(player, {name = name, team = battleTeam(team), intro = lines, canLose = canLose, prize = prize, onEnd = function(result)
+	extra = extra or {}
+	deps.startTrainer(player, {name = name, team = battleTeam(team), intro = lines, canLose = canLose, prize = prize,
+		ally = extra.ally, yieldLast = extra.yieldLast, onEnd = function(result)
 		local d = deps.DataService.get(player)
 		if d then onWin(result == "win", d) end
 	end})
@@ -521,13 +551,20 @@ local function hit(player, id)
 		trainerBattle(player, tr.name, tr.team, tr.intro, function(won, d2)
 			local _, st2 = currentObj(d2, q.id)
 			if not st2 then return end
-			if not won then return end
-			if tr.lose and tr.lose ~= "" then notice(player, {sayAs(tr.name, tr.lose)}) end
+			if not won then
+				if tr.loseToast then notice(player, {sayAs(tr.name, tr.loseToast)}) end
+				return
+			end
+			if type(tr.lose) == "table" then
+				local ls = {}
+				for _, l in ipairs(tr.lose) do table.insert(ls, l) end
+				if #ls > 0 then notice(player, ls) end
+			elseif tr.lose and tr.lose ~= "" then notice(player, {sayAs(tr.name, tr.lose)}) end
 			st2.got[mk.sub] = true
 			st2.n = st2.n + 1
-			d2.dust = d2.dust + 40 * #tr.team
+			if not o.prize then d2.dust = d2.dust + 40 * #tr.team end -- Unreal battles pay their prize in the battle
 			if st2.n >= #o.trainers then objDone(player, d2, q) else refresh(player) end
-		end, false)
+		end, o.canLose == true, o.prize, {ally = o.ally, yieldLast = o.yieldLast})
 	elseif t == "battle_rival" then
 		local starter = d.starter
 		local rival = COUNTER[starter] or "Gloopa"
@@ -542,17 +579,19 @@ local function hit(player, id)
 			objDone(player, d2, q, lines)
 		end, true)
 	elseif t == "legendary_encounter" then
-		deps.startFixed(player, {species = o.target, level = o.lv, onEnd = function(result, raw)
+		deps.startFixed(player, {species = o.target, level = o.lv, legendary = o.legendary, onEnd = function(result, raw)
 			local d2 = deps.DataService.get(player)
 			if not d2 then return end
 			local _, st2 = currentObj(d2, q.id)
 			if not st2 then return end
-			if raw == "caught" or raw == "win" then
+			if raw == "caught" or raw == "win" or raw == "listened" then
 				st2.got[mk.sub] = true
 				st2.n = st2.n + 1
+				local ls = raw == "caught" and o.caughtLines or o.lines
+				if ls and #ls > 0 then notice(player, ls) end
 				if st2.n >= (tonumber(o.count) or 1) then objDone(player, d2, q) else refresh(player) end
 			else
-				notice(player, {o.target .. " is still out there. Heal up and try again."})
+				notice(player, {o.loseToast or (o.target .. " is still out there. Heal up and try again.")})
 			end
 		end})
 	end
@@ -768,7 +807,9 @@ local function buildKeeper(key, folder)
 			if not won then return end
 			d2.keepers[key] = true
 			local lines = {}
-			if k.lose ~= "" then table.insert(lines, sayAs(k.name, k.lose)) end
+			if type(k.lose) == "table" then
+				for _, l in ipairs(k.lose) do table.insert(lines, l) end -- Unreal scene lines name their own speakers
+			elseif k.lose ~= "" then table.insert(lines, sayAs(k.name, k.lose)) end
 			if k.shard then
 				d2.shards = (d2.shards or 0) + 1
 				table.insert(lines, "You won the " .. TITLE[key] .. " Star Shard! (" .. d2.shards .. " of 8)")
@@ -963,7 +1004,7 @@ function WorldLife.init(dependencies)
 		index = math.clamp(math.floor(tonumber(index) or 1), 1, #(o.options or {1, 2}))
 		d.wflags[o.target] = index
 		local lines = {"You chose: " .. ((o.options or {})[index] or "")}
-		for _, l in ipairs(o.lines or {}) do table.insert(lines, l) end
+		for _, l in ipairs((o.optLines and o.optLines[index]) or o.lines or {}) do table.insert(lines, l) end
 		objDone(player, d, q, lines)
 	end)
 	for k in pairs(People) do TITLE[k] = k:sub(1, 1):upper() .. k:sub(2) end
